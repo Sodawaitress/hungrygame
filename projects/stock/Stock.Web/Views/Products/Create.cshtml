@@ -1,0 +1,8 @@
+@model Product
+@{ ViewData["Title"] = "Add product"; }
+<h1>Add product</h1>
+<form asp-action="Create" method="post" class="stack">
+<label asp-for="Sku">SKU</label><input asp-for="Sku"><span asp-validation-for="Sku" class="low"></span>
+<label asp-for="Name"></label><input asp-for="Name"><span asp-validation-for="Name" class="low"></span>
+<label asp-for="ReorderAt"></label><input asp-for="ReorderAt"><span asp-validation-for="ReorderAt" class="low"></span>
+<button>Save</button></form>

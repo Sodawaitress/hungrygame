@@ -1,0 +1,21 @@
+@model ProductPage
+@{ ViewData["Title"] = Model.Product.Name; }
+<h1>@Model.Product.Name</h1>
+<p>@Model.Product.Sku, <span id="total" data-sku="@Model.Product.Sku">@Model.Levels.Sum(l => l.OnHand)</span> on hand</p>
+@if (TempData["error"] is string error) { <p class="low" role="alert">@error</p> }
+<table><tbody>@foreach (var l in Model.Levels) { <tr><td>@l.Location.Name</td><td class="n" data-location="@l.LocationId">@l.OnHand</td></tr> }</tbody></table>
+<div class="two">
+<form asp-action="Receive" asp-route-id="@Model.Product.Id" method="post" class="stack"><h2>Receive</h2>
+<label for="r1">Into</label><select id="r1" name="locationId">@foreach (var l in Model.Levels) { <option value="@l.LocationId">@l.Location.Name</option> }</select>
+<label for="r2">Quantity</label><input id="r2" name="quantity" type="number" min="1" required>
+<label for="r3">Reference</label><input id="r3" name="reference" maxlength="80"><button>Receive</button></form>
+<form asp-action="Transfer" asp-route-id="@Model.Product.Id" method="post" class="stack"><h2>Transfer</h2>
+<label for="t1">From</label><select id="t1" name="from">@foreach (var l in Model.Levels) { <option value="@l.LocationId">@l.Location.Name</option> }</select>
+<label for="t2">To</label><select id="t2" name="to">@foreach (var l in Model.Levels.AsEnumerable().Reverse()) { <option value="@l.LocationId">@l.Location.Name</option> }</select>
+<label for="t3">Quantity</label><input id="t3" name="quantity" type="number" min="1" required><button>Transfer</button></form>
+</div>
+<h2>History</h2>
+<table><thead><tr><th>When (UTC)</th><th>What</th><th>Where</th><th class="n">Change</th><th>Reference</th></tr></thead><tbody>
+@foreach (var m in Model.History) { <tr><td>@m.CreatedUtc.ToString("d MMM HH:mm")</td><td>@m.Type</td><td>@m.Location.Name</td><td class="n">@m.Quantity.ToString("+0;-0")</td><td>@m.Reference</td></tr> }
+</tbody></table>
+@section Scripts { <script src="~/live.js"></script> }
