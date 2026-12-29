@@ -6,8 +6,8 @@
 - `market.py` 抓 Stats NZ 的行业岗位数。
 - `scout_export.py` 在私人仓库那边跑，从每日求职侦察里只取岗位、公司、城市、链接、截止日，写成 `data/scout.json`。
 - `links.py` 每天复查这些链接还在不在，连续两天说关了才算关。不碰 SEEK 和 LinkedIn，页面上写明哪天看到的，21 天后撤下。
-- `writer.py` 让 Llama 给每个广告写短句（网上用 Groq，本机用 Ollama），每句都按规则核对：词和数字必须在广告里出现过，签证、国籍、薪水不让它写。只写新广告。
-- `build.py` 生成 `site/index.html`。Llama 还没写到的岗位也会上，只列事实。
+- `writer.py` 让开源模型给每个广告写短句（网上用 Groq 的 GPT-OSS 120B，下架了会自动换备用的；本机用 Ollama），每句都按规则核对：词和数字必须在广告里出现过，签证、国籍、薪水不让它写。只写新广告。
+- `build.py` 生成 `site/index.html`。还没写到的岗位也会上，只列事实。
 - `check.py` 网页有问题就不上线；`check.py --health` 有东西悄悄停更就报错，GitHub 会发邮件。
 - `drill.py` 故意弄坏来试，不联网。
 - `.github/workflows/daily.yml` 每天跑两次，第二次是补漏。

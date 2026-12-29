@@ -28,3 +28,8 @@ assert writer.keep(dict(do=["Fly to the moon"]), "Technician", ad_text) is None 
 fetch.ADS.write_text(json.dumps({"a:1": dict(title="T", body="b", level="", day="2027-02-09")})); writer.KEY = ""; writer.requests = type("R", (), dict(post=staticmethod(lambda *a, **k: boom()), RequestException=fetch.requests.RequestException)); writer.main(); assert json.loads((fetch.DATA / "copy.json").read_text()) == {}; print("PASS no Llama anywhere: carries on without lines")
 assert json.loads((fetch.DATA / "writer.json").read_text())["left"] == 1
 E = fetch.requests.HTTPError(); E.response = type("X", (), dict(status_code=401, json=lambda s: {"error": {"code": "invalid_api_key"}}))(); assert writer.why(E) == "401 invalid_api_key"; print("PASS says why Llama did not answer")
+def gone(*a, json=None, **k):
+    if json["model"] == writer.ONLINE[0]: raise E
+    return type("R", (), dict(status_code=200, raise_for_status=lambda s: None, json=lambda s: {"choices": [{"message": {"content": '{"do": ["Repair solar collars", "Record test results"]}'}}]}))()
+E.response = type("X", (), dict(status_code=404, json=lambda s: {"error": {"code": "model_not_found"}}))(); writer.KEY, writer.MODEL = "x", writer.ONLINE[0]; writer.requests.post = staticmethod(gone); writer.time = type("T", (), dict(time=staticmethod(lambda: 0), sleep=staticmethod(lambda s: None)))
+fetch.ADS.write_text(json.dumps({"a:1": dict(title="T", body=ad_text, level="", day="2027-02-09")})); writer.main(); assert [c["by"] for c in json.loads((fetch.DATA / "copy.json").read_text()).values()] == [writer.ONLINE[1]]; print("PASS a retired model is replaced by the next one")
