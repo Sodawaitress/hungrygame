@@ -73,7 +73,8 @@ def main():
         if time.time() - start > BUDGET or err >= 3: break
         t = time.time()
         try: raw = ask(a["title"], a["body"])
-        except (requests.RequestException, KeyError) as e: last = why(e); print("writer:", MODEL, last); gone = "model" in last or last.startswith("404")
+        except (requests.RequestException, KeyError) as e:
+            last = why(e); print("writer:", MODEL, last); gone = "model" in last or last.startswith("404")
             if KEY and gone and MODEL in ONLINE[:-1]: MODEL = ONLINE[ONLINE.index(MODEL) + 1]; todo_later.append(a); continue
             err += 1; continue
         if raw is None: err += 1; last = "429 busy"; continue
