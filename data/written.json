@@ -1,0 +1,3289 @@
+{
+ "auror:4a4f89bd-b41e-4692-a93f-112cc95638f9": {
+  "do": [
+   "Partner with revenue leaders",
+   "Lead a global marketing team",
+   "Execute a focused strategy"
+  ],
+  "hook": "Develop a global marketing strategy",
+  "need": [
+   "Marketing expertise",
+   "AI-enabled ways of working",
+   "Global brand consistency"
+  ]
+ },
+ "auror:8d646106-16da-43f3-bde0-93f5c6cd0e22": {
+  "do": [
+   "Understand customer problems",
+   "Work in a trio",
+   "Produce a clear roadmap"
+  ],
+  "hook": "Define and present Investigate strategy",
+  "need": [
+   "AI fluency",
+   "Product judgment",
+   "Customer closeness"
+  ]
+ },
+ "auror:f131efbb-4788-4e61-82f6-c68f8294c24f": {
+  "do": [
+   "Lead product managers",
+   "Make commercial and strategic calls",
+   "Own product strategy"
+  ],
+  "hook": "Lead product strategy and delivery",
+  "need": [
+   "Multiple years experience",
+   "Proven track record"
+  ]
+ },
+ "auror:f444442e-8008-4a00-9f27-04d1396a1bed": {
+  "do": [
+   "Ship constantly, with quality",
+   "Build on modern, cloud-native stack",
+   "Own problems end to end"
+  ],
+  "hook": "Design and build integrations platform",
+  "need": [
+   "Strong backend and platform skills",
+   "End-to-end ownership",
+   "AI as a force multiplier"
+  ]
+ },
+ "cin7:61f79cac-f3c4-4376-a5d4-75d0c6db9f00": {
+  "do": [
+   "Deliver high-quality support",
+   "Manage cases to resolution",
+   "Communicate product functionality"
+  ],
+  "hook": "",
+  "need": [
+   "Technical troubleshooting",
+   "Customer communication",
+   "Product knowledge"
+  ]
+ },
+ "cin7:b2d29a3b-c97e-4729-a951-a8a51b687103": {
+  "do": [
+   "Write API-driven features",
+   "Make UI updates",
+   "Participate in code reviews"
+  ],
+  "hook": "Build and maintain features",
+  "need": [
+   "C# and .NET",
+   "SQL",
+   "HTML, CSS, JavaScript"
+  ]
+ },
+ "cin7:f4044440-c6f9-4c36-938f-8af183142254": {
+  "do": [
+   "Own execution of enablement curriculum",
+   "Run onboarding for new hires",
+   "Create high-quality enablement materials"
+  ],
+  "hook": "Design and deliver training",
+  "need": [
+   "2+ years team enablement",
+   "SaaS industry experience",
+   "Curriculum/training design experience"
+  ]
+ },
+ "halter:056e01cb-46ce-44cc-a717-4aa11f8fdfdc": {
+  "do": [
+   "Prepare payment runs",
+   "Set up new suppliers"
+  ],
+  "hook": "Process supplier invoices and payments",
+  "need": [
+   "3 years accounts payable experience",
+   "Attention to detail",
+   "Follow-through on tasks"
+  ]
+ },
+ "halter:0c4082d9-0db7-4e21-8629-9890e3aac7d2": {
+  "do": [
+   "Take an early-stage idea from hypothesis to paying customers",
+   "Run experiments, kill what doesn't work",
+   "Support pricing, packaging and go-to-market for first customers"
+  ],
+  "hook": "",
+  "need": [
+   "2 or more years in high-growth environments",
+   "Founder's mindset",
+   "Sharp analytical skills"
+  ]
+ },
+ "halter:0dd8482e-2b56-4a78-84ce-219afb612994": {
+  "do": [
+   "Debug field problems",
+   "Work with animal experts",
+   "Contribute to system reliability"
+  ],
+  "hook": "",
+  "need": [
+   "C++ fundamentals",
+   "Embedded systems experience",
+   "Real-time constraints"
+  ]
+ },
+ "halter:1633fa60-87b8-449e-9239-1b03ec5676d2": {
+  "do": [
+   "Define what good looks like",
+   "Make Mav expand to new farms",
+   "Make Mav self-improve"
+  ],
+  "hook": "",
+  "need": [
+   "Define eval suite",
+   "Write system prompts"
+  ]
+ },
+ "halter:184166b7-3ce6-43bb-ac7c-31ed0f0aa611": {
+  "do": [
+   "Lead industrial design team",
+   "Own CMF and guidelines",
+   "Run field research on farms"
+  ],
+  "hook": "Create Halter design language",
+  "need": [
+   "Consumer electronics portfolio",
+   "Experience leading designers",
+   "Design for manufacture"
+  ]
+ },
+ "halter:1b021f32-7244-4fd0-8c7c-733ffbf4978e": {
+  "do": [
+   "Script clear video briefs",
+   "Edit videos in Descript",
+   "Publish videos across platforms"
+  ],
+  "hook": "",
+  "need": [
+   "1+ years making instructional content",
+   "Strong Descript editing skills",
+   "Confidence using AI tools"
+  ]
+ },
+ "halter:1bd40f69-dcee-4670-826b-72f57c91d0d6": {
+  "do": [
+   "Own design, build and delivery",
+   "Mentor events team",
+   "Review and pressure-test concepts"
+  ],
+  "hook": "Shape and deliver new event series",
+  "need": [
+   "Seasoned events producer",
+   "Strong in event design and build",
+   "Generous mentor"
+  ]
+ },
+ "halter:20940ac0-e4a3-494c-b815-b87bf7dc91ff": {
+  "do": [
+   "Lead engineers",
+   "Own technical direction",
+   "Stay close to technical details"
+  ],
+  "hook": "Shape technical direction, solve hard problems",
+  "need": [
+   "Lead engineers directly",
+   "Think like a product engineer",
+   "Strong intuition for UX, performance"
+  ]
+ },
+ "halter:24c90dec-4d0f-4b5d-824a-9a329b361043": {
+  "do": [
+   "Own Mav product outcomes",
+   "Turn emerging AI capability into customer value",
+   "Lead continuous discovery and delivery"
+  ],
+  "hook": "Shape Mav's intelligence and behaviour",
+  "need": [
+   "Product judgement",
+   "Comfort with emerging technology",
+   "Customer focus"
+  ]
+ },
+ "halter:335e75f6-d24e-4a1b-83c7-f0c8d9aa5469": {
+  "do": [
+   "Lead and coach engineers",
+   "Own the equipment roadmap",
+   "Set design and commissioning standards"
+  ],
+  "hook": "Lead and grow the Equipment Development team",
+  "need": [
+   "Experience leading a team",
+   "Designing production equipment",
+   "Technical judgement across mechanics"
+  ]
+ },
+ "halter:39b8b9a5-35e5-428f-812e-12cd9decd23d": {
+  "do": [
+   "Analyze power use",
+   "Design fleet experiments",
+   "Share findings with team"
+  ],
+  "hook": "",
+  "need": [
+   "3+ years on physical systems",
+   "Field data to fix problems",
+   "Strong Python skills"
+  ]
+ },
+ "halter:3bdb9bf7-ab69-48f0-b349-c843a69da90b": {
+  "do": [
+   "Co-own APAC strategy",
+   "Coach Shift Leads",
+   "Hire Enterprise Lead"
+  ],
+  "hook": "Define and build customer experience standards",
+  "need": [
+   "Lead multiple customer teams",
+   "24/7 support experience",
+   "Build new team/service model"
+  ]
+ },
+ "halter:3dd5aaea-fb67-4d5b-bf7b-fcd9233ea49a": {
+  "do": [
+   "Support senior engineers",
+   "Set platform direction",
+   "Work with engineering teams"
+  ],
+  "hook": "",
+  "need": [
+   "AWS experience",
+   "Infrastructure-as-Code"
+  ]
+ },
+ "halter:47506f11-a952-4b34-9672-75195b50566c": {
+  "do": [
+   "Design, build, and deliver features",
+   "Make smart architectural calls",
+   "Work closely with engineering"
+  ],
+  "hook": "Design, build, and deliver features",
+  "need": [
+   "Designed and delivered complex systems",
+   "Think like a product engineer",
+   "Use AI tools well",
+   "Support and mentor other engineers",
+   "Worked in cloud environments"
+  ]
+ },
+ "halter:47569c38-7aaf-4365-94c5-2a483b8e1ea5": {
+  "do": [
+   "Model pasture growth",
+   "Deploy machine learning systems",
+   "Monitor model performance"
+  ],
+  "hook": "Develop advanced models for farming",
+  "need": [
+   "Machine learning expert",
+   "Deep academic background",
+   "Causal reasoning"
+  ]
+ },
+ "halter:4a06389a-4aa3-49b6-9d42-2049d36e44b2": {
+  "do": [
+   "Iterate product designs",
+   "Test devices in lab",
+   "Improve production processes"
+  ],
+  "hook": "Design and test robust devices",
+  "need": [
+   "Highly reliable device design",
+   "Experience developing robust products",
+   "Injection Molding experience"
+  ]
+ },
+ "halter:4ae271c2-06a2-4be1-90c0-1fc195e9000c": {
+  "do": [
+   "Administer finance systems",
+   "Optimise ERP workflows",
+   "Leverage AI tools"
+  ],
+  "hook": "",
+  "need": [
+   "NetSuite experience",
+   "Chartered Accountant",
+   "AI skills"
+  ]
+ },
+ "halter:4c6fda94-68bd-4286-b192-f88b77c29970": {
+  "do": [
+   "Assess risk early",
+   "Build reliability models",
+   "Close the loop with field"
+  ],
+  "hook": "Design and run reliability tests",
+  "need": [
+   "Experience in reliability",
+   "Hands-on test design",
+   "Understanding of product failure",
+   "Reliability statistics",
+   "First-principles mindset"
+  ]
+ },
+ "halter:4cd263d4-b1f6-434f-8995-1acf0b007a16": {
+  "do": [
+   "Develop robust products",
+   "Test in lab",
+   "Improve production processes"
+  ],
+  "hook": "Design and test complex hardware",
+  "need": [
+   "Injection molding",
+   "Highly reliable device design",
+   "Design for manufacture",
+   "3D CAD",
+   "2D drafting"
+  ]
+ },
+ "halter:4ce53b98-c4a1-4d0f-bffc-e48a5fed3c09": {
+  "do": [
+   "Track event outcomes",
+   "Own event logistics"
+  ],
+  "hook": "Support events, from farm BBQs to national events",
+  "need": [
+   "Organised",
+   "Clear communicator",
+   "Keen to learn"
+  ]
+ },
+ "halter:4d51ee97-f113-428f-a264-fa9181913e8b": {
+  "do": [
+   "Provide input and feedback",
+   "Work closely with teams",
+   "Support product testing"
+  ],
+  "hook": "",
+  "need": [
+   "Technical curiosity",
+   "Farming experience",
+   "Cross-functional project experience"
+  ]
+ },
+ "halter:4e72d1bc-56b9-4cef-845e-7bb6550eeba9": {
+  "do": [
+   "Contribute to high-impact failures",
+   "Develop processes for accuracy",
+   "Mentor junior engineers"
+  ],
+  "hook": "Debugging and diagnosing hardware failures",
+  "need": [
+   "Electronics engineering experience",
+   "Field failure diagnosis",
+   "Excellent communication skills"
+  ]
+ },
+ "halter:4ed5e031-d143-4d80-8c5f-0ef2f2e20054": {
+  "do": [
+   "Design high performance antennas",
+   "Validate RF systems",
+   "Collaborate with multidisciplinary teams"
+  ],
+  "hook": "",
+  "need": [
+   "RF expertise",
+   "Electromagnetic fundamentals",
+   "Test and measurement proficiency"
+  ]
+ },
+ "halter:4f7e3b47-c3ce-485c-b862-20bedddda774": {
+  "do": [
+   "Run the supply plan",
+   "Place, manage and track purchase orders",
+   "Run the clear-to-build check"
+  ],
+  "hook": "Run the supply plan",
+  "need": [
+   "Supply or materials planning experience",
+   "Strong grasp of material requirements planning",
+   "Experience working with a contract manufacturer"
+  ]
+ },
+ "halter:4fdefaaf-5f26-4503-b6ae-dab4fc115352": {
+  "do": [
+   "Translate biological understanding",
+   "Design scientific investigations",
+   "Build trusted relationships"
+  ],
+  "hook": "Design experiments and translate science",
+  "need": [
+   "MSc or PhD in Agricultural Science",
+   "Experience designing experiments",
+   "Strong communication skills"
+  ]
+ },
+ "halter:53a95f77-bc1b-4415-b946-7285cbb2f7f3": {
+  "do": [
+   "Prepare and review invoices",
+   "Resolve billing queries",
+   "Support internal teams"
+  ],
+  "hook": "",
+  "need": [
+   "Attention to detail",
+   "Process improvement",
+   "ERP or billing platform experience"
+  ]
+ },
+ "halter:59c1786c-9738-4d8b-90b9-5f2c9fe98138": {
+  "do": [
+   "Lead and develop teams",
+   "Set clear accountability",
+   "Own quality specs"
+  ],
+  "hook": "",
+  "need": [
+   "Significant experience",
+   "Owning quality specs"
+  ]
+ },
+ "halter:5a47ae2a-00f8-41e2-9049-814650588b5f": {
+  "do": [
+   "Greet visitors warmly",
+   "Maintain visitor schedule",
+   "Keep meeting rooms running"
+  ],
+  "hook": "Own the arrival experience",
+  "need": []
+ },
+ "halter:609531d1-32c2-40b7-a8ed-2a4dcc41be59": {
+  "do": [
+   "Develop and test electronics",
+   "Drive design decisions",
+   "Optimize RF and antenna"
+  ],
+  "hook": "Design and test electronics",
+  "need": [
+   "Electronics engineering degree",
+   "1+ years professional experience",
+   "Design reliable electronics hardware",
+   "Ultra-low power IoT electronics design",
+   "Proficiency with EE tools"
+  ]
+ },
+ "halter:64a86ab7-f357-4170-a214-3de2703089e0": {
+  "do": [
+   "Contribute to high-impact failure modes",
+   "Develop processes for accuracy",
+   "Investigate failures with hardware teams"
+  ],
+  "hook": "Debugging and diagnosing failed hardware",
+  "need": [
+   "Electronics engineering experience",
+   "Field failure diagnosis",
+   "Excellent communication skills"
+  ]
+ },
+ "halter:66720de3-ae0f-4400-bf0c-8de9af10d779": {
+  "do": [
+   "Collaborate with React front-end engineers",
+   "Bring a strong product lens",
+   "Optimise mobile app performance"
+  ],
+  "hook": "Contribute to core features",
+  "need": [
+   "Deep in Android native development",
+   "Experience with React Native",
+   "Obsession with performance optimisation"
+  ]
+ },
+ "halter:69048913-406b-40fe-9640-cfa4e449c9f5": {
+  "do": [
+   "Own network roadmap",
+   "Make big architecture decisions",
+   "Lead coverage strategy"
+  ],
+  "hook": "Design and deploy long-range radio networks",
+  "need": [
+   "Design large wireless networks",
+   "Deep radio fundamentals",
+   "Major network architecture changes"
+  ]
+ },
+ "halter:6a6e99b8-5a50-4bf7-915f-9a916c823df6": {
+  "do": [
+   "Proactively track operation performance",
+   "Respond to and resolve issues",
+   "Conduct on-farm investigations"
+  ],
+  "hook": "Track and resolve complex issues",
+  "need": [
+   "Customer-facing experience",
+   "Technical curiosity",
+   "Good judgement"
+  ]
+ },
+ "halter:6ab9cfd9-725e-43c3-9daa-19c4bc05d144": {
+  "do": [
+   "Set up, run and monitor hardware tests",
+   "Move, install and reconfigure collars",
+   "Own the day-to-day maintenance of lab equipment"
+  ],
+  "hook": "Set up and run tests",
+  "need": [
+   "Hands-on experience",
+   "Practical hands-on skills",
+   "Genuine care for accuracy"
+  ]
+ },
+ "halter:6ea71334-532d-4580-81d1-426d44f2f9cf": {
+  "do": [
+   "Contribute to talent strategy",
+   "Deliver outstanding candidate experience",
+   "Build scalable recruitment practices"
+  ],
+  "hook": "",
+  "need": [
+   "5+ years in talent acquisition",
+   "Proven experience building and scaling teams",
+   "Strategic business partner"
+  ]
+ },
+ "halter:723f9cca-6e95-4337-b889-002207f8f883": {
+  "do": [
+   "Take on hardest problems",
+   "Make architectural calls",
+   "Set standard for thoughtful engineering"
+  ],
+  "hook": "Ship robust, thoughtful work",
+  "need": [
+   "Ship complex systems",
+   "Stay calm under pressure",
+   "Think like product engineer",
+   "Use AI tools",
+   "Grow other engineers"
+  ]
+ },
+ "halter:74bc9fef-0547-4ba1-ac7b-f76013e0d777": {
+  "do": [
+   "Run research",
+   "Coach team",
+   "Spend time on farm"
+  ],
+  "hook": "",
+  "need": [
+   "7+ years experience",
+   "Qualitative and quantitative methods",
+   "Comfort with data",
+   "Strong ownership mentality",
+   "Excellent storytelling"
+  ]
+ },
+ "halter:7938c4fd-94a9-4d78-877f-1b195fd18d51": {
+  "do": [
+   "Review claims",
+   "Answer questions",
+   "Organize records"
+  ],
+  "hook": "",
+  "need": [
+   "1 year experience",
+   "Attention to detail",
+   "Professional manner",
+   "Excel skills"
+  ]
+ },
+ "halter:7b5ffd8f-5901-4570-a302-338d53457c71": {
+  "do": [
+   "Perform incoming returns inspection and triage",
+   "Classify units into correct disposition",
+   "Close out common documented failure modes"
+  ],
+  "hook": "Perform incoming returns inspection and triage",
+  "need": [
+   "Hands-on experience",
+   "Practical hands-on skills",
+   "Accuracy and process discipline"
+  ]
+ },
+ "halter:7d3b0337-bec2-45c6-9fd9-b08de0300822": {
+  "do": [
+   "Forecast failures",
+   "Lead investigations",
+   "Play major role in forecasting"
+  ],
+  "hook": "Build models to predict failures",
+  "need": [
+   "5+ years data science",
+   "Expert Python",
+   "Statistical modelling",
+   "Machine learning models",
+   "Comfortable with large data"
+  ]
+ },
+ "halter:7f81757e-ac35-4ff5-91c9-7e32c91b5d88": {
+  "do": [
+   "Troubleshoot issues",
+   "Work on farm",
+   "Spot patterns"
+  ],
+  "hook": "Support farmers with AI",
+  "need": [
+   "Strong communicator",
+   "Problem-solver",
+   "Comfortable with data"
+  ]
+ },
+ "halter:80e03524-209b-484f-8dca-a85c422682c1": {
+  "do": [
+   "Lead the toughest technical challenges",
+   "Create clear escalation paths",
+   "Reduce issues requiring engineering support"
+  ],
+  "hook": "Build a high-performing team",
+  "need": [
+   "Technical depth",
+   "Root-cause analysis skills",
+   "Experience leading technical teams"
+  ]
+ },
+ "halter:816a3d75-bb2c-4ee9-977d-92b69f871fed": {
+  "do": [
+   "Connect data sources",
+   "Bring down costs"
+  ],
+  "hook": "",
+  "need": [
+   "Scale data experience",
+   "Storage and query mechanics"
+  ]
+ },
+ "halter:85fe0183-1a60-455e-9e82-f459dd38f182": {
+  "do": [
+   "Own recurring yield analysis",
+   "Backtest across data",
+   "Investigate unusual results"
+  ],
+  "hook": "Build models to catch problems early",
+  "need": [
+   "Strong data science skills",
+   "Experience with data from physical product",
+   "Clear communication of findings"
+  ]
+ },
+ "halter:8657a9dc-6297-4d8a-8226-d845dfaa6978": {
+  "do": [
+   "Lead the toughest technical challenges",
+   "Create clear escalation paths",
+   "Reduce issues needing engineering support"
+  ],
+  "hook": "Build a high-performing team",
+  "need": [
+   "Technical depth",
+   "Root-cause analysis skills",
+   "Experience leading technical teams"
+  ]
+ },
+ "halter:8eafdca9-3003-4730-b2ae-d1ddf9b7b7ce": {
+  "do": [
+   "Shape AI tooling",
+   "Build golden paths",
+   "Contribute to cloud infrastructure"
+  ],
+  "hook": "",
+  "need": [
+   "AWS experience",
+   "Platform work",
+   "Developer experience"
+  ]
+ },
+ "halter:90c3bd7d-858a-4b3b-8fba-f929ccd8c20b": {
+  "do": [
+   "Own Tier 2 quality",
+   "Escalate to Guidance Ops",
+   "Work out on farm"
+  ],
+  "hook": "Solve complex virtual fencing issues",
+  "need": [
+   "Strong communicator",
+   "Problem-solver",
+   "Comfortable with systems"
+  ]
+ },
+ "halter:910487b5-28a4-4874-984a-42d11f2008e2": {
+  "do": [
+   "Debug hard problems",
+   "Work closely with engineers",
+   "Contribute to system reliability"
+  ],
+  "hook": "",
+  "need": [
+   "C++ fundamentals",
+   "Experience with embedded systems",
+   "Good judgement under uncertainty"
+  ]
+ },
+ "halter:979efa93-ae65-452c-8f56-5686d719bb55": {
+  "do": [
+   "Design reliable systems",
+   "Optimize ingestion",
+   "Ensure data quality"
+  ],
+  "hook": "",
+  "need": [
+   "Managed data platform",
+   "AWS experience",
+   "Production pipelines",
+   "Storage and query mechanics",
+   "Highly effective collaborator"
+  ]
+ },
+ "halter:9b26e4a9-86ff-4ef4-9af2-1859756924da": {
+  "do": [
+   "Contribute to talent strategy",
+   "Deliver outstanding candidate experience",
+   "Build scalable recruitment practices"
+  ],
+  "hook": "",
+  "need": [
+   "5+ years in talent acquisition",
+   "Proven experience building and scaling teams",
+   "Strategic business partner"
+  ]
+ },
+ "halter:9ef2e0ff-7bd1-4741-983c-a9165ec3c23c": {
+  "do": [
+   "Source and screen candidates",
+   "Coordinate interviews and assessments",
+   "Develop tailored recruitment strategies"
+  ],
+  "hook": "",
+  "need": [
+   "Experience in talent acquisition",
+   "Proven track record of delivering high-quality hires",
+   "Strong interpersonal and stakeholder management skills"
+  ]
+ },
+ "halter:9feed00e-2d72-46ec-b535-3377adce9cf7": {
+  "do": [
+   "Monitor fleet metrics",
+   "Respond to support tickets",
+   "Build internal tooling"
+  ],
+  "hook": "Monitor fleet performance and build internal tools",
+  "need": [
+   "Computer Science degree",
+   "Problem-solving skills",
+   "Technical troubleshooting"
+  ]
+ },
+ "halter:a4dde170-5b47-445b-9ed3-532df4dc7221": {
+  "do": [
+   "Model pasture growth",
+   "Deploy machine learning systems",
+   "Monitor model performance"
+  ],
+  "hook": "Develop advanced models for farming",
+  "need": [
+   "Machine learning experience",
+   "Causal reasoning",
+   "Data intuition"
+  ]
+ },
+ "halter:a7b99820-2346-4bfc-936e-4d4934c72027": {
+  "do": [
+   "Source and screen candidates",
+   "Coordinate interviews",
+   "Support offer processes"
+  ],
+  "hook": "",
+  "need": [
+   "5+ years' experience",
+   "Building and scaling teams",
+   "Strategic business partner",
+   "Strong interpersonal skills",
+   "Fast-paced, high-volume hiring"
+  ]
+ },
+ "halter:b2761a0e-fc3e-4ff1-a529-99f04d4084d7": {
+  "do": [
+   "Act on health signals",
+   "Run regular check-ins",
+   "Own recovery plans"
+  ],
+  "hook": "Monitor and improve customer health",
+  "need": [
+   "Customer-facing experience"
+  ]
+ },
+ "halter:b2de8697-c0c5-43e1-8974-c43ac62c6da6": {
+  "do": [
+   "Debug hard problems",
+   "Work on communication systems",
+   "Design algorithms for hardware"
+  ],
+  "hook": "Design and implement firmware",
+  "need": [
+   "Firmware experience",
+   "C/C++ fundamentals",
+   "Maths and physics background"
+  ]
+ },
+ "halter:b63cac9e-8ae6-4f26-bee2-8341283c7866": {
+  "do": [
+   "Create install plans",
+   "Communicate install plans",
+   "Improve deployment processes"
+  ],
+  "hook": "Conduct radio modelling analysis",
+  "need": [
+   "Project management",
+   "Google Workspace",
+   "Communication skills"
+  ]
+ },
+ "halter:bbe5c000-18d2-4ca2-8cab-b0f6ce46ddac": {
+  "do": [
+   "Build relationships",
+   "Surface impact",
+   "Champion accounts"
+  ],
+  "hook": "Drive change in large beef operations",
+  "need": [
+   "Farming systems knowledge",
+   "Commercial nous",
+   "X-factor communication"
+  ]
+ },
+ "halter:bd6b602d-7f2f-4a9c-a9f2-856211f00e0e": {
+  "do": [
+   "Own a portfolio of strategic suppliers",
+   "Lead commercial negotiations",
+   "Drive supplier capability development"
+  ],
+  "hook": "Own a portfolio of strategic suppliers",
+  "need": [
+   "Hands-on sourcing",
+   "Commercial sharpness",
+   "Quality instincts",
+   "Enough technical fluency"
+  ]
+ },
+ "halter:c06df388-bf5b-43d1-aeee-ffd088200e0a": {
+  "do": [
+   "Find and fix network limits",
+   "Design network growth",
+   "Write tools and automation"
+  ],
+  "hook": "Design and run long-range radio network",
+  "need": [
+   "Years designing large wireless networks",
+   "Strong radio fundamentals"
+  ]
+ },
+ "halter:c39ab965-807c-45fc-9804-165cec1052b9": {
+  "do": [
+   "Engage with large farming operations",
+   "Navigate multi-layered negotiations",
+   "Strengthen relationships across divisions"
+  ],
+  "hook": "Lead complex sales cycles",
+  "need": [
+   "Complex sales cycles",
+   "Enterprise relationships",
+   "Strategic account management"
+  ]
+ },
+ "halter:c5b64d0f-ae9e-4ef4-9740-f0d6045d0ff8": {
+  "do": [
+   "Map every fault",
+   "Prove our testers measure",
+   "Lead key test equipment vendors"
+  ],
+  "hook": "Map faults, prove measurements, lead vendors",
+  "need": [
+   "10+ years production test",
+   "Experience setting test coverage",
+   "Strong grounding in measurement and statistics"
+  ]
+ },
+ "halter:c673b4ef-615e-47c1-9613-aecc799be023": {
+  "do": [
+   "Recruit, develop and lead regional teams",
+   "Design and implement research protocols",
+   "Own budgets, resource allocation and delivery"
+  ],
+  "hook": "Develop and execute global field research strategy",
+  "need": [
+   "Proven experience scaling field-based functions",
+   "Strong people leadership",
+   "Experience developing research protocols",
+   "Ownership of operational budgets",
+   "Analytical and problem-solving skills"
+  ]
+ },
+ "halter:c8066a99-a232-42a2-9e80-f70c5c6ea6b1": {
+  "do": [
+   "Design support model",
+   "Review global escalations",
+   "Listen to support calls"
+  ],
+  "hook": "Lead global Customer Experience",
+  "need": [
+   "Built high-performing teams",
+   "Commercially sharp",
+   "Data-driven",
+   "Credible with execs",
+   "Trusted by regional leaders"
+  ]
+ },
+ "halter:ca040b58-c708-467d-9a65-0552bcd4bad7": {
+  "do": [
+   "Plan, build, QA and launch workflows",
+   "Implement and run reengagement strategy",
+   "Follow reengaged leads closely"
+  ],
+  "hook": "",
+  "need": [
+   "Highly analytical and data-driven",
+   "Confident across HubSpot and Salesforce",
+   "Rigorous tester",
+   "Detail-oriented builder",
+   "Experienced in lifecycle, CRM, email or marketing automation roles"
+  ]
+ },
+ "halter:cce9c1ea-ff0a-4eca-ba77-6894164be264": {
+  "do": [
+   "Lead regional Heads of Launch",
+   "Own launch performance",
+   "Build strong leaders"
+  ],
+  "hook": "Own and evolve global Launch strategy",
+  "need": [
+   "Global Launch strategy",
+   "Regional Heads of Launch",
+   "Launch performance"
+  ]
+ },
+ "halter:cd572bfe-355c-47d7-95b0-bc372fe9a8b0": {
+  "do": [
+   "Own every pay run",
+   "Manage payroll compliance",
+   "Calculate leave correctly"
+  ],
+  "hook": "",
+  "need": [
+   "3 years end-to-end payroll",
+   "New Zealand payroll knowledge",
+   "Meticulous accuracy"
+  ]
+ },
+ "halter:cf044a73-d710-4c2b-9295-7eb62128f23e": {
+  "do": [
+   "Lead and grow the team",
+   "Set technical direction",
+   "Stay close to the detail"
+  ],
+  "hook": "Lead and grow the team",
+  "need": [
+   "Experience managing engineers",
+   "Hands-on wireless depth",
+   "Read and write code"
+  ]
+ },
+ "halter:d11fad0e-ec21-4896-8dde-36a2e14e5cd0": {
+  "do": [
+   "Run budget and forecast cycles",
+   "Build financial models",
+   "Support M&A due diligence"
+  ],
+  "hook": "Analyze and forecast financial performance",
+  "need": [
+   "FP&A experience",
+   "Strong financial modeling",
+   "M&A experience"
+  ]
+ },
+ "halter:d2a41646-cae5-4ad2-b8ef-5ff2a13d414e": {
+  "do": [
+   "Debug field problems",
+   "Work with animal experts",
+   "Contribute to system reliability"
+  ],
+  "hook": "",
+  "need": [
+   "C++ fundamentals",
+   "Embedded systems experience",
+   "Real-time constraints"
+  ]
+ },
+ "halter:d5050176-2984-4c3b-88cf-8edc021fc628": {
+  "do": [
+   "Drive to root cause",
+   "Isolate faults to specific component",
+   "Translate understanding into feedback"
+  ],
+  "hook": "Debug and diagnose failed electronics",
+  "need": [
+   "Hands-on expertise diagnosing field failures",
+   "Strong grounding in electronic circuit fundamentals",
+   "Proficiency with EE diagnostic and test equipment"
+  ]
+ },
+ "halter:de14ec26-efde-4985-9ad5-e335b663a15a": {
+  "do": [
+   "Project stock",
+   "Manage forwarder performance",
+   "Build reporting"
+  ],
+  "hook": "Own the flow of finished goods",
+  "need": [
+   "Inventory planning",
+   "Weeks of supply",
+   "International freight"
+  ]
+ },
+ "halter:e6c21fb9-7257-466b-8c03-fba7938a6dd1": {
+  "do": [
+   "Write production software",
+   "Own data pipelines",
+   "Keep systems reliable"
+  ],
+  "hook": "Design and build backend services",
+  "need": [
+   "Infrastructure as code",
+   "Backend systems experience"
+  ]
+ },
+ "halter:e6fd6e6f-238a-4154-aad7-dba818c4ba79": {
+  "do": [
+   "Action edits",
+   "Work closely with support",
+   "Keep farmers informed"
+  ],
+  "hook": "",
+  "need": [
+   "Obsess over details",
+   "Tech-savvy"
+  ]
+ },
+ "halter:f06737d8-3257-47c6-824d-8b3bc659c793": {
+  "do": [
+   "Source and screen candidates",
+   "Coordinate technical assessments",
+   "Support offer processes"
+  ],
+  "hook": "",
+  "need": [
+   "5+ years in talent acquisition",
+   "Proven track record sourcing hardware talent",
+   "Experience recruiting across multiple hardware disciplines"
+  ]
+ },
+ "halter:f8b4cf6e-78d0-46ea-af8a-01dd9a8d9893": {
+  "do": [
+   "Drive AI tooling adoption",
+   "Build safe and fast engineering paths"
+  ],
+  "hook": "Set technical direction for global scaling",
+  "need": [
+   "AWS experience",
+   "Platform leadership",
+   "Developer experience",
+   "Security hardening",
+   "AI tooling knowledge"
+  ]
+ },
+ "halter:f9a8d03a-c589-4d69-aa34-e02e65728ad4": {
+  "do": [
+   "Discuss project roadmaps",
+   "Highlight risks",
+   "Strip away overhead"
+  ],
+  "hook": "",
+  "need": [
+   "Drive complex hardware",
+   "Engineering experience",
+   "Urgent mindset"
+  ]
+ },
+ "halter:fc9b75a2-a1d9-4e14-ab11-da5c0413c6ed": {
+  "do": [
+   "Design and test electronics",
+   "Innovate to improve hardware",
+   "Analyze and debug electronics"
+  ],
+  "hook": "Design and test electronics",
+  "need": [
+   "Electronics engineering degree",
+   "5+ years professional experience",
+   "Ultra-low power IoT design",
+   "Experience with EE tools",
+   "Strong communication skills"
+  ]
+ },
+ "halter:fcfe6077-bd7d-4e2f-b202-febfb703476c": {
+  "do": [
+   "Design, build, and deliver features",
+   "Make smart architectural calls",
+   "Work closely with engineering"
+  ],
+  "hook": "Design, build, and deliver features",
+  "need": [
+   "Experience in production",
+   "Think like a product engineer",
+   "Use AI tools well",
+   "Support and collaborate with other engineers",
+   "Work in cloud environments"
+  ]
+ },
+ "halter:ffd0747d-19d4-4dd6-994c-8c7b08588bcc": {
+  "do": [
+   "Design, build, and run tests",
+   "Own and execute test automation strategy",
+   "Build and maintain test infrastructure"
+  ],
+  "hook": "Design and execute automated tests",
+  "need": [
+   "Python or Teststand",
+   "Environmental, reliability, verification",
+   "Test and data throughput"
+  ]
+ },
+ "pushpay:8120750": {
+  "do": [
+   "Define and execute product roadmap",
+   "Drive discovery with customers",
+   "Partner with engineering and UX"
+  ],
+  "hook": "Own product charter, drive roadmap",
+  "need": [
+   "5+ years product management",
+   "API, integrations, or partnership experience",
+   "AI and machine learning experience"
+  ]
+ },
+ "pushpay:8143340": {
+  "do": [
+   "Design web applications",
+   "Build RESTful APIs",
+   "Mentor junior engineers"
+  ],
+  "hook": "Architect scalable frontend systems",
+  "need": [
+   "8-10 years experience",
+   "TypeScript, React",
+   "Node.js, PostgreSQL"
+  ]
+ },
+ "rocketlab:5557802003": {
+  "do": [
+   "Work on pressurised tanks",
+   "Test composite components",
+   "Mitigate handling issues"
+  ],
+  "hook": "Design and test composite structures",
+  "need": [
+   "Prepreg manufacturing knowledge",
+   "Core bond and splicing",
+   "Resin infusion knowledge"
+  ]
+ },
+ "rocketlab:6309302003": {
+  "do": [
+   "Setting work coordinate systems",
+   "Monitoring cutting conditions",
+   "Inspecting finished parts"
+  ],
+  "hook": "Manufacture parts for rockets and satellites",
+  "need": [
+   "3+ years of relevant industry experience",
+   "High level of workmanship",
+   "Fanuc, Siemens, and Mitsubishi CNC controls"
+  ]
+ },
+ "rocketlab:6572519003": {
+  "do": [
+   "Set up fixtures",
+   "Run simulations",
+   "Inspect parts"
+  ],
+  "hook": "Set up and run CNC machines",
+  "need": [
+   "Fanuc and/or Siemens controls",
+   "CNC Operator experience",
+   "Mechanical aptitude",
+   "Read technical drawings"
+  ]
+ },
+ "rocketlab:6650885003": {
+  "do": [
+   "Install avionic components",
+   "High voltage batteries"
+  ],
+  "hook": "Install avionic and mechanical components",
+  "need": [
+   "Trade qualified",
+   "4+ years experience",
+   "Precision avionic and mechanical assembly"
+  ]
+ },
+ "rocketlab:7482231003": {
+  "do": [
+   "Support launch execution",
+   "Coordinate cross-functional teams",
+   "Mentor fellow engineers"
+  ],
+  "hook": "",
+  "need": [
+   "Degree in Aerospace",
+   "Safety/mission critical experience"
+  ]
+ },
+ "rocketlab:7504821003": {
+  "do": [
+   "Build and assemble electronic components",
+   "Crimp and construct wire harnesses",
+   "Precision solder PCBs"
+  ],
+  "hook": "",
+  "need": [
+   "Trade qualified",
+   "Precision assembly experience",
+   "Operate test equipment",
+   "Understand ESD policy"
+  ]
+ },
+ "rocketlab:7507265003": {
+  "do": [
+   "Laminate prepreg systems",
+   "Bag for oven and Autoclave cures",
+   "Interpret assembly drawings"
+  ],
+  "hook": "Build and assemble rocket components",
+  "need": [
+   "Trade qualified",
+   "Precision lamination skills",
+   "Knowledge of bagging"
+  ]
+ },
+ "rocketlab:7515307003": {
+  "do": [
+   "Build launch vehicles",
+   "Test Rocket Lab launch vehicles",
+   "Work on Electron launch vehicle"
+  ],
+  "hook": "Install mechanical and avionic components",
+  "need": [
+   "Trade qualified",
+   "2+ years relevant experience",
+   "Precision avionic and mechanical assembly"
+  ]
+ },
+ "rocketlab:7530005003": {
+  "do": [
+   "Inspect cleaned items",
+   "Work in a pristine environment",
+   "Support new process development"
+  ],
+  "hook": "Precision cleaning of mechanical components",
+  "need": [
+   "Comfortable working to exacting standards",
+   "Good level of eyesight",
+   "Eye for detail"
+  ]
+ },
+ "rocketlab:7560639003": {
+  "do": [
+   "Receive engines and components",
+   "Complete final assembly"
+  ],
+  "hook": "Test and assemble rocket engines",
+  "need": [
+   "Trade qualified",
+   "4+ years relevant experience",
+   "Attention to detail"
+  ]
+ },
+ "rocketlab:7598613003": {
+  "do": [
+   "Plan, schedule, and conduct test",
+   "Lead and/or participate in gated readiness reviews",
+   "Lead and conduct testing and operations activities"
+  ],
+  "hook": "Define test and operational requirements",
+  "need": [
+   "Aerospace, mechanical, electrical, mechatronic engineering degree",
+   "3+ years of experience in engineering design",
+   "Proven communication skills"
+  ]
+ },
+ "rocketlab:7608110003": {
+  "do": [
+   "Work with tools",
+   "Follow manufacturing instructions",
+   "Complete assembly tasks"
+  ],
+  "hook": "Assemble and test rocket components",
+  "need": [
+   "Trade qualified",
+   "Precision mechanical assembly",
+   "Operation of mechanical test equipment"
+  ]
+ },
+ "rocketlab:7657119003": {
+  "do": [
+   "Write unit tests",
+   "Build software for ground segment",
+   "Review source code"
+  ],
+  "hook": "Develop software for launch vehicle avionics",
+  "need": [
+   "C/C++ experience",
+   "Linux environment",
+   "Systems engineering mindset"
+  ]
+ },
+ "rocketlab:7695636003": {
+  "do": [
+   "Execute critical test and launch operations",
+   "Develop operational frameworks",
+   "Navigate regulatory requirements"
+  ],
+  "hook": "Lead front-line engineering teams",
+  "need": [
+   "Bachelor's degree in Aerospace",
+   "8+ years hands-on aerospace engineering",
+   "3+ years leading multi-disciplinary engineering teams"
+  ]
+ },
+ "rocketlab:7711663003": {
+  "do": [
+   "Set direction",
+   "Own ground station systems",
+   "Drive development"
+  ],
+  "hook": "Lead critical RF infrastructure",
+  "need": [
+   "Bachelor's degree",
+   "7+ years experience",
+   "RF communications system design"
+  ]
+ },
+ "rocketlab:7724323003": {
+  "do": [
+   "Develop and test ground software",
+   "Build operational scripts",
+   "Support spacecraft through launch"
+  ],
+  "hook": "Command and operate spacecraft",
+  "need": [
+   "Bachelor's degree",
+   "5+ years experience",
+   "Familiarity with Linux",
+   "Strong systems understanding"
+  ]
+ },
+ "rocketlab:7763296003": {
+  "do": [
+   "Resolve anomalies",
+   "Architect software solutions",
+   "Develop regression testing frameworks"
+  ],
+  "hook": "",
+  "need": [
+   "Tertiary qualification",
+   "5 years experience",
+   "Problem-solving skills",
+   "Team player",
+   "C/C++ programming"
+  ]
+ },
+ "rocketlab:7764225003": {
+  "do": [
+   "Develop and test ground software",
+   "Build robust operational scripts",
+   "Support spacecraft through launch"
+  ],
+  "hook": "Command and operate spacecraft",
+  "need": [
+   "Bachelor's degree",
+   "3+ years experience",
+   "Familiarity with Linux",
+   "Strong understanding of spacecraft systems"
+  ]
+ },
+ "rocketlab:7776990003": {
+  "do": [
+   "Own lifecycle for avionics hardware",
+   "Plan qualification and acceptance testing",
+   "Review flight data after launch"
+  ],
+  "hook": "Define and manage avionics requirements",
+  "need": [
+   "Bachelor's degree in Engineering",
+   "2+ years systems engineering",
+   "Experience defining requirements"
+  ]
+ },
+ "rocketlab:7790862003": {
+  "do": [
+   "Provide subject matter expertise",
+   "Carry out upgrades and maintenance",
+   "Lead project planning and deployment"
+  ],
+  "hook": "Implement and maintain IT systems",
+  "need": [
+   "5+ years experience",
+   "Windows Server Administration",
+   "AWS or Azure enterprise environments"
+  ]
+ },
+ "rocketlab:7790865003": {
+  "do": [
+   "Provide subject matter expertise",
+   "Carry out upgrades and maintenance",
+   "Lead project planning and deployment"
+  ],
+  "hook": "Implement and maintain IT systems",
+  "need": [
+   "Windows Server Administration",
+   "AWS and/or O365 & Azure",
+   "Kubernetes, VMware, Linux"
+  ]
+ },
+ "rocketlab:7805047003": {
+  "do": [
+   "Validate hardware performance",
+   "Plan and execute test campaigns",
+   "Troubleshoot hardware issues"
+  ],
+  "hook": "Design, build, and operate test setups",
+  "need": [
+   "Mechanical, mechatronics, aerospace degree",
+   "5+ years relevant industry experience",
+   "Strong hands-on background with rig build"
+  ]
+ },
+ "rocketlab:7812022003": {
+  "do": [
+   "Perform safety analysis",
+   "Collaborate with engineering teams",
+   "Prepare regulatory compliance documentation"
+  ],
+  "hook": "",
+  "need": [
+   "Broad knowledge of hazardous systems",
+   "Practitioner of safety analysis techniques",
+   "Strong written communication skills"
+  ]
+ },
+ "rocketlab:7825132003": {
+  "do": [
+   "Write clear procedures",
+   "Investigate why things fail",
+   "Review designs to make sure they're easy to build"
+  ],
+  "hook": "Design reliable hardware and test setups",
+  "need": [
+   "Bachelor's degree",
+   "Technical experience",
+   "Problem-solving experience",
+   "Communication skills"
+  ]
+ },
+ "rocketlab:7825154003": {
+  "do": [
+   "Own products in production",
+   "Drive teams to hit targets",
+   "Execute product improvements"
+  ],
+  "hook": "Own & Ship complex products",
+  "need": [
+   "Engineering degree",
+   "5+ years manufacturing",
+   "Debug complex systems"
+  ]
+ },
+ "rocketlab:7825201003": {
+  "do": [
+   "Become the expert",
+   "Help teams hit",
+   "Improve existing"
+  ],
+  "hook": "",
+  "need": [
+   "Bachelor's degree",
+   "Technical experience",
+   "Problem-solving",
+   "Communication skills",
+   "Flexibility"
+  ]
+ },
+ "rocketlab:7827845003": {
+  "do": [
+   "Develop and maintain software",
+   "Support on-orbit operations",
+   "Collaborate with stakeholders"
+  ],
+  "hook": "Develop and maintain spacecraft mission operations software",
+  "need": [
+   "Tertiary qualification in Software Engineering",
+   "Minimum of 5 years professional experience",
+   "Python for async backend development",
+   "Typescript for frontend development"
+  ]
+ },
+ "rocketlab:7852687003": {
+  "do": [
+   "Support Neutron R&D testing",
+   "Inspect mechanical components",
+   "Work with Development Engineers"
+  ],
+  "hook": "Operate vibration tables and vacuum chambers",
+  "need": [
+   "2+ years relevant industry experience",
+   "Familiarity with vibe/shaker table",
+   "Precision mechanical/electrical assembly experience"
+  ]
+ },
+ "rocketlab:7900063003": {
+  "do": [
+   "Learn composites trade",
+   "Assemble rocket hardware",
+   "Adhere to quality standards"
+  ],
+  "hook": "Build and assemble rocket parts",
+  "need": [
+   "Hands-on",
+   "Problem solving",
+   "Team player"
+  ]
+ },
+ "rocketlab:7900069003": {
+  "do": [
+   "Supervise up to 20 technicians",
+   "Maintain quality standards",
+   "Conduct root-cause-analysis"
+  ],
+  "hook": "Lead and supervise technicians",
+  "need": [
+   "High School diploma",
+   "5 years relevant industry experience",
+   "Quality assurance inspection experience"
+  ]
+ },
+ "rocketlab:7953624003": {
+  "do": [
+   "Fit-out, assemble and install launch pad systems",
+   "Precision cleaning of critical components",
+   "Troubleshooting mechanical issues on launch pad systems"
+  ],
+  "hook": "Fit-out, assemble and install launch pad systems",
+  "need": [
+   "Previous experience in the assembly of large structures and mechanisms",
+   "Experience in machining and fabrication",
+   "Experience with fluid systems – pneumatic, cryogenic and/or hydraulics"
+  ]
+ },
+ "rocketlab:7976541003": {
+  "do": [
+   "Read, understand schematics",
+   "Work under pressure"
+  ],
+  "hook": "Build, test, maintain launch systems",
+  "need": [
+   "Current NZ electrical license",
+   "Excellent troubleshooting skills",
+   "Computer literate",
+   "Attention to detail",
+   "Team player"
+  ]
+ },
+ "rocketlab:7978900003": {
+  "do": [
+   "Assist with trajectory optimization",
+   "Support auto sequence design",
+   "Analyze optimized 3DOF trajectories"
+  ],
+  "hook": "Trajectory Optimization & Mission Design",
+  "need": [
+   "5+ years’ experience developing in C/C++",
+   "5+ years’ experience developing in Python or MATLAB",
+   "Bachelor, Masters or Ph.D. in Electronics, Software, Mechatronics or Aerospace Engineering"
+  ]
+ },
+ "rocketlab:7978938003": {
+  "do": [
+   "Define best practice",
+   "Manage risk",
+   "Take product from development"
+  ],
+  "hook": "Define technical standards, manage risk, solve problems",
+  "need": [
+   "6+ years industry experience",
+   "Engineering degree",
+   "Deep manufacturing understanding"
+  ]
+ },
+ "rocketlab:7980985003": {
+  "do": [
+   "Resolve complex technical issues",
+   "Deliver subject matter expertise",
+   "Drive upgrade and maintenance initiatives"
+  ],
+  "hook": "Resolve complex technical issues",
+  "need": [
+   "2+ years experience",
+   "Hands-on experience with networking hardware",
+   "Understanding of networking concepts"
+  ]
+ },
+ "rocketlab:7982401003": {
+  "do": [
+   "Manage engineering teams",
+   "Drive project planning",
+   "Deliver infrastructure projects"
+  ],
+  "hook": "",
+  "need": [
+   "Engineering degree",
+   "6+ years design experience",
+   "Project management experience"
+  ]
+ },
+ "rocketlab:7983107003": {
+  "do": [
+   "Act as technical lead",
+   "Take avionics components through lifecycle",
+   "Review and approve engineering change"
+  ],
+  "hook": "",
+  "need": [
+   "Bachelor's degree",
+   "8+ years relevant experience",
+   "High proficiency in analogue design",
+   "Strong command of electronics design tools"
+  ]
+ },
+ "rocketlab:7984980003": {
+  "do": [
+   "Collaborate with teams",
+   "Identify system impacts",
+   "Execute config management plan"
+  ],
+  "hook": "Drive ECM process, verify changes, automate data checks",
+  "need": [
+   "Drive and autonomy",
+   "Systems thinker mindset",
+   "Strong communication skills"
+  ]
+ },
+ "rocketlab:7984999003": {
+  "do": [
+   "Own propellant delivery",
+   "Design RCS systems",
+   "Work closely with engineers"
+  ],
+  "hook": "Perform CFD and thermal simulations",
+  "need": [
+   "5+ years industry experience",
+   "Expertise with CFD packages",
+   "Engineering programming experience"
+  ]
+ },
+ "rocketlab:7988622003": {
+  "do": [
+   "Scope the work",
+   "Line up people and parts",
+   "Check EBOMs, MBOMs, drawings"
+  ],
+  "hook": "Manage engineering changes from start to finish",
+  "need": [
+   "Engineering degree",
+   "1+ years engineering experience",
+   "Working knowledge of CAD",
+   "Familiarity with Teamcenter",
+   "Comfort with competing priorities"
+  ]
+ },
+ "rocketlab:7989485003": {
+  "do": [
+   "Set up test sites",
+   "Monitor test progress",
+   "Support integration"
+  ],
+  "hook": "",
+  "need": [
+   "Aerodynamic control",
+   "Fluid systems",
+   "Thermal protection"
+  ]
+ },
+ "rocketlab:7989650003": {
+  "do": [
+   "Contribute to test plan definition",
+   "Support test activities",
+   "Post process test results"
+  ],
+  "hook": "Perform prediction of launch vehicle vibration environments",
+  "need": [
+   "Aerospace engineering degree",
+   "5+ years industry experience",
+   "Physics-based problem solving"
+  ]
+ },
+ "rocketlab:7989768003": {
+  "do": [
+   "Drive cross-functional teams",
+   "Verify requirements through analysis",
+   "Architect solutions for emergent systems"
+  ],
+  "hook": "Define and improve interface management",
+  "need": [
+   "Bachelor’s or Master’s degree in Engineering",
+   "1-5 year’s industry experience",
+   "Proven communication skills"
+  ]
+ },
+ "rocketlab:7994943003": {
+  "do": [
+   "Produce conceptual designs",
+   "Work with analysts",
+   "Support drawing packages"
+  ],
+  "hook": "Design and test rocket structures",
+  "need": [
+   "Aerospace engineering degree",
+   "CAD software experience",
+   "Experience with composites"
+  ]
+ },
+ "rocketlab:8007422003": {
+  "do": [
+   "Collaborate with teams",
+   "Identify system impacts",
+   "Execute config management plan"
+  ],
+  "hook": "Drive ECM process, verify changes, automate data checks",
+  "need": [
+   "Engineering degree",
+   "1-5 years industry experience",
+   "Drive and autonomy",
+   "Systems thinker mindset",
+   "Strong communication skills"
+  ]
+ },
+ "rocketlab:8011155003": {
+  "do": [
+   "Turn purchase requisitions into purchase orders",
+   "Own the on-time delivery of purchased parts",
+   "Build and manage supplier relationships"
+  ],
+  "hook": "Negotiate pricing and terms",
+  "need": [
+   "3+ years purchasing experience",
+   "Project management and reporting",
+   "Analytical and problem-solving skills"
+  ]
+ },
+ "rocketlab:8015234003": {
+  "do": [
+   "Produce conceptual designs",
+   "Lead testing structures",
+   "Develop test plans"
+  ],
+  "hook": "Design and test rocket structures",
+  "need": [
+   "Aerospace engineering degree",
+   "5+ years developing mechanical systems",
+   "Experience with test data"
+  ]
+ },
+ "rocketlab:8015237003": {
+  "do": [
+   "Produce & rapidly iterate conceptual designs",
+   "Prepare drawing packages & laminate books",
+   "Produce test jigs / fixtures"
+  ],
+  "hook": "Design and test fluid systems",
+  "need": [
+   "Aerospace, mechanical or mechatronic engineering degree",
+   "3-5 years designing high performance mechanical systems",
+   "Experience with CAD software such as NX, Fibersim, Solidworks, CATIA"
+  ]
+ },
+ "rocketlab:8015258003": {
+  "do": [
+   "Create high-quality graphics",
+   "Develop visual concepts",
+   "Support video content production"
+  ],
+  "hook": "Design mission patches and event graphics",
+  "need": [
+   "5+ years experience",
+   "Adobe Creative Suite",
+   "Portfolio in brand design"
+  ]
+ },
+ "rocketlab:8016268003": {
+  "do": [
+   "Trajectory Optimization & Mission Design",
+   "Assisting with auto sequence design",
+   "Monte-Carlo analysis pre-flight"
+  ],
+  "hook": "Trajectory Optimization & Mission Design",
+  "need": [
+   "Bachelor’s degree or higher",
+   "Orbital mechanics",
+   "Rigid body dynamics",
+   "3+ years of experience developing software",
+   "3+ years of relevant aerospace engineering experience"
+  ]
+ },
+ "rocketlab:8016306003": {
+  "do": [
+   "Lead projects from concept to production",
+   "Work with fabrication teams",
+   "Develop prototypes and run tests"
+  ],
+  "hook": "Design and test structures",
+  "need": [
+   "5-8 years engineering experience",
+   "Strong fabrication knowledge",
+   "CAD proficiency"
+  ]
+ },
+ "rocketlab:8028718003": {
+  "do": [
+   "Design, build, and deploy tools",
+   "Collaborate with engineering teams",
+   "Own services end-to-end"
+  ],
+  "hook": "Design, build, and maintain core data platforms",
+  "need": [
+   "Strong backend software engineering experience",
+   "Expertise in Python development",
+   "Experience deploying services at scale"
+  ]
+ },
+ "rocketlab:8032172003": {
+  "do": [
+   "Write clear procedures",
+   "Investigate why things fail",
+   "Review designs to make sure they're easy to build"
+  ],
+  "hook": "Design reliable hardware and test setups",
+  "need": [
+   "Bachelor's degree",
+   "Technical experience",
+   "Problem-solving experience"
+  ]
+ },
+ "rocketlab:8035071003": {
+  "do": [
+   "Validate primary and secondary structures",
+   "Build FE models",
+   "Develop structural analysis methods"
+  ],
+  "hook": "Own designs from concept",
+  "need": [
+   "Composites engineering",
+   "FEA software expertise"
+  ]
+ },
+ "rocketlab:8035125003": {
+  "do": [
+   "Lead, motivate, and develop engineers",
+   "Set clear expectations, give feedback",
+   "Identify single points of failure"
+  ],
+  "hook": "Lead and grow a high-performing team",
+  "need": [
+   "5+ years leading engineers",
+   "Proven track record building teams",
+   "Strong prioritisation and delivery skills"
+  ]
+ },
+ "rocketlab:8196020003": {
+  "do": [
+   "Receive and process Electron stages",
+   "Identify and raise risks",
+   "Integrate payloads onto Electron"
+  ],
+  "hook": "Test, integrate, launch Electron",
+  "need": [
+   "3+ years relevant industry experience",
+   "Pneumatics and fluids experience",
+   "Understanding of electrical systems"
+  ]
+ },
+ "rocketlab:8199770003": {
+  "do": [
+   "Perform finite element analysis",
+   "Support test activities and interpret test results",
+   "Build, run, validate, post-process and document FE models"
+  ],
+  "hook": "Perform prediction of launch vehicle modal and vibration environments",
+  "need": [
+   "Degree in Mechanical or Aerospace Engineering",
+   "Expertise with structural FEA packages",
+   "Expertise with engineering programming and data analysis"
+  ]
+ },
+ "rocketlab:8200964003": {
+  "do": [
+   "Analyze requirements",
+   "Lead verification process",
+   "Define certification scope"
+  ],
+  "hook": "",
+  "need": [
+   "Bachelor’s degree",
+   "12+ years experience",
+   "Technical background"
+  ]
+ },
+ "rocketlab:8201811003": {
+  "do": [
+   "Make design changes to improve performance",
+   "Define design requirements and prototype parts",
+   "Develop mission-specific layouts for payloads"
+  ],
+  "hook": "Design hardware for Electron and Photon",
+  "need": [
+   "Mechanical Engineering degree",
+   "3-5 years design engineering experience",
+   "CAD experience (SolidWorks or NX preferred)"
+  ]
+ },
+ "rocketlab:8207839003": {
+  "do": [
+   "Independently design PCB/PCBAs",
+   "Perform circuit design for power electronics",
+   "Conduct electrical analyses to verify design robustness"
+  ],
+  "hook": "",
+  "need": [
+   "Solid foundation in electronics",
+   "Proficiency in eCAD tools",
+   "Experience with circuit simulation",
+   "Hands-on experience with lab instrumentation",
+   "Strong documentation skills"
+  ]
+ },
+ "rocketlab:8208803003": {
+  "do": [
+   "Read engineering drawings",
+   "Operate CMMs and gauges",
+   "Enter data into ERP system"
+  ],
+  "hook": "Inspect hardware against drawings",
+  "need": [
+   "Hands-on experience",
+   "Attention to detail",
+   "Good organisation"
+  ]
+ },
+ "rocketlab:8213823003": {
+  "do": [
+   "Partner with hiring managers",
+   "Manage shifting priorities",
+   "Influence hiring decisions"
+  ],
+  "hook": "Source hard-to-find technical talent",
+  "need": [
+   "5+ years recruitment experience",
+   "Technical engineering or aerospace recruitment experience",
+   "Strong relationship building"
+  ]
+ },
+ "rocketlab:8214374003": {
+  "do": [
+   "Manage, mentor, develop direct reports",
+   "Ensure successful delivery of key projects",
+   "Provide regular project status updates"
+  ],
+  "hook": "",
+  "need": [
+   "Aerospace engineering degree",
+   "5+ years industry experience",
+   "CFD package experience"
+  ]
+ },
+ "rocketlab:8218206003": {
+  "do": [
+   "Build data pipelines",
+   "Create automation tools",
+   "Support operational software"
+  ],
+  "hook": "Develop and maintain APIs, services, and tools",
+  "need": [
+   "Backend software engineering skills",
+   "Python development experience",
+   "Experience with Git"
+  ]
+ },
+ "rocketlab:8218920003": {
+  "do": [
+   "Run Rocket Lab's HITL test rigs",
+   "Organise and carry out maintenance",
+   "Assist in designing test programs"
+  ],
+  "hook": "Run HITL test rigs",
+  "need": [
+   "Bachelor's degree in Electronics",
+   "1 year experience",
+   "Understanding of electronic systems"
+  ]
+ },
+ "rocketlab:8218947003": {
+  "do": [
+   "Produce conceptual designs",
+   "Lead testing structures",
+   "Develop test plans"
+  ],
+  "hook": "Design and test rocket components",
+  "need": [
+   "Aerospace engineering degree",
+   "5+ years developing mechanical systems",
+   "Experience with test data"
+  ]
+ },
+ "rocketlab:8218948003": {
+  "do": [
+   "Produce & rapidly iterate conceptual designs",
+   "Prepare drawing packages & laminate books",
+   "Produce test jigs / fixtures"
+  ],
+  "hook": "Design and test fluid systems",
+  "need": [
+   "Aerospace, mechanical or mechatronic engineering degree",
+   "Experience with CAD software",
+   "Experience in fluid routing"
+  ]
+ },
+ "rocketlab:8219003003": {
+  "do": [
+   "Design, build, and operate HITL test rigs",
+   "Operate launch vehicle simulation platform",
+   "Troubleshoot anomalies to root cause"
+  ],
+  "hook": "Design, build, and operate HITL test rigs",
+  "need": [
+   "Bachelor's degree in mechatronics, electronics, computer science, aerospace engineering",
+   "5+ years of engineering experience",
+   "Experience designing and building electronics test systems"
+  ]
+ },
+ "rocketlab:8220148003": {
+  "do": [
+   "Coordinate design, test, ERP",
+   "Build and drive project schedules",
+   "Run production meetings"
+  ],
+  "hook": "Lead new designs from pre-release through to launch",
+  "need": [
+   "5+ years' experience",
+   "Technical experience with complex systems",
+   "Clear, concise technical documentation"
+  ]
+ },
+ "rocketlab:8223047003": {
+  "do": [
+   "Run CFD on flows",
+   "Predict ascent aeroheating",
+   "Build 1D flow and thermal models"
+  ],
+  "hook": "Own propellant, pressure-loss and gas budgets",
+  "need": [
+   "Degree in engineering",
+   "3+ years industry experience",
+   "Strong understanding of physical principles"
+  ]
+ },
+ "rocketlab:8223058003": {
+  "do": [
+   "Design new PCBAs",
+   "Bring up first boards",
+   "Test hardware for launch"
+  ],
+  "hook": "Design and test flight PCBAs",
+  "need": [
+   "Bachelors degree in Engineering",
+   "3+ years designing electronics",
+   "Solid fundamentals in circuit design",
+   "Proficiency in Altium Designer"
+  ]
+ },
+ "rocketlab:8223600003": {
+  "do": [
+   "Assemble and test components",
+   "Perform quality checks"
+  ],
+  "hook": "Assemble and test reaction wheels",
+  "need": [
+   "Trade qualified in Avionics",
+   "Experience operating test equipment",
+   "Proven ability to manufacture components",
+   "Ability to read technical drawings",
+   "Working knowledge of ESD practices"
+  ]
+ },
+ "rocketlab:8223974003": {
+  "do": [
+   "Scope each change",
+   "Build project plans",
+   "Control BOM configuration"
+  ],
+  "hook": "Own major engineering changes",
+  "need": [
+   "Project engineering experience",
+   "Engineering design knowledge",
+   "Risk-based decision making"
+  ]
+ },
+ "rocketlab:8225237003": {
+  "do": [
+   "Run performance calculations",
+   "Gather and define requirements",
+   "Run tests hands-on"
+  ],
+  "hook": "Own the development of new or existing propulsion systems",
+  "need": [
+   "Aerospace engineering degree",
+   "3+ years propulsion development",
+   "Systems engineering experience"
+  ]
+ },
+ "rocketlab:8227698003": {
+  "do": [
+   "Assemble mechanical hardware",
+   "Test components with specific equipment",
+   "Record work in management system"
+  ],
+  "hook": "Assemble and test components",
+  "need": [
+   "Trade qualified",
+   "4+ years relevant experience",
+   "Precision mechanical assembly experience"
+  ]
+ },
+ "rocketlab:8229041003": {
+  "do": [
+   "Own full development lifecycle",
+   "Architect and design motor control electronics",
+   "Design and prototype vehicle-level electrical distribution units"
+  ],
+  "hook": "Design high-reliability flight PCBAs",
+  "need": [
+   "7+ years experience",
+   "Mastery of power electronics design",
+   "Expert-level proficiency in schematic capture"
+  ]
+ },
+ "rocketlab:8231419003": {
+  "do": [
+   "Own electromechanical components",
+   "Analyze and test components",
+   "Plan and execute tests"
+  ],
+  "hook": "Design, test, and troubleshoot propulsion systems",
+  "need": [
+   "Mechatronics degree",
+   "3+ years industry experience",
+   "Strong hands-on experience"
+  ]
+ },
+ "rocketlab:8231423003": {
+  "do": [
+   "Own propulsion components",
+   "Plan and execute test campaigns",
+   "Troubleshoot hardware issues"
+  ],
+  "hook": "Design, build, and operate test setups",
+  "need": [
+   "Mechanical engineering degree",
+   "3+ years relevant industry experience",
+   "Strong hands-on background"
+  ]
+ },
+ "rocketlab:8234904003": {
+  "do": [
+   "Support launch operations",
+   "Write unit tests",
+   "Interface with GNC team"
+  ],
+  "hook": "Develop and maintain safety critical software",
+  "need": [
+   "C++ proficiency",
+   "Python for test",
+   "Git and issue trackers"
+  ]
+ },
+ "rocketlab:8237329003": {
+  "do": [
+   "Receive and receipt goods",
+   "Maintain stock accuracy",
+   "Complete daily cycle counting"
+  ],
+  "hook": "Manage inventory and shipping",
+  "need": [
+   "3 years experience",
+   "Attention to detail"
+  ]
+ },
+ "rocketlab:8237380003": {
+  "do": [
+   "Laminate prepreg systems",
+   "Interpret assembly drawings",
+   "Perform measurements and calculations"
+  ],
+  "hook": "Build and assemble rocket components",
+  "need": [
+   "Precision lamination skills",
+   "Knowledge of bagging",
+   "Read and follow drawings"
+  ]
+ },
+ "rocketlab:8238145003": {
+  "do": [
+   "Develop back-end and front-end web applications",
+   "Build machine-to-machine services",
+   "Take part in code reviews"
+  ],
+  "hook": "Design and build web application database schemas",
+  "need": [
+   "Strong web development skills",
+   "Experience working in a scrum or agile environment",
+   "Experience developing and consuming REST APIs"
+  ]
+ },
+ "rocketlab:8240890003": {
+  "do": [
+   "Conduct in-depth analyses",
+   "Lead AI tool development",
+   "Collaborate with cross-functional teams"
+  ],
+  "hook": "Develop AI-driven tools for supply chain",
+  "need": [
+   "2+ years experience",
+   "SQL, R, Python",
+   "Microsoft Products proficiency"
+  ]
+ },
+ "rocketlab:8240923003": {
+  "do": [
+   "Driving continuous improvement",
+   "Creating quality plans",
+   "Performing quality investigations"
+  ],
+  "hook": "",
+  "need": [
+   "5 Years’ experience",
+   "Degree qualified",
+   "Problem solving attitude"
+  ]
+ },
+ "rocketlab:8240925003": {
+  "do": [
+   "Run global intern intakes",
+   "Partner with engineering leaders",
+   "Build partnerships with universities"
+  ],
+  "hook": "Own the strategy and execution of intern and apprentice programs",
+  "need": [
+   "Proven experience leading early careers programs",
+   "Strong business partnering skills",
+   "Exceptional stakeholder management skills"
+  ]
+ },
+ "rocketlab:8240949003": {
+  "do": [
+   "Lead supplier industrialization",
+   "Evaluate suppliers",
+   "Conduct capability assessments"
+  ],
+  "hook": "",
+  "need": [
+   "5 years' experience",
+   "Bachelor's degree",
+   "APQP, PPAP, PFMEA"
+  ]
+ },
+ "rocketlab:8241006003": {
+  "do": [
+   "Develop and test ground software",
+   "Build robust operational scripts",
+   "Support spacecraft through launch"
+  ],
+  "hook": "Command and operate spacecraft",
+  "need": [
+   "Bachelor's degree",
+   "4+ years experience",
+   "Familiarity with Linux",
+   "Strong understanding of spacecraft systems"
+  ]
+ },
+ "rocketlab:8241098003": {
+  "do": [
+   "Improve documentation",
+   "Enhance operational tooling",
+   "Create Grafana dashboards"
+  ],
+  "hook": "",
+  "need": [
+   "Software engineering",
+   "Scripting experience",
+   "Automation interest"
+  ]
+ },
+ "rocketlab:8241863003": {
+  "do": [
+   "Create CAD designs",
+   "Collaborate with analysts",
+   "Manage analysis tools"
+  ],
+  "hook": "Design and test thermal protection systems",
+  "need": [
+   "Aerospace engineering degree",
+   "2-4 years experience",
+   "Strong material science understanding"
+  ]
+ },
+ "tracksuit:77e7957b-fe8d-446f-b1c0-033ebf036dc9": {
+  "do": [
+   "Build cloud infrastructure",
+   "Give teams observability",
+   "Make incidents easier to handle"
+  ],
+  "hook": "",
+  "need": [
+   "Infrastructure as Code",
+   "Strong on observability",
+   "Security-minded"
+  ]
+ },
+ "tracksuit:fcc8eaca-052f-48f9-b5ca-778539ee7727": {
+  "do": [
+   "Own a portfolio of customers",
+   "Engage with stakeholders",
+   "Drive adoption and engagement"
+  ],
+  "hook": "Build strong customer relationships",
+  "need": [
+   "Experience in marketing",
+   "Curiosity, grit"
+  ]
+ },
+ "xero:1772421e-60ff-4cee-a47c-009b9540fb12": {
+  "do": [
+   "Own work end to end",
+   "Set technical direction",
+   "Help turn ideas into systems"
+  ],
+  "hook": "Design and build agentic workflows",
+  "need": [
+   "Design and build reliable services",
+   "Deliver agentic AI workflows",
+   "Mentor or lead engineers"
+  ]
+ },
+ "xero:18240a8b-7293-40b0-b14d-3617c7a81be7": {
+  "do": [
+   "Support month-end close",
+   "Build relationships",
+   "Implement process improvements"
+  ],
+  "hook": "",
+  "need": [
+   "Technical accounting",
+   "Process improvement",
+   "Attention to detail",
+   "Collaboration skills"
+  ]
+ },
+ "xero:249d6abb-c3bc-45ea-856d-b8e64e35be3e": {
+  "do": [
+   "Ship to production safely",
+   "Respond to incidents",
+   "Shape sign-in experiences"
+  ],
+  "hook": "Design, build and run identity features",
+  "need": [
+   "Backend services in .NET",
+   "AWS and Docker",
+   "CI/CD pipelines"
+  ]
+ },
+ "xero:25f7cebb-ee73-4771-b8d9-ad337625c2ca": {
+  "do": [
+   "Provide fast, high-quality support",
+   "Take part in proactive call campaigns",
+   "Explain outcomes simply and effectively"
+  ],
+  "hook": "Provide support through proactive outreach",
+  "need": [
+   "Accounting qualification",
+   "Service experience",
+   "Problem-solving skills"
+  ]
+ },
+ "xero:2fef1851-1d04-4796-b7c0-d434d8646542": {
+  "do": [
+   "Own full-stack product delivery",
+   "Integrate vendor tools into ecosystem",
+   "Mentor peers and elevate team capability"
+  ],
+  "hook": "Build tooling for pull request reviews",
+  "need": [
+   "Full-stack development experience",
+   "Infrastructure as code tooling",
+   "Artificial intelligence tooling",
+   "Communication and collaboration skills"
+  ]
+ },
+ "xero:41e5fc20-5b58-4d60-9620-c5384cc04171": {
+  "do": [
+   "Build and tailor solutions",
+   "Learn customer workflows",
+   "Rebuild workflows in Xeroforce"
+  ],
+  "hook": "Guide engineers through customer engagements",
+  "need": [
+   "Strong record of building with AI",
+   "Deep engineering foundations",
+   "Can design solutions",
+   "Coach other engineers",
+   "Build lasting relationships"
+  ]
+ },
+ "xero:5e1822e9-b7b0-4c54-a6b8-30363adcee16": {
+  "do": [
+   "Design systems at scale",
+   "Coach engineers",
+   "Turn complex needs into building blocks"
+  ],
+  "hook": "",
+  "need": [
+   "Design and deliver systems",
+   "Shape platform architecture",
+   "Comfortable in Python and TypeScript"
+  ]
+ },
+ "xero:61ac84ed-21ab-4bf0-be45-e27b9977036a": {
+  "do": [
+   "Coach teammates",
+   "Code reviews",
+   "Design talks"
+  ],
+  "hook": "Design and build core orchestration platform",
+  "need": [
+   "Python",
+   "TypeScript",
+   "Learning new languages"
+  ]
+ },
+ "xero:62e6d346-776b-41a4-a8d8-408630a2fd8d": {
+  "do": [
+   "Guide team on campaigns",
+   "Set creative and commercial bar"
+  ],
+  "hook": "Shape and own marketing plan",
+  "need": [
+   "B2B marketing experience",
+   "Planning and delivering multi-channel campaigns",
+   "Coaching and growing team"
+  ]
+ },
+ "xero:65498fb3-f551-4dac-9326-60b4d0bcbf51": {
+  "do": [
+   "Set target state across monolith and modern services",
+   "Exposure through GraphQL APIs for Xero and agents"
+  ],
+  "hook": "Define multi-year architecture for Bank Reconciliation",
+  "need": [
+   "Mentored Lead and Senior Engineers",
+   "Experience with feature flags and staged rollouts"
+  ]
+ },
+ "xero:78a6a074-43bc-4a74-9c09-9bc0d306d399": {
+  "do": [
+   "Build solutions on Xeroforce platform",
+   "Learn customer workflows",
+   "Integrate features where needed"
+  ],
+  "hook": "Map workflows, build solutions, travel to sites",
+  "need": [
+   "Hands-on AI experience",
+   "Python experience",
+   "System design skills"
+  ]
+ },
+ "xero:7dbc9ed4-9911-4f22-a8ed-c5203ab34dc5": {
+  "do": [
+   "Manage engineers",
+   "Set clear priorities"
+  ],
+  "hook": "Shape new platform team",
+  "need": [
+   "Manage engineers",
+   "AI experience",
+   "System thinking"
+  ]
+ },
+ "xero:8f9d9b4c-8bff-4d75-921b-68c59d2acfcd": {
+  "do": [
+   "Deliver high levels of customer satisfaction",
+   "Effectively problem-solve",
+   "Participate in proactive campaigns"
+  ],
+  "hook": "",
+  "need": [
+   "Diploma in accounting",
+   "Clear communication skills",
+   "Problem-solving experience"
+  ]
+ },
+ "xero:90302a00-2b64-4fc1-9657-0de1d33cfc32": {
+  "do": [
+   "Own brand strategy for ANZ",
+   "Build industry relationships"
+  ],
+  "hook": "Shape brand strategy and partnerships",
+  "need": [
+   "Building relationships",
+   "Familiarity with SaaS"
+  ]
+ },
+ "xero:94baea89-4d64-4507-bfd9-db68ea797490": {
+  "do": [
+   "Write and test code",
+   "Build connectors to other systems",
+   "Work with LLMs and agents"
+  ],
+  "hook": "Build AI integrations for accounting practices",
+  "need": [
+   "AI experience",
+   "Python skills",
+   "Code review experience"
+  ]
+ },
+ "xero:96e036be-0220-4807-b8e0-a43516da312c": {
+  "do": [
+   "Deliver high levels of customer satisfaction",
+   "Effectively problem-solve",
+   "Participate in proactive campaigns"
+  ],
+  "hook": "",
+  "need": [
+   "Diploma in accounting",
+   "Clear communication skills",
+   "Problem-solving experience"
+  ]
+ },
+ "xero:989f4292-f94c-48e2-9094-cdeba8c79578": {
+  "do": [
+   "Unite content operating model",
+   "Build end-to-end content system",
+   "Create repeatable content outputs"
+  ],
+  "hook": "Redesign content operating model",
+  "need": [
+   "AI-native future",
+   "Content strategy",
+   "Data-driven insights"
+  ]
+ },
+ "xero:9f47da32-dd07-46ea-94ea-1e77d661af92": {
+  "do": [
+   "Own critical delivery stream",
+   "Refactor legacy endpoints",
+   "Develop automated verification loops"
+  ],
+  "hook": "Design AI guardrails for safe software implementation",
+  "need": [
+   "Full-stack or backend experience",
+   "AI harnesses experience",
+   "Distributed systems architecture"
+  ]
+ },
+ "xero:a199a2f7-6800-429f-86dd-3e904cd565e9": {
+  "do": [
+   "Guide product from planning to delivery",
+   "Work on Next Gen tax platform",
+   "Manage trade-offs for annual IRD calendar"
+  ],
+  "hook": "Shape tax product roadmap",
+  "need": [
+   "Agile software teams",
+   "New Zealand tax compliance"
+  ]
+ },
+ "xero:ab2f0a46-9867-4ee4-bc3a-2c11fbe8135a": {
+  "do": [
+   "Provide fast, high-quality support",
+   "Take part in proactive call campaigns",
+   "Explain outcomes simply and effectively"
+  ],
+  "hook": "Provide support through proactive outreach",
+  "need": [
+   "Accounting qualification",
+   "Service experience",
+   "Problem-solving skills"
+  ]
+ },
+ "xero:acaf75a6-5267-4f75-b81f-7e89da4563b4": {
+  "do": [
+   "Write technical accounting memos",
+   "Support reporting and audit cycles",
+   "Grant and vest equity"
+  ],
+  "hook": "Own key areas of month end close",
+  "need": [
+   "CA qualification",
+   "Clear communication"
+  ]
+ },
+ "xero:b5395acb-1193-46cc-89e1-9a6f3a1ec9d1": {
+  "do": [
+   "Guide platform design",
+   "Coach engineers"
+  ],
+  "hook": "Design AI integrations and coaching",
+  "need": [
+   "Build AI products",
+   "Python, TypeScript",
+   "Coach others"
+  ]
+ },
+ "xero:bf507ef6-f853-469d-94e2-d76c437b1693": {
+  "do": [
+   "Deliver high levels of customer satisfaction",
+   "Effectively problem-solve",
+   "Participate in proactive campaigns"
+  ],
+  "hook": "",
+  "need": [
+   "Diploma in accounting",
+   "Clear communication skills",
+   "Problem-solving experience"
+  ]
+ },
+ "xero:cc20758c-2172-4121-ae46-4bac791ffc23": {
+  "do": [
+   "Build and scale production AI systems",
+   "Enhance Just Ask Xero",
+   "Advance Automated Bank Reconciliation"
+  ],
+  "hook": "Build and scale AI systems",
+  "need": [
+   "Experience building scalable systems",
+   "Familiarity with data engineering",
+   "Background with Python, SQL",
+   "Collaboration skills",
+   "Proactive mindset"
+  ]
+ },
+ "xero:e330a4ec-214b-4dcf-8d68-ffdb7c187dd1": {
+  "do": [
+   "Hire and coach engineers",
+   "Set engagement priorities",
+   "Turn product gaps into plans"
+  ],
+  "hook": "",
+  "need": [
+   "Manage engineers",
+   "Technical foundations",
+   "Build trusted relationships"
+  ]
+ },
+ "xero:eaf845e8-53e3-4ad1-a53b-482cb4a34f62": {
+  "do": [
+   "Build solutions in Xeroforce",
+   "Learn customer workflows",
+   "Present back to customers"
+  ],
+  "hook": "Map workflows, build integrations",
+  "need": [
+   "Track record of AI building",
+   "Comfortable in Python",
+   "Think in systems"
+  ]
+ },
+ "xero:f37cbd03-aafb-4328-9324-a85e226ccd55": {
+  "do": [
+   "Provide fast, high-quality support",
+   "Take part in proactive call campaigns",
+   "Explain outcomes simply and effectively"
+  ],
+  "hook": "Provide support through proactive outreach",
+  "need": [
+   "Accounting qualification",
+   "Service experience",
+   "Problem-solving skills"
+  ]
+ },
+ "zuru:0b2e318c-a935-41c0-82b3-c802da446995": {
+  "do": [
+   "Set NZ IFRS policies",
+   "Run Group external audit",
+   "Build consolidation system"
+  ],
+  "hook": "",
+  "need": [
+   "Deep NZ IFRS knowledge",
+   "Group external audit experience",
+   "Consolidation system implementation"
+  ]
+ },
+ "zuru:13fe571f-8bf4-488f-ab31-45d89a771e60": {
+  "do": [
+   "Own paid media strategy",
+   "Create and optimise campaigns",
+   "Manage budgets and performance"
+  ],
+  "hook": "Drive paid media campaigns",
+  "need": [
+   "2-4 years paid media experience",
+   "Working knowledge of Meta, TikTok, YouTube",
+   "Strong Excel skills"
+  ]
+ },
+ "zuru:1c57e80a-1643-4d1a-97da-508ec4902bd3": {
+  "do": [
+   "Ingest data from SAP",
+   "Migrate legacy pipelines",
+   "Model data for analytics"
+  ],
+  "hook": "Design and build data pipelines",
+  "need": [
+   "3+ years experience",
+   "Advanced SQL",
+   "Strong Python"
+  ]
+ },
+ "zuru:1e2b7789-42ad-4ff4-8eb6-a781e32aa47d": {
+  "do": [
+   "Lead creative direction",
+   "Review edits, give feedback",
+   "Direct creative delivery"
+  ],
+  "hook": "Set paid and organic content strategy",
+  "need": [
+   "8+ years experience",
+   "Paid social content strategy",
+   "Direct video and static content"
+  ]
+ },
+ "zuru:1e53e729-c5a5-4d19-8717-8c101f717fb2": {
+  "do": [
+   "Own always-on employer brand",
+   "Partner with talent leaders",
+   "Build AI tools for scaling"
+  ],
+  "hook": "",
+  "need": [
+   "Marketing experience",
+   "Stakeholder management",
+   "Copywriting"
+  ]
+ },
+ "zuru:1faadbc9-073c-44a5-8dc5-46dd7cbbf8f5": {
+  "do": [
+   "Lead media campaign planning",
+   "Work closely with teams",
+   "Support media strategy delivery"
+  ],
+  "hook": "",
+  "need": [
+   "4+ years experience",
+   "Hands-on experience",
+   "Familiarity with media measurement"
+  ]
+ },
+ "zuru:1fc5dc2d-8c74-470e-8757-c8f866d53653": {
+  "do": [
+   "Account for land costs",
+   "Run job costing for homes",
+   "Set up SAP processes"
+  ],
+  "hook": "",
+  "need": [
+   "Property development experience",
+   "IFRS accounting",
+   "ERP implementation experience"
+  ]
+ },
+ "zuru:201a1786-d630-4fcc-9cf9-2915dd670b48": {
+  "do": [
+   "Hit the ground running",
+   "Own real work",
+   "Learn from experts"
+  ],
+  "hook": "Work on real projects",
+  "need": [
+   "Driven",
+   "Dedicated"
+  ]
+ },
+ "zuru:20374d19-5f07-4dd5-8b0f-94830c965b08": {
+  "do": [
+   "Build AI-powered dashboards",
+   "Stay ahead of pay trends",
+   "Utilize internal data systems"
+  ],
+  "hook": "",
+  "need": [
+   "AI experience",
+   "Data analysis skills"
+  ]
+ },
+ "zuru:2b7d9e56-d032-4705-9acc-fdb184ad9f2a": {
+  "do": [
+   "Set paid and organic content strategy",
+   "Lead creative direction from concept",
+   "Review edits, give feedback"
+  ],
+  "hook": "Lead social and content strategy",
+  "need": [
+   "8+ years experience",
+   "Baby, parenting, FMCG",
+   "Paid social content strategy"
+  ]
+ },
+ "zuru:2f92b453-7a11-488c-9d6c-a40edd480dd7": {
+  "do": [
+   "Produce weekly performance report",
+   "Manage in-market tests",
+   "Grow global distribution"
+  ],
+  "hook": "Review sales, distribution, and market share",
+  "need": [
+   "Bachelor's degree",
+   "Commercial acumen",
+   "Advanced Excel",
+   "Communication skills",
+   "Resilient and solutions-focused"
+  ]
+ },
+ "zuru:3450e66a-336a-469d-ac8d-93521999915c": {
+  "do": [
+   "Leverage business development principles",
+   "Partner with global teams",
+   "Drive execution of global go-to-market plan"
+  ],
+  "hook": "",
+  "need": [
+   "Commercial acumen",
+   "Strategic thinking",
+   "Communication skills"
+  ]
+ },
+ "zuru:45e4f498-2caf-4fe3-94ee-8930a595af6c": {
+  "do": [
+   "Load-test, profile and tune apps",
+   "Build durable workflows on Temporal"
+  ],
+  "hook": "Set SLOs for core apps",
+  "need": [
+   "Built elastic systems",
+   "Strong AWS",
+   "Hands-on observability"
+  ]
+ },
+ "zuru:4c5eff25-76d2-48e7-aba3-cf3aafda6ef3": {
+  "do": [
+   "Own end-to-end TA strategy",
+   "Support business growth"
+  ],
+  "hook": "Lead global TA strategy",
+  "need": [
+   "Scale TA across countries",
+   "Redesign TA operations",
+   "TA data and reporting"
+  ]
+ },
+ "zuru:5ba41762-040f-4aa8-97d6-0d9faec3b48d": {
+  "do": [
+   "Own training calendar",
+   "Source and brief experts",
+   "Track attendance and engagement"
+  ],
+  "hook": "Coordinate and run training programs",
+  "need": [
+   "Strong program coordination",
+   "Confidence chasing down experts",
+   "AI tools for admin"
+  ]
+ },
+ "zuru:5cf21d16-aafc-4281-876a-a33e7a3ef3ef": {
+  "do": [
+   "Own paid media strategy",
+   "Execute paid media campaigns",
+   "Analyze campaign performance"
+  ],
+  "hook": "Manage paid media budgets",
+  "need": [
+   "2-4 years' paid media experience",
+   "Working knowledge of Meta, TikTok, YouTube",
+   "Strong Excel skills"
+  ]
+ },
+ "zuru:616007f5-9d38-43c8-9387-9dd500a768ac": {
+  "do": [
+   "Work inside the business unit",
+   "Direct coding agents against established patterns"
+  ],
+  "hook": "Validate, build, and hold the application",
+  "need": [
+   "Can sit with a finance, sales, or operations team",
+   "Directs coding agents well",
+   "Reads and reasons about code",
+   "Has built something that another person went on to use"
+  ]
+ },
+ "zuru:6556dbfa-0221-4f6a-bda7-e3687dd6d267": {
+  "do": [
+   "Lead media strategy and planning",
+   "Develop media measurement frameworks",
+   "Embed Future Demand philosophy"
+  ],
+  "hook": "Lead media strategy and planning",
+  "need": [
+   "Media planning experience",
+   "Hands-on experience with Google/YouTube",
+   "Experience managing or coaching junior team members"
+  ]
+ },
+ "zuru:69094d34-c43a-4cd3-bc93-416614f28454": {
+  "do": [
+   "Run and improve network",
+   "Support shared services",
+   "Lead technical response"
+  ],
+  "hook": "Operate and troubleshoot network",
+  "need": [
+   "5+ years IT infrastructure",
+   "Administer enterprise switches",
+   "Provision and maintain VMs"
+  ]
+ },
+ "zuru:6b8a829f-5959-4e20-bbf7-e87f5961e748": {
+  "do": [
+   "Conduct comprehensive analysis",
+   "Evaluate container packing",
+   "Assess pallet build efficiency"
+  ],
+  "hook": "",
+  "need": [
+   "Strong communication"
+  ]
+ },
+ "zuru:7cb0d967-5758-4023-998f-908a8f10766d": {
+  "do": [
+   "Plan global content",
+   "Turn insight into ideas"
+  ],
+  "hook": "Generate bold content ideas",
+  "need": [
+   "Ideas as much as execution",
+   "Track performance trends",
+   "Sharp copywriting"
+  ]
+ },
+ "zuru:81186446-65af-48a9-a247-19863ce7a293": {
+  "do": [
+   "Own media buying strategy",
+   "Execute digital paid media campaigns",
+   "Optimise campaign performance"
+  ],
+  "hook": "Drive global media campaigns",
+  "need": [
+   "4+ years digital marketing",
+   "Experience with Facebook, The Trade Desk",
+   "Strong presentation skills",
+   "Detail-driven",
+   "Open to learning and adapting"
+  ]
+ },
+ "zuru:814a22f6-cd3a-4645-9b6b-4c4b474e82f3": {
+  "do": [
+   "Brief video, animation",
+   "Ideate organic campaigns",
+   "Oversee localisation"
+  ],
+  "hook": "",
+  "need": [
+   "Proven experience",
+   "Deep platform fluency",
+   "Creative concepting chops"
+  ]
+ },
+ "zuru:85149d37-975b-4ee1-9c4c-5907db8f6c62": {
+  "do": [
+   "Propose and implement sales strategy",
+   "Collaborate with sales managers",
+   "Pitch brands to key customers"
+  ],
+  "hook": "Propose and implement sales strategy",
+  "need": [
+   "Basic understanding Excel",
+   "Ability to pull insights from data"
+  ]
+ },
+ "zuru:8713368b-6c66-40e2-b3aa-1c9924adc0cb": {
+  "do": [
+   "Lead key launches end to end",
+   "Run launch critical paths",
+   "Manage project budgets"
+  ],
+  "hook": "Own launches across markets",
+  "need": [
+   "1-3 years marketing",
+   "Ecommerce or retailer product pages",
+   "Influencer or sampling programmes",
+   "Organised and reliable",
+   "Ownership mindset"
+  ]
+ },
+ "zuru:8b54d1db-4a13-4ad1-8b8f-9363c5e862cb": {
+  "do": [
+   "Monitor and improve data quality",
+   "Support data platform infrastructure",
+   "Collaborate with cross-functional teams"
+  ],
+  "hook": "Build and maintain data pipelines",
+  "need": [
+   "Strong SQL skills",
+   "Experience using Python",
+   "Understanding of data pipelines"
+  ]
+ },
+ "zuru:929e560f-7910-4918-80de-46080e4cb652": {
+  "do": [
+   "Design development",
+   "Craft comprehensive creative briefs",
+   "Manage design projects"
+  ],
+  "hook": "Create and develop innovative design solutions",
+  "need": [
+   "5-8+ years industry experience",
+   "Proficiency in Adobe Creative Suite",
+   "Excellent visual design skills"
+  ]
+ },
+ "zuru:98378cd3-da68-4a82-b690-3f6e3f2dafec": {
+  "do": [
+   "Review and own sell-through",
+   "Build the ranging case",
+   "Track distribution gained"
+  ],
+  "hook": "Close product-level distribution gaps",
+  "need": [
+   "Basic understanding on how to use Excel",
+   "Ability to look at data and pull insights",
+   "Ability to confidently pitch and be compelling when pitching"
+  ]
+ },
+ "zuru:a0394d38-cff4-47ab-ad27-b46faf05ce8a": {
+  "do": [
+   "Write copy for global packaging",
+   "Develop claims and trademarked names",
+   "Edit and elevate team's copy"
+  ],
+  "hook": "Write copy for global packaging",
+  "need": [
+   "10 years' experience",
+   "Outstanding writing skills",
+   "Experience owning brand voice",
+   "Understanding of consumer behaviour",
+   "Experience managing writers"
+  ]
+ },
+ "zuru:a6c02317-af7b-4261-abdd-b52e7e037b31": {
+  "do": [
+   "Set creative standard",
+   "Lead brainstorming sessions",
+   "Mentor junior team"
+  ],
+  "hook": "",
+  "need": [
+   "5-8 years design experience",
+   "Adobe Creative Suite mastery",
+   "Brand development experience"
+  ]
+ },
+ "zuru:ad606189-0830-4a16-9500-3e1e9049b211": {
+  "do": [
+   "Translate brand strategy",
+   "Own end-to-end project management",
+   "Drive activation planning"
+  ],
+  "hook": "Lead in-store shopper activation",
+  "need": [
+   "4-5+ years’ experience",
+   "Proven experience delivering programs",
+   "Exceptional project management capability"
+  ]
+ },
+ "zuru:ae98b1bc-56ba-4dec-a864-a62357459055": {
+  "do": [
+   "Hire the team",
+   "Set engineering standards",
+   "Launch a developer platform"
+  ],
+  "hook": "Build and lead the Engineering team",
+  "need": [
+   "Engineering leadership experience",
+   "Building internal software",
+   "Leading platform or developer experience team"
+  ]
+ },
+ "zuru:bc18d735-11b8-4182-a228-20a236ebaeda": {
+  "do": [
+   "Run launch critical paths",
+   "Own our digital shelf",
+   "Run influencer, creator and PR programmes"
+  ],
+  "hook": "Lead key launches end to end",
+  "need": [
+   "2–3 years in marketing",
+   "Experience in ecommerce or retailer product pages",
+   "Experience in influencer or sampling programmes",
+   "Organised and reliable",
+   "Ownership mindset and a curious eye for data"
+  ]
+ },
+ "zuru:bc3c1046-eddf-4430-ad1f-cbe12f8f28bb": {
+  "do": [
+   "Plan social content",
+   "Create organic content"
+  ],
+  "hook": "Support global organic content planning",
+  "need": [
+   "Organisation"
+  ]
+ },
+ "zuru:bd030ed3-ad86-4a22-add6-fe1e4f3be929": {
+  "do": [
+   "Brief creators",
+   "Review and approve content",
+   "Work with digital marketing team"
+  ],
+  "hook": "",
+  "need": [
+   "Experience with creators",
+   "Marketing or communications background",
+   "Platform know-how"
+  ]
+ },
+ "zuru:bf712bc8-35c0-405f-b74f-36f9a4c7900e": {
+  "do": [
+   "Own transfer pricing framework",
+   "Prepare and review master files",
+   "Assess TP risk across group"
+  ],
+  "hook": "Own transfer pricing for 18 countries",
+  "need": [
+   "5-8 years tax experience",
+   "Deep transfer pricing expertise",
+   "Exposure to Pillar Two"
+  ]
+ },
+ "zuru:c0ea8fd4-c6ab-4406-b07c-50da4e10eb7f": {
+  "do": [
+   "Run product projects",
+   "Own the timeline",
+   "Create design briefs"
+  ],
+  "hook": "Drive global product strategy",
+  "need": [
+   "Exceptional organisation",
+   "Analytical mindset"
+  ]
+ },
+ "zuru:c6e8ae1f-6582-42bb-ba1c-43ddb14990fa": {
+  "do": [
+   "Support development of sales strategy",
+   "Work with cross-functional teams",
+   "Identify market/customer needs"
+  ],
+  "hook": "Develop advanced go-to-market strategies",
+  "need": [
+   "4-6 years experience",
+   "Strong analytical skills",
+   "Influencing communication skills"
+  ]
+ },
+ "zuru:cf09f575-650b-4bcf-a3ed-11246b31738f": {
+  "do": [
+   "Own the plan",
+   "Own the budget",
+   "Drive brand fame moments"
+  ],
+  "hook": "Own Millie Moon marketing at Target",
+  "need": [
+   "5+ years in brand marketing",
+   "Growing brands with major retailers",
+   "Strong consumer insight skills"
+  ]
+ },
+ "zuru:d768326e-29ef-4d78-86aa-0b1bbbc484f3": {
+  "do": [
+   "Lead sprints with business teams",
+   "Translate workflows into AI tools",
+   "Hand off prototypes to engineering"
+  ],
+  "hook": "",
+  "need": [
+   "Comfortable with Python",
+   "Experience with AI workflows",
+   "Strong communication skills"
+  ]
+ },
+ "zuru:d7d2e1a4-2dea-42b0-9eff-6e7dbbeb48b6": {
+  "do": [
+   "Own media buying strategy",
+   "Execute digital paid media campaigns",
+   "Optimise campaign performance"
+  ],
+  "hook": "",
+  "need": [
+   "4+ years experience",
+   "Facebook Business Manager",
+   "Google ad products"
+  ]
+ },
+ "zuru:ec16f0dc-07be-48c5-9cff-71467be672d6": {
+  "do": [
+   "Steward portfolio for clear, differentiated positioning",
+   "Lead brand and media planning with Tier 1 markets"
+  ],
+  "hook": "Define and lead global marketing strategy",
+  "need": [
+   "6+ years brand marketing",
+   "Strategic planning, media and digital strategy",
+   "People leadership, motivate and grow high performers"
+  ]
+ },
+ "zuru:f5196a38-583d-40a8-88b1-bc402aa76dfd": {
+  "do": [
+   "Lead global team",
+   "Develop talent frameworks",
+   "Launch new initiatives"
+  ],
+  "hook": "Create global P&C strategy",
+  "need": [
+   "Scale HR function",
+   "Build infrastructure"
+  ]
+ },
+ "zuru:fdf0ed5a-d4ec-45ff-b901-1e0724d71a65": {
+  "do": [
+   "Lead fast decisions",
+   "Take hardest incidents",
+   "Sit with business leaders"
+  ],
+  "hook": "Set global IT strategy",
+  "need": [
+   "Lead IT leaders",
+   "Measure business wins",
+   "Automation of service workflows"
+  ]
+ }
+}

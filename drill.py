@@ -1,0 +1,28 @@
+"""Break things on purpose, in a temporary folder, with fake feeds. No network."""
+import copy, json, os, pathlib, tempfile
+os.environ["XD_DATA"] = tempfile.mkdtemp(); os.environ["XD_TODAY"] = "2027-02-01"; os.environ["XD_ADS"] = os.environ["XD_DATA"] + "/ads.json"
+import fetch
+F = fetch.DATA / "openings.json"
+ad = lambda i, **k: {**dict(id=f"j{i}", title=f"Engineer {i}", jobUrl=f"https://x/{i}", location="Auckland", publishedAt="2027-01-20T00:00:00", descriptionHtml="<p>Python</p>"), **k}
+feeds = {}; fetch.download = lambda n, k: feeds[n]() if callable(feeds[n]) else copy.deepcopy(feeds[n])
+(root := pathlib.Path(tempfile.mkdtemp())).joinpath("companies.json").write_text('{"a":"ashby","b":"ashby"}'); fetch.ROOT = root
+def run(day, **f): os.environ["XD_TODAY"] = day; feeds.update(f); fetch.main(); return json.loads(F.read_text())
+def boom(): raise fetch.requests.ConnectionError("down")
+A = {"jobs": [ad(i) for i in range(20)]}; B = {"jobs": [ad(i) for i in range(4)]}
+s = run("2027-02-01", a=A, b=B); assert len(s["a"]["jobs"]) == 20 and not any(j["seen"] for j in s["a"]["jobs"].values())
+s = run("2027-02-02", a={"jobs": A["jobs"][1:] + [ad(99)]}); assert s["a"]["closed"]["j0"]["on"] == "2027-02-02" and s["a"]["jobs"]["j99"]["seen"] == "2027-02-02"; print("PASS opened and closed the same day")
+s = run("2027-02-03", a=boom); assert len(s["a"]["jobs"]) == 20 and s["a"]["checked"] == "2027-02-02" and s["a"]["error"] and s["b"]["checked"] == "2027-02-03"; print("PASS one feed down: its list kept and marked, the other still updated")
+s = run("2027-02-04", a={"jobs": []}); assert len(s["a"]["jobs"]) == 20 and s["a"]["held"]
+s = run("2027-02-04", a={"jobs": []}); assert len(s["a"]["jobs"]) == 20; print("PASS sudden zero is held, also when run twice that day")
+s = run("2027-02-05", a={"jobs": A["jobs"]}); assert len(s["a"]["jobs"]) == 20 and "held" not in s["a"] and "error" not in s["a"] and "j0" not in s["a"]["closed"]; print("PASS recovers by itself, reopened job is no longer closed")
+run("2027-02-06", a={"jobs": []}); s = run("2027-02-07", a={"jobs": []}); assert s["a"]["jobs"] == {} and len(s["a"]["closed"]) >= 20; print("PASS real zero believed on the second day")
+s = run("2027-02-08", b={"jobs": {"oops": 1}}); assert len(s["b"]["jobs"]) == 4 and "shape" in s["b"]["error"]
+s = run("2027-02-09", b={"jobs": [ad(1, jobUrl="javascript:alert(1)")]}); assert len(s["b"]["jobs"]) == 4; print("PASS changed format or bad link is refused")
+h = [json.loads(l) for l in (fetch.DATA / "history.jsonl").read_text().splitlines()]; assert len({(x["day"], x["company"]) for x in h}) == len(h); print("PASS history has one line per company per day")
+
+import writer
+ad_text = "Repair solar collars in our Auckland lab. Record 200 test results each week. You have soldering experience. We cannot offer visa sponsorship."
+got = writer.keep(dict(hook="Repair solar collars in Auckland", do=["Repair solar collars", "Record 200 test results", "Record 500 test results", "Manage a warehouse"], need=["Soldering experience", "Visa sponsorship offered", "Python"]), "Technician", ad_text)
+assert got == dict(hook="Repair solar collars in Auckland", do=["Repair solar collars", "Record 200 test results"], need=["Soldering experience"]); print("PASS Llama lines with invented words, numbers or visa claims are dropped")
+assert writer.keep(dict(do=["Fly to the moon"]), "Technician", ad_text) is None and writer.keep(dict(do="oops", hook=5), "Technician", ad_text) is None; print("PASS an answer that is mostly invented or broken is refused whole")
+fetch.ADS.write_text(json.dumps({"a:1": dict(title="T", body="b", level="", day="2027-02-09")})); writer.KEY = ""; writer.requests = type("R", (), dict(post=staticmethod(lambda *a, **k: boom()), RequestException=fetch.requests.RequestException)); writer.main(); assert json.loads((fetch.DATA / "copy.json").read_text()) == {}; print("PASS no Llama anywhere: carries on without lines")

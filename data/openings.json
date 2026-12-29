@@ -1,0 +1,4319 @@
+{
+ "auror": {
+  "checked": "2026-12-29",
+  "closed": {},
+  "jobs": {
+   "4a4f89bd-b41e-4692-a93f-112cc95638f9": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Customer",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auror Auckland Office"
+    ],
+    "posted": "2026-12-11",
+    "seen": "",
+    "tags": [],
+    "title": "VP Marketing - Auckland",
+    "url": "https://jobs.ashbyhq.com/auror/4a4f89bd-b41e-4692-a93f-112cc95638f9"
+   },
+   "8d646106-16da-43f3-bde0-93f5c6cd0e22": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Product",
+    "level": "senior",
+    "pay": "NZ$140K – NZ$170K • Offers Equity • Offers Bonus",
+    "places": [
+     "Auror Auckland Office"
+    ],
+    "posted": "2026-12-15",
+    "seen": "",
+    "tags": [],
+    "title": "(Senior) Product Manager (Investigate Stream)",
+    "url": "https://jobs.ashbyhq.com/auror/8d646106-16da-43f3-bde0-93f5c6cd0e22"
+   },
+   "f131efbb-4788-4e61-82f6-c68f8294c24f": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Product",
+    "level": "senior",
+    "pay": "NZ$185K – NZ$260K • Offers Equity • Offers Bonus",
+    "places": [
+     "Auror Auckland Office"
+    ],
+    "posted": "2026-11-01",
+    "seen": "",
+    "tags": [],
+    "title": "Director Product Management (Win the Data & Enablement)",
+    "url": "https://jobs.ashbyhq.com/auror/f131efbb-4788-4e61-82f6-c68f8294c24f"
+   },
+   "f444442e-8008-4a00-9f27-04d1396a1bed": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Product",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Remote - New Zealand",
+     "Auror Auckland Office"
+    ],
+    "posted": "2026-12-15",
+    "seen": "",
+    "tags": [
+     "js",
+     "net",
+     "cloud",
+     "aicode"
+    ],
+    "title": "Senior Software Engineer (Integrations Stream)",
+    "url": "https://jobs.ashbyhq.com/auror/f444442e-8008-4a00-9f27-04d1396a1bed"
+   }
+  }
+ },
+ "cin7": {
+  "checked": "2026-12-29",
+  "closed": {},
+  "jobs": {
+   "61f79cac-f3c4-4376-a5d4-75d0c6db9f00": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Customer Support",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-12-10",
+    "seen": "",
+    "tags": [],
+    "title": "Technical Support Specialist",
+    "url": "https://jobs.lever.co/cin7/61f79cac-f3c4-4376-a5d4-75d0c6db9f00"
+   },
+   "b2d29a3b-c97e-4729-a951-a8a51b687103": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Engineering & Technology",
+    "level": "entry",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-12-17",
+    "seen": "",
+    "tags": [
+     "js",
+     "sql",
+     "net",
+     "web",
+     "git",
+     "api",
+     "cloud",
+     "cs"
+    ],
+    "title": "Associate Software Engineer",
+    "url": "https://jobs.lever.co/cin7/b2d29a3b-c97e-4729-a951-a8a51b687103"
+   },
+   "f4044440-c6f9-4c36-938f-8af183142254": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Enablement",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-11-12",
+    "seen": "",
+    "tags": [],
+    "title": "Senior Support Enablement Specialist",
+    "url": "https://jobs.lever.co/cin7/f4044440-c6f9-4c36-938f-8af183142254"
+   }
+  }
+ },
+ "halter": {
+  "checked": "2026-12-29",
+  "closed": {},
+  "jobs": {
+   "056e01cb-46ce-44cc-a717-4aa11f8fdfdc": {
+    "deadline": "",
+    "flags": [],
+    "kind": "General & Admin",
+    "level": "entry",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-11-12",
+    "seen": "",
+    "tags": [
+     "excel"
+    ],
+    "title": "Accounts Payable Clerk",
+    "url": "https://jobs.ashbyhq.com/halter/056e01cb-46ce-44cc-a717-4aa11f8fdfdc"
+   },
+   "0c4082d9-0db7-4e21-8629-9890e3aac7d2": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Product & Design",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-12-16",
+    "seen": "",
+    "tags": [],
+    "title": "Halter Labs - Business Operations",
+    "url": "https://jobs.ashbyhq.com/halter/0c4082d9-0db7-4e21-8629-9890e3aac7d2"
+   },
+   "0dd8482e-2b56-4a78-84ce-219afb612994": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Software Engineering",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-10-29",
+    "seen": "",
+    "tags": [],
+    "title": "Lead C++ Engineer - Embedded Animal Guidance",
+    "url": "https://jobs.ashbyhq.com/halter/0dd8482e-2b56-4a78-84ce-219afb612994"
+   },
+   "1633fa60-87b8-449e-9239-1b03ec5676d2": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Product & Design",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "New Zealand",
+     "Auckland"
+    ],
+    "posted": "2026-12-10",
+    "seen": "",
+    "tags": [],
+    "title": "Mav Intelligence Lead",
+    "url": "https://jobs.ashbyhq.com/halter/1633fa60-87b8-449e-9239-1b03ec5676d2"
+   },
+   "184166b7-3ce6-43bb-ac7c-31ed0f0aa611": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Hardware",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-11-07",
+    "seen": "",
+    "tags": [],
+    "title": "Head of Industrial Design",
+    "url": "https://jobs.ashbyhq.com/halter/184166b7-3ce6-43bb-ac7c-31ed0f0aa611"
+   },
+   "1b021f32-7244-4fd0-8c7c-733ffbf4978e": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Commercial Strategy, Operations & Market",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-12-07",
+    "seen": "",
+    "tags": [],
+    "title": "Video Content Specialist - Customer Enablement Content",
+    "url": "https://jobs.ashbyhq.com/halter/1b021f32-7244-4fd0-8c7c-733ffbf4978e"
+   },
+   "1bd40f69-dcee-4670-826b-72f57c91d0d6": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Commercial Strategy, Operations & Market",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-12-01",
+    "seen": "",
+    "tags": [],
+    "title": "Senior Events Specialist",
+    "url": "https://jobs.ashbyhq.com/halter/1bd40f69-dcee-4670-826b-72f57c91d0d6"
+   },
+   "20940ac0-e4a3-494c-b815-b87bf7dc91ff": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Software Engineering",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-05-03",
+    "seen": "",
+    "tags": [],
+    "title": "Software Engineering Manager",
+    "url": "https://jobs.ashbyhq.com/halter/20940ac0-e4a3-494c-b815-b87bf7dc91ff"
+   },
+   "24c90dec-4d0f-4b5d-824a-9a329b361043": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Product & Design",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "New Zealand"
+    ],
+    "posted": "2026-12-13",
+    "seen": "",
+    "tags": [],
+    "title": "Senior Product Manager - Mav",
+    "url": "https://jobs.ashbyhq.com/halter/24c90dec-4d0f-4b5d-824a-9a329b361043"
+   },
+   "335e75f6-d24e-4a1b-83c7-f0c8d9aa5469": {
+    "deadline": "",
+    "flags": [
+     "visa"
+    ],
+    "kind": "Hardware",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-11-25",
+    "seen": "",
+    "tags": [],
+    "title": "Mechanical Engineering Manager – Production Equipment",
+    "url": "https://jobs.ashbyhq.com/halter/335e75f6-d24e-4a1b-83c7-f0c8d9aa5469"
+   },
+   "39b8b9a5-35e5-428f-812e-12cd9decd23d": {
+    "deadline": "",
+    "flags": [
+     "visa"
+    ],
+    "kind": "Hardware",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-11-10",
+    "seen": "",
+    "tags": [
+     "python",
+     "sql"
+    ],
+    "title": "Systems Engineer, Power and Fleet Performance",
+    "url": "https://jobs.ashbyhq.com/halter/39b8b9a5-35e5-428f-812e-12cd9decd23d"
+   },
+   "3bdb9bf7-ab69-48f0-b349-c843a69da90b": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Customer",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-11-13",
+    "seen": "",
+    "tags": [],
+    "title": "Senior Manager - Customer Experience, APAC",
+    "url": "https://jobs.ashbyhq.com/halter/3bdb9bf7-ab69-48f0-b349-c843a69da90b"
+   },
+   "3dd5aaea-fb67-4d5b-bf7b-fcd9233ea49a": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Software Engineering",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-12-23",
+    "seen": "",
+    "tags": [
+     "cloud"
+    ],
+    "title": "Engineering Manager - Platform",
+    "url": "https://jobs.ashbyhq.com/halter/3dd5aaea-fb67-4d5b-bf7b-fcd9233ea49a"
+   },
+   "47506f11-a952-4b34-9672-75195b50566c": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Software Engineering",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-05-03",
+    "seen": "",
+    "tags": [
+     "api",
+     "cloud"
+    ],
+    "title": "Senior Software Engineer - Product & Engineering",
+    "url": "https://jobs.ashbyhq.com/halter/47506f11-a952-4b34-9672-75195b50566c"
+   },
+   "47569c38-7aaf-4365-94c5-2a483b8e1ea5": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Software Engineering",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-07-30",
+    "seen": "",
+    "tags": [
+     "python",
+     "aicode"
+    ],
+    "title": "Senior Machine Learning Engineer",
+    "url": "https://jobs.ashbyhq.com/halter/47569c38-7aaf-4365-94c5-2a483b8e1ea5"
+   },
+   "4a06389a-4aa3-49b6-9d42-2049d36e44b2": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Hardware",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-04-09",
+    "seen": "",
+    "tags": [],
+    "title": "Experienced Mechanical Engineer",
+    "url": "https://jobs.ashbyhq.com/halter/4a06389a-4aa3-49b6-9d42-2049d36e44b2"
+   },
+   "4ae271c2-06a2-4be1-90c0-1fc195e9000c": {
+    "deadline": "",
+    "flags": [],
+    "kind": "General & Admin",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-10-01",
+    "seen": "",
+    "tags": [],
+    "title": "Finance Systems Analyst",
+    "url": "https://jobs.ashbyhq.com/halter/4ae271c2-06a2-4be1-90c0-1fc195e9000c"
+   },
+   "4c6fda94-68bd-4286-b192-f88b77c29970": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Hardware",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-11-10",
+    "seen": "",
+    "tags": [],
+    "title": "Senior Reliability Engineer",
+    "url": "https://jobs.ashbyhq.com/halter/4c6fda94-68bd-4286-b192-f88b77c29970"
+   },
+   "4cd263d4-b1f6-434f-8995-1acf0b007a16": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Hardware",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-10-20",
+    "seen": "",
+    "tags": [],
+    "title": "Mechanical Engineer",
+    "url": "https://jobs.ashbyhq.com/halter/4cd263d4-b1f6-434f-8995-1acf0b007a16"
+   },
+   "4ce53b98-c4a1-4d0f-bffc-e48a5fed3c09": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Commercial Strategy, Operations & Market",
+    "level": "entry",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-12-01",
+    "seen": "",
+    "tags": [],
+    "title": "Event Specialist/Coordinator",
+    "url": "https://jobs.ashbyhq.com/halter/4ce53b98-c4a1-4d0f-bffc-e48a5fed3c09"
+   },
+   "4d51ee97-f113-428f-a264-fa9181913e8b": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Product & Design",
+    "level": "",
+    "pay": null,
+    "places": [
+     "New Zealand"
+    ],
+    "posted": "2026-10-16",
+    "seen": "",
+    "tags": [],
+    "title": "Product Specialist, New Zealand",
+    "url": "https://jobs.ashbyhq.com/halter/4d51ee97-f113-428f-a264-fa9181913e8b"
+   },
+   "4e72d1bc-56b9-4cef-845e-7bb6550eeba9": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Hardware",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-05-05",
+    "seen": "",
+    "tags": [],
+    "title": "Senior Failure Analysis Engineer",
+    "url": "https://jobs.ashbyhq.com/halter/4e72d1bc-56b9-4cef-845e-7bb6550eeba9"
+   },
+   "4ed5e031-d143-4d80-8c5f-0ef2f2e20054": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Hardware",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-07-31",
+    "seen": "",
+    "tags": [],
+    "title": "Experienced RF Engineer",
+    "url": "https://jobs.ashbyhq.com/halter/4ed5e031-d143-4d80-8c5f-0ef2f2e20054"
+   },
+   "4f7e3b47-c3ce-485c-b862-20bedddda774": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Hardware",
+    "level": "",
+    "pay": null,
+    "places": [
+     "New Zealand",
+     "Auckland"
+    ],
+    "posted": "2026-10-12",
+    "seen": "",
+    "tags": [],
+    "title": "Material Supply Planner",
+    "url": "https://jobs.ashbyhq.com/halter/4f7e3b47-c3ce-485c-b862-20bedddda774"
+   },
+   "4fdefaaf-5f26-4503-b6ae-dab4fc115352": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Software Engineering",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-12-09",
+    "seen": "",
+    "tags": [],
+    "title": "Agricultural Scientist",
+    "url": "https://jobs.ashbyhq.com/halter/4fdefaaf-5f26-4503-b6ae-dab4fc115352"
+   },
+   "53a95f77-bc1b-4415-b946-7285cbb2f7f3": {
+    "deadline": "",
+    "flags": [],
+    "kind": "General & Admin",
+    "level": "entry",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-09-22",
+    "seen": "",
+    "tags": [
+     "excel"
+    ],
+    "title": "Billing Administrator",
+    "url": "https://jobs.ashbyhq.com/halter/53a95f77-bc1b-4415-b946-7285cbb2f7f3"
+   },
+   "59c1786c-9738-4d8b-90b9-5f2c9fe98138": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Hardware",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-07-29",
+    "seen": "",
+    "tags": [],
+    "title": "Director of Supply Chain Quality",
+    "url": "https://jobs.ashbyhq.com/halter/59c1786c-9738-4d8b-90b9-5f2c9fe98138"
+   },
+   "5a47ae2a-00f8-41e2-9049-814650588b5f": {
+    "deadline": "",
+    "flags": [],
+    "kind": "General & Admin",
+    "level": "entry",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-11-11",
+    "seen": "",
+    "tags": [],
+    "title": "Receptionist & Executive Support",
+    "url": "https://jobs.ashbyhq.com/halter/5a47ae2a-00f8-41e2-9049-814650588b5f"
+   },
+   "609531d1-32c2-40b7-a8ed-2a4dcc41be59": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Hardware",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-10-14",
+    "seen": "",
+    "tags": [],
+    "title": "Electronics Engineer",
+    "url": "https://jobs.ashbyhq.com/halter/609531d1-32c2-40b7-a8ed-2a4dcc41be59"
+   },
+   "64a86ab7-f357-4170-a214-3de2703089e0": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Hardware",
+    "level": "entry",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-06-02",
+    "seen": "",
+    "tags": [],
+    "title": "Junior Failure Analysis Engineer",
+    "url": "https://jobs.ashbyhq.com/halter/64a86ab7-f357-4170-a214-3de2703089e0"
+   },
+   "66720de3-ae0f-4400-bf0c-8de9af10d779": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Software Engineering",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-12-09",
+    "seen": "",
+    "tags": [
+     "aicode"
+    ],
+    "title": "Senior Android Engineer",
+    "url": "https://jobs.ashbyhq.com/halter/66720de3-ae0f-4400-bf0c-8de9af10d779"
+   },
+   "69048913-406b-40fe-9640-cfa4e449c9f5": {
+    "deadline": "",
+    "flags": [
+     "visa"
+    ],
+    "kind": "Software Engineering",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-08-20",
+    "seen": "",
+    "tags": [
+     "python"
+    ],
+    "title": "Lead Wireless Network Engineer",
+    "url": "https://jobs.ashbyhq.com/halter/69048913-406b-40fe-9640-cfa4e449c9f5"
+   },
+   "6a6e99b8-5a50-4bf7-915f-9a916c823df6": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Customer",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-12-23",
+    "seen": "",
+    "tags": [],
+    "title": "Customer Experience Enterprise & Key Accounts Performance Specialist",
+    "url": "https://jobs.ashbyhq.com/halter/6a6e99b8-5a50-4bf7-915f-9a916c823df6"
+   },
+   "6ab9cfd9-725e-43c3-9daa-19c4bc05d144": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Hardware",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-09-01",
+    "seen": "",
+    "tags": [
+     "hands"
+    ],
+    "title": "Test Lab Technician",
+    "url": "https://jobs.ashbyhq.com/halter/6ab9cfd9-725e-43c3-9daa-19c4bc05d144"
+   },
+   "6ea71334-532d-4580-81d1-426d44f2f9cf": {
+    "deadline": "",
+    "flags": [],
+    "kind": "General & Admin",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-10-28",
+    "seen": "",
+    "tags": [],
+    "title": "Senior Talent Specialist - Technology",
+    "url": "https://jobs.ashbyhq.com/halter/6ea71334-532d-4580-81d1-426d44f2f9cf"
+   },
+   "723f9cca-6e95-4337-b889-002207f8f883": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Software Engineering",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-05-03",
+    "seen": "",
+    "tags": [
+     "api",
+     "cloud"
+    ],
+    "title": "Lead Software Engineer - Product & Engineering",
+    "url": "https://jobs.ashbyhq.com/halter/723f9cca-6e95-4337-b889-002207f8f883"
+   },
+   "74bc9fef-0547-4ba1-ac7b-f76013e0d777": {
+    "deadline": "",
+    "flags": [
+     "visa"
+    ],
+    "kind": "Product & Design",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "New Zealand",
+     "Auckland"
+    ],
+    "posted": "2026-12-01",
+    "seen": "",
+    "tags": [],
+    "title": "Principal UX Researcher",
+    "url": "https://jobs.ashbyhq.com/halter/74bc9fef-0547-4ba1-ac7b-f76013e0d777"
+   },
+   "7938c4fd-94a9-4d78-877f-1b195fd18d51": {
+    "deadline": "",
+    "flags": [],
+    "kind": "General & Admin",
+    "level": "entry",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-11-23",
+    "seen": "",
+    "tags": [
+     "excel"
+    ],
+    "title": "Finance Administrator",
+    "url": "https://jobs.ashbyhq.com/halter/7938c4fd-94a9-4d78-877f-1b195fd18d51"
+   },
+   "7b5ffd8f-5901-4570-a302-338d53457c71": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Hardware",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-10-14",
+    "seen": "",
+    "tags": [
+     "hands"
+    ],
+    "title": "Failure Analysis Technician",
+    "url": "https://jobs.ashbyhq.com/halter/7b5ffd8f-5901-4570-a302-338d53457c71"
+   },
+   "7d3b0337-bec2-45c6-9fd9-b08de0300822": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Customer",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-11-19",
+    "seen": "",
+    "tags": [
+     "python",
+     "sql",
+     "cs"
+    ],
+    "title": "Senior Data Scientist - Fleet Operations",
+    "url": "https://jobs.ashbyhq.com/halter/7d3b0337-bec2-45c6-9fd9-b08de0300822"
+   },
+   "7f81757e-ac35-4ff5-91c9-7e32c91b5d88": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Customer",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-11-20",
+    "seen": "",
+    "tags": [],
+    "title": "Customer Experience Specialist",
+    "url": "https://jobs.ashbyhq.com/halter/7f81757e-ac35-4ff5-91c9-7e32c91b5d88"
+   },
+   "80e03524-209b-484f-8dca-a85c422682c1": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Customer",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-12-04",
+    "seen": "",
+    "tags": [],
+    "title": "Customer Experience Technical Support Manager",
+    "url": "https://jobs.ashbyhq.com/halter/80e03524-209b-484f-8dca-a85c422682c1"
+   },
+   "816a3d75-bb2c-4ee9-977d-92b69f871fed": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Software Engineering",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-12-01",
+    "seen": "",
+    "tags": [
+     "cloud",
+     "aicode"
+    ],
+    "title": "Senior Software Engineer - Data Platforms",
+    "url": "https://jobs.ashbyhq.com/halter/816a3d75-bb2c-4ee9-977d-92b69f871fed"
+   },
+   "85fe0183-1a60-455e-9e82-f459dd38f182": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Hardware",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-11-17",
+    "seen": "",
+    "tags": [
+     "python"
+    ],
+    "title": "Manufacturing Data Scientist",
+    "url": "https://jobs.ashbyhq.com/halter/85fe0183-1a60-455e-9e82-f459dd38f182"
+   },
+   "8657a9dc-6297-4d8a-8226-d845dfaa6978": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Customer",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-10-15",
+    "seen": "",
+    "tags": [],
+    "title": "Product Support Manager",
+    "url": "https://jobs.ashbyhq.com/halter/8657a9dc-6297-4d8a-8226-d845dfaa6978"
+   },
+   "8eafdca9-3003-4730-b2ae-d1ddf9b7b7ce": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Software Engineering",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-08-13",
+    "seen": "",
+    "tags": [
+     "cloud"
+    ],
+    "title": "Senior Software Engineer - Platform",
+    "url": "https://jobs.ashbyhq.com/halter/8eafdca9-3003-4730-b2ae-d1ddf9b7b7ce"
+   },
+   "90c3bd7d-858a-4b3b-8fba-f929ccd8c20b": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Customer",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-12-23",
+    "seen": "",
+    "tags": [],
+    "title": "Customer Experience Specialist - Virtual Fencing Specialist",
+    "url": "https://jobs.ashbyhq.com/halter/90c3bd7d-858a-4b3b-8fba-f929ccd8c20b"
+   },
+   "910487b5-28a4-4874-984a-42d11f2008e2": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Software Engineering",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-10-29",
+    "seen": "",
+    "tags": [],
+    "title": "C++ Engineer - Embedded Animal Guidance",
+    "url": "https://jobs.ashbyhq.com/halter/910487b5-28a4-4874-984a-42d11f2008e2"
+   },
+   "979efa93-ae65-452c-8f56-5686d719bb55": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Software Engineering",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-03-03",
+    "seen": "",
+    "tags": [
+     "cloud",
+     "aicode"
+    ],
+    "title": "Senior Data Engineer",
+    "url": "https://jobs.ashbyhq.com/halter/979efa93-ae65-452c-8f56-5686d719bb55"
+   },
+   "9b26e4a9-86ff-4ef4-9af2-1859756924da": {
+    "deadline": "",
+    "flags": [],
+    "kind": "General & Admin",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-07-09",
+    "seen": "",
+    "tags": [],
+    "title": "Senior Talent Specialist - Product and Engineering",
+    "url": "https://jobs.ashbyhq.com/halter/9b26e4a9-86ff-4ef4-9af2-1859756924da"
+   },
+   "9ef2e0ff-7bd1-4741-983c-a9165ec3c23c": {
+    "deadline": "",
+    "flags": [],
+    "kind": "General & Admin",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-09-04",
+    "seen": "",
+    "tags": [],
+    "title": "Talent Partner - General & Admin",
+    "url": "https://jobs.ashbyhq.com/halter/9ef2e0ff-7bd1-4741-983c-a9165ec3c23c"
+   },
+   "9feed00e-2d72-46ec-b535-3377adce9cf7": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Customer",
+    "level": "entry",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-08-20",
+    "seen": "",
+    "tags": [
+     "api",
+     "cs"
+    ],
+    "title": "Junior Software Engineer - Fleet Operations",
+    "url": "https://jobs.ashbyhq.com/halter/9feed00e-2d72-46ec-b535-3377adce9cf7"
+   },
+   "a4dde170-5b47-445b-9ed3-532df4dc7221": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Software Engineering",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-10-11",
+    "seen": "",
+    "tags": [
+     "python",
+     "aicode"
+    ],
+    "title": "Lead Machine Learning Engineer",
+    "url": "https://jobs.ashbyhq.com/halter/a4dde170-5b47-445b-9ed3-532df4dc7221"
+   },
+   "a7b99820-2346-4bfc-936e-4d4934c72027": {
+    "deadline": "",
+    "flags": [],
+    "kind": "General & Admin",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-07-19",
+    "seen": "",
+    "tags": [],
+    "title": "Senior Talent Specialist - Supply Chain & Logistics",
+    "url": "https://jobs.ashbyhq.com/halter/a7b99820-2346-4bfc-936e-4d4934c72027"
+   },
+   "b2761a0e-fc3e-4ff1-a529-99f04d4084d7": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Customer",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-12-23",
+    "seen": "",
+    "tags": [],
+    "title": "Customer Performance Specialist",
+    "url": "https://jobs.ashbyhq.com/halter/b2761a0e-fc3e-4ff1-a529-99f04d4084d7"
+   },
+   "b2de8697-c0c5-43e1-8974-c43ac62c6da6": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Hardware",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-07-22",
+    "seen": "",
+    "tags": [],
+    "title": "Senior Firmware Engineer",
+    "url": "https://jobs.ashbyhq.com/halter/b2de8697-c0c5-43e1-8974-c43ac62c6da6"
+   },
+   "b63cac9e-8ae6-4f26-bee2-8341283c7866": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Commercial Strategy, Operations & Market",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-12-10",
+    "seen": "",
+    "tags": [],
+    "title": "Deployment Operations Representative",
+    "url": "https://jobs.ashbyhq.com/halter/b63cac9e-8ae6-4f26-bee2-8341283c7866"
+   },
+   "bbe5c000-18d2-4ca2-8cab-b0f6ce46ddac": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Sales & Account Management",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "New Zealand"
+    ],
+    "posted": "2026-12-23",
+    "seen": "",
+    "tags": [],
+    "title": "Enterprise Performance Manager (Beef)",
+    "url": "https://jobs.ashbyhq.com/halter/bbe5c000-18d2-4ca2-8cab-b0f6ce46ddac"
+   },
+   "bd6b602d-7f2f-4a9c-a9f2-856211f00e0e": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Hardware",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "New Zealand"
+    ],
+    "posted": "2026-12-23",
+    "seen": "",
+    "tags": [],
+    "title": "Strategic Sourcing Lead",
+    "url": "https://jobs.ashbyhq.com/halter/bd6b602d-7f2f-4a9c-a9f2-856211f00e0e"
+   },
+   "c06df388-bf5b-43d1-aeee-ffd088200e0a": {
+    "deadline": "",
+    "flags": [
+     "visa"
+    ],
+    "kind": "Software Engineering",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-08-20",
+    "seen": "",
+    "tags": [
+     "python"
+    ],
+    "title": "Senior Wireless Network Engineer",
+    "url": "https://jobs.ashbyhq.com/halter/c06df388-bf5b-43d1-aeee-ffd088200e0a"
+   },
+   "c39ab965-807c-45fc-9804-165cec1052b9": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Sales & Account Management",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-03-30",
+    "seen": "",
+    "tags": [],
+    "title": "Enterprise Sales Manager (North Island)",
+    "url": "https://jobs.ashbyhq.com/halter/c39ab965-807c-45fc-9804-165cec1052b9"
+   },
+   "c5b64d0f-ae9e-4ef4-9740-f0d6045d0ff8": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Hardware",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-07-20",
+    "seen": "",
+    "tags": [],
+    "title": "Lead Manufacturing Test Engineer",
+    "url": "https://jobs.ashbyhq.com/halter/c5b64d0f-ae9e-4ef4-9740-f0d6045d0ff8"
+   },
+   "c673b4ef-615e-47c1-9613-aecc799be023": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Software Engineering",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-12-21",
+    "seen": "",
+    "tags": [],
+    "title": "Head of Ground Truth",
+    "url": "https://jobs.ashbyhq.com/halter/c673b4ef-615e-47c1-9613-aecc799be023"
+   },
+   "c8066a99-a232-42a2-9e80-f70c5c6ea6b1": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Customer",
+    "level": "senior",
+    "pay": "$140K – $190K • Offers Equity",
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-11-09",
+    "seen": "",
+    "tags": [],
+    "title": "Global Customer Experience Director",
+    "url": "https://jobs.ashbyhq.com/halter/c8066a99-a232-42a2-9e80-f70c5c6ea6b1"
+   },
+   "ca040b58-c708-467d-9a65-0552bcd4bad7": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Commercial Strategy, Operations & Market",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-12-22",
+    "seen": "",
+    "tags": [],
+    "title": "Senior Lifecycle Marketing Specialist",
+    "url": "https://jobs.ashbyhq.com/halter/ca040b58-c708-467d-9a65-0552bcd4bad7"
+   },
+   "cce9c1ea-ff0a-4eca-ba77-6894164be264": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Customer",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-11-09",
+    "seen": "",
+    "tags": [],
+    "title": "Global Customer Onboarding Director",
+    "url": "https://jobs.ashbyhq.com/halter/cce9c1ea-ff0a-4eca-ba77-6894164be264"
+   },
+   "cd572bfe-355c-47d7-95b0-bc372fe9a8b0": {
+    "deadline": "",
+    "flags": [],
+    "kind": "General & Admin",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-11-12",
+    "seen": "",
+    "tags": [
+     "excel"
+    ],
+    "title": "Payroll Officer",
+    "url": "https://jobs.ashbyhq.com/halter/cd572bfe-355c-47d7-95b0-bc372fe9a8b0"
+   },
+   "cdfe1073-6735-4f31-89e1-381ddcbbbd06": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Customer",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-12-23",
+    "seen": "",
+    "tags": [],
+    "title": "Enterprise Onboarding Manager",
+    "url": "https://jobs.ashbyhq.com/halter/cdfe1073-6735-4f31-89e1-381ddcbbbd06"
+   },
+   "cf044a73-d710-4c2b-9295-7eb62128f23e": {
+    "deadline": "",
+    "flags": [
+     "visa"
+    ],
+    "kind": "Software Engineering",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-07-23",
+    "seen": "",
+    "tags": [
+     "python"
+    ],
+    "title": "Engineering Manager, Wireless Networks",
+    "url": "https://jobs.ashbyhq.com/halter/cf044a73-d710-4c2b-9295-7eb62128f23e"
+   },
+   "d11fad0e-ec21-4896-8dde-36a2e14e5cd0": {
+    "deadline": "",
+    "flags": [],
+    "kind": "General & Admin",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-11-30",
+    "seen": "",
+    "tags": [],
+    "title": "Manager Corporate FP&A",
+    "url": "https://jobs.ashbyhq.com/halter/d11fad0e-ec21-4896-8dde-36a2e14e5cd0"
+   },
+   "d2a41646-cae5-4ad2-b8ef-5ff2a13d414e": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Software Engineering",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-10-29",
+    "seen": "",
+    "tags": [],
+    "title": "Senior C++ Engineer - Embedded Animal Guidance",
+    "url": "https://jobs.ashbyhq.com/halter/d2a41646-cae5-4ad2-b8ef-5ff2a13d414e"
+   },
+   "d5050176-2984-4c3b-88cf-8edc021fc628": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Hardware",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-07-15",
+    "seen": "",
+    "tags": [],
+    "title": "Electronics Engineer - Failure Analysis",
+    "url": "https://jobs.ashbyhq.com/halter/d5050176-2984-4c3b-88cf-8edc021fc628"
+   },
+   "de14ec26-efde-4985-9ad5-e335b663a15a": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Hardware",
+    "level": "",
+    "pay": null,
+    "places": [
+     "New Zealand",
+     "Auckland"
+    ],
+    "posted": "2026-10-12",
+    "seen": "",
+    "tags": [],
+    "title": "Global Inventory Planner",
+    "url": "https://jobs.ashbyhq.com/halter/de14ec26-efde-4985-9ad5-e335b663a15a"
+   },
+   "e6c21fb9-7257-466b-8c03-fba7938a6dd1": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Hardware",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-06-29",
+    "seen": "",
+    "tags": [
+     "python",
+     "linux"
+    ],
+    "title": "Senior Backend Engineer, Manufacturing Systems",
+    "url": "https://jobs.ashbyhq.com/halter/e6c21fb9-7257-466b-8c03-fba7938a6dd1"
+   },
+   "e6fd6e6f-238a-4154-aad7-dba818c4ba79": {
+    "deadline": "",
+    "flags": [
+     "noexp"
+    ],
+    "kind": "Product & Design",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-11-11",
+    "seen": "",
+    "tags": [],
+    "title": "Mapping Specialist",
+    "url": "https://jobs.ashbyhq.com/halter/e6fd6e6f-238a-4154-aad7-dba818c4ba79"
+   },
+   "f06737d8-3257-47c6-824d-8b3bc659c793": {
+    "deadline": "",
+    "flags": [],
+    "kind": "General & Admin",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-06-10",
+    "seen": "",
+    "tags": [],
+    "title": "Senior Talent Specialist - Hardware",
+    "url": "https://jobs.ashbyhq.com/halter/f06737d8-3257-47c6-824d-8b3bc659c793"
+   },
+   "f8b4cf6e-78d0-46ea-af8a-01dd9a8d9893": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Software Engineering",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-08-03",
+    "seen": "",
+    "tags": [
+     "cloud"
+    ],
+    "title": "Lead Software Engineer - Platform",
+    "url": "https://jobs.ashbyhq.com/halter/f8b4cf6e-78d0-46ea-af8a-01dd9a8d9893"
+   },
+   "f9a8d03a-c589-4d69-aa34-e02e65728ad4": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Hardware",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-10-08",
+    "seen": "",
+    "tags": [],
+    "title": "Hardware Delivery Lead",
+    "url": "https://jobs.ashbyhq.com/halter/f9a8d03a-c589-4d69-aa34-e02e65728ad4"
+   },
+   "fc9b75a2-a1d9-4e14-ab11-da5c0413c6ed": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Hardware",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-06-02",
+    "seen": "",
+    "tags": [],
+    "title": "Experienced Electronics Engineer",
+    "url": "https://jobs.ashbyhq.com/halter/fc9b75a2-a1d9-4e14-ab11-da5c0413c6ed"
+   },
+   "fcfe6077-bd7d-4e2f-b202-febfb703476c": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Software Engineering",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-05-03",
+    "seen": "",
+    "tags": [
+     "api",
+     "cloud"
+    ],
+    "title": "Intermediate Software Engineer - Product & Engineering",
+    "url": "https://jobs.ashbyhq.com/halter/fcfe6077-bd7d-4e2f-b202-febfb703476c"
+   },
+   "ffd0747d-19d4-4dd6-994c-8c7b08588bcc": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Hardware",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-07-03",
+    "seen": "",
+    "tags": [
+     "python"
+    ],
+    "title": "Senior Hardware Test Engineer - Automation & Product Quality",
+    "url": "https://jobs.ashbyhq.com/halter/ffd0747d-19d4-4dd6-994c-8c7b08588bcc"
+   }
+  }
+ },
+ "pushpay": {
+  "checked": "2026-12-29",
+  "closed": {},
+  "jobs": {
+   "8120750": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Product",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-08-11",
+    "seen": "",
+    "tags": [],
+    "title": "Senior Product Manager 1",
+    "url": "https://job-boards.greenhouse.io/pushpay/jobs/8120750"
+   },
+   "8143340": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Engineering",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-12-09",
+    "seen": "",
+    "tags": [
+     "js",
+     "sql",
+     "net",
+     "git",
+     "api",
+     "cloud",
+     "aicode"
+    ],
+    "title": "Senior SW Development Engineer",
+    "url": "https://job-boards.greenhouse.io/pushpay/jobs/8143340"
+   }
+  }
+ },
+ "rocketlab": {
+  "checked": "2026-12-29",
+  "closed": {},
+  "jobs": {
+   "5557802003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "Neutron - APC Prototyping",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Warkworth, NZ"
+    ],
+    "posted": "2023-04-13",
+    "seen": "",
+    "tags": [],
+    "title": "Neutron Composite Technician",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/5557802003"
+   },
+   "6309302003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "NZ-Machine Shop",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2024-12-23",
+    "seen": "",
+    "tags": [],
+    "title": "CNC Operator",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/6309302003"
+   },
+   "6572519003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "NZ-Machine Shop",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2025-11-17",
+    "seen": "",
+    "tags": [],
+    "title": "CNC Operator (Evening Shift)",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/6572519003"
+   },
+   "6650885003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "Vehicle Integration",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2025-07-22",
+    "seen": "",
+    "tags": [
+     "hands"
+    ],
+    "title": "Vehicle Integration Technician - Avionics",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/6650885003"
+   },
+   "7482231003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "Integrated Operations",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2025-10-22",
+    "seen": "",
+    "tags": [
+     "python"
+    ],
+    "title": "Integrated Operations Engineer",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7482231003"
+   },
+   "7504821003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "NZ-Avionics Production",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2025-11-02",
+    "seen": "",
+    "tags": [
+     "hands"
+    ],
+    "title": "Avionics Technician (Evening Shift)",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7504821003"
+   },
+   "7507265003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "Composites Production",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2025-10-23",
+    "seen": "",
+    "tags": [],
+    "title": "Composite Technician",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7507265003"
+   },
+   "7515307003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "Vehicle Integration",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2025-11-05",
+    "seen": "",
+    "tags": [],
+    "title": "Vehicle Integration Technician",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7515307003"
+   },
+   "7530005003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "Mechanical Production",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2025-11-16",
+    "seen": "",
+    "tags": [],
+    "title": "Precision Cleaning Technician",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7530005003"
+   },
+   "7560639003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "Propulsion Testing",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Waikato, NZ"
+    ],
+    "posted": "2025-12-11",
+    "seen": "",
+    "tags": [],
+    "title": "Propulsion Technician - Test & Assembly",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7560639003"
+   },
+   "7598613003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "Integrated Operations",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-01-22",
+    "seen": "",
+    "tags": [
+     "python"
+    ],
+    "title": "Integrated Operations Engineer",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7598613003"
+   },
+   "7608110003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "Mechanical Production",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-01-27",
+    "seen": "",
+    "tags": [],
+    "title": "Mechanical Assembly Technician",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7608110003"
+   },
+   "7657119003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "Electron GNC",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-03-10",
+    "seen": "",
+    "tags": [
+     "linux",
+     "cs"
+    ],
+    "title": "Senior Flight Software Engineer",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7657119003"
+   },
+   "7695636003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "Integrated Operations",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-04-12",
+    "seen": "",
+    "tags": [],
+    "title": "Manager- Test & Launch Operations",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7695636003"
+   },
+   "7711663003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "RF & Comms",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-05-04",
+    "seen": "",
+    "tags": [
+     "python"
+    ],
+    "title": "Team Lead - Radio Frequency Engineer (Ground Segment)",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7711663003"
+   },
+   "7724323003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "NZ-Space Systems",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-05-05",
+    "seen": "",
+    "tags": [
+     "python",
+     "git",
+     "linux"
+    ],
+    "title": "Senior Spacecraft Operations Engineer",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7724323003"
+   },
+   "7763296003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "NZ-Space Systems",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-06-15",
+    "seen": "",
+    "tags": [
+     "python",
+     "linux",
+     "cs"
+    ],
+    "title": "Senior Flight Software Engineer",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7763296003"
+   },
+   "7764225003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "NZ-Space Systems",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-06-10",
+    "seen": "",
+    "tags": [
+     "python",
+     "git",
+     "linux"
+    ],
+    "title": "Spacecraft Operations Engineer Pipeline",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7764225003"
+   },
+   "7776990003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "Electron Avionics Engineering",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-06-17",
+    "seen": "",
+    "tags": [
+     "python"
+    ],
+    "title": "Avionics Systems Engineer - Electron",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7776990003"
+   },
+   "7790862003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "Infrastructure",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-07-01",
+    "seen": "",
+    "tags": [
+     "linux",
+     "cloud"
+    ],
+    "title": "IT Systems Engineer II",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7790862003"
+   },
+   "7790865003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "Infrastructure",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-07-17",
+    "seen": "",
+    "tags": [
+     "linux",
+     "cloud"
+    ],
+    "title": "IT Systems Engineer",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7790865003"
+   },
+   "7805047003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "NZ-Space Systems",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-07-14",
+    "seen": "",
+    "tags": [
+     "python"
+    ],
+    "title": "Senior Propulsion and Fluids Test Engineer",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7805047003"
+   },
+   "7812022003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "Safety & Regulatory",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-08-05",
+    "seen": "",
+    "tags": [],
+    "title": "Systems Safety Engineer II - Regulatory Compliance",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7812022003"
+   },
+   "7825132003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "NZ Manufacturing Engineering",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-08-05",
+    "seen": "",
+    "tags": [],
+    "title": "Manufacturing Engineer",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7825132003"
+   },
+   "7825154003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "NZ Manufacturing Engineering",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-08-05",
+    "seen": "",
+    "tags": [],
+    "title": "Senior Manufacturing Engineer",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7825154003"
+   },
+   "7825201003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "NZ Manufacturing Engineering",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-08-05",
+    "seen": "",
+    "tags": [],
+    "title": "Manufacturing Engineer - Nightshift",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7825201003"
+   },
+   "7827845003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "Space Systems Software",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-12-22",
+    "seen": "",
+    "tags": [
+     "python",
+     "sql",
+     "api",
+     "linux",
+     "cs"
+    ],
+    "title": "Ground Software Engineer II",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7827845003"
+   },
+   "7852687003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "Mechanical Production",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-08-11",
+    "seen": "",
+    "tags": [],
+    "title": "Production Test Technician",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7852687003"
+   },
+   "7900063003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "Composites Production",
+    "level": "entry",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-11-30",
+    "seen": "",
+    "tags": [],
+    "title": "Composite Apprentice",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7900063003"
+   },
+   "7900069003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "Indirect-NZ Launch Prod Mgmt",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-08-31",
+    "seen": "",
+    "tags": [],
+    "title": "Supervisor - Mechanical Production (Evening Shift)",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7900069003"
+   },
+   "7953624003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "LC1",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Mahia, NZ"
+    ],
+    "posted": "2026-09-02",
+    "seen": "",
+    "tags": [],
+    "title": "Launch Technician I - Mechanical",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7953624003"
+   },
+   "7976541003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "LC1",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Mahia, NZ"
+    ],
+    "posted": "2026-09-02",
+    "seen": "",
+    "tags": [],
+    "title": "Launch Technician - Electrical",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7976541003"
+   },
+   "7978900003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "Electron GNC",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-09-03",
+    "seen": "",
+    "tags": [
+     "python"
+    ],
+    "title": "Senior GNC Engineer",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7978900003"
+   },
+   "7978938003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "Electron Propulsion Engineering",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-09-29",
+    "seen": "",
+    "tags": [],
+    "title": "Senior Development Engineer (Propulsion) - Electron",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7978938003"
+   },
+   "7980985003": {
+    "deadline": "",
+    "flags": [
+     "us"
+    ],
+    "kind": "Infrastructure",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-09-02",
+    "seen": "",
+    "tags": [
+     "python",
+     "linux",
+     "cloud"
+    ],
+    "title": "IT Systems Engineer II",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7980985003"
+   },
+   "7982401003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "SSC Manufacturing Engineering",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-09-01",
+    "seen": "",
+    "tags": [],
+    "title": "Team Lead - Ground Systems",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7982401003"
+   },
+   "7983107003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "Neutron - Avionics",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-09-09",
+    "seen": "",
+    "tags": [],
+    "title": "Principal Avionics Engineer - Neutron",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7983107003"
+   },
+   "7984980003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "Neutron - Integrated Analysis",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-09-02",
+    "seen": "",
+    "tags": [
+     "python"
+    ],
+    "title": "Senior Systems Engineer - Configuration and Change Management",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984980003"
+   },
+   "7984999003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "Neutron - Integrated Analysis",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-09-02",
+    "seen": "",
+    "tags": [
+     "python"
+    ],
+    "title": "Senior Thermofluids Analyst",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984999003"
+   },
+   "7988622003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "Electron Avionics Engineering",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-10-08",
+    "seen": "",
+    "tags": [
+     "python"
+    ],
+    "title": "Project Engineer",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7988622003"
+   },
+   "7989485003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "Neutron - Mechanical",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-09-30",
+    "seen": "",
+    "tags": [],
+    "title": "Team Lead - Unpressurised Composite Structures",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7989485003"
+   },
+   "7989650003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "Neutron - Integrated Analysis",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-10-08",
+    "seen": "",
+    "tags": [
+     "python"
+    ],
+    "title": "Senior Dynamics Engineer",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7989650003"
+   },
+   "7989768003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "Neutron - Integrated Analysis",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-09-09",
+    "seen": "",
+    "tags": [],
+    "title": "Systems Engineer - Mechanical",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7989768003"
+   },
+   "7994943003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "Neutron - Mechanical",
+    "level": "entry",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-09-14",
+    "seen": "",
+    "tags": [],
+    "title": "Junior Development Engineer - Neutron",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7994943003"
+   },
+   "8007422003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "Neutron - Integrated Analysis",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-09-28",
+    "seen": "",
+    "tags": [
+     "python"
+    ],
+    "title": "Systems Engineer – Configuration and Change Management",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8007422003"
+   },
+   "8011155003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "SC Sourcing",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-10-05",
+    "seen": "",
+    "tags": [],
+    "title": "Buyer",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8011155003"
+   },
+   "8015234003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "Neutron - Mechanical",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-10-06",
+    "seen": "",
+    "tags": [],
+    "title": "Senior Development Engineer - Neutron",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8015234003"
+   },
+   "8015237003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "Neutron - Mechanical",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-10-06",
+    "seen": "",
+    "tags": [],
+    "title": "Development Engineer - Neutron",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8015237003"
+   },
+   "8015258003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "Marketing & Comms",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-10-06",
+    "seen": "",
+    "tags": [],
+    "title": "Graphic Designer",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8015258003"
+   },
+   "8016268003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "Electron GNC",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-12-07",
+    "seen": "",
+    "tags": [
+     "python"
+    ],
+    "title": "GNC Engineer - Electron",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8016268003"
+   },
+   "8016306003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "Launch Systems Dev.",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-10-07",
+    "seen": "",
+    "tags": [],
+    "title": "R&D Mechanical Engineer",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8016306003"
+   },
+   "8028718003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "Software",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-10-15",
+    "seen": "",
+    "tags": [
+     "python",
+     "sql",
+     "git",
+     "api"
+    ],
+    "title": "Senior Software Engineer - Data Engineering",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8028718003"
+   },
+   "8032172003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "NZ Manufacturing Engineering",
+    "level": "entry",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-10-13",
+    "seen": "",
+    "tags": [],
+    "title": "Junior Manufacturing Engineer",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8032172003"
+   },
+   "8035071003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "Neutron - Integrated Analysis",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-10-15",
+    "seen": "",
+    "tags": [],
+    "title": "Senior Structural Analyst",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8035071003"
+   },
+   "8035125003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "Electron Vehicle Engineering",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-10-21",
+    "seen": "",
+    "tags": [],
+    "title": "Team Lead - Electron Vehicle Development",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8035125003"
+   },
+   "8196020003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "LC1",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Mahia, NZ"
+    ],
+    "posted": "2026-12-08",
+    "seen": "",
+    "tags": [],
+    "title": "Launch Technician - IST",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8196020003"
+   },
+   "8199770003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "Electron Vehicle Engineering",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-11-10",
+    "seen": "",
+    "tags": [
+     "python"
+    ],
+    "title": "Dynamics and Structures Analyst",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8199770003"
+   },
+   "8200964003": {
+    "deadline": "",
+    "flags": [
+     "us"
+    ],
+    "kind": "Neutron - Integrated Analysis",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-12-22",
+    "seen": "",
+    "tags": [],
+    "title": "Principal Systems Certification Engineer",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8200964003"
+   },
+   "8201811003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "Electron Vehicle Engineering",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-12-08",
+    "seen": "",
+    "tags": [],
+    "title": "Vehicle Design Engineer",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8201811003"
+   },
+   "8207839003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "NZ-Space Systems",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-11-17",
+    "seen": "",
+    "tags": [
+     "python"
+    ],
+    "title": "Avionics Engineer II - Design",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8207839003"
+   },
+   "8208803003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "NZ - Quality",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-11-24",
+    "seen": "",
+    "tags": [
+     "hands",
+     "excel"
+    ],
+    "title": "Incoming Quality Control",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8208803003"
+   },
+   "8213823003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "NZ-People & Culture",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-11-22",
+    "seen": "",
+    "tags": [],
+    "title": "Talent Acquisition Partner",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8213823003"
+   },
+   "8214374003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "Neutron - Integrated Analysis",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-12-09",
+    "seen": "",
+    "tags": [
+     "python"
+    ],
+    "title": "Team Lead - Aerodynamics",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8214374003"
+   },
+   "8218206003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "Software",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-12-01",
+    "seen": "",
+    "tags": [
+     "python",
+     "sql",
+     "git",
+     "api"
+    ],
+    "title": "Software Engineer - Data Engineering",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8218206003"
+   },
+   "8218920003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "HITL",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-12-01",
+    "seen": "",
+    "tags": [
+     "python",
+     "git",
+     "linux"
+    ],
+    "title": "HITL Engineer",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8218920003"
+   },
+   "8218947003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "Neutron - Mechanical",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-11-30",
+    "seen": "",
+    "tags": [],
+    "title": "Senior Mechanical Design Engineer",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8218947003"
+   },
+   "8218948003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "Neutron - Mechanical",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-11-30",
+    "seen": "",
+    "tags": [],
+    "title": "Mechanical Design Engineer",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8218948003"
+   },
+   "8219003003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "HITL",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-12-06",
+    "seen": "",
+    "tags": [
+     "python",
+     "git",
+     "linux",
+     "hands"
+    ],
+    "title": "Senior HITL Engineer",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8219003003"
+   },
+   "8220148003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "NZ-Space Systems",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-12-08",
+    "seen": "",
+    "tags": [],
+    "title": "Senior Project Engineer",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8220148003"
+   },
+   "8223047003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "Electron Vehicle Engineering",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-12-02",
+    "seen": "",
+    "tags": [
+     "python"
+    ],
+    "title": "Thermofluids Engineer",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8223047003"
+   },
+   "8223058003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "Electron Avionics Engineering",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-12-02",
+    "seen": "",
+    "tags": [
+     "python"
+    ],
+    "title": "Avionics Hardware Engineer - Electron",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8223058003"
+   },
+   "8223600003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "SSNZ Component Production",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-12-03",
+    "seen": "",
+    "tags": [
+     "hands"
+    ],
+    "title": "Reaction Wheels Technician I",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8223600003"
+   },
+   "8223974003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "Electron Vehicle Engineering",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-12-09",
+    "seen": "",
+    "tags": [],
+    "title": "Project Engineer II",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8223974003"
+   },
+   "8225237003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "NZ-Space Systems",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-12-10",
+    "seen": "",
+    "tags": [
+     "python"
+    ],
+    "title": "Electric Propulsion Systems Engineer",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8225237003"
+   },
+   "8227698003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "Neutron - Mechanical",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-12-09",
+    "seen": "",
+    "tags": [
+     "hands"
+    ],
+    "title": "Production Technician - Neutron",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8227698003"
+   },
+   "8229041003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "NZ-Space Systems",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-12-08",
+    "seen": "",
+    "tags": [],
+    "title": "Senior Avionics Engineer - Design",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8229041003"
+   },
+   "8231419003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "NZ-Space Systems",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-12-23",
+    "seen": "",
+    "tags": [
+     "python"
+    ],
+    "title": "Propulsion Mechatronics Engineer",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8231419003"
+   },
+   "8231423003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "NZ-Space Systems",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-12-23",
+    "seen": "",
+    "tags": [
+     "python"
+    ],
+    "title": "Propulsion and Fluids Test Engineer",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8231423003"
+   },
+   "8234904003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "Neutron - Avionics",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-12-14",
+    "seen": "",
+    "tags": [
+     "python",
+     "git",
+     "linux"
+    ],
+    "title": "Flight Analysis Software Engineer",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8234904003"
+   },
+   "8237329003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "SC Inventory Management",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-12-22",
+    "seen": "",
+    "tags": [],
+    "title": "Inventory Coordinator III",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8237329003"
+   },
+   "8237380003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "Composites Production",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-12-16",
+    "seen": "",
+    "tags": [],
+    "title": "Composite Laminator",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8237380003"
+   },
+   "8238145003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "Software",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-12-17",
+    "seen": "",
+    "tags": [
+     "js",
+     "git",
+     "api",
+     "linux",
+     "cs"
+    ],
+    "title": "Software Engineer - Web Services",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8238145003"
+   },
+   "8240890003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "SC Planning",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-12-21",
+    "seen": "",
+    "tags": [
+     "python",
+     "sql",
+     "excel"
+    ],
+    "title": "Senior Business System Engineer",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8240890003"
+   },
+   "8240923003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "SC Planning",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-12-21",
+    "seen": "",
+    "tags": [],
+    "title": "Supplier Quality Engineer II",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8240923003"
+   },
+   "8240925003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "NZ-People & Culture",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-12-21",
+    "seen": "",
+    "tags": [],
+    "title": "Early Careers Lead",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8240925003"
+   },
+   "8240949003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "SC Planning",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-12-21",
+    "seen": "",
+    "tags": [],
+    "title": "Supplier Development Engineer II",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8240949003"
+   },
+   "8241006003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "NZ-Space Systems",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-12-21",
+    "seen": "",
+    "tags": [
+     "python",
+     "git",
+     "linux"
+    ],
+    "title": "Spacecraft Operations Engineer II",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8241006003"
+   },
+   "8241098003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "NZ-Space Systems",
+    "level": "entry",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-12-23",
+    "seen": "",
+    "tags": [
+     "python",
+     "git",
+     "cs"
+    ],
+    "title": "Spacecraft Operations Automation Intern",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8241098003"
+   },
+   "8241863003": {
+    "deadline": "",
+    "flags": [
+     "nationality"
+    ],
+    "kind": "Neutron - Mechanical",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland, NZ"
+    ],
+    "posted": "2026-12-22",
+    "seen": "",
+    "tags": [
+     "python"
+    ],
+    "title": "Development Engineer- Neutron Thermal Protection Systems",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8241863003"
+   }
+  }
+ },
+ "tracksuit": {
+  "checked": "2026-12-29",
+  "closed": {},
+  "jobs": {
+   "77e7957b-fe8d-446f-b1c0-033ebf036dc9": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Engineering",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland"
+    ],
+    "posted": "2026-10-14",
+    "seen": "",
+    "tags": [
+     "python",
+     "js",
+     "git",
+     "cloud",
+     "aicode"
+    ],
+    "title": "Senior Site Reliability Engineer",
+    "url": "https://jobs.ashbyhq.com/Tracksuit/77e7957b-fe8d-446f-b1c0-033ebf036dc9"
+   },
+   "fcc8eaca-052f-48f9-b5ca-778539ee7727": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Customer",
+    "level": "senior",
+    "pay": "A$95K – A$125K • Offers Equity • Offers Bonus",
+    "places": [
+     "Auckland, New Zealand"
+    ],
+    "posted": "2026-12-10",
+    "seen": "",
+    "tags": [],
+    "title": "Customer Success Manager",
+    "url": "https://jobs.ashbyhq.com/Tracksuit/fcc8eaca-052f-48f9-b5ca-778539ee7727"
+   }
+  }
+ },
+ "xero": {
+  "checked": "2026-12-29",
+  "closed": {},
+  "jobs": {
+   "1772421e-60ff-4cee-a47c-009b9540fb12": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Engineering",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "NZ: Auckland: Xero 4 (96 St Georges Bay Rd, Level 2 & 3)"
+    ],
+    "posted": "2026-12-07",
+    "seen": "",
+    "tags": [
+     "python",
+     "net"
+    ],
+    "title": "Lead Engineer - Agentic AI",
+    "url": "https://jobs.ashbyhq.com/xero/1772421e-60ff-4cee-a47c-009b9540fb12"
+   },
+   "18240a8b-7293-40b0-b14d-3617c7a81be7": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Finance",
+    "level": "",
+    "pay": null,
+    "places": [
+     "NZ: Auckland: Xero 4 (96 St Georges Bay Rd, Level 2 & 3)"
+    ],
+    "posted": "2026-11-24",
+    "seen": "",
+    "tags": [],
+    "title": "Financial Accountant",
+    "url": "https://jobs.ashbyhq.com/xero/18240a8b-7293-40b0-b14d-3617c7a81be7"
+   },
+   "249d6abb-c3bc-45ea-856d-b8e64e35be3e": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Engineering",
+    "level": "",
+    "pay": null,
+    "places": [
+     "NZ: Wellington: Xero One (19-23 Taranaki St)"
+    ],
+    "posted": "2026-12-07",
+    "seen": "",
+    "tags": [
+     "sql",
+     "net",
+     "git",
+     "api",
+     "cloud"
+    ],
+    "title": "Engineer - Identity & Auth",
+    "url": "https://jobs.ashbyhq.com/xero/249d6abb-c3bc-45ea-856d-b8e64e35be3e"
+   },
+   "25f7cebb-ee73-4771-b8d9-ad337625c2ca": {
+    "deadline": "",
+    "flags": [],
+    "kind": "CX (Customer Experience)",
+    "level": "",
+    "pay": null,
+    "places": [
+     "NZ: Auckland: Xero 4 (96 St Georges Bay Rd, Level 2 & 3)"
+    ],
+    "posted": "2026-12-09",
+    "seen": "",
+    "tags": [],
+    "title": "Love helping people? Bring your accounting qualification to a customer-first career at Xero",
+    "url": "https://jobs.ashbyhq.com/xero/25f7cebb-ee73-4771-b8d9-ad337625c2ca"
+   },
+   "2fef1851-1d04-4796-b7c0-d434d8646542": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Engineering",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "NZ: Auckland: Xero 4 (96 St Georges Bay Rd, Level 2 & 3)"
+    ],
+    "posted": "2026-12-08",
+    "seen": "",
+    "tags": [
+     "net"
+    ],
+    "title": "Senior Engineer - Developer Productivity",
+    "url": "https://jobs.ashbyhq.com/xero/2fef1851-1d04-4796-b7c0-d434d8646542"
+   },
+   "41e5fc20-5b58-4d60-9620-c5384cc04171": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Engineering",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "NZ: Wellington: Xero One (19-23 Taranaki St)"
+    ],
+    "posted": "2026-12-18",
+    "seen": "",
+    "tags": [
+     "python",
+     "js"
+    ],
+    "title": "Lead Forward Deployed Engineer",
+    "url": "https://jobs.ashbyhq.com/xero/41e5fc20-5b58-4d60-9620-c5384cc04171"
+   },
+   "5e1822e9-b7b0-4c54-a6b8-30363adcee16": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Engineering",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "NZ: Wellington: Xero One (19-23 Taranaki St)"
+    ],
+    "posted": "2026-12-18",
+    "seen": "",
+    "tags": [
+     "python",
+     "js"
+    ],
+    "title": "Principal Engineer - Xeroforce",
+    "url": "https://jobs.ashbyhq.com/xero/5e1822e9-b7b0-4c54-a6b8-30363adcee16"
+   },
+   "61ac84ed-21ab-4bf0-be45-e27b9977036a": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Engineering",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "NZ: Wellington: Xero One (19-23 Taranaki St)"
+    ],
+    "posted": "2026-12-18",
+    "seen": "",
+    "tags": [
+     "python",
+     "js"
+    ],
+    "title": "Senior Engineer - Xeroforce",
+    "url": "https://jobs.ashbyhq.com/xero/61ac84ed-21ab-4bf0-be45-e27b9977036a"
+   },
+   "62e6d346-776b-41a4-a8d8-408630a2fd8d": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Marketing",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "NZ: Auckland: Xero 4 (96 St Georges Bay Rd, Level 2 & 3)"
+    ],
+    "posted": "2026-12-18",
+    "seen": "",
+    "tags": [],
+    "title": "Head of Integrated Marketing",
+    "url": "https://jobs.ashbyhq.com/xero/62e6d346-776b-41a4-a8d8-408630a2fd8d"
+   },
+   "65498fb3-f551-4dac-9326-60b4d0bcbf51": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Engineering",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "NZ: Wellington: Xero One (19-23 Taranaki St)",
+     "NZ: Auckland: Xero 4 (96 St Georges Bay Rd, Level 2 & 3)"
+    ],
+    "posted": "2026-12-17",
+    "seen": "",
+    "tags": [],
+    "title": "Principal Engineer - Bank Reconciliation",
+    "url": "https://jobs.ashbyhq.com/xero/65498fb3-f551-4dac-9326-60b4d0bcbf51"
+   },
+   "78a6a074-43bc-4a74-9c09-9bc0d306d399": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Engineering",
+    "level": "",
+    "pay": null,
+    "places": [
+     "NZ: Wellington: Xero One (19-23 Taranaki St)"
+    ],
+    "posted": "2026-12-18",
+    "seen": "",
+    "tags": [
+     "python",
+     "js"
+    ],
+    "title": "Forward Deployed Engineer",
+    "url": "https://jobs.ashbyhq.com/xero/78a6a074-43bc-4a74-9c09-9bc0d306d399"
+   },
+   "7dbc9ed4-9911-4f22-a8ed-c5203ab34dc5": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Engineering",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "NZ: Wellington: Xero One (19-23 Taranaki St)"
+    ],
+    "posted": "2026-12-18",
+    "seen": "",
+    "tags": [
+     "python",
+     "js"
+    ],
+    "title": "Engineering Manager - Xeroforce",
+    "url": "https://jobs.ashbyhq.com/xero/7dbc9ed4-9911-4f22-a8ed-c5203ab34dc5"
+   },
+   "8f9d9b4c-8bff-4d75-921b-68c59d2acfcd": {
+    "deadline": "",
+    "flags": [],
+    "kind": "CX (Customer Experience)",
+    "level": "",
+    "pay": null,
+    "places": [
+     "NZ: Hawkes Bay (2 Bridge St)"
+    ],
+    "posted": "2026-11-30",
+    "seen": "",
+    "tags": [],
+    "title": "Customer Experience Specialist - Accounting",
+    "url": "https://jobs.ashbyhq.com/xero/8f9d9b4c-8bff-4d75-921b-68c59d2acfcd"
+   },
+   "90302a00-2b64-4fc1-9657-0de1d33cfc32": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Marketing",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "NZ: Auckland: Xero 4 (96 St Georges Bay Rd, Level 2 & 3)"
+    ],
+    "posted": "2026-12-18",
+    "seen": "",
+    "tags": [],
+    "title": "Head of Brand & Partnerships",
+    "url": "https://jobs.ashbyhq.com/xero/90302a00-2b64-4fc1-9657-0de1d33cfc32"
+   },
+   "94baea89-4d64-4507-bfd9-db68ea797490": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Engineering",
+    "level": "",
+    "pay": null,
+    "places": [
+     "NZ: Wellington: Xero One (19-23 Taranaki St)"
+    ],
+    "posted": "2026-12-18",
+    "seen": "",
+    "tags": [
+     "python",
+     "js"
+    ],
+    "title": "Engineer - Xeroforce",
+    "url": "https://jobs.ashbyhq.com/xero/94baea89-4d64-4507-bfd9-db68ea797490"
+   },
+   "96e036be-0220-4807-b8e0-a43516da312c": {
+    "deadline": "",
+    "flags": [],
+    "kind": "CX (Customer Experience)",
+    "level": "",
+    "pay": null,
+    "places": [
+     "NZ: Auckland: Xero 4 (96 St Georges Bay Rd, Level 2 & 3)"
+    ],
+    "posted": "2026-11-30",
+    "seen": "",
+    "tags": [],
+    "title": "Customer Experience Specialist - Accounting",
+    "url": "https://jobs.ashbyhq.com/xero/96e036be-0220-4807-b8e0-a43516da312c"
+   },
+   "989f4292-f94c-48e2-9094-cdeba8c79578": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Marketing",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "NZ: Auckland: Xero 4 (96 St Georges Bay Rd, Level 2 & 3)"
+    ],
+    "posted": "2026-10-22",
+    "seen": "",
+    "tags": [],
+    "title": "VP of Growth Content",
+    "url": "https://jobs.ashbyhq.com/xero/989f4292-f94c-48e2-9094-cdeba8c79578"
+   },
+   "9f47da32-dd07-46ea-94ea-1e77d661af92": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Engineering",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "NZ: Wellington: Xero One (19-23 Taranaki St)"
+    ],
+    "posted": "2026-11-23",
+    "seen": "",
+    "tags": [
+     "sql",
+     "net"
+    ],
+    "title": "Senior Full Stack Engineer - AI Harness",
+    "url": "https://jobs.ashbyhq.com/xero/9f47da32-dd07-46ea-94ea-1e77d661af92"
+   },
+   "a199a2f7-6800-429f-86dd-3e904cd565e9": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Product",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "NZ: Auckland: Xero 4 (96 St Georges Bay Rd, Level 2 & 3)",
+     "NZ: Wellington: Xero One (19-23 Taranaki St)"
+    ],
+    "posted": "2026-12-17",
+    "seen": "",
+    "tags": [],
+    "title": "Product Manager, Tax",
+    "url": "https://jobs.ashbyhq.com/xero/a199a2f7-6800-429f-86dd-3e904cd565e9"
+   },
+   "ab2f0a46-9867-4ee4-bc3a-2c11fbe8135a": {
+    "deadline": "",
+    "flags": [],
+    "kind": "CX (Customer Experience)",
+    "level": "",
+    "pay": null,
+    "places": [
+     "NZ: Wellington: Xero One (19-23 Taranaki St)"
+    ],
+    "posted": "2026-12-09",
+    "seen": "",
+    "tags": [],
+    "title": "Love helping people? Bring your accounting qualification to a customer-first career at Xero",
+    "url": "https://jobs.ashbyhq.com/xero/ab2f0a46-9867-4ee4-bc3a-2c11fbe8135a"
+   },
+   "acaf75a6-5267-4f75-b81f-7e89da4563b4": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Finance",
+    "level": "",
+    "pay": null,
+    "places": [
+     "NZ: Wellington: Xero One (19-23 Taranaki St)"
+    ],
+    "posted": "2026-11-10",
+    "seen": "",
+    "tags": [],
+    "title": "Financial Accountant",
+    "url": "https://jobs.ashbyhq.com/xero/acaf75a6-5267-4f75-b81f-7e89da4563b4"
+   },
+   "b5395acb-1193-46cc-89e1-9a6f3a1ec9d1": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Engineering",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "NZ: Wellington: Xero One (19-23 Taranaki St)"
+    ],
+    "posted": "2026-12-18",
+    "seen": "",
+    "tags": [
+     "python",
+     "js"
+    ],
+    "title": "Lead Engineer - Xeroforce",
+    "url": "https://jobs.ashbyhq.com/xero/b5395acb-1193-46cc-89e1-9a6f3a1ec9d1"
+   },
+   "bf507ef6-f853-469d-94e2-d76c437b1693": {
+    "deadline": "",
+    "flags": [],
+    "kind": "CX (Customer Experience)",
+    "level": "",
+    "pay": null,
+    "places": [
+     "NZ: Wellington: Xero One (19-23 Taranaki St)"
+    ],
+    "posted": "2026-11-30",
+    "seen": "",
+    "tags": [],
+    "title": "Customer Experience Specialist - Accounting",
+    "url": "https://jobs.ashbyhq.com/xero/bf507ef6-f853-469d-94e2-d76c437b1693"
+   },
+   "cc20758c-2172-4121-ae46-4bac791ffc23": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Engineering",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "NZ: Wellington: Xero One (19-23 Taranaki St)"
+    ],
+    "posted": "2026-12-17",
+    "seen": "",
+    "tags": [
+     "python",
+     "sql"
+    ],
+    "title": "Senior Engineer - Bank Reconciliation & JAX",
+    "url": "https://jobs.ashbyhq.com/xero/cc20758c-2172-4121-ae46-4bac791ffc23"
+   },
+   "e330a4ec-214b-4dcf-8d68-ffdb7c187dd1": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Engineering",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "NZ: Wellington: Xero One (19-23 Taranaki St)"
+    ],
+    "posted": "2026-12-18",
+    "seen": "",
+    "tags": [],
+    "title": "Engineering Manager - Forward Deployed Engineering",
+    "url": "https://jobs.ashbyhq.com/xero/e330a4ec-214b-4dcf-8d68-ffdb7c187dd1"
+   },
+   "eaf845e8-53e3-4ad1-a53b-482cb4a34f62": {
+    "deadline": "",
+    "flags": [],
+    "kind": "Engineering",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "NZ: Wellington: Xero One (19-23 Taranaki St)"
+    ],
+    "posted": "2026-12-18",
+    "seen": "",
+    "tags": [
+     "python",
+     "js"
+    ],
+    "title": "Senior Forward Deployed Engineer",
+    "url": "https://jobs.ashbyhq.com/xero/eaf845e8-53e3-4ad1-a53b-482cb4a34f62"
+   },
+   "f37cbd03-aafb-4328-9324-a85e226ccd55": {
+    "deadline": "",
+    "flags": [],
+    "kind": "CX (Customer Experience)",
+    "level": "",
+    "pay": null,
+    "places": [
+     "NZ: Hawkes Bay (2 Bridge St)"
+    ],
+    "posted": "2026-12-09",
+    "seen": "",
+    "tags": [],
+    "title": "Love helping people? Bring your accounting qualification to a customer-first career at Xero",
+    "url": "https://jobs.ashbyhq.com/xero/f37cbd03-aafb-4328-9324-a85e226ccd55"
+   }
+  }
+ },
+ "zuru": {
+  "checked": "2026-12-29",
+  "closed": {},
+  "jobs": {
+   "0b2e318c-a935-41c0-82b3-c802da446995": {
+    "deadline": "",
+    "flags": [],
+    "kind": "ZURU Group",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland | New Zealand"
+    ],
+    "posted": "2026-11-15",
+    "seen": "",
+    "tags": [],
+    "title": "Group Financial Reporting Manager",
+    "url": "https://jobs.ashbyhq.com/zuru/0b2e318c-a935-41c0-82b3-c802da446995"
+   },
+   "13fe571f-8bf4-488f-ab31-45d89a771e60": {
+    "deadline": "",
+    "flags": [],
+    "kind": "ZURU Toys",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland | New Zealand"
+    ],
+    "posted": "2026-09-17",
+    "seen": "",
+    "tags": [
+     "excel"
+    ],
+    "title": "Media Activation Specialist",
+    "url": "https://jobs.ashbyhq.com/zuru/13fe571f-8bf4-488f-ab31-45d89a771e60"
+   },
+   "1c57e80a-1643-4d1a-97da-508ec4902bd3": {
+    "deadline": "",
+    "flags": [],
+    "kind": "ZURU Group",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland | New Zealand"
+    ],
+    "posted": "2026-09-28",
+    "seen": "",
+    "tags": [
+     "python",
+     "sql",
+     "cloud"
+    ],
+    "title": "Data & AI Engineer",
+    "url": "https://jobs.ashbyhq.com/zuru/1c57e80a-1643-4d1a-97da-508ec4902bd3"
+   },
+   "1e2b7789-42ad-4ff4-8eb6-a781e32aa47d": {
+    "deadline": "",
+    "flags": [],
+    "kind": "ZURU Toys",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland | New Zealand"
+    ],
+    "posted": "2026-09-24",
+    "seen": "",
+    "tags": [],
+    "title": "Social & Content Director - Growth",
+    "url": "https://jobs.ashbyhq.com/zuru/1e2b7789-42ad-4ff4-8eb6-a781e32aa47d"
+   },
+   "1e53e729-c5a5-4d19-8717-8c101f717fb2": {
+    "deadline": "",
+    "flags": [],
+    "kind": "ZURU Group",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland | New Zealand"
+    ],
+    "posted": "2026-12-16",
+    "seen": "",
+    "tags": [],
+    "title": "Senior Employer Branding Executive",
+    "url": "https://jobs.ashbyhq.com/zuru/1e53e729-c5a5-4d19-8717-8c101f717fb2"
+   },
+   "1faadbc9-073c-44a5-8dc5-46dd7cbbf8f5": {
+    "deadline": "",
+    "flags": [],
+    "kind": "ZURU Edge",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland | New Zealand"
+    ],
+    "posted": "2026-09-14",
+    "seen": "",
+    "tags": [],
+    "title": "Media Planning Manager - FMCG",
+    "url": "https://jobs.ashbyhq.com/zuru/1faadbc9-073c-44a5-8dc5-46dd7cbbf8f5"
+   },
+   "1fc5dc2d-8c74-470e-8757-c8f866d53653": {
+    "deadline": "",
+    "flags": [],
+    "kind": "ZURU Group",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland | New Zealand"
+    ],
+    "posted": "2026-12-20",
+    "seen": "",
+    "tags": [],
+    "title": "Group | Senior Property Accountant",
+    "url": "https://jobs.ashbyhq.com/zuru/1fc5dc2d-8c74-470e-8757-c8f866d53653"
+   },
+   "201a1786-d630-4fcc-9cf9-2915dd670b48": {
+    "deadline": "",
+    "flags": [],
+    "kind": "No Department",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland | New Zealand"
+    ],
+    "posted": "2026-12-15",
+    "seen": "",
+    "tags": [],
+    "title": "Expression of Interest - ZURU Internships 2027/2028",
+    "url": "https://jobs.ashbyhq.com/zuru/201a1786-d630-4fcc-9cf9-2915dd670b48"
+   },
+   "20374d19-5f07-4dd5-8b0f-94830c965b08": {
+    "deadline": "",
+    "flags": [],
+    "kind": "ZURU Group",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland | New Zealand"
+    ],
+    "posted": "2026-12-07",
+    "seen": "",
+    "tags": [],
+    "title": "Senior Compensation Partner",
+    "url": "https://jobs.ashbyhq.com/zuru/20374d19-5f07-4dd5-8b0f-94830c965b08"
+   },
+   "2b7d9e56-d032-4705-9acc-fdb184ad9f2a": {
+    "deadline": "",
+    "flags": [],
+    "kind": "ZURU Toys",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland | New Zealand"
+    ],
+    "posted": "2026-12-07",
+    "seen": "",
+    "tags": [],
+    "title": "Social & Content Director - Baby",
+    "url": "https://jobs.ashbyhq.com/zuru/2b7d9e56-d032-4705-9acc-fdb184ad9f2a"
+   },
+   "2f92b453-7a11-488c-9d6c-a40edd480dd7": {
+    "deadline": "",
+    "flags": [],
+    "kind": "ZURU Edge",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland | New Zealand"
+    ],
+    "posted": "2026-12-22",
+    "seen": "",
+    "tags": [
+     "excel"
+    ],
+    "title": "Global Commercial Executive - Homecare",
+    "url": "https://jobs.ashbyhq.com/zuru/2f92b453-7a11-488c-9d6c-a40edd480dd7"
+   },
+   "3450e66a-336a-469d-ac8d-93521999915c": {
+    "deadline": "",
+    "flags": [],
+    "kind": "ZURU Group",
+    "level": "entry",
+    "pay": null,
+    "places": [
+     "Auckland | New Zealand"
+    ],
+    "posted": "2026-03-25",
+    "seen": "",
+    "tags": [],
+    "title": "Commercial Graduate",
+    "url": "https://jobs.ashbyhq.com/zuru/3450e66a-336a-469d-ac8d-93521999915c"
+   },
+   "45e4f498-2caf-4fe3-94ee-8930a595af6c": {
+    "deadline": "",
+    "flags": [],
+    "kind": "ZURU Group",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland | New Zealand"
+    ],
+    "posted": "2026-09-18",
+    "seen": "",
+    "tags": [
+     "cloud"
+    ],
+    "title": "Site Reliability Engineer",
+    "url": "https://jobs.ashbyhq.com/zuru/45e4f498-2caf-4fe3-94ee-8930a595af6c"
+   },
+   "4c5eff25-76d2-48e7-aba3-cf3aafda6ef3": {
+    "deadline": "",
+    "flags": [],
+    "kind": "ZURU Group",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland | New Zealand"
+    ],
+    "posted": "2026-07-23",
+    "seen": "",
+    "tags": [],
+    "title": "Global Talent Acquisition Director",
+    "url": "https://jobs.ashbyhq.com/zuru/4c5eff25-76d2-48e7-aba3-cf3aafda6ef3"
+   },
+   "5ba41762-040f-4aa8-97d6-0d9faec3b48d": {
+    "deadline": "",
+    "flags": [],
+    "kind": "ZURU Group",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland | New Zealand"
+    ],
+    "posted": "2026-09-18",
+    "seen": "",
+    "tags": [],
+    "title": "Training Specialist",
+    "url": "https://jobs.ashbyhq.com/zuru/5ba41762-040f-4aa8-97d6-0d9faec3b48d"
+   },
+   "5cf21d16-aafc-4281-876a-a33e7a3ef3ef": {
+    "deadline": "",
+    "flags": [],
+    "kind": "ZURU Toys",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland | New Zealand"
+    ],
+    "posted": "2026-09-14",
+    "seen": "",
+    "tags": [
+     "excel"
+    ],
+    "title": "Media Buying Executive",
+    "url": "https://jobs.ashbyhq.com/zuru/5cf21d16-aafc-4281-876a-a33e7a3ef3ef"
+   },
+   "616007f5-9d38-43c8-9387-9dd500a768ac": {
+    "deadline": "",
+    "flags": [],
+    "kind": "ZURU Group",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland | New Zealand"
+    ],
+    "posted": "2026-09-18",
+    "seen": "",
+    "tags": [],
+    "title": "Product Engineer",
+    "url": "https://jobs.ashbyhq.com/zuru/616007f5-9d38-43c8-9387-9dd500a768ac"
+   },
+   "6556dbfa-0221-4f6a-bda7-e3687dd6d267": {
+    "deadline": "",
+    "flags": [],
+    "kind": "ZURU Toys",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland | New Zealand"
+    ],
+    "posted": "2026-12-09",
+    "seen": "",
+    "tags": [],
+    "title": "Media Planning Manager - Toys",
+    "url": "https://jobs.ashbyhq.com/zuru/6556dbfa-0221-4f6a-bda7-e3687dd6d267"
+   },
+   "69094d34-c43a-4cd3-bc93-416614f28454": {
+    "deadline": "",
+    "flags": [],
+    "kind": "ZURU Group",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland | New Zealand"
+    ],
+    "posted": "2026-12-06",
+    "seen": "",
+    "tags": [
+     "cloud"
+    ],
+    "title": "IT Infrastructure Engineer",
+    "url": "https://jobs.ashbyhq.com/zuru/69094d34-c43a-4cd3-bc93-416614f28454"
+   },
+   "6b8a829f-5959-4e20-bbf7-e87f5961e748": {
+    "deadline": "",
+    "flags": [],
+    "kind": "ZURU Group",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland | New Zealand"
+    ],
+    "posted": "2026-09-04",
+    "seen": "",
+    "tags": [],
+    "title": "Supply Chain Performance Lead",
+    "url": "https://jobs.ashbyhq.com/zuru/6b8a829f-5959-4e20-bbf7-e87f5961e748"
+   },
+   "7cb0d967-5758-4023-998f-908a8f10766d": {
+    "deadline": "",
+    "flags": [],
+    "kind": "ZURU Toys",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland | New Zealand"
+    ],
+    "posted": "2026-12-17",
+    "seen": "",
+    "tags": [],
+    "title": "Social and Content Executive",
+    "url": "https://jobs.ashbyhq.com/zuru/7cb0d967-5758-4023-998f-908a8f10766d"
+   },
+   "81186446-65af-48a9-a247-19863ce7a293": {
+    "deadline": "",
+    "flags": [],
+    "kind": "ZURU Toys",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland | New Zealand"
+    ],
+    "posted": "2026-09-18",
+    "seen": "",
+    "tags": [],
+    "title": "Senior Digital Specialist",
+    "url": "https://jobs.ashbyhq.com/zuru/81186446-65af-48a9-a247-19863ce7a293"
+   },
+   "814a22f6-cd3a-4645-9b6b-4c4b474e82f3": {
+    "deadline": "",
+    "flags": [],
+    "kind": "ZURU Toys",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland | New Zealand"
+    ],
+    "posted": "2026-10-13",
+    "seen": "",
+    "tags": [],
+    "title": "Social & Content Manager - Toys",
+    "url": "https://jobs.ashbyhq.com/zuru/814a22f6-cd3a-4645-9b6b-4c4b474e82f3"
+   },
+   "85149d37-975b-4ee1-9c4c-5907db8f6c62": {
+    "deadline": "",
+    "flags": [],
+    "kind": "ZURU Toys",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland | New Zealand"
+    ],
+    "posted": "2026-02-15",
+    "seen": "",
+    "tags": [
+     "excel"
+    ],
+    "title": "Commercial Executive",
+    "url": "https://jobs.ashbyhq.com/zuru/85149d37-975b-4ee1-9c4c-5907db8f6c62"
+   },
+   "8713368b-6c66-40e2-b3aa-1c9924adc0cb": {
+    "deadline": "",
+    "flags": [],
+    "kind": "ZURU Edge",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland | New Zealand"
+    ],
+    "posted": "2026-11-02",
+    "seen": "",
+    "tags": [],
+    "title": "Marketing Executive - Pet",
+    "url": "https://jobs.ashbyhq.com/zuru/8713368b-6c66-40e2-b3aa-1c9924adc0cb"
+   },
+   "8b54d1db-4a13-4ad1-8b8f-9363c5e862cb": {
+    "deadline": "",
+    "flags": [],
+    "kind": "ZURU Group",
+    "level": "entry",
+    "pay": null,
+    "places": [
+     "Auckland | New Zealand"
+    ],
+    "posted": "2026-10-01",
+    "seen": "",
+    "tags": [
+     "python",
+     "sql",
+     "cloud"
+    ],
+    "title": "Junior Data & AI Engineer",
+    "url": "https://jobs.ashbyhq.com/zuru/8b54d1db-4a13-4ad1-8b8f-9363c5e862cb"
+   },
+   "929e560f-7910-4918-80de-46080e4cb652": {
+    "deadline": "",
+    "flags": [],
+    "kind": "ZURU Edge",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland | New Zealand"
+    ],
+    "posted": "2026-07-28",
+    "seen": "",
+    "tags": [],
+    "title": "Senior Designer - Pet",
+    "url": "https://jobs.ashbyhq.com/zuru/929e560f-7910-4918-80de-46080e4cb652"
+   },
+   "98378cd3-da68-4a82-b690-3f6e3f2dafec": {
+    "deadline": "",
+    "flags": [],
+    "kind": "ZURU Toys",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland | New Zealand"
+    ],
+    "posted": "2026-09-04",
+    "seen": "",
+    "tags": [
+     "excel"
+    ],
+    "title": "Business Development Executive",
+    "url": "https://jobs.ashbyhq.com/zuru/98378cd3-da68-4a82-b690-3f6e3f2dafec"
+   },
+   "a0394d38-cff4-47ab-ad27-b46faf05ce8a": {
+    "deadline": "",
+    "flags": [],
+    "kind": "ZURU Group",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland | New Zealand"
+    ],
+    "posted": "2026-10-07",
+    "seen": "",
+    "tags": [],
+    "title": "Copy & Communications Lead",
+    "url": "https://jobs.ashbyhq.com/zuru/a0394d38-cff4-47ab-ad27-b46faf05ce8a"
+   },
+   "a6c02317-af7b-4261-abdd-b52e7e037b31": {
+    "deadline": "",
+    "flags": [],
+    "kind": "ZURU Edge",
+    "level": "senior",
+    "pay": "NZ$125K – NZ$150K",
+    "places": [
+     "Auckland | New Zealand"
+    ],
+    "posted": "2026-06-19",
+    "seen": "",
+    "tags": [],
+    "title": "Senior Designer - Beauty",
+    "url": "https://jobs.ashbyhq.com/zuru/a6c02317-af7b-4261-abdd-b52e7e037b31"
+   },
+   "ad606189-0830-4a16-9500-3e1e9049b211": {
+    "deadline": "",
+    "flags": [],
+    "kind": "ZURU Toys",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland | New Zealand"
+    ],
+    "posted": "2026-11-02",
+    "seen": "",
+    "tags": [],
+    "title": "Shopper and Brand Activation Manager",
+    "url": "https://jobs.ashbyhq.com/zuru/ad606189-0830-4a16-9500-3e1e9049b211"
+   },
+   "ae98b1bc-56ba-4dec-a864-a62357459055": {
+    "deadline": "",
+    "flags": [],
+    "kind": "ZURU Group",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland | New Zealand"
+    ],
+    "posted": "2026-09-18",
+    "seen": "",
+    "tags": [],
+    "title": "Engineering Lead",
+    "url": "https://jobs.ashbyhq.com/zuru/ae98b1bc-56ba-4dec-a864-a62357459055"
+   },
+   "bc18d735-11b8-4182-a228-20a236ebaeda": {
+    "deadline": "",
+    "flags": [],
+    "kind": "ZURU Toys",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland | New Zealand"
+    ],
+    "posted": "2026-10-16",
+    "seen": "",
+    "tags": [],
+    "title": "Marketing Executive - Baby",
+    "url": "https://jobs.ashbyhq.com/zuru/bc18d735-11b8-4182-a228-20a236ebaeda"
+   },
+   "bc3c1046-eddf-4430-ad1f-cbe12f8f28bb": {
+    "deadline": "",
+    "flags": [],
+    "kind": "ZURU Edge",
+    "level": "entry",
+    "pay": null,
+    "places": [
+     "Auckland | New Zealand"
+    ],
+    "posted": "2026-12-16",
+    "seen": "",
+    "tags": [],
+    "title": "Social and Content Coordinator",
+    "url": "https://jobs.ashbyhq.com/zuru/bc3c1046-eddf-4430-ad1f-cbe12f8f28bb"
+   },
+   "bd030ed3-ad86-4a22-add6-fe1e4f3be929": {
+    "deadline": "",
+    "flags": [],
+    "kind": "ZURU Toys",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland | New Zealand"
+    ],
+    "posted": "2026-12-17",
+    "seen": "",
+    "tags": [],
+    "title": "Content Marketing Executive",
+    "url": "https://jobs.ashbyhq.com/zuru/bd030ed3-ad86-4a22-add6-fe1e4f3be929"
+   },
+   "bf712bc8-35c0-405f-b74f-36f9a4c7900e": {
+    "deadline": "",
+    "flags": [],
+    "kind": "ZURU Group",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland | New Zealand"
+    ],
+    "posted": "2026-11-25",
+    "seen": "",
+    "tags": [],
+    "title": "Tax Manager, International Tax & Transfer Pricing",
+    "url": "https://jobs.ashbyhq.com/zuru/bf712bc8-35c0-405f-b74f-36f9a4c7900e"
+   },
+   "c0ea8fd4-c6ab-4406-b07c-50da4e10eb7f": {
+    "deadline": "",
+    "flags": [],
+    "kind": "ZURU Edge",
+    "level": "",
+    "pay": null,
+    "places": [
+     "Auckland | New Zealand"
+    ],
+    "posted": "2026-11-25",
+    "seen": "",
+    "tags": [
+     "excel"
+    ],
+    "title": "Global Product & Project Executive",
+    "url": "https://jobs.ashbyhq.com/zuru/c0ea8fd4-c6ab-4406-b07c-50da4e10eb7f"
+   },
+   "c6e8ae1f-6582-42bb-ba1c-43ddb14990fa": {
+    "deadline": "",
+    "flags": [],
+    "kind": "ZURU Edge",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland | New Zealand"
+    ],
+    "posted": "2026-10-01",
+    "seen": "",
+    "tags": [
+     "excel"
+    ],
+    "title": "Commercial Lead - Haircare & Personal Care",
+    "url": "https://jobs.ashbyhq.com/zuru/c6e8ae1f-6582-42bb-ba1c-43ddb14990fa"
+   },
+   "cf09f575-650b-4bcf-a3ed-11246b31738f": {
+    "deadline": "",
+    "flags": [],
+    "kind": "ZURU Toys",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland | New Zealand"
+    ],
+    "posted": "2026-11-29",
+    "seen": "",
+    "tags": [],
+    "title": "Brand Manager - US & Canada",
+    "url": "https://jobs.ashbyhq.com/zuru/cf09f575-650b-4bcf-a3ed-11246b31738f"
+   },
+   "d768326e-29ef-4d78-86aa-0b1bbbc484f3": {
+    "deadline": "",
+    "flags": [],
+    "kind": "ZURU Group",
+    "level": "entry",
+    "pay": null,
+    "places": [
+     "Auckland | New Zealand"
+    ],
+    "posted": "2026-05-04",
+    "seen": "",
+    "tags": [
+     "python",
+     "js",
+     "git",
+     "cloud",
+     "aicode"
+    ],
+    "title": "Junior AI Integration Engineer",
+    "url": "https://jobs.ashbyhq.com/zuru/d768326e-29ef-4d78-86aa-0b1bbbc484f3"
+   },
+   "d7d2e1a4-2dea-42b0-9eff-6e7dbbeb48b6": {
+    "deadline": "",
+    "flags": [],
+    "kind": "ZURU Toys",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland | New Zealand"
+    ],
+    "posted": "2026-09-18",
+    "seen": "",
+    "tags": [],
+    "title": "Senior Activation Executive",
+    "url": "https://jobs.ashbyhq.com/zuru/d7d2e1a4-2dea-42b0-9eff-6e7dbbeb48b6"
+   },
+   "ec16f0dc-07be-48c5-9cff-71467be672d6": {
+    "deadline": "",
+    "flags": [],
+    "kind": "ZURU Toys",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland | New Zealand"
+    ],
+    "posted": "2026-10-28",
+    "seen": "",
+    "tags": [],
+    "title": "Brand Lead  - Home Care",
+    "url": "https://jobs.ashbyhq.com/zuru/ec16f0dc-07be-48c5-9cff-71467be672d6"
+   },
+   "f5196a38-583d-40a8-88b1-bc402aa76dfd": {
+    "deadline": "",
+    "flags": [],
+    "kind": "ZURU Group",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland | New Zealand"
+    ],
+    "posted": "2026-11-24",
+    "seen": "",
+    "tags": [],
+    "title": "Global Head of People & Culture",
+    "url": "https://jobs.ashbyhq.com/zuru/f5196a38-583d-40a8-88b1-bc402aa76dfd"
+   },
+   "fdf0ed5a-d4ec-45ff-b901-1e0724d71a65": {
+    "deadline": "",
+    "flags": [],
+    "kind": "ZURU Group",
+    "level": "senior",
+    "pay": null,
+    "places": [
+     "Auckland | New Zealand"
+    ],
+    "posted": "2026-10-22",
+    "seen": "",
+    "tags": [],
+    "title": "IT Operations Director",
+    "url": "https://jobs.ashbyhq.com/zuru/fdf0ed5a-d4ec-45ff-b901-1e0724d71a65"
+   }
+  }
+ }
+}

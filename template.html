@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en-NZ"><head><meta charset="utf-8"><title>Company Crush</title>
+<meta name="claude:search" content="A page for people looking for work in New Zealand and thinking about migrating. Swipe through real companies, open one to see its story and live roles, tap what you already have, and watch your profile and next steps grow.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700;900&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f7d23e,#2a2410);--ink:light-dark(#1d1a12,#f8f1dc);--card:light-dark(#fffdf6,#1b1810);--soft:light-dark(#5d5641,#c3b995);--line:light-dark(#e4dcc3,#4a422a);--hot:light-dark(#c92d1a,#ff7a63);--onhot:light-dark(#fff,#1b0c08)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+main,header{max-width:520px;margin:auto;padding:0 16px}main{padding-bottom:32px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:14px;padding-bottom:12px}
+h1{font-size:19px;font-weight:900;margin:0;line-height:1.1}nav{display:flex;gap:2px;flex:none}
+button,a.go{font:inherit;font-weight:700;min-height:44px;border:0;border-radius:12px;padding:8px 14px;background:transparent;color:inherit;cursor:pointer;text-align:left}
+nav button{text-align:center;padding:8px 10px}nav button[aria-current=true]{background:var(--ink);color:var(--bg)}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.say{font-size:15px;margin:0 0 12px;min-height:1.6em}
+.card,.panel{background:var(--card);border-radius:22px;overflow:hidden}
+.swipe{touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:grab;position:relative}
+svg{display:block;width:100%;height:auto}.in{padding:16px 20px 20px}
+h2{font-size:25px;line-height:1.25;font-weight:900;margin:0 0 10px;text-wrap:balance}h3{font-size:17px;margin:22px 0 6px}
+p{margin:0 0 10px}.meta{color:var(--soft);font-size:15px}.name{font-weight:700;margin:0}
+ul{margin:0;padding-left:1.2em}li{margin:4px 0}
+.warn{color:var(--hot);font-weight:700;font-size:15px}
+.stamp{position:absolute;top:22px;font-size:30px;font-weight:900;padding:2px 14px;border-radius:10px;background:var(--card);opacity:0;pointer-events:none}
+.yes{left:18px;color:var(--hot);rotate:-8deg}.no{right:18px;rotate:8deg}
+.acts{display:grid;grid-template-columns:1fr 1.6fr;gap:10px;margin:16px 0}.acts button{background:var(--card);min-height:54px;text-align:center}.acts .main,.big{background:var(--hot)!important;color:var(--onhot)}
+.big{display:block;width:100%;text-align:center;min-height:52px;margin-top:20px}
+.rows{list-style:none;padding:0;margin:0}.rows li{border-top:1px solid var(--line);margin:0}.rows button{width:100%;padding:12px 0;border-radius:0}.rows small{display:block;font-weight:400;font-size:15px;color:var(--soft)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.chips button{border:2px solid var(--line);padding:6px 12px;font-weight:500}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--card);border-color:var(--ink);font-weight:700}
+.gain{border-left:0;margin:12px 0 0;font-size:15px}.links a{color:var(--hot);font-weight:700;display:inline-block;padding:6px 0}
+.tag{display:inline-block;border:2px solid var(--line);border-radius:8px;padding:0 8px;font-size:14px;font-weight:700;margin:0 6px 6px 0}.tag.hot{border-color:var(--hot);color:var(--hot)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin:8px 0}.steps button{font-size:14px;padding:6px 2px;background:var(--line);text-align:center}.steps button[aria-pressed=true]{background:var(--ink);color:var(--card)}
+.track{border-top:1px solid var(--line);padding:14px 0 6px}.track p{margin:0}.quiet{font-size:14px;color:var(--soft);font-weight:500;padding:8px 0}
+.mk{list-style:none;margin:0;padding:0}.mk li{display:grid;grid-template-columns:1fr 76px 84px;gap:10px;align-items:center;padding:12px 0;border-top:1px solid var(--line);margin:0}.mk b{display:block;line-height:1.35}.mk small{font-size:14px;color:var(--soft);display:block;line-height:1.45}.mk svg{width:76px;height:34px}.mk .v{text-align:right;font-variant-numeric:tabular-nums}.v b{font-size:18px}.up{color:light-dark(#c0392b,#ff8371)}.down{color:light-dark(#2d7a2d,#7ecb7e)}
+.back{padding-left:0}
+.next{position:sticky;bottom:12px;display:block;width:100%;margin-top:14px;padding:10px 18px;background:var(--ink);color:var(--bg);box-shadow:0 0 0 6px var(--bg)}.next small{display:block;font-weight:400;font-size:15px}
+</style></head><body>
+<header><h1>Company Crush</h1><nav><button id="t-deck">Companies</button><button id="t-market">Market</button><button id="t-me">Me <span id="n"></span></button></nav></header>
+<main><p id="old" class="warn" hidden></p><div id="m"></div></main>
+<script>
+{
+const D=/*DATA*/null,$=i=>document.getElementById(i);
+const el=(t,p={},...k)=>{const e=document.createElement(t);for(const a in p)a in e?e[a]=p[a]:e.setAttribute(a,p[a]);e.append(...k.flat(9).filter(x=>x!=null&&x!==false));return e};
+const ROLES=D.companies.flatMap(c=>c.roles.map(r=>({...r,c})));
+let S={have:[],like:[],heart:[],pass:[],track:{}},saved=true;
+try{S={...S,...JSON.parse(localStorage.getItem('xindong')||'{}')}}catch{saved=false}
+const keep=()=>{try{localStorage.setItem('xindong',JSON.stringify(S))}catch{saved=false}};
+const flip=(k,v)=>{S[k]=S[k].includes(v)?S[k].filter(x=>x!==v):[...S[k],v];keep()};
+const now=new Date().toLocaleDateString('en-CA',{timeZone:'Pacific/Auckland'}),days=d=>Math.round((Date.parse(now)-Date.parse(d))/864e5),md=d=>new Date(d+'T12:00Z').toLocaleDateString('en-NZ',{day:'numeric',month:'short',timeZone:'UTC'}),many=(n,w)=>`${n} ${w}${n===1?'':'s'}`;
+const ago=d=>{const n=days(d);return n<=0?'today':n===1?'yesterday':n+' days ago'};
+const STAGES=['Saved','Writing','Applied','Reply'];
+const fresh=r=>r.posted&&days(r.posted)<=7||r.seen&&days(r.seen)<=3;
+const snap=r=>({t:r.en,co:r.c.name,url:r.url,at:now,stage:0,since:now});
+const ok=r=>!r.closes||r.closes>=now;
+/* older saved likes used list positions; move them to the ad's own id */
+for(const o of S.like){const r=ROLES.find(r=>r.id===(D.legacy[o]||o));if(r&&!S.track[r.id])S.track[r.id]=snap(r)}S.like=[];
+/* a company nobody could confirm for a week is not recommended */
+const live=D.companies.filter(c=>c.scout?c.roles.some(ok):days(c.checked)<=7);
+/* full companies and one-ad employers take turns, so the first minutes are never all of one kind */
+const mix=a=>{const x=a.filter(c=>!c.scout),y=a.filter(c=>c.scout),o=[];while(x.length||y.length){if(x.length)o.push(x.shift());if(y.length)o.push(y.shift())}return o};
+const has=x=>S.have.includes(x),hit=r=>r.want.filter(has).length;
+let view={p:'deck'},gain='',at='',told='';
+const go=v=>{view=v;gain=at=told='';draw();scrollTo(0,0);const h=$('m').querySelector('h2');if(h){h.tabIndex=-1;h.focus({preventScroll:true})}};
+
+const SC={
+ drone:['#7cc4d8','#3f8ea8','#27657e','#173f52','<g fill="#173f52"><rect x="172" y="66" width="56" height="22" rx="9"/><path d="M120 60h160v6H120z"/><circle cx="200" cy="94" r="9"/></g><g fill="#fffdf6"><ellipse cx="122" cy="56" rx="36" ry="5"/><ellipse cx="278" cy="56" rx="36" ry="5"/></g><path d="M192 104l-50 80h116l-50-80z" fill="#f7d23e" opacity=".55"/>'],
+ bird:['#8ecfb4','#3d9478','#226650','#123f33','<path d="M150 128q6-48 52-46 34 2 38 34 4 34-34 42-40 6-56-30z" fill="#6b3f22"/><path d="M236 98l64 26-62 0z" fill="#f3e2b8"/><circle cx="226" cy="100" r="4" fill="#fff"/><path d="M186 156v22m22-24v24" stroke="#f3e2b8" stroke-width="5"/><rect x="300" y="138" width="44" height="30" rx="5" fill="#f7d23e"/><circle cx="322" cy="153" r="8" fill="#123f33"/>'],
+ rock:['#d9b8d6','#9a6c9b','#6b4672','#3f2949','<path d="M128 160l24-66 52-26 58 22 22 70z" fill="#f1e4ec"/><path d="M204 68l58 22 22 70h-70z" fill="#cdb2cb"/><path d="M152 94l52 18 10 48" fill="none" stroke="#6b4672" stroke-width="4"/>'],
+ kids:['#ffd98a','#76b35a','#46853f','#275a2f','<path d="M200 164V96" stroke="#5c3a1e" stroke-width="8"/><path d="M200 112q-46-4-50-46 46 0 50 46zM200 100q6-46 54-46 0 44-54 46z" fill="#275a2f"/><path d="M200 128q26-26 50-12-16 24-50 12z" fill="#46853f"/>'],
+ dress:['#f5a6b8','#c94f77','#8c2c58','#4d1738','<path d="M200 52l22 14-8 34q50 26 62 68H124q12-42 62-68l-8-34z" fill="#fff3ec"/><path d="M200 100q34 22 44 68h-88q10-46 44-68z" fill="#f7d23e"/><circle cx="200" cy="42" r="12" fill="#4d1738"/>'],
+ museum:['#f0c8a0','#c2553a','#873327','#4c1d1c','<path d="M110 94l90-46 90 46z" fill="#fff6e2"/><path d="M126 100h20v58h-20zm42 0h20v58h-20zm44 0h20v58h-20zm42 0h20v58h-20z" fill="#fff6e2"/><path d="M108 160h184v12H108z" fill="#f7d23e"/>'],
+ stage:['#5a4aa0','#3c2f7c','#291f5a','#17113a','<path d="M120 40l-50 130h110zM280 40l50 130H220z" fill="#f7d23e" opacity=".6"/><g fill="#fffdf6"><rect x="106" y="26" width="28" height="24" rx="5"/><rect x="266" y="26" width="28" height="24" rx="5"/></g><path d="M160 150h80v24h-80z" fill="#ff8a6b"/>'],
+ plant:['#cfe39a','#7aa845','#4b7a33','#274a24','<path d="M232 40h40v10h-14v62h-12V50h-14z" fill="#8a5a2b"/><path d="M230 108h44v36q-4 24-22 34-18-10-22-34z" fill="#fffdf6"/><path d="M150 172v-62" stroke="#274a24" stroke-width="6"/><path d="M150 128q-40 0-44-38 42 0 44 38zM150 114q0-40 42-44 2 42-42 44z" fill="#274a24"/>'],
+ town:['#f0c8a0','#c2553a','#873327','#4c1d1c','<path d="M120 92h52v74h-52zM228 104h56v62h-56z" fill="#fffdf6"/><path d="M176 60h48v106h-48z" fill="#f7d23e"/><path d="M112 94l34-28 34 28zM220 106l36-28 36 28z" fill="#d5331f"/><path d="M186 74h10v12h-10zM204 74h10v12h-10zM186 98h10v12h-10zM204 98h10v12h-10zM138 126h16v40h-16zM248 132h16v34h-16z" fill="#4c1d1c"/>'],
+ cow:['#f29a4a','#c9582b','#8f3a22','#54241b','<g fill="#fff6e2"><path d="M150 118q4-26 34-26h62q30 0 32 28v40h-14v-24h-72v24h-14v-30z"/><path d="M262 96l34-14 20 12 4 20-22 10-30-6z"/></g><path d="M190 94q20 24 44 0z" fill="#54241b"/><path d="M286 86l-16-8 4 14zM312 88l14-12 2 16z" fill="#54241b"/><circle cx="300" cy="102" r="3" fill="#54241b"/><path d="M262 98l10-4 8 24-12 2z" fill="#f7d23e"/>'],
+ boxes:['#cfe39a','#7aa845','#4b7a33','#274a24','<path d="M120 104h64v60h-64zM190 104h64v60h-64zM155 42h64v56h-64z" fill="#e3b271"/><path d="M146 104h12v60h-12zM216 104h12v60h-12zM181 42h12v56h-12z" fill="#fffdf6"/><path d="M268 124h48v40h-48z" fill="#c9803f"/><path d="M287 124h10v40h-10z" fill="#fffdf6"/>'],
+ toys:['#7cc4d8','#3f8ea8','#27657e','#173f52','<path d="M150 100v70M200 84v90M250 100v70" stroke="#173f52" stroke-width="3"/><path d="M150 40q32 4 28 38-6 24-28 26-22-2-28-26-4-34 28-38z" fill="#d5331f"/><path d="M200 22q34 4 30 40-6 26-30 28-24-2-30-28-4-36 30-40z" fill="#f7d23e"/><path d="M250 40q32 4 28 38-6 24-28 26-22-2-28-26-4-34 28-38z" fill="#fffdf6"/>'],
+ rocket:['#5a4aa0','#3c2f7c','#291f5a','#17113a','<path d="M200 18q30 36 26 104h-52q-4-68 26-104z" fill="#fffdf6"/><path d="M174 92l-26 40h28zM226 92l26 40h-28z" fill="#d5331f"/><circle cx="200" cy="72" r="11" fill="#3c2f7c"/><path d="M182 126h36l-18 54z" fill="#f7d23e"/>'],
+ ledger:['#f0c8a0','#c2553a','#873327','#4c1d1c','<path d="M112 56l88 14v100l-88-14z" fill="#fffdf6"/><path d="M288 56l-88 14v100l88-14z" fill="#fff0d2"/><path d="M126 78l58 9M126 96l58 9M126 114l40 6M274 78l-58 9M274 96l-58 9" stroke="#873327" stroke-width="5"/><path d="M222 134l14 12 28-34" fill="none" stroke="#2d7a2d" stroke-width="8"/>'],
+ shop:['#f5a6b8','#c94f77','#8c2c58','#4d1738','<path d="M124 86h152v80H124z" fill="#fffdf6"/><path d="M116 54h168l10 36H106z" fill="#d5331f"/><path d="M150 54h28l-4 36h-32zM214 54h28l10 36h-34z" fill="#fffdf6"/><path d="M140 106h54v40h-54z" fill="#f7d23e"/><path d="M212 104h40v62h-40z" fill="#4d1738"/>'],
+ chart:['#8ecfb4','#3d9478','#226650','#123f33','<path d="M130 122h32v44h-32z" fill="#fffdf6"/><path d="M176 92h32v74h-32z" fill="#f7d23e"/><path d="M222 58h32v108h-32z" fill="#d5331f"/><circle cx="286" cy="70" r="20" fill="#fffdf6"/><path d="M278 64v6m16-6v6M276 77q10 9 20 0" stroke="#123f33" stroke-width="4" fill="none"/>']};
+const scene=k=>{const s=SC[k],e=el('div');e.innerHTML=`<svg viewBox="0 0 400 210" aria-hidden="true"><path fill="${s[0]}" d="M0 0h400v210H0z"/><circle cx="342" cy="40" r="22" fill="#fff6e2" opacity=".75"/><path fill="${s[1]}" d="M0 124q60-46 124-14t132-10 144 6v104H0z"/><path fill="${s[2]}" d="M0 156q86-34 176-6t224-10v70H0z"/>${s[4]}<path fill="${s[3]}" d="M0 184q100-24 208-6t192-8v40H0z"/></svg>`;return e};
+
+/* Empty profile: every company, mixed. With a profile: closest first, every third one deliberately not close. Nothing is ever hidden. */
+const order=()=>{const a=live.filter(c=>!S.pass.includes(c.id)&&!S.heart.includes(c.id));if(!S.have.length)return mix(a);
+ const v=c=>Math.max(...c.roles.filter(r=>r.want.length>2).map(r=>hit(r)/r.want.length),0),b=mix(a).sort((x,y)=>v(y)-v(x)),o=[];
+ while(b.length)o.push(o.length%3===2?b.pop():b.shift());return o};
+const ext=(t,u)=>el('a',{draggable:false,href:u,target:'_blank',rel:'noopener'},t);
+const back=(t,v)=>el('button',{className:'back',onclick:()=>go(v)},'‹ '+t);
+
+const next=()=>{const c=order()[0];return el('button',{id:'next',className:'next',onclick:()=>go(c?{p:'deck'}:{p:'me'})},c?'Next company ›':'That was all of them. See what I saved ›',c&&el('small',{},c.scout?c.name:c.hook))};
+const deck=()=>{const q=order();
+ if(!q.length)return[el('div',{className:'panel in'},el('h2',{},'You have seen them all'),el('p',{},'Companies you liked are under Me. You can go through the others again.'),el('button',{className:'big',onclick:()=>{S.pass=[];S.heart=[];keep();draw()}},'Start again'))];
+ const c=q[0],y=el('span',{className:'stamp yes'},'Like'),n=el('span',{className:'stamp no'},'Pass');
+ const act=ok=>{flip(ok?'heart':'pass',c.id);ok?go({p:'co',c:c.id}):draw()};
+ const k=el('article',{className:'card swipe'},scene(c.scene),y,n,el('div',{className:'in'},el('h2',{},c.hook),el('p',{className:'name'},c.name),el('p',{className:'meta'},c.scout?[c.place,many(c.open,'job')].filter(Boolean).join(' · '):`${c.place} · ${many(c.open,'job')} open${c.roles.some(fresh)?`, ${c.roles.filter(fresh).length} new`:''}`),el('p',{},c.line),c.warn&&el('p',{className:'warn'},'Citizenship matters here. Good to know before you go in.'),el('p',{className:'links',style:'margin:0'},c.site?ext('Company website',c.site):ext('Original ad',c.roles[0].url))));
+ let x0=null,y0,dx=0,on=false;const reset=()=>{x0=null;k.style.transform='';y.style.opacity=n.style.opacity=0};
+ k.onpointerdown=e=>{if(e.button)return;x0=e.clientX;y0=e.clientY;dx=0;on=false};
+ k.onpointermove=e=>{if(x0===null)return;dx=e.clientX-x0;if(!on&&Math.abs(dx)>8&&Math.abs(dx)>Math.abs(e.clientY-y0)){on=true;k.setPointerCapture(e.pointerId)}
+  if(on){k.style.transform=`translateX(${dx}px) rotate(${dx/28}deg)`;y.style.opacity=Math.min(1,Math.max(0,dx/90));n.style.opacity=Math.min(1,Math.max(0,-dx/90))}};
+ k.onpointerup=()=>{on&&Math.abs(dx)>95?act(dx>0):reset()};k.onpointercancel=reset;
+ return[el('p',{className:'say'},S.have.length?'Closest to you first, with something unexpected every third one.':`You have not added anything yet, so all ${q.length} are open to you.`),k,
+  el('div',{className:'acts'},el('button',{id:'b-no',onclick:()=>act(false)},'Pass'),el('button',{id:'b-yes',className:'main',onclick:()=>act(true)},'Like, look inside'))]};
+
+const FLAG={visa:['Visa sponsorship mentioned',0],noexp:['No experience required',0],nationality:['Citizenship rules',1],us:['US citizenship required',1]};
+const tags=(r,co)=>el('div',{},fresh(r)&&el('span',{className:'tag'},r.c.scout?'Newly listed here':'New'),r.level==='entry'&&el('span',{className:'tag'},'Entry level'),r.flags.filter(f=>co||f!=='nationality').map(f=>el('span',{className:'tag'+(FLAG[f][1]?' hot':'')},FLAG[f][0])));
+const line=r=>el('li',{},el('button',{onclick:()=>go({p:'role',r:r.id,from:view})},r.en,el('small',{},r.hook||(r.deadline?`Closes ${md(r.deadline)}`:[r.cat,r.posted&&'posted '+ago(r.posted)].filter(Boolean).join(' · '))),hit(r)>0&&el('small',{},`You have ${hit(r)} of ${r.want.length}`),tags(r)));
+const sure=c=>c.eye?`Seen on ${md(c.eye)}. This site cannot be rechecked automatically, so open the ad before you apply.`:c.failed||days(c.checked)>0?`Last confirmed open ${md(c.checked)}.`:'Confirmed open today.';
+const co=()=>{const c=D.companies.find(c=>c.id===view.c),R=ROLES.filter(r=>r.c.id===c.id),main=R.filter(r=>!r.auto),
+  w=r=>(fresh(r)?4:0)+(r.flags.includes('visa')?3:0)+(r.flags.includes('noexp')?3:0)+(r.level==='entry'?2:0)-(r.level==='senior'?1:0)+Math.min(hit(r),3)-(r.flags.includes('us')?9:0),
+  more=R.filter(r=>r.auto).sort((a,b)=>w(b)-w(a)||(b.posted>a.posted?1:-1)),n=view.all?more.length:8;
+ return[back('Companies',{p:'deck'}),el('article',{className:'card'},scene(c.scene),el('div',{className:'in'},el('h2',{},c.name),el('p',{},c.line),el('p',{className:'links',style:'margin:0'},c.site?ext('Company website',c.site):ext('Original ad',c.roles[0].url)),c.warn&&el('p',{className:'warn'},c.warn),
+  c.about.length>0&&[el('h3',{},'You may not know'),el('ul',{},c.about.map(t=>el('li',{},t)))],c.people.length>0&&[el('h3',{},'How far people go here'),el('ul',{},c.people.map(t=>el('li',{},t)))],
+  main.length>0&&[el('h3',{},'Look inside'),el('ul',{className:'rows'},main.map(line))],
+  more.length>0&&[el('h3',{},main.length?'Other open jobs':'Open jobs'),el('ul',{className:'rows'},more.slice(0,n).map(line)),more.length>n&&el('button',{id:'more',onclick:()=>{view={...view,all:1};const y=scrollY;draw();scrollTo(0,y)}},`Show ${more.length-n} more`)],
+  !c.scout&&el('p',{className:'meta',style:'margin-top:14px'},sure(c)),c.inz&&el('p',{className:'meta'},`${c.inz} was on the Immigration New Zealand accredited employer list on ${md(D.inz)}. Check again before you apply.`),c.src&&el('p',{className:'links'},ext('Careers page',c.src)))),next()]};
+
+const role=()=>{const r=ROLES.find(r=>r.id===view.r);if(!r)return me();const on=S.track[r.id],left=r.want.filter(x=>!has(x)),got=r.want.length-left.length;
+ return[back(view.from?.p==='me'?'Me':r.c.name,view.from?.p==='me'?{p:'me'}:{p:'co',c:r.c.id,all:view.from?.all}),el('article',{className:'panel in'},el('h2',{},r.en),el('p',{className:'meta'},[r.c.name,r.cat,r.where.join(', ')].filter(Boolean).join(' · ')),r.hook&&el('p',{className:'name'},r.hook),tags(r,1),
+  el('p',{className:'meta'},(r.posted?`Posted ${ago(r.posted)}. `:'')+(r.deadline?`Closes ${md(r.deadline)}. `:r.c.scout?'Closing date not seen. ':'No closing date in the ad. ')+sure(r.eye!==undefined?r:r.c)),r.c.warn&&el('p',{className:'warn'},r.c.warn),
+  !r.do&&el('p',{},'What you do each day and who they are looking for is in the original ad.'),
+  r.do&&[el('h3',{},'What you will do'),el('ul',{},r.do.map(t=>el('li',{},t))),r.note&&el('p',{className:'meta',style:'margin-top:8px'},r.note)],
+  r.need?.length>0&&[el('h3',{},'What the ad asks for or mentions'),el('ul',{},r.need.map(t=>el('li',{},t)))],
+  r.want.length>0&&[el('h3',{},'Which of these do you have?'),el('p',{className:'meta'},'Tap one to add it to your profile.'),
+  el('div',{className:'chips'},r.want.map(x=>el('button',{id:'w-'+x,'aria-pressed':String(has(x)),onclick:()=>{const add=!has(x);flip('have',x);const o=ROLES.filter(q=>q.id!==r.id&&q.want.includes(x)).sort((a,b)=>a.auto-b.auto);
+   gain=add?(o.length?`${D.have[x]} also counts for ${many(o.length,'other job')}, such as ${o.slice(0,2).map(q=>q.en+' at '+q.c.name).join(' and ')}.`:`${D.have[x]} is saved.`):'';draw();$('w-'+x)?.focus()}},D.have[x]))),
+  el('p',{className:'gain',role:'status'},gain||(got?(left.length?`You have ${got}, ${left.length} to go.`:'You have all of these.'):''))],
+  r.up&&[el('h3',{},'Where it can lead'),r.up.length?[el('p',{},'The company is also hiring for these now. See what the next level asks for:'),el('p',{className:'links'},r.up.map(u=>el('div',{},ext(u.t,u.url))))]:el('p',{},'No clearly higher job of this kind is open here right now.')],
+  r.route&&[el('h3',{},'If you want to stay in New Zealand'),el('p',{},r.route)],(r.pay||!r.c.scout)&&el('p',{className:'meta'},r.pay?`Pay in the ad: ${r.pay}`:'No pay in the ad.'),
+  el('p',{className:'links'},r.c.site&&ext('Company website',r.c.site),r.c.site&&' \u2003 ',ext('Original ad',r.url)),
+  on?.stage?el('button',{id:'like',className:'big',onclick:()=>go({p:'me'})},`${STAGES[on.stage]}. See progress`):el('button',{id:'like',className:'big','aria-pressed':String(!!on),onclick:()=>{on?delete S.track[r.id]:S.track[r.id]=snap(r);keep();draw();$('like').focus({preventScroll:true})}},on?'Saved. Tap to undo':'Save this job')),next()]};
+
+const track=([id,t])=>{const r=ROLES.find(r=>r.id===id),off=D.closed[id],w=t.stage===0?'':` ${['','Started writing','Applied','Reply received'][t.stage]} ${ago(t.since)}.`;
+ return el('div',{className:'track'},el('p',{className:'name'},t.t),el('p',{className:'meta'},t.co),
+  r&&ok(r)?el('p',{},(r.eye?`Seen open on ${md(r.eye)}. Cannot be rechecked automatically.`:days(r.c.checked)>0?`Last confirmed open ${md(r.c.checked)}.`:'Still open today.')+(r.deadline?` Closes ${md(r.deadline)}.`:'')+w):el('p',{className:'warn'},(r?`Closed on ${md(r.closes)}.`:off?`Taken down on ${md(off)}.`:'No longer listed.')+w),
+  el('div',{className:'steps'},STAGES.map((s,i)=>el('button',{'aria-pressed':String(t.stage===i),onclick:()=>{S.track[id]={...t,stage:i,since:now};keep();draw()}},s))),
+  el('div',{style:'display:flex;justify-content:space-between;align-items:center'},r?el('button',{className:'quiet',onclick:()=>go({p:'role',r:id,from:{p:'me'}})},'Open job'):el('span',{className:'quiet links'},ext('Original link',t.url)),el('button',{className:'quiet',onclick:()=>{delete S.track[id];keep();draw()}},'Stop tracking')))};
+const me=()=>{const T=Object.entries(S.track).sort((a,b)=>b[1].stage-a[1].stage||(b[1].at>a[1].at?1:-1)),L=ROLES.filter(r=>S.track[r.id]&&r.kind),near=ROLES.filter(r=>hit(r)&&(r.c.scout?ok(r):days(r.c.checked)<=7)&&(!r.auto||r.want.length>2)&&!r.flags.includes('us')).sort((a,b)=>hit(b)/b.want.length-hit(a)/a.want.length||hit(b)-hit(a)).slice(0,5),cnt={};
+ for(const r of L)for(const k of r.kind)cnt[k]=(cnt[k]||0)+1;const top=Object.entries(cnt).sort((a,b)=>b[1]-a[1]).filter((e,i,a)=>e[1]===a[0][1]&&e[1]>1).map(e=>D.kind[e[0]]);
+ const miss={};for(const r of near)for(const x of r.want)if(!has(x))miss[x]=(miss[x]||0)+1;const next=Object.entries(miss).sort((a,b)=>b[1]-a[1])[0];
+ const H=D.companies.filter(c=>S.heart.includes(c.id));
+ return[T.length>0&&el('article',{className:'panel in',style:'margin-bottom:14px'},el('h2',{},`You are tracking ${many(T.length,'job')}`),T.map(track)),el('article',{className:'panel in'},el('h2',{},S.have.length?`What you already have: ${S.have.length}`:'This page grows with you'),
+  S.have.length?[el('div',{className:'chips'},S.have.map(x=>el('button',{'aria-pressed':'true','aria-label':'Remove '+D.have[x],onclick:()=>{flip('have',x);draw()}},D.have[x]+' ×')))]:el('p',{},'No form to fill in. Look around companies, and when a job wants something you have, tap it. It is saved here.'),
+  near.length>0&&[el('h3',{},'Closest to you'),el('ul',{className:'rows'},near.map(r=>{const l=r.want.filter(x=>!has(x));return el('li',{},el('button',{onclick:()=>go({p:'role',r:r.id,from:{p:'me'}})},`${r.en} · ${r.c.name}`,el('small',{},l.length?`You have ${hit(r)}. Still to go: ${l.map(x=>D.have[x]).join(', ')}`:'You have everything listed'),r.c.warn&&el('small',{},'Citizenship matters here')))}))],
+  next&&next[1]>1&&[el('h3',{},'Next step'),el('p',{},`${next[1]} of these jobs are missing the same thing: ${D.have[next[0]]}.`)],
+  L.length>0&&[el('h3',{},'Jobs you saved'),el('p',{},top.length?`What they share: ${top.join(', ')}.`:'Save a few more to see what they share.'),top.length>0&&el('p',{className:'meta'},'Counted from the jobs you chose. Not a personality test.')],
+  H.length>0&&[el('h3',{},'Companies you liked'),el('ul',{className:'rows'},H.map(c=>el('li',{},el('button',{onclick:()=>go({p:'co',c:c.id})},c.name,el('small',{},c.hook)))))],
+  el('p',{className:'meta',style:'margin-top:20px'},saved?'Saved only in this browser, on this device.':'Nothing can be saved here. It is gone when you close the page.'))]};
+
+const pct=v=>(v>0?'+':v<0?'−':'')+Math.abs(v).toFixed(1)+'%',dir=v=>v>0?'up':v<0?'down':'';
+const spark=(a,v)=>{const X=i=>2+i*72/(a.length-1),Y=n=>32-(Math.min(115,Math.max(85,n))-85),e=el('span');e.innerHTML=`<svg viewBox="0 0 76 34" class="${dir(v)}" aria-hidden="true"><path d="M2 17h72" stroke="var(--line)" stroke-width="1.5"/><polyline points="${a.map((n,i)=>X(i).toFixed(1)+','+Y(+n).toFixed(1)).join(' ')}" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/></svg>`;return e};
+const mrow=r=>el('li',{},el('div',{},el('b',{},r.name),el('small',{},r.jobs.toLocaleString('en-NZ')+' jobs'),r.note&&el('small',{},r.note)),spark(r.line,r.y3),el('div',{className:'v'},el('b',{className:dir(r.y3)},pct(r.y3)),el('small',{},'1 yr ',el('span',{className:dir(r.y1)},pct(r.y1)))));
+const MON='January February March April May June July August September October November December'.split(' ');
+const market=()=>{const k=D.market,[y,m]=k.month.split('.');return[el('article',{className:'panel in'},el('h2',{},'Filled jobs by industry, 3-year change'),el('p',{className:'meta'},`${MON[m-1]} ${y} compared with ${MON[m-1]} ${y-3}`),el('ul',{className:'mk'},mrow({...k.all,name:'All industries'}),k.rows.map(mrow)),
+ el('p',{className:'meta',style:'margin-top:14px'},'These are filled jobs, not job ads. Updated monthly. The latest three months are provisional. Source: Stats NZ, Employment indicators.'+(k.checked?` Checked ${md(k.checked)}.`:'')))]};
+const draw=()=>{$('n').textContent=S.have.length||'';$('t-deck').setAttribute('aria-current',!['me','market'].includes(view.p));$('t-market').setAttribute('aria-current',view.p==='market');$('t-me').setAttribute('aria-current',view.p==='me');$('m').replaceChildren(...({deck,co,role,me,market})[view.p]().filter(Boolean))};
+$('t-deck').onclick=()=>go({p:'deck'});$('t-me').onclick=()=>go({p:'me'});$('t-market').onclick=()=>go({p:'market'});if(days(D.day)>2){$('old').hidden=false;$('old').textContent=`This page was last updated on ${md(D.day)}. Some jobs may have closed.`}keep();draw();
+}
+</script></body></html>

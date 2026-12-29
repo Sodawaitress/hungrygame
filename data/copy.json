@@ -1,0 +1,3488 @@
+{
+ "0017c0bbb993": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Translate biological understanding",
+   "Design scientific investigations",
+   "Build trusted relationships"
+  ],
+  "hook": "Design experiments and translate science",
+  "need": [
+   "MSc or PhD in Agricultural Science",
+   "Experience designing experiments",
+   "Strong communication skills"
+  ]
+ },
+ "01b713d7b5df": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Own work end to end",
+   "Set technical direction",
+   "Help turn ideas into systems"
+  ],
+  "hook": "Design and build agentic workflows",
+  "need": [
+   "Design and build reliable services",
+   "Deliver agentic AI workflows",
+   "Mentor or lead engineers"
+  ]
+ },
+ "01dabe8568bd": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Model pasture growth",
+   "Deploy machine learning systems",
+   "Monitor model performance"
+  ],
+  "hook": "Develop advanced models for farming",
+  "need": [
+   "Machine learning expert",
+   "Deep academic background",
+   "Causal reasoning"
+  ]
+ },
+ "05f3b761af39": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Lead projects from concept to production",
+   "Work with fabrication teams",
+   "Develop prototypes and run tests"
+  ],
+  "hook": "Design and test structures",
+  "need": [
+   "5-8 years engineering experience",
+   "Strong fabrication knowledge",
+   "CAD proficiency"
+  ]
+ },
+ "070dcd7c5485": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Provide subject matter expertise",
+   "Carry out upgrades and maintenance",
+   "Lead project planning and deployment"
+  ],
+  "hook": "Implement and maintain IT systems",
+  "need": [
+   "5+ years experience",
+   "Windows Server Administration",
+   "AWS or Azure enterprise environments"
+  ]
+ },
+ "0811273a39e3": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Run launch critical paths",
+   "Own our digital shelf",
+   "Run influencer, creator and PR programmes"
+  ],
+  "hook": "Lead key launches end to end",
+  "need": [
+   "2–3 years in marketing",
+   "Experience in ecommerce or retailer product pages",
+   "Experience in influencer or sampling programmes",
+   "Organised and reliable",
+   "Ownership mindset and a curious eye for data"
+  ]
+ },
+ "082122ecaa52": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Own paid media strategy",
+   "Execute paid media campaigns",
+   "Analyze campaign performance"
+  ],
+  "hook": "Manage paid media budgets",
+  "need": [
+   "2-4 years' paid media experience",
+   "Working knowledge of Meta, TikTok, YouTube",
+   "Strong Excel skills"
+  ]
+ },
+ "08d048e4103a": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Build solutions in Xeroforce",
+   "Learn customer workflows",
+   "Present back to customers"
+  ],
+  "hook": "Map workflows, build integrations",
+  "need": [
+   "Track record of AI building",
+   "Comfortable in Python",
+   "Think in systems"
+  ]
+ },
+ "0bc6c53e4e78": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Build relationships",
+   "Surface impact",
+   "Champion accounts"
+  ],
+  "hook": "Drive change in large beef operations",
+  "need": [
+   "Farming systems knowledge",
+   "Commercial nous",
+   "X-factor communication"
+  ]
+ },
+ "0c1f928c4df4": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Write clear procedures",
+   "Investigate why things fail",
+   "Review designs to make sure they're easy to build"
+  ],
+  "hook": "Design reliable hardware and test setups",
+  "need": [
+   "Bachelor's degree",
+   "Technical experience",
+   "Problem-solving experience"
+  ]
+ },
+ "0c86d71ff748": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Forecast failures",
+   "Lead investigations",
+   "Play major role in forecasting"
+  ],
+  "hook": "Build models to predict failures",
+  "need": [
+   "5+ years data science",
+   "Expert Python",
+   "Statistical modelling",
+   "Machine learning models",
+   "Comfortable with large data"
+  ]
+ },
+ "0dcf316aa412": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Greet visitors warmly",
+   "Maintain visitor schedule",
+   "Keep meeting rooms running"
+  ],
+  "hook": "Own the arrival experience",
+  "need": []
+ },
+ "0e2136457efe": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Lead and develop teams",
+   "Set clear accountability",
+   "Own quality specs"
+  ],
+  "hook": "",
+  "need": [
+   "Significant experience",
+   "Owning quality specs"
+  ]
+ },
+ "0e2bdc6c358d": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Lead creative direction",
+   "Review edits, give feedback",
+   "Direct creative delivery"
+  ],
+  "hook": "Set paid and organic content strategy",
+  "need": [
+   "8+ years experience",
+   "Paid social content strategy",
+   "Direct video and static content"
+  ]
+ },
+ "0f47ef73a232": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Create CAD designs",
+   "Collaborate with analysts",
+   "Manage analysis tools"
+  ],
+  "hook": "Design and test thermal protection systems",
+  "need": [
+   "Aerospace engineering degree",
+   "2-4 years experience",
+   "Strong material science understanding"
+  ]
+ },
+ "0f6de34edcbb": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Install avionic components",
+   "High voltage batteries"
+  ],
+  "hook": "Install avionic and mechanical components",
+  "need": [
+   "Trade qualified",
+   "4+ years experience",
+   "Precision avionic and mechanical assembly"
+  ]
+ },
+ "10bcb7e56bdc": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Act on health signals",
+   "Run regular check-ins",
+   "Own recovery plans"
+  ],
+  "hook": "Monitor and improve customer health",
+  "need": [
+   "Customer-facing experience"
+  ]
+ },
+ "10c818fdd912": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Create high-quality graphics",
+   "Develop visual concepts",
+   "Support video content production"
+  ],
+  "hook": "Design mission patches and event graphics",
+  "need": [
+   "5+ years experience",
+   "Adobe Creative Suite",
+   "Portfolio in brand design"
+  ]
+ },
+ "125d30a32a5d": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Ingest data from SAP",
+   "Migrate legacy pipelines",
+   "Model data for analytics"
+  ],
+  "hook": "Design and build data pipelines",
+  "need": [
+   "3+ years experience",
+   "Advanced SQL",
+   "Strong Python"
+  ]
+ },
+ "1434f6bab103": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Own transfer pricing framework",
+   "Prepare and review master files",
+   "Assess TP risk across group"
+  ],
+  "hook": "Own transfer pricing for 18 countries",
+  "need": [
+   "5-8 years tax experience",
+   "Deep transfer pricing expertise",
+   "Exposure to Pillar Two"
+  ]
+ },
+ "144e0476cbea": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Script clear video briefs",
+   "Edit videos in Descript",
+   "Publish videos across platforms"
+  ],
+  "hook": "",
+  "need": [
+   "1+ years making instructional content",
+   "Strong Descript editing skills",
+   "Confidence using AI tools"
+  ]
+ },
+ "14e42de8064e": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Build and tailor solutions",
+   "Learn customer workflows",
+   "Rebuild workflows in Xeroforce"
+  ],
+  "hook": "Guide engineers through customer engagements",
+  "need": [
+   "Strong record of building with AI",
+   "Deep engineering foundations",
+   "Can design solutions",
+   "Coach other engineers",
+   "Build lasting relationships"
+  ]
+ },
+ "16075cdadb50": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Lead regional Heads of Launch",
+   "Own launch performance",
+   "Build strong leaders"
+  ],
+  "hook": "Own and evolve global Launch strategy",
+  "need": [
+   "Global Launch strategy",
+   "Regional Heads of Launch",
+   "Launch performance"
+  ]
+ },
+ "16bff50467ad": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Build data pipelines",
+   "Create automation tools",
+   "Support operational software"
+  ],
+  "hook": "Develop and maintain APIs, services, and tools",
+  "need": [
+   "Backend software engineering skills",
+   "Python development experience",
+   "Experience with Git"
+  ]
+ },
+ "16c54fd91e60": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Shape AI tooling",
+   "Build golden paths",
+   "Contribute to cloud infrastructure"
+  ],
+  "hook": "",
+  "need": [
+   "AWS experience",
+   "Platform work",
+   "Developer experience"
+  ]
+ },
+ "181abbf52355": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Define what good looks like",
+   "Make Mav expand to new farms",
+   "Make Mav self-improve"
+  ],
+  "hook": "",
+  "need": [
+   "Define eval suite",
+   "Write system prompts"
+  ]
+ },
+ "1854f112e6d9": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Lead and grow the team",
+   "Set technical direction",
+   "Stay close to the detail"
+  ],
+  "hook": "Lead and grow the team",
+  "need": [
+   "Experience managing engineers",
+   "Hands-on wireless depth",
+   "Read and write code"
+  ]
+ },
+ "1912469a4a2d": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Own media buying strategy",
+   "Execute digital paid media campaigns",
+   "Optimise campaign performance"
+  ],
+  "hook": "",
+  "need": [
+   "4+ years experience",
+   "Facebook Business Manager",
+   "Google ad products"
+  ]
+ },
+ "1b32ae00aff1": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Map every fault",
+   "Prove our testers measure",
+   "Lead key test equipment vendors"
+  ],
+  "hook": "Map faults, prove measurements, lead vendors",
+  "need": [
+   "10+ years production test",
+   "Experience setting test coverage",
+   "Strong grounding in measurement and statistics"
+  ]
+ },
+ "1b7fac3dd5ce": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Build solutions on Xeroforce platform",
+   "Learn customer workflows",
+   "Integrate features where needed"
+  ],
+  "hook": "Map workflows, build solutions, travel to sites",
+  "need": [
+   "Hands-on AI experience",
+   "Python experience",
+   "System design skills"
+  ]
+ },
+ "1bdda50bd885": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Understand customer problems",
+   "Work in a trio",
+   "Produce a clear roadmap"
+  ],
+  "hook": "Define and present Investigate strategy",
+  "need": [
+   "AI fluency",
+   "Product judgment",
+   "Customer closeness"
+  ]
+ },
+ "1d3e5bc8489b": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Write clear procedures",
+   "Investigate why things fail",
+   "Review designs to make sure they're easy to build"
+  ],
+  "hook": "Design reliable hardware and test setups",
+  "need": [
+   "Bachelor's degree",
+   "Technical experience",
+   "Problem-solving experience",
+   "Communication skills"
+  ]
+ },
+ "1d964ed8f01d": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Write production software",
+   "Own data pipelines",
+   "Keep systems reliable"
+  ],
+  "hook": "Design and build backend services",
+  "need": [
+   "Infrastructure as code",
+   "Backend systems experience"
+  ]
+ },
+ "21b370b93562": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Troubleshoot issues",
+   "Work on farm",
+   "Spot patterns"
+  ],
+  "hook": "Support farmers with AI",
+  "need": [
+   "Strong communicator",
+   "Problem-solver",
+   "Comfortable with data"
+  ]
+ },
+ "21d94923fb54": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Develop and maintain software",
+   "Support on-orbit operations",
+   "Collaborate with stakeholders"
+  ],
+  "hook": "Develop and maintain spacecraft mission operations software",
+  "need": [
+   "Tertiary qualification in Software Engineering",
+   "Minimum of 5 years professional experience",
+   "Python for async backend development",
+   "Typescript for frontend development"
+  ]
+ },
+ "233c7f452d4f": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Build and scale production AI systems",
+   "Enhance Just Ask Xero",
+   "Advance Automated Bank Reconciliation"
+  ],
+  "hook": "Build and scale AI systems",
+  "need": [
+   "Experience building scalable systems",
+   "Familiarity with data engineering",
+   "Background with Python, SQL",
+   "Collaboration skills",
+   "Proactive mindset"
+  ]
+ },
+ "23aebd633533": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Contribute to high-impact failures",
+   "Develop processes for accuracy",
+   "Mentor junior engineers"
+  ],
+  "hook": "Debugging and diagnosing hardware failures",
+  "need": [
+   "Electronics engineering experience",
+   "Field failure diagnosis",
+   "Excellent communication skills"
+  ]
+ },
+ "24c272bcb97b": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Run global intern intakes",
+   "Partner with engineering leaders",
+   "Build partnerships with universities"
+  ],
+  "hook": "Own the strategy and execution of intern and apprentice programs",
+  "need": [
+   "Proven experience leading early careers programs",
+   "Strong business partnering skills",
+   "Exceptional stakeholder management skills"
+  ]
+ },
+ "2513c57e3fd1": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Administer finance systems",
+   "Optimise ERP workflows",
+   "Leverage AI tools"
+  ],
+  "hook": "",
+  "need": [
+   "NetSuite experience",
+   "Chartered Accountant",
+   "AI skills"
+  ]
+ },
+ "2655b2af320f": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Lead supplier industrialization",
+   "Evaluate suppliers",
+   "Conduct capability assessments"
+  ],
+  "hook": "",
+  "need": [
+   "5 years' experience",
+   "Bachelor's degree",
+   "APQP, PPAP, PFMEA"
+  ]
+ },
+ "2755147bbf1d": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Own propulsion components",
+   "Plan and execute test campaigns",
+   "Troubleshoot hardware issues"
+  ],
+  "hook": "Design, build, and operate test setups",
+  "need": [
+   "Mechanical engineering degree",
+   "3+ years relevant industry experience",
+   "Strong hands-on background"
+  ]
+ },
+ "284ced507ef2": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Lead industrial design team",
+   "Own CMF and guidelines",
+   "Run field research on farms"
+  ],
+  "hook": "Create Halter design language",
+  "need": [
+   "Consumer electronics portfolio",
+   "Experience leading designers",
+   "Design for manufacture"
+  ]
+ },
+ "2d3c87f511b7": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Produce conceptual designs",
+   "Lead testing structures",
+   "Develop test plans"
+  ],
+  "hook": "Design and test rocket components",
+  "need": [
+   "Aerospace engineering degree",
+   "5+ years developing mechanical systems",
+   "Experience with test data"
+  ]
+ },
+ "2e8dbb10ba90": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Account for land costs",
+   "Run job costing for homes",
+   "Set up SAP processes"
+  ],
+  "hook": "",
+  "need": [
+   "Property development experience",
+   "IFRS accounting",
+   "ERP implementation experience"
+  ]
+ },
+ "2e94d9f924c7": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Own recurring yield analysis",
+   "Backtest across data",
+   "Investigate unusual results"
+  ],
+  "hook": "Build models to catch problems early",
+  "need": [
+   "Strong data science skills",
+   "Experience with data from physical product",
+   "Clear communication of findings"
+  ]
+ },
+ "2f179e265327": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Resolve complex technical issues",
+   "Deliver subject matter expertise",
+   "Drive upgrade and maintenance initiatives"
+  ],
+  "hook": "Resolve complex technical issues",
+  "need": [
+   "2+ years experience",
+   "Hands-on experience with networking hardware",
+   "Understanding of networking concepts"
+  ]
+ },
+ "31337f181c89": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Work with tools",
+   "Follow manufacturing instructions",
+   "Complete assembly tasks"
+  ],
+  "hook": "Assemble and test rocket components",
+  "need": [
+   "Trade qualified",
+   "Precision mechanical assembly",
+   "Operation of mechanical test equipment"
+  ]
+ },
+ "3254d4ac1ace": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Set NZ IFRS policies",
+   "Run Group external audit",
+   "Build consolidation system"
+  ],
+  "hook": "",
+  "need": [
+   "Deep NZ IFRS knowledge",
+   "Group external audit experience",
+   "Consolidation system implementation"
+  ]
+ },
+ "367adde8da33": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Analyze requirements",
+   "Lead verification process",
+   "Define certification scope"
+  ],
+  "hook": "",
+  "need": [
+   "Bachelor’s degree",
+   "12+ years experience",
+   "Technical background"
+  ]
+ },
+ "36a12a8437e2": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Receive and receipt goods",
+   "Maintain stock accuracy",
+   "Complete daily cycle counting"
+  ],
+  "hook": "Manage inventory and shipping",
+  "need": [
+   "3 years experience",
+   "Attention to detail"
+  ]
+ },
+ "37d9b680541b": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Plan global content",
+   "Turn insight into ideas"
+  ],
+  "hook": "Generate bold content ideas",
+  "need": [
+   "Ideas as much as execution",
+   "Track performance trends",
+   "Sharp copywriting"
+  ]
+ },
+ "3817507dfbc8": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Set creative standard",
+   "Lead brainstorming sessions",
+   "Mentor junior team"
+  ],
+  "hook": "",
+  "need": [
+   "5-8 years design experience",
+   "Adobe Creative Suite mastery",
+   "Brand development experience"
+  ]
+ },
+ "38495574d007": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Run the supply plan",
+   "Place, manage and track purchase orders",
+   "Run the clear-to-build check"
+  ],
+  "hook": "Run the supply plan",
+  "need": [
+   "Supply or materials planning experience",
+   "Strong grasp of material requirements planning",
+   "Experience working with a contract manufacturer"
+  ]
+ },
+ "399e188ada27": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Produce conceptual designs",
+   "Work with analysts",
+   "Support drawing packages"
+  ],
+  "hook": "Design and test rocket structures",
+  "need": [
+   "Aerospace engineering degree",
+   "CAD software experience",
+   "Experience with composites"
+  ]
+ },
+ "3a42ffc0dc7a": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Support Neutron R&D testing",
+   "Inspect mechanical components",
+   "Work with Development Engineers"
+  ],
+  "hook": "Operate vibration tables and vacuum chambers",
+  "need": [
+   "2+ years relevant industry experience",
+   "Familiarity with vibe/shaker table",
+   "Precision mechanical/electrical assembly experience"
+  ]
+ },
+ "3b4c56661a76": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Collaborate with React front-end engineers",
+   "Bring a strong product lens",
+   "Optimise mobile app performance"
+  ],
+  "hook": "Contribute to core features",
+  "need": [
+   "Deep in Android native development",
+   "Experience with React Native",
+   "Obsession with performance optimisation"
+  ]
+ },
+ "4025166d879b": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Read engineering drawings",
+   "Operate CMMs and gauges",
+   "Enter data into ERP system"
+  ],
+  "hook": "Inspect hardware against drawings",
+  "need": [
+   "Hands-on experience",
+   "Attention to detail",
+   "Good organisation"
+  ]
+ },
+ "4032000a4bcb": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Design support model",
+   "Review global escalations",
+   "Listen to support calls"
+  ],
+  "hook": "Lead global Customer Experience",
+  "need": [
+   "Built high-performing teams",
+   "Commercially sharp",
+   "Data-driven",
+   "Credible with execs",
+   "Trusted by regional leaders"
+  ]
+ },
+ "411de576faa1": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Own products in production",
+   "Drive teams to hit targets",
+   "Execute product improvements"
+  ],
+  "hook": "Own & Ship complex products",
+  "need": [
+   "Engineering degree",
+   "5+ years manufacturing",
+   "Debug complex systems"
+  ]
+ },
+ "412f6f654153": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Lead product managers",
+   "Make commercial and strategic calls",
+   "Own product strategy"
+  ],
+  "hook": "Lead product strategy and delivery",
+  "need": [
+   "Multiple years experience",
+   "Proven track record"
+  ]
+ },
+ "420c027ef7e0": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Lead global team",
+   "Develop talent frameworks",
+   "Launch new initiatives"
+  ],
+  "hook": "Create global P&C strategy",
+  "need": [
+   "Scale HR function",
+   "Build infrastructure"
+  ]
+ },
+ "42ccecfbdee0": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Resolve anomalies",
+   "Architect software solutions",
+   "Develop regression testing frameworks"
+  ],
+  "hook": "",
+  "need": [
+   "Tertiary qualification",
+   "5 years experience",
+   "Problem-solving skills",
+   "Team player",
+   "C/C++ programming"
+  ]
+ },
+ "4368fca24dcd": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Brief creators",
+   "Review and approve content",
+   "Work with digital marketing team"
+  ],
+  "hook": "",
+  "need": [
+   "Experience with creators",
+   "Marketing or communications background",
+   "Platform know-how"
+  ]
+ },
+ "43992975e6db": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Run research",
+   "Coach team",
+   "Spend time on farm"
+  ],
+  "hook": "",
+  "need": [
+   "7+ years experience",
+   "Qualitative and quantitative methods",
+   "Comfort with data",
+   "Strong ownership mentality",
+   "Excellent storytelling"
+  ]
+ },
+ "44b29934be26": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Provide subject matter expertise",
+   "Carry out upgrades and maintenance",
+   "Lead project planning and deployment"
+  ],
+  "hook": "Implement and maintain IT systems",
+  "need": [
+   "Windows Server Administration",
+   "AWS and/or O365 & Azure",
+   "Kubernetes, VMware, Linux"
+  ]
+ },
+ "44f0ec3ae3f6": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Own full-stack product delivery",
+   "Integrate vendor tools into ecosystem",
+   "Mentor peers and elevate team capability"
+  ],
+  "hook": "Build tooling for pull request reviews",
+  "need": [
+   "Full-stack development experience",
+   "Infrastructure as code tooling",
+   "Artificial intelligence tooling",
+   "Communication and collaboration skills"
+  ]
+ },
+ "462ae51ce02e": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Develop and test electronics",
+   "Drive design decisions",
+   "Optimize RF and antenna"
+  ],
+  "hook": "Design and test electronics",
+  "need": [
+   "Electronics engineering degree",
+   "1+ years professional experience",
+   "Design reliable electronics hardware",
+   "Ultra-low power IoT electronics design",
+   "Proficiency with EE tools"
+  ]
+ },
+ "47442e41e173": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Design, build, and deploy tools",
+   "Collaborate with engineering teams",
+   "Own services end-to-end"
+  ],
+  "hook": "Design, build, and maintain core data platforms",
+  "need": [
+   "Strong backend software engineering experience",
+   "Expertise in Python development",
+   "Experience deploying services at scale"
+  ]
+ },
+ "47fd4fbb876f": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Run and improve network",
+   "Support shared services",
+   "Lead technical response"
+  ],
+  "hook": "Operate and troubleshoot network",
+  "need": [
+   "5+ years IT infrastructure",
+   "Administer enterprise switches",
+   "Provision and maintain VMs"
+  ]
+ },
+ "48e7f8b7b223": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Run Rocket Lab's HITL test rigs",
+   "Organise and carry out maintenance",
+   "Assist in designing test programs"
+  ],
+  "hook": "Run HITL test rigs",
+  "need": [
+   "Bachelor's degree in Electronics",
+   "1 year experience",
+   "Understanding of electronic systems"
+  ]
+ },
+ "496778c00b84": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Provide fast, high-quality support",
+   "Take part in proactive call campaigns",
+   "Explain outcomes simply and effectively"
+  ],
+  "hook": "Provide support through proactive outreach",
+  "need": [
+   "Accounting qualification",
+   "Service experience",
+   "Problem-solving skills"
+  ]
+ },
+ "49fd5ec22115": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Lead sprints with business teams",
+   "Translate workflows into AI tools",
+   "Hand off prototypes to engineering"
+  ],
+  "hook": "",
+  "need": [
+   "Comfortable with Python",
+   "Experience with AI workflows",
+   "Strong communication skills"
+  ]
+ },
+ "4a9406d0a7e9": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Write unit tests",
+   "Build software for ground segment",
+   "Review source code"
+  ],
+  "hook": "Develop software for launch vehicle avionics",
+  "need": [
+   "C/C++ experience",
+   "Linux environment",
+   "Systems engineering mindset"
+  ]
+ },
+ "4adfdf07ef1b": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Steward portfolio for clear, differentiated positioning",
+   "Lead brand and media planning with Tier 1 markets"
+  ],
+  "hook": "Define and lead global marketing strategy",
+  "need": [
+   "6+ years brand marketing",
+   "Strategic planning, media and digital strategy",
+   "People leadership, motivate and grow high performers"
+  ]
+ },
+ "4d2182cf6590": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Own paid media strategy",
+   "Create and optimise campaigns",
+   "Manage budgets and performance"
+  ],
+  "hook": "Drive paid media campaigns",
+  "need": [
+   "2-4 years paid media experience",
+   "Working knowledge of Meta, TikTok, YouTube",
+   "Strong Excel skills"
+  ]
+ },
+ "4fe90538b895": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Own network roadmap",
+   "Make big architecture decisions",
+   "Lead coverage strategy"
+  ],
+  "hook": "Design and deploy long-range radio networks",
+  "need": [
+   "Design large wireless networks",
+   "Deep radio fundamentals",
+   "Major network architecture changes"
+  ]
+ },
+ "505d0e5b7e41": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Design high performance antennas",
+   "Validate RF systems",
+   "Collaborate with multidisciplinary teams"
+  ],
+  "hook": "",
+  "need": [
+   "RF expertise",
+   "Electromagnetic fundamentals",
+   "Test and measurement proficiency"
+  ]
+ },
+ "52d474b40cb4": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Work inside the business unit",
+   "Direct coding agents against established patterns"
+  ],
+  "hook": "Validate, build, and hold the application",
+  "need": [
+   "Can sit with a finance, sales, or operations team",
+   "Directs coding agents well",
+   "Reads and reasons about code",
+   "Has built something that another person went on to use"
+  ]
+ },
+ "52ff878f0e72": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Design and test electronics",
+   "Innovate to improve hardware",
+   "Analyze and debug electronics"
+  ],
+  "hook": "Design and test electronics",
+  "need": [
+   "Electronics engineering degree",
+   "5+ years professional experience",
+   "Ultra-low power IoT design",
+   "Experience with EE tools",
+   "Strong communication skills"
+  ]
+ },
+ "569e7060a00e": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Develop and test ground software",
+   "Build robust operational scripts",
+   "Support spacecraft through launch"
+  ],
+  "hook": "Command and operate spacecraft",
+  "need": [
+   "Bachelor's degree",
+   "3+ years experience",
+   "Familiarity with Linux",
+   "Strong understanding of spacecraft systems"
+  ]
+ },
+ "56ca2a8c290c": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Support launch operations",
+   "Write unit tests",
+   "Interface with GNC team"
+  ],
+  "hook": "Develop and maintain safety critical software",
+  "need": [
+   "C++ proficiency",
+   "Python for test",
+   "Git and issue trackers"
+  ]
+ },
+ "58674797d17b": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Prepare and review invoices",
+   "Resolve billing queries",
+   "Support internal teams"
+  ],
+  "hook": "",
+  "need": [
+   "Attention to detail",
+   "Process improvement",
+   "ERP or billing platform experience"
+  ]
+ },
+ "58a3856ef7d4": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Provide input and feedback",
+   "Work closely with teams",
+   "Support product testing"
+  ],
+  "hook": "",
+  "need": [
+   "Technical curiosity",
+   "Farming experience",
+   "Cross-functional project experience"
+  ]
+ },
+ "5a0b48c2f205": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Design, build, and deliver features",
+   "Make smart architectural calls",
+   "Work closely with engineering"
+  ],
+  "hook": "Design, build, and deliver features",
+  "need": [
+   "Designed and delivered complex systems",
+   "Think like a product engineer",
+   "Use AI tools well",
+   "Support and mentor other engineers",
+   "Worked in cloud environments"
+  ]
+ },
+ "5a3f9ea2c56a": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Partner with revenue leaders",
+   "Lead a global marketing team",
+   "Execute a focused strategy"
+  ],
+  "hook": "Develop a global marketing strategy",
+  "need": [
+   "Marketing expertise",
+   "AI-enabled ways of working",
+   "Global brand consistency"
+  ]
+ },
+ "5b33ff487796": {
+  "bad": 1,
+  "on": "2026-12-29"
+ },
+ "5ca933bfb4a5": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Review and own sell-through",
+   "Build the ranging case",
+   "Track distribution gained"
+  ],
+  "hook": "Close product-level distribution gaps",
+  "need": [
+   "Basic understanding on how to use Excel",
+   "Ability to look at data and pull insights",
+   "Ability to confidently pitch and be compelling when pitching"
+  ]
+ },
+ "5da14fd41bcd": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Lead the toughest technical challenges",
+   "Create clear escalation paths",
+   "Reduce issues requiring engineering support"
+  ],
+  "hook": "Build a high-performing team",
+  "need": [
+   "Technical depth",
+   "Root-cause analysis skills",
+   "Experience leading technical teams"
+  ]
+ },
+ "5e2012998566": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Coach teammates",
+   "Code reviews",
+   "Design talks"
+  ],
+  "hook": "Design and build core orchestration platform",
+  "need": [
+   "Python",
+   "TypeScript",
+   "Learning new languages"
+  ]
+ },
+ "5e20bc95a3b2": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Lead and coach engineers",
+   "Own the equipment roadmap",
+   "Set design and commissioning standards"
+  ],
+  "hook": "Lead and grow the Equipment Development team",
+  "need": [
+   "Experience leading a team",
+   "Designing production equipment",
+   "Technical judgement across mechanics"
+  ]
+ },
+ "5f760aa0fe93": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Run product projects",
+   "Own the timeline",
+   "Create design briefs"
+  ],
+  "hook": "Drive global product strategy",
+  "need": [
+   "Exceptional organisation",
+   "Analytical mindset"
+  ]
+ },
+ "5f904e1f1c24": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Debug field problems",
+   "Work with animal experts",
+   "Contribute to system reliability"
+  ],
+  "hook": "",
+  "need": [
+   "C++ fundamentals",
+   "Embedded systems experience",
+   "Real-time constraints"
+  ]
+ },
+ "609884a57320": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Receive engines and components",
+   "Complete final assembly"
+  ],
+  "hook": "Test and assemble rocket engines",
+  "need": [
+   "Trade qualified",
+   "4+ years relevant experience",
+   "Attention to detail"
+  ]
+ },
+ "612afa0c6baa": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Support launch execution",
+   "Coordinate cross-functional teams",
+   "Mentor fellow engineers"
+  ],
+  "hook": "",
+  "need": [
+   "Degree in Aerospace",
+   "Safety/mission critical experience"
+  ]
+ },
+ "616a520085b8": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Fit-out, assemble and install launch pad systems",
+   "Precision cleaning of critical components",
+   "Troubleshooting mechanical issues on launch pad systems"
+  ],
+  "hook": "Fit-out, assemble and install launch pad systems",
+  "need": [
+   "Previous experience in the assembly of large structures and mechanisms",
+   "Experience in machining and fabrication",
+   "Experience with fluid systems – pneumatic, cryogenic and/or hydraulics"
+  ]
+ },
+ "64c8d813f8cc": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Own critical delivery stream",
+   "Refactor legacy endpoints",
+   "Develop automated verification loops"
+  ],
+  "hook": "Design AI guardrails for safe software implementation",
+  "need": [
+   "Full-stack or backend experience",
+   "AI harnesses experience",
+   "Distributed systems architecture"
+  ]
+ },
+ "64f20d589744": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Own a portfolio of strategic suppliers",
+   "Lead commercial negotiations",
+   "Drive supplier capability development"
+  ],
+  "hook": "Own a portfolio of strategic suppliers",
+  "need": [
+   "Hands-on sourcing",
+   "Commercial sharpness",
+   "Quality instincts",
+   "Enough technical fluency"
+  ]
+ },
+ "6513d5a558ee": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Produce conceptual designs",
+   "Lead testing structures",
+   "Develop test plans"
+  ],
+  "hook": "Design and test rocket structures",
+  "need": [
+   "Aerospace engineering degree",
+   "5+ years developing mechanical systems",
+   "Experience with test data"
+  ]
+ },
+ "659e694cf6b8": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Action edits",
+   "Work closely with support",
+   "Keep farmers informed"
+  ],
+  "hook": "",
+  "need": [
+   "Obsess over details",
+   "Tech-savvy"
+  ]
+ },
+ "65c56087514e": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Plan social content",
+   "Create organic content"
+  ],
+  "hook": "Support global organic content planning",
+  "need": [
+   "Organisation"
+  ]
+ },
+ "66bb8c2bd0a1": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Produce & rapidly iterate conceptual designs",
+   "Prepare drawing packages & laminate books",
+   "Produce test jigs / fixtures"
+  ],
+  "hook": "Design and test fluid systems",
+  "need": [
+   "Aerospace, mechanical or mechatronic engineering degree",
+   "Experience with CAD software",
+   "Experience in fluid routing"
+  ]
+ },
+ "67552bf4657d": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Take on hardest problems",
+   "Make architectural calls",
+   "Set standard for thoughtful engineering"
+  ],
+  "hook": "Ship robust, thoughtful work",
+  "need": [
+   "Ship complex systems",
+   "Stay calm under pressure",
+   "Think like product engineer",
+   "Use AI tools",
+   "Grow other engineers"
+  ]
+ },
+ "67ce81bd293c": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Trajectory Optimization & Mission Design",
+   "Assisting with auto sequence design",
+   "Monte-Carlo analysis pre-flight"
+  ],
+  "hook": "Trajectory Optimization & Mission Design",
+  "need": [
+   "Bachelor’s degree or higher",
+   "Orbital mechanics",
+   "Rigid body dynamics",
+   "3+ years of experience developing software",
+   "3+ years of relevant aerospace engineering experience"
+  ]
+ },
+ "686d4524bd7f": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Receive and process Electron stages",
+   "Identify and raise risks",
+   "Integrate payloads onto Electron"
+  ],
+  "hook": "Test, integrate, launch Electron",
+  "need": [
+   "3+ years relevant industry experience",
+   "Pneumatics and fluids experience",
+   "Understanding of electrical systems"
+  ]
+ },
+ "69becfb86e0a": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Monitor and improve data quality",
+   "Support data platform infrastructure",
+   "Collaborate with cross-functional teams"
+  ],
+  "hook": "Build and maintain data pipelines",
+  "need": [
+   "Strong SQL skills",
+   "Experience using Python",
+   "Understanding of data pipelines"
+  ]
+ },
+ "6aa5b330a9ad": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Plan, schedule, and conduct test",
+   "Lead and/or participate in gated readiness reviews",
+   "Lead and conduct testing and operations activities"
+  ],
+  "hook": "Define test and operational requirements",
+  "need": [
+   "Aerospace, mechanical, electrical, mechatronic engineering degree",
+   "3+ years of experience in engineering design",
+   "Proven communication skills"
+  ]
+ },
+ "6d431fd0b77f": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Write and test code",
+   "Build connectors to other systems",
+   "Work with LLMs and agents"
+  ],
+  "hook": "Build AI integrations for accounting practices",
+  "need": [
+   "AI experience",
+   "Python skills",
+   "Code review experience"
+  ]
+ },
+ "6e1bf8350fe6": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Own brand strategy for ANZ",
+   "Build industry relationships"
+  ],
+  "hook": "Shape brand strategy and partnerships",
+  "need": [
+   "Building relationships",
+   "Familiarity with SaaS"
+  ]
+ },
+ "6eb74ad88c31": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Take an early-stage idea from hypothesis to paying customers",
+   "Run experiments, kill what doesn't work",
+   "Support pricing, packaging and go-to-market for first customers"
+  ],
+  "hook": "",
+  "need": [
+   "2 or more years in high-growth environments",
+   "Founder's mindset",
+   "Sharp analytical skills"
+  ]
+ },
+ "6edb323947b7": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Run CFD on flows",
+   "Predict ascent aeroheating",
+   "Build 1D flow and thermal models"
+  ],
+  "hook": "Own propellant, pressure-loss and gas budgets",
+  "need": [
+   "Degree in engineering",
+   "3+ years industry experience",
+   "Strong understanding of physical principles"
+  ]
+ },
+ "72de55de3adc": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Collaborate with teams",
+   "Identify system impacts",
+   "Execute config management plan"
+  ],
+  "hook": "Drive ECM process, verify changes, automate data checks",
+  "need": [
+   "Drive and autonomy",
+   "Systems thinker mindset",
+   "Strong communication skills"
+  ]
+ },
+ "7339b2fd41e7": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Engage with large farming operations",
+   "Navigate multi-layered negotiations",
+   "Strengthen relationships across divisions"
+  ],
+  "hook": "Lead complex sales cycles",
+  "need": [
+   "Complex sales cycles",
+   "Enterprise relationships",
+   "Strategic account management"
+  ]
+ },
+ "7377911bc5ac": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Produce weekly performance report",
+   "Manage in-market tests",
+   "Grow global distribution"
+  ],
+  "hook": "Review sales, distribution, and market share",
+  "need": [
+   "Bachelor's degree",
+   "Commercial acumen",
+   "Advanced Excel",
+   "Communication skills",
+   "Resilient and solutions-focused"
+  ]
+ },
+ "73cd1dbee543": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Review claims",
+   "Answer questions",
+   "Organize records"
+  ],
+  "hook": "",
+  "need": [
+   "1 year experience",
+   "Attention to detail",
+   "Professional manner",
+   "Excel skills"
+  ]
+ },
+ "7526a62f4175": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Manage engineers",
+   "Set clear priorities"
+  ],
+  "hook": "Shape new platform team",
+  "need": [
+   "Manage engineers",
+   "AI experience",
+   "System thinking"
+  ]
+ },
+ "75e37f765fd2": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Discuss project roadmaps",
+   "Highlight risks",
+   "Strip away overhead"
+  ],
+  "hook": "",
+  "need": [
+   "Drive complex hardware",
+   "Engineering experience",
+   "Urgent mindset"
+  ]
+ },
+ "75f0f80ef4df": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Improve documentation",
+   "Enhance operational tooling",
+   "Create Grafana dashboards"
+  ],
+  "hook": "",
+  "need": [
+   "Software engineering",
+   "Scripting experience",
+   "Automation interest"
+  ]
+ },
+ "76826045e6f1": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Contribute to talent strategy",
+   "Deliver outstanding candidate experience",
+   "Build scalable recruitment practices"
+  ],
+  "hook": "",
+  "need": [
+   "5+ years in talent acquisition",
+   "Proven experience building and scaling teams",
+   "Strategic business partner"
+  ]
+ },
+ "769d17c0b4c4": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Build and assemble electronic components",
+   "Crimp and construct wire harnesses",
+   "Precision solder PCBs"
+  ],
+  "hook": "",
+  "need": [
+   "Trade qualified",
+   "Precision assembly experience",
+   "Operate test equipment",
+   "Understand ESD policy"
+  ]
+ },
+ "7999d12deec0": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Unite content operating model",
+   "Build end-to-end content system",
+   "Create repeatable content outputs"
+  ],
+  "hook": "Redesign content operating model",
+  "need": [
+   "AI-native future",
+   "Content strategy",
+   "Data-driven insights"
+  ]
+ },
+ "7b284ba6d0b2": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Laminate prepreg systems",
+   "Interpret assembly drawings",
+   "Perform measurements and calculations"
+  ],
+  "hook": "Build and assemble rocket components",
+  "need": [
+   "Precision lamination skills",
+   "Knowledge of bagging",
+   "Read and follow drawings"
+  ]
+ },
+ "7bec380b7154": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Define and execute product roadmap",
+   "Drive discovery with customers",
+   "Partner with engineering and UX"
+  ],
+  "hook": "Own product charter, drive roadmap",
+  "need": [
+   "5+ years product management",
+   "API, integrations, or partnership experience",
+   "AI and machine learning experience"
+  ]
+ },
+ "7c09c89e60be": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Iterate product designs",
+   "Test devices in lab",
+   "Improve production processes"
+  ],
+  "hook": "Design and test robust devices",
+  "need": [
+   "Highly reliable device design",
+   "Experience developing robust products",
+   "Injection Molding experience"
+  ]
+ },
+ "7ce8f1fa02f8": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Analyze power use",
+   "Design fleet experiments",
+   "Share findings with team"
+  ],
+  "hook": "",
+  "need": [
+   "3+ years on physical systems",
+   "Field data to fix problems",
+   "Strong Python skills"
+  ]
+ },
+ "7d6de673c490": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Lead media strategy and planning",
+   "Develop media measurement frameworks",
+   "Embed Future Demand philosophy"
+  ],
+  "hook": "Lead media strategy and planning",
+  "need": [
+   "Media planning experience",
+   "Hands-on experience with Google/YouTube",
+   "Experience managing or coaching junior team members"
+  ]
+ },
+ "8005d3cec624": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Track event outcomes",
+   "Own event logistics"
+  ],
+  "hook": "Support events, from farm BBQs to national events",
+  "need": [
+   "Organised",
+   "Clear communicator",
+   "Keen to learn"
+  ]
+ },
+ "805d2f406db8": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Write copy for global packaging",
+   "Develop claims and trademarked names",
+   "Edit and elevate team's copy"
+  ],
+  "hook": "Write copy for global packaging",
+  "need": [
+   "10 years' experience",
+   "Outstanding writing skills",
+   "Experience owning brand voice",
+   "Understanding of consumer behaviour",
+   "Experience managing writers"
+  ]
+ },
+ "81a7aa1640ee": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Translate brand strategy",
+   "Own end-to-end project management",
+   "Drive activation planning"
+  ],
+  "hook": "Lead in-store shopper activation",
+  "need": [
+   "4-5+ years’ experience",
+   "Proven experience delivering programs",
+   "Exceptional project management capability"
+  ]
+ },
+ "827e345e0037": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Perform finite element analysis",
+   "Support test activities and interpret test results",
+   "Build, run, validate, post-process and document FE models"
+  ],
+  "hook": "Perform prediction of launch vehicle modal and vibration environments",
+  "need": [
+   "Degree in Mechanical or Aerospace Engineering",
+   "Expertise with structural FEA packages",
+   "Expertise with engineering programming and data analysis"
+  ]
+ },
+ "8310b00fa339": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Deliver high-quality support",
+   "Manage cases to resolution",
+   "Communicate product functionality"
+  ],
+  "hook": "",
+  "need": [
+   "Technical troubleshooting",
+   "Customer communication",
+   "Product knowledge"
+  ]
+ },
+ "83a2831553aa": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Debug hard problems",
+   "Work on communication systems",
+   "Design algorithms for hardware"
+  ],
+  "hook": "Design and implement firmware",
+  "need": [
+   "Firmware experience",
+   "C/C++ fundamentals",
+   "Maths and physics background"
+  ]
+ },
+ "842aed2cf06f": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Source and screen candidates",
+   "Coordinate interviews and assessments",
+   "Develop tailored recruitment strategies"
+  ],
+  "hook": "",
+  "need": [
+   "Experience in talent acquisition",
+   "Proven track record of delivering high-quality hires",
+   "Strong interpersonal and stakeholder management skills"
+  ]
+ },
+ "87957069867a": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Debug hard problems",
+   "Work closely with engineers",
+   "Contribute to system reliability"
+  ],
+  "hook": "",
+  "need": [
+   "C++ fundamentals",
+   "Experience with embedded systems",
+   "Good judgement under uncertainty"
+  ]
+ },
+ "8837022c273c": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Ship constantly, with quality",
+   "Build on modern, cloud-native stack",
+   "Own problems end to end"
+  ],
+  "hook": "Design and build integrations platform",
+  "need": [
+   "Strong backend and platform skills",
+   "End-to-end ownership",
+   "AI as a force multiplier"
+  ]
+ },
+ "88434c472e7e": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Assemble mechanical hardware",
+   "Test components with specific equipment",
+   "Record work in management system"
+  ],
+  "hook": "Assemble and test components",
+  "need": [
+   "Trade qualified",
+   "4+ years relevant experience",
+   "Precision mechanical assembly experience"
+  ]
+ },
+ "88c2e5204556": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Read, understand schematics",
+   "Work under pressure"
+  ],
+  "hook": "Build, test, maintain launch systems",
+  "need": [
+   "Current NZ electrical license",
+   "Excellent troubleshooting skills",
+   "Computer literate",
+   "Attention to detail",
+   "Team player"
+  ]
+ },
+ "8a0e232bf848": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Assess risk early",
+   "Build reliability models",
+   "Close the loop with field"
+  ],
+  "hook": "Design and run reliability tests",
+  "need": [
+   "Experience in reliability",
+   "Hands-on test design",
+   "Understanding of product failure",
+   "Reliability statistics",
+   "First-principles mindset"
+  ]
+ },
+ "8a25cb51d5f7": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Brief video, animation",
+   "Ideate organic campaigns",
+   "Oversee localisation"
+  ],
+  "hook": "",
+  "need": [
+   "Proven experience",
+   "Deep platform fluency",
+   "Creative concepting chops"
+  ]
+ },
+ "8a774adf3e66": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Scope the work",
+   "Line up people and parts",
+   "Check EBOMs, MBOMs, drawings"
+  ],
+  "hook": "Manage engineering changes from start to finish",
+  "need": [
+   "Engineering degree",
+   "1+ years engineering experience",
+   "Working knowledge of CAD",
+   "Familiarity with Teamcenter",
+   "Comfort with competing priorities"
+  ]
+ },
+ "8b5ee5a3f153": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Own lifecycle for avionics hardware",
+   "Plan qualification and acceptance testing",
+   "Review flight data after launch"
+  ],
+  "hook": "Define and manage avionics requirements",
+  "need": [
+   "Bachelor's degree in Engineering",
+   "2+ years systems engineering",
+   "Experience defining requirements"
+  ]
+ },
+ "8d761b1948c9": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Design reliable systems",
+   "Optimize ingestion",
+   "Ensure data quality"
+  ],
+  "hook": "",
+  "need": [
+   "Managed data platform",
+   "AWS experience",
+   "Production pipelines",
+   "Storage and query mechanics",
+   "Highly effective collaborator"
+  ]
+ },
+ "8e3644c80ba7": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Develop back-end and front-end web applications",
+   "Build machine-to-machine services",
+   "Take part in code reviews"
+  ],
+  "hook": "Design and build web application database schemas",
+  "need": [
+   "Strong web development skills",
+   "Experience working in a scrum or agile environment",
+   "Experience developing and consuming REST APIs"
+  ]
+ },
+ "8e50d75f84a4": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Hit the ground running",
+   "Own real work",
+   "Learn from experts"
+  ],
+  "hook": "Work on real projects",
+  "need": [
+   "Driven",
+   "Dedicated"
+  ]
+ },
+ "8e5a962627e3": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Support development of sales strategy",
+   "Work with cross-functional teams",
+   "Identify market/customer needs"
+  ],
+  "hook": "Develop advanced go-to-market strategies",
+  "need": [
+   "4-6 years experience",
+   "Strong analytical skills",
+   "Influencing communication skills"
+  ]
+ },
+ "8e617f8d5627": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Build cloud infrastructure",
+   "Give teams observability",
+   "Make incidents easier to handle"
+  ],
+  "hook": "",
+  "need": [
+   "Infrastructure as Code",
+   "Strong on observability",
+   "Security-minded"
+  ]
+ },
+ "902964c988fc": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Find and fix network limits",
+   "Design network growth",
+   "Write tools and automation"
+  ],
+  "hook": "Design and run long-range radio network",
+  "need": [
+   "Years designing large wireless networks",
+   "Strong radio fundamentals"
+  ]
+ },
+ "90ab36bc5c5d": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Design, build, and run tests",
+   "Own and execute test automation strategy",
+   "Build and maintain test infrastructure"
+  ],
+  "hook": "Design and execute automated tests",
+  "need": [
+   "Python or Teststand",
+   "Environmental, reliability, verification",
+   "Test and data throughput"
+  ]
+ },
+ "92e3e45e764e": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Own training calendar",
+   "Source and brief experts",
+   "Track attendance and engagement"
+  ],
+  "hook": "Coordinate and run training programs",
+  "need": [
+   "Strong program coordination",
+   "Confidence chasing down experts",
+   "AI tools for admin"
+  ]
+ },
+ "93708939c8a6": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Prepare payment runs",
+   "Set up new suppliers"
+  ],
+  "hook": "Process supplier invoices and payments",
+  "need": [
+   "3 years accounts payable experience",
+   "Attention to detail",
+   "Follow-through on tasks"
+  ]
+ },
+ "94d0e0d16535": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Support month-end close",
+   "Build relationships",
+   "Implement process improvements"
+  ],
+  "hook": "",
+  "need": [
+   "Technical accounting",
+   "Process improvement",
+   "Attention to detail",
+   "Collaboration skills"
+  ]
+ },
+ "963b397de458": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Coordinate design, test, ERP",
+   "Build and drive project schedules",
+   "Run production meetings"
+  ],
+  "hook": "Lead new designs from pre-release through to launch",
+  "need": [
+   "5+ years' experience",
+   "Technical experience with complex systems",
+   "Clear, concise technical documentation"
+  ]
+ },
+ "9867d3a77487": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Supervise up to 20 technicians",
+   "Maintain quality standards",
+   "Conduct root-cause-analysis"
+  ],
+  "hook": "Lead and supervise technicians",
+  "need": [
+   "High School diploma",
+   "5 years relevant industry experience",
+   "Quality assurance inspection experience"
+  ]
+ },
+ "9b178cc92353": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Build AI-powered dashboards",
+   "Stay ahead of pay trends",
+   "Utilize internal data systems"
+  ],
+  "hook": "",
+  "need": [
+   "AI experience",
+   "Data analysis skills"
+  ]
+ },
+ "9c7c5abd5140": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Set target state across monolith and modern services",
+   "Exposure through GraphQL APIs for Xero and agents"
+  ],
+  "hook": "Define multi-year architecture for Bank Reconciliation",
+  "need": [
+   "Mentored Lead and Senior Engineers",
+   "Experience with feature flags and staged rollouts"
+  ]
+ },
+ "9e8183554e75": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Collaborate with teams",
+   "Identify system impacts",
+   "Execute config management plan"
+  ],
+  "hook": "Drive ECM process, verify changes, automate data checks",
+  "need": [
+   "Engineering degree",
+   "1-5 years industry experience",
+   "Drive and autonomy",
+   "Systems thinker mindset",
+   "Strong communication skills"
+  ]
+ },
+ "a03e4f9cc5f6": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Support senior engineers",
+   "Set platform direction",
+   "Work with engineering teams"
+  ],
+  "hook": "",
+  "need": [
+   "AWS experience",
+   "Infrastructure-as-Code"
+  ]
+ },
+ "a6567c846597": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Learn composites trade",
+   "Assemble rocket hardware",
+   "Adhere to quality standards"
+  ],
+  "hook": "Build and assemble rocket parts",
+  "need": [
+   "Hands-on",
+   "Problem solving",
+   "Team player"
+  ]
+ },
+ "a867f0e9dfb7": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Laminate prepreg systems",
+   "Bag for oven and Autoclave cures",
+   "Interpret assembly drawings"
+  ],
+  "hook": "Build and assemble rocket components",
+  "need": [
+   "Trade qualified",
+   "Precision lamination skills",
+   "Knowledge of bagging"
+  ]
+ },
+ "a8b125ab82a9": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Lead the toughest technical challenges",
+   "Create clear escalation paths",
+   "Reduce issues needing engineering support"
+  ],
+  "hook": "Build a high-performing team",
+  "need": [
+   "Technical depth",
+   "Root-cause analysis skills",
+   "Experience leading technical teams"
+  ]
+ },
+ "a9916420bd6e": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Write API-driven features",
+   "Make UI updates",
+   "Participate in code reviews"
+  ],
+  "hook": "Build and maintain features",
+  "need": [
+   "C# and .NET",
+   "SQL",
+   "HTML, CSS, JavaScript"
+  ]
+ },
+ "a9f7ad853e37": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Build launch vehicles",
+   "Test Rocket Lab launch vehicles",
+   "Work on Electron launch vehicle"
+  ],
+  "hook": "Install mechanical and avionic components",
+  "need": [
+   "Trade qualified",
+   "2+ years relevant experience",
+   "Precision avionic and mechanical assembly"
+  ]
+ },
+ "aaad377a7af6": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Own design, build and delivery",
+   "Mentor events team",
+   "Review and pressure-test concepts"
+  ],
+  "hook": "Shape and deliver new event series",
+  "need": [
+   "Seasoned events producer",
+   "Strong in event design and build",
+   "Generous mentor"
+  ]
+ },
+ "addc1c3e7154": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Design, build, and operate HITL test rigs",
+   "Operate launch vehicle simulation platform",
+   "Troubleshoot anomalies to root cause"
+  ],
+  "hook": "Design, build, and operate HITL test rigs",
+  "need": [
+   "Bachelor's degree in mechatronics, electronics, computer science, aerospace engineering",
+   "5+ years of engineering experience",
+   "Experience designing and building electronics test systems"
+  ]
+ },
+ "aded69ba4fd2": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Perform incoming returns inspection and triage",
+   "Classify units into correct disposition",
+   "Close out common documented failure modes"
+  ],
+  "hook": "Perform incoming returns inspection and triage",
+  "need": [
+   "Hands-on experience",
+   "Practical hands-on skills",
+   "Accuracy and process discipline"
+  ]
+ },
+ "adf14869e283": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Turn purchase requisitions into purchase orders",
+   "Own the on-time delivery of purchased parts",
+   "Build and manage supplier relationships"
+  ],
+  "hook": "Negotiate pricing and terms",
+  "need": [
+   "3+ years purchasing experience",
+   "Project management and reporting",
+   "Analytical and problem-solving skills"
+  ]
+ },
+ "ae5da865df58": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Set paid and organic content strategy",
+   "Lead creative direction from concept",
+   "Review edits, give feedback"
+  ],
+  "hook": "Lead social and content strategy",
+  "need": [
+   "8+ years experience",
+   "Baby, parenting, FMCG",
+   "Paid social content strategy"
+  ]
+ },
+ "ae6c602063ed": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Set up test sites",
+   "Monitor test progress",
+   "Support integration"
+  ],
+  "hook": "",
+  "need": [
+   "Aerodynamic control",
+   "Fluid systems",
+   "Thermal protection"
+  ]
+ },
+ "af51d763b681": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Set up fixtures",
+   "Run simulations",
+   "Inspect parts"
+  ],
+  "hook": "Set up and run CNC machines",
+  "need": [
+   "Fanuc and/or Siemens controls",
+   "CNC Operator experience",
+   "Mechanical aptitude",
+   "Read technical drawings"
+  ]
+ },
+ "af759620e1bd": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Guide team on campaigns",
+   "Set creative and commercial bar"
+  ],
+  "hook": "Shape and own marketing plan",
+  "need": [
+   "B2B marketing experience",
+   "Planning and delivering multi-channel campaigns",
+   "Coaching and growing team"
+  ]
+ },
+ "b13f3705c9a5": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Leverage business development principles",
+   "Partner with global teams",
+   "Drive execution of global go-to-market plan"
+  ],
+  "hook": "",
+  "need": [
+   "Commercial acumen",
+   "Strategic thinking",
+   "Communication skills"
+  ]
+ },
+ "b69f476ab6b2": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Manage engineering teams",
+   "Drive project planning",
+   "Deliver infrastructure projects"
+  ],
+  "hook": "",
+  "need": [
+   "Engineering degree",
+   "6+ years design experience",
+   "Project management experience"
+  ]
+ },
+ "b6ef66a77cdd": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Setting work coordinate systems",
+   "Monitoring cutting conditions",
+   "Inspecting finished parts"
+  ],
+  "hook": "Manufacture parts for rockets and satellites",
+  "need": [
+   "3+ years of relevant industry experience",
+   "High level of workmanship",
+   "Fanuc, Siemens, and Mitsubishi CNC controls"
+  ]
+ },
+ "b836d735062d": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Design web applications",
+   "Build RESTful APIs",
+   "Mentor junior engineers"
+  ],
+  "hook": "Architect scalable frontend systems",
+  "need": [
+   "8-10 years experience",
+   "TypeScript, React",
+   "Node.js, PostgreSQL"
+  ]
+ },
+ "b9270fe46d10": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Own a portfolio of customers",
+   "Engage with stakeholders",
+   "Drive adoption and engagement"
+  ],
+  "hook": "Build strong customer relationships",
+  "need": [
+   "Experience in marketing",
+   "Curiosity, grit"
+  ]
+ },
+ "b9be15be544f": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Recruit, develop and lead regional teams",
+   "Design and implement research protocols",
+   "Own budgets, resource allocation and delivery"
+  ],
+  "hook": "Develop and execute global field research strategy",
+  "need": [
+   "Proven experience scaling field-based functions",
+   "Strong people leadership",
+   "Experience developing research protocols",
+   "Ownership of operational budgets",
+   "Analytical and problem-solving skills"
+  ]
+ },
+ "b9f58e912361": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Set up, run and monitor hardware tests",
+   "Move, install and reconfigure collars",
+   "Own the day-to-day maintenance of lab equipment"
+  ],
+  "hook": "Set up and run tests",
+  "need": [
+   "Hands-on experience",
+   "Practical hands-on skills",
+   "Genuine care for accuracy"
+  ]
+ },
+ "bb1c7bbbf6e4": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Set direction",
+   "Own ground station systems",
+   "Drive development"
+  ],
+  "hook": "Lead critical RF infrastructure",
+  "need": [
+   "Bachelor's degree",
+   "7+ years experience",
+   "RF communications system design"
+  ]
+ },
+ "bc0e42cc95c0": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Create install plans",
+   "Communicate install plans",
+   "Improve deployment processes"
+  ],
+  "hook": "Conduct radio modelling analysis",
+  "need": [
+   "Project management",
+   "Google Workspace",
+   "Communication skills"
+  ]
+ },
+ "be650426c4f4": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Propose and implement sales strategy",
+   "Collaborate with sales managers",
+   "Pitch brands to key customers"
+  ],
+  "hook": "Propose and implement sales strategy",
+  "need": [
+   "Basic understanding Excel",
+   "Ability to pull insights from data"
+  ]
+ },
+ "be6d5134ba44": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Write technical accounting memos",
+   "Support reporting and audit cycles",
+   "Grant and vest equity"
+  ],
+  "hook": "Own key areas of month end close",
+  "need": [
+   "CA qualification",
+   "Clear communication"
+  ]
+ },
+ "be79c58e1b7c": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Own propellant delivery",
+   "Design RCS systems",
+   "Work closely with engineers"
+  ],
+  "hook": "Perform CFD and thermal simulations",
+  "need": [
+   "5+ years industry experience",
+   "Expertise with CFD packages",
+   "Engineering programming experience"
+  ]
+ },
+ "bf0d36d06ea2": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Own Tier 2 quality",
+   "Escalate to Guidance Ops",
+   "Work out on farm"
+  ],
+  "hook": "Solve complex virtual fencing issues",
+  "need": [
+   "Strong communicator",
+   "Problem-solver",
+   "Comfortable with systems"
+  ]
+ },
+ "bf6f3958e046": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Scope each change",
+   "Build project plans",
+   "Control BOM configuration"
+  ],
+  "hook": "Own major engineering changes",
+  "need": [
+   "Project engineering experience",
+   "Engineering design knowledge",
+   "Risk-based decision making"
+  ]
+ },
+ "c0b2591494a0": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Lead media campaign planning",
+   "Work closely with teams",
+   "Support media strategy delivery"
+  ],
+  "hook": "",
+  "need": [
+   "4+ years experience",
+   "Hands-on experience",
+   "Familiarity with media measurement"
+  ]
+ },
+ "c0f0caf2b8b0": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Guide product from planning to delivery",
+   "Work on Next Gen tax platform",
+   "Manage trade-offs for annual IRD calendar"
+  ],
+  "hook": "Shape tax product roadmap",
+  "need": [
+   "Agile software teams",
+   "New Zealand tax compliance"
+  ]
+ },
+ "c150fde370c8": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Hire the team",
+   "Set engineering standards",
+   "Launch a developer platform"
+  ],
+  "hook": "Build and lead the Engineering team",
+  "need": [
+   "Engineering leadership experience",
+   "Building internal software",
+   "Leading platform or developer experience team"
+  ]
+ },
+ "c16dad3e03df": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Own the plan",
+   "Own the budget",
+   "Drive brand fame moments"
+  ],
+  "hook": "Own Millie Moon marketing at Target",
+  "need": [
+   "5+ years in brand marketing",
+   "Growing brands with major retailers",
+   "Strong consumer insight skills"
+  ]
+ },
+ "c25bf637ad1b": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Ship to production safely",
+   "Respond to incidents",
+   "Shape sign-in experiences"
+  ],
+  "hook": "Design, build and run identity features",
+  "need": [
+   "Backend services in .NET",
+   "AWS and Docker",
+   "CI/CD pipelines"
+  ]
+ },
+ "c3a6f592b8c5": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Validate hardware performance",
+   "Plan and execute test campaigns",
+   "Troubleshoot hardware issues"
+  ],
+  "hook": "Design, build, and operate test setups",
+  "need": [
+   "Mechanical, mechatronics, aerospace degree",
+   "5+ years relevant industry experience",
+   "Strong hands-on background with rig build"
+  ]
+ },
+ "c5852459a879": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Load-test, profile and tune apps",
+   "Build durable workflows on Temporal"
+  ],
+  "hook": "Set SLOs for core apps",
+  "need": [
+   "Built elastic systems",
+   "Strong AWS",
+   "Hands-on observability"
+  ]
+ },
+ "c67e7d88fac0": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Project stock",
+   "Manage forwarder performance",
+   "Build reporting"
+  ],
+  "hook": "Own the flow of finished goods",
+  "need": [
+   "Inventory planning",
+   "Weeks of supply",
+   "International freight"
+  ]
+ },
+ "c6f106224adc": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Run performance calculations",
+   "Gather and define requirements",
+   "Run tests hands-on"
+  ],
+  "hook": "Own the development of new or existing propulsion systems",
+  "need": [
+   "Aerospace engineering degree",
+   "3+ years propulsion development",
+   "Systems engineering experience"
+  ]
+ },
+ "c70b7551dccc": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Become the expert",
+   "Help teams hit",
+   "Improve existing"
+  ],
+  "hook": "",
+  "need": [
+   "Bachelor's degree",
+   "Technical experience",
+   "Problem-solving",
+   "Communication skills",
+   "Flexibility"
+  ]
+ },
+ "c74f22f1bfde": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Develop and test ground software",
+   "Build operational scripts",
+   "Support spacecraft through launch"
+  ],
+  "hook": "Command and operate spacecraft",
+  "need": [
+   "Bachelor's degree",
+   "5+ years experience",
+   "Familiarity with Linux",
+   "Strong systems understanding"
+  ]
+ },
+ "c7f9f6164748": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Contribute to test plan definition",
+   "Support test activities",
+   "Post process test results"
+  ],
+  "hook": "Perform prediction of launch vehicle vibration environments",
+  "need": [
+   "Aerospace engineering degree",
+   "5+ years industry experience",
+   "Physics-based problem solving"
+  ]
+ },
+ "c83a0fc3e498": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Own end-to-end TA strategy",
+   "Support business growth"
+  ],
+  "hook": "Lead global TA strategy",
+  "need": [
+   "Scale TA across countries",
+   "Redesign TA operations",
+   "TA data and reporting"
+  ]
+ },
+ "c84be01cfce5": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Conduct in-depth analyses",
+   "Lead AI tool development",
+   "Collaborate with cross-functional teams"
+  ],
+  "hook": "Develop AI-driven tools for supply chain",
+  "need": [
+   "2+ years experience",
+   "SQL, R, Python",
+   "Microsoft Products proficiency"
+  ]
+ },
+ "cac690cb2c1f": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Conduct comprehensive analysis",
+   "Evaluate container packing",
+   "Assess pallet build efficiency"
+  ],
+  "hook": "",
+  "need": [
+   "Strong communication"
+  ]
+ },
+ "cb15cddb93b0": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Model pasture growth",
+   "Deploy machine learning systems",
+   "Monitor model performance"
+  ],
+  "hook": "Develop advanced models for farming",
+  "need": [
+   "Machine learning experience",
+   "Causal reasoning",
+   "Data intuition"
+  ]
+ },
+ "cb16b426660f": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Design new PCBAs",
+   "Bring up first boards",
+   "Test hardware for launch"
+  ],
+  "hook": "Design and test flight PCBAs",
+  "need": [
+   "Bachelors degree in Engineering",
+   "3+ years designing electronics",
+   "Solid fundamentals in circuit design",
+   "Proficiency in Altium Designer"
+  ]
+ },
+ "cd9162c18643": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Design, build, and deliver features",
+   "Make smart architectural calls",
+   "Work closely with engineering"
+  ],
+  "hook": "Design, build, and deliver features",
+  "need": [
+   "Experience in production",
+   "Think like a product engineer",
+   "Use AI tools well",
+   "Support and collaborate with other engineers",
+   "Work in cloud environments"
+  ]
+ },
+ "cefcc6549445": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Hire and coach engineers",
+   "Set engagement priorities",
+   "Turn product gaps into plans"
+  ],
+  "hook": "",
+  "need": [
+   "Manage engineers",
+   "Technical foundations",
+   "Build trusted relationships"
+  ]
+ },
+ "cf67c7b9599c": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Lead, motivate, and develop engineers",
+   "Set clear expectations, give feedback",
+   "Identify single points of failure"
+  ],
+  "hook": "Lead and grow a high-performing team",
+  "need": [
+   "5+ years leading engineers",
+   "Proven track record building teams",
+   "Strong prioritisation and delivery skills"
+  ]
+ },
+ "cf79f5a3a529": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Manage, mentor, develop direct reports",
+   "Ensure successful delivery of key projects",
+   "Provide regular project status updates"
+  ],
+  "hook": "",
+  "need": [
+   "Aerospace engineering degree",
+   "5+ years industry experience",
+   "CFD package experience"
+  ]
+ },
+ "d21b36f662fd": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Lead fast decisions",
+   "Take hardest incidents",
+   "Sit with business leaders"
+  ],
+  "hook": "Set global IT strategy",
+  "need": [
+   "Lead IT leaders",
+   "Measure business wins",
+   "Automation of service workflows"
+  ]
+ },
+ "d21e972221da": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Drive AI tooling adoption",
+   "Build safe and fast engineering paths"
+  ],
+  "hook": "Set technical direction for global scaling",
+  "need": [
+   "AWS experience",
+   "Platform leadership",
+   "Developer experience",
+   "Security hardening",
+   "AI tooling knowledge"
+  ]
+ },
+ "d2dedc351854": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Own always-on employer brand",
+   "Partner with talent leaders",
+   "Build AI tools for scaling"
+  ],
+  "hook": "",
+  "need": [
+   "Marketing experience",
+   "Stakeholder management",
+   "Copywriting"
+  ]
+ },
+ "d39ce18b2607": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Own full development lifecycle",
+   "Architect and design motor control electronics",
+   "Design and prototype vehicle-level electrical distribution units"
+  ],
+  "hook": "Design high-reliability flight PCBAs",
+  "need": [
+   "7+ years experience",
+   "Mastery of power electronics design",
+   "Expert-level proficiency in schematic capture"
+  ]
+ },
+ "d697c12a3021": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Own electromechanical components",
+   "Analyze and test components",
+   "Plan and execute tests"
+  ],
+  "hook": "Design, test, and troubleshoot propulsion systems",
+  "need": [
+   "Mechatronics degree",
+   "3+ years industry experience",
+   "Strong hands-on experience"
+  ]
+ },
+ "d7c9206e964c": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Develop and test ground software",
+   "Build robust operational scripts",
+   "Support spacecraft through launch"
+  ],
+  "hook": "Command and operate spacecraft",
+  "need": [
+   "Bachelor's degree",
+   "4+ years experience",
+   "Familiarity with Linux",
+   "Strong understanding of spacecraft systems"
+  ]
+ },
+ "d9c1dd3a7a1a": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Perform safety analysis",
+   "Collaborate with engineering teams",
+   "Prepare regulatory compliance documentation"
+  ],
+  "hook": "",
+  "need": [
+   "Broad knowledge of hazardous systems",
+   "Practitioner of safety analysis techniques",
+   "Strong written communication skills"
+  ]
+ },
+ "db5fc188de5d": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Source and screen candidates",
+   "Coordinate technical assessments",
+   "Support offer processes"
+  ],
+  "hook": "",
+  "need": [
+   "5+ years in talent acquisition",
+   "Proven track record sourcing hardware talent",
+   "Experience recruiting across multiple hardware disciplines"
+  ]
+ },
+ "dc1c64086a48": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Own Mav product outcomes",
+   "Turn emerging AI capability into customer value",
+   "Lead continuous discovery and delivery"
+  ],
+  "hook": "Shape Mav's intelligence and behaviour",
+  "need": [
+   "Product judgement",
+   "Comfort with emerging technology",
+   "Customer focus"
+  ]
+ },
+ "dc9d01ff5c0e": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Contribute to high-impact failure modes",
+   "Develop processes for accuracy",
+   "Investigate failures with hardware teams"
+  ],
+  "hook": "Debugging and diagnosing failed hardware",
+  "need": [
+   "Electronics engineering experience",
+   "Field failure diagnosis",
+   "Excellent communication skills"
+  ]
+ },
+ "de1e658c8c40": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Lead engineers",
+   "Own technical direction",
+   "Stay close to technical details"
+  ],
+  "hook": "Shape technical direction, solve hard problems",
+  "need": [
+   "Lead engineers directly",
+   "Think like a product engineer",
+   "Strong intuition for UX, performance"
+  ]
+ },
+ "e155659ba480": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Co-own APAC strategy",
+   "Coach Shift Leads",
+   "Hire Enterprise Lead"
+  ],
+  "hook": "Define and build customer experience standards",
+  "need": [
+   "Lead multiple customer teams",
+   "24/7 support experience",
+   "Build new team/service model"
+  ]
+ },
+ "e1a79cf08481": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Assist with trajectory optimization",
+   "Support auto sequence design",
+   "Analyze optimized 3DOF trajectories"
+  ],
+  "hook": "Trajectory Optimization & Mission Design",
+  "need": [
+   "5+ years’ experience developing in C/C++",
+   "5+ years’ experience developing in Python or MATLAB",
+   "Bachelor, Masters or Ph.D. in Electronics, Software, Mechatronics or Aerospace Engineering"
+  ]
+ },
+ "e20b6fe31083": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Act as technical lead",
+   "Take avionics components through lifecycle",
+   "Review and approve engineering change"
+  ],
+  "hook": "",
+  "need": [
+   "Bachelor's degree",
+   "8+ years relevant experience",
+   "High proficiency in analogue design",
+   "Strong command of electronics design tools"
+  ]
+ },
+ "e3545e33601e": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Assemble and test components",
+   "Perform quality checks"
+  ],
+  "hook": "Assemble and test reaction wheels",
+  "need": [
+   "Trade qualified in Avionics",
+   "Experience operating test equipment",
+   "Proven ability to manufacture components",
+   "Ability to read technical drawings",
+   "Working knowledge of ESD practices"
+  ]
+ },
+ "e365fcef1086": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Make design changes to improve performance",
+   "Define design requirements and prototype parts",
+   "Develop mission-specific layouts for payloads"
+  ],
+  "hook": "Design hardware for Electron and Photon",
+  "need": [
+   "Mechanical Engineering degree",
+   "3-5 years design engineering experience",
+   "CAD experience (SolidWorks or NX preferred)"
+  ]
+ },
+ "e5e0f4de5b55": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Monitor fleet metrics",
+   "Respond to support tickets",
+   "Build internal tooling"
+  ],
+  "hook": "Monitor fleet performance and build internal tools",
+  "need": [
+   "Computer Science degree",
+   "Problem-solving skills",
+   "Technical troubleshooting"
+  ]
+ },
+ "e6623fcf01f1": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Contribute to talent strategy",
+   "Deliver outstanding candidate experience",
+   "Build scalable recruitment practices"
+  ],
+  "hook": "",
+  "need": [
+   "5+ years in talent acquisition",
+   "Proven experience building and scaling teams",
+   "Strategic business partner"
+  ]
+ },
+ "e71a60313ea3": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Define best practice",
+   "Manage risk",
+   "Take product from development"
+  ],
+  "hook": "Define technical standards, manage risk, solve problems",
+  "need": [
+   "6+ years industry experience",
+   "Engineering degree",
+   "Deep manufacturing understanding"
+  ]
+ },
+ "ec2176c97082": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Produce & rapidly iterate conceptual designs",
+   "Prepare drawing packages & laminate books",
+   "Produce test jigs / fixtures"
+  ],
+  "hook": "Design and test fluid systems",
+  "need": [
+   "Aerospace, mechanical or mechatronic engineering degree",
+   "3-5 years designing high performance mechanical systems",
+   "Experience with CAD software such as NX, Fibersim, Solidworks, CATIA"
+  ]
+ },
+ "ec8b35817e24": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Drive cross-functional teams",
+   "Verify requirements through analysis",
+   "Architect solutions for emergent systems"
+  ],
+  "hook": "Define and improve interface management",
+  "need": [
+   "Bachelor’s or Master’s degree in Engineering",
+   "1-5 year’s industry experience",
+   "Proven communication skills"
+  ]
+ },
+ "ec8e641e5e1f": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Design systems at scale",
+   "Coach engineers",
+   "Turn complex needs into building blocks"
+  ],
+  "hook": "",
+  "need": [
+   "Design and deliver systems",
+   "Shape platform architecture",
+   "Comfortable in Python and TypeScript"
+  ]
+ },
+ "ed48c5ff46ce": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Execute critical test and launch operations",
+   "Develop operational frameworks",
+   "Navigate regulatory requirements"
+  ],
+  "hook": "Lead front-line engineering teams",
+  "need": [
+   "Bachelor's degree in Aerospace",
+   "8+ years hands-on aerospace engineering",
+   "3+ years leading multi-disciplinary engineering teams"
+  ]
+ },
+ "edc7f5f71f50": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Own media buying strategy",
+   "Execute digital paid media campaigns",
+   "Optimise campaign performance"
+  ],
+  "hook": "Drive global media campaigns",
+  "need": [
+   "4+ years digital marketing",
+   "Experience with Facebook, The Trade Desk",
+   "Strong presentation skills",
+   "Detail-driven",
+   "Open to learning and adapting"
+  ]
+ },
+ "ede962d46020": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Deliver high levels of customer satisfaction",
+   "Effectively problem-solve",
+   "Participate in proactive campaigns"
+  ],
+  "hook": "",
+  "need": [
+   "Diploma in accounting",
+   "Clear communication skills",
+   "Problem-solving experience"
+  ]
+ },
+ "ee40e870ea40": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Connect data sources",
+   "Bring down costs"
+  ],
+  "hook": "",
+  "need": [
+   "Scale data experience",
+   "Storage and query mechanics"
+  ]
+ },
+ "ef67657d54dd": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Work on pressurised tanks",
+   "Test composite components",
+   "Mitigate handling issues"
+  ],
+  "hook": "Design and test composite structures",
+  "need": [
+   "Prepreg manufacturing knowledge",
+   "Core bond and splicing",
+   "Resin infusion knowledge"
+  ]
+ },
+ "f1542ff70971": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Develop robust products",
+   "Test in lab",
+   "Improve production processes"
+  ],
+  "hook": "Design and test complex hardware",
+  "need": [
+   "Injection molding",
+   "Highly reliable device design",
+   "Design for manufacture",
+   "3D CAD",
+   "2D drafting"
+  ]
+ },
+ "f187c70d4815": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Plan, build, QA and launch workflows",
+   "Implement and run reengagement strategy",
+   "Follow reengaged leads closely"
+  ],
+  "hook": "",
+  "need": [
+   "Highly analytical and data-driven",
+   "Confident across HubSpot and Salesforce",
+   "Rigorous tester",
+   "Detail-oriented builder",
+   "Experienced in lifecycle, CRM, email or marketing automation roles"
+  ]
+ },
+ "f2374b4b42ab": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Validate primary and secondary structures",
+   "Build FE models",
+   "Develop structural analysis methods"
+  ],
+  "hook": "Own designs from concept",
+  "need": [
+   "Composites engineering",
+   "FEA software expertise"
+  ]
+ },
+ "f388c297b8f6": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Inspect cleaned items",
+   "Work in a pristine environment",
+   "Support new process development"
+  ],
+  "hook": "Precision cleaning of mechanical components",
+  "need": [
+   "Comfortable working to exacting standards",
+   "Good level of eyesight",
+   "Eye for detail"
+  ]
+ },
+ "f6a16b3885d6": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Lead key launches end to end",
+   "Run launch critical paths",
+   "Manage project budgets"
+  ],
+  "hook": "Own launches across markets",
+  "need": [
+   "1-3 years marketing",
+   "Ecommerce or retailer product pages",
+   "Influencer or sampling programmes",
+   "Organised and reliable",
+   "Ownership mindset"
+  ]
+ },
+ "f7502380890b": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Design development",
+   "Craft comprehensive creative briefs",
+   "Manage design projects"
+  ],
+  "hook": "Create and develop innovative design solutions",
+  "need": [
+   "5-8+ years industry experience",
+   "Proficiency in Adobe Creative Suite",
+   "Excellent visual design skills"
+  ]
+ },
+ "fa54e9b43cad": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Run budget and forecast cycles",
+   "Build financial models",
+   "Support M&A due diligence"
+  ],
+  "hook": "Analyze and forecast financial performance",
+  "need": [
+   "FP&A experience",
+   "Strong financial modeling",
+   "M&A experience"
+  ]
+ },
+ "fa6f5794178e": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Own execution of enablement curriculum",
+   "Run onboarding for new hires",
+   "Create high-quality enablement materials"
+  ],
+  "hook": "Design and deliver training",
+  "need": [
+   "2+ years team enablement",
+   "SaaS industry experience",
+   "Curriculum/training design experience"
+  ]
+ },
+ "fb1fc6cc57d4": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Own every pay run",
+   "Manage payroll compliance",
+   "Calculate leave correctly"
+  ],
+  "hook": "",
+  "need": [
+   "3 years end-to-end payroll",
+   "New Zealand payroll knowledge",
+   "Meticulous accuracy"
+  ]
+ },
+ "fc0166052f7b": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Drive to root cause",
+   "Isolate faults to specific component",
+   "Translate understanding into feedback"
+  ],
+  "hook": "Debug and diagnose failed electronics",
+  "need": [
+   "Hands-on expertise diagnosing field failures",
+   "Strong grounding in electronic circuit fundamentals",
+   "Proficiency with EE diagnostic and test equipment"
+  ]
+ },
+ "fc9f24dc7957": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Guide platform design",
+   "Coach engineers"
+  ],
+  "hook": "Design AI integrations and coaching",
+  "need": [
+   "Build AI products",
+   "Python, TypeScript",
+   "Coach others"
+  ]
+ },
+ "fcb89ee7e582": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Source and screen candidates",
+   "Coordinate interviews",
+   "Support offer processes"
+  ],
+  "hook": "",
+  "need": [
+   "5+ years' experience",
+   "Building and scaling teams",
+   "Strategic business partner",
+   "Strong interpersonal skills",
+   "Fast-paced, high-volume hiring"
+  ]
+ },
+ "fda560190224": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Debug field problems",
+   "Work with animal experts",
+   "Contribute to system reliability"
+  ],
+  "hook": "",
+  "need": [
+   "C++ fundamentals",
+   "Embedded systems experience",
+   "Real-time constraints"
+  ]
+ },
+ "fe492c9da512": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Independently design PCB/PCBAs",
+   "Perform circuit design for power electronics",
+   "Conduct electrical analyses to verify design robustness"
+  ],
+  "hook": "",
+  "need": [
+   "Solid foundation in electronics",
+   "Proficiency in eCAD tools",
+   "Experience with circuit simulation",
+   "Hands-on experience with lab instrumentation",
+   "Strong documentation skills"
+  ]
+ },
+ "ff323f911253": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Partner with hiring managers",
+   "Manage shifting priorities",
+   "Influence hiring decisions"
+  ],
+  "hook": "Source hard-to-find technical talent",
+  "need": [
+   "5+ years recruitment experience",
+   "Technical engineering or aerospace recruitment experience",
+   "Strong relationship building"
+  ]
+ },
+ "ffa296b58360": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Driving continuous improvement",
+   "Creating quality plans",
+   "Performing quality investigations"
+  ],
+  "hook": "",
+  "need": [
+   "5 Years’ experience",
+   "Degree qualified",
+   "Problem solving attitude"
+  ]
+ },
+ "fff24fa729ec": {
+  "by": "qwen2.5:7b-instruct",
+  "do": [
+   "Proactively track operation performance",
+   "Respond to and resolve issues",
+   "Conduct on-farm investigations"
+  ],
+  "hook": "Track and resolve complex issues",
+  "need": [
+   "Customer-facing experience",
+   "Technical curiosity",
+   "Good judgement"
+  ]
+ }
+}

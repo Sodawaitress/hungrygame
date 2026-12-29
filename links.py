@@ -1,0 +1,40 @@
+"""Look once a day at each scouted ad on the employer's own site: still there, gone, or cannot tell. Never SEEK or LinkedIn."""
+import json, re, time
+from collections import defaultdict
+from concurrent.futures import ThreadPoolExecutor
+import requests
+from fetch import DATA, today
+SKIP = re.compile(r"//([^/]*\.)?(seek|linkedin|trademe|indeed)\.", re.I)
+# reposting sites keep pages up after the job is gone, so a live page there proves nothing
+REPOST = re.compile(r"dreamworkhq|employmenthero|ziprecruiter|applywave|freehire|kumaravine|bebee|y-axis|climatechangejobs|zeil|prosple|blackbird|camd\.org|patronage|conservationjobboard|wildlabs|museumsaotearoa|thebigidea|etnz", re.I)
+GONE = re.compile(r"(no longer (available|accepting|open|exists)|has been filled|(vacancy|job|position|listing|role) (has |is )?(now )?(closed|expired)(?! or )|applications (are |have )?(now )?closed)", re.I)
+def look(r):
+    try: x = requests.get(r["url"], headers={"User-Agent": "Mozilla/5.0 (compatible; daily link check)"}, timeout=15)
+    except requests.RequestException: return "?"
+    if x.status_code in (404, 410): return "gone"
+    if x.status_code != 200: return "?"
+    t = re.sub(r"<(script|style).*?</\1>|<[^>]+>", " ", x.text, flags=re.S)
+    has = all(w in t.lower() for w in re.findall(r"[a-zāēīōū]{4,}", r["title"].lower())[:3])
+    if GONE.search(t): return "gone" if has or len(t) < 6000 else "?"
+    return "ok" if has and not REPOST.search(r["url"]) else "?"
+def main():
+    rows = json.loads((DATA / "scout.json").read_text()); f = DATA / "links.json"; old = json.loads(f.read_text()) if f.exists() else {}; day = today()
+    hosts = defaultdict(list)
+    for k, r in rows.items():
+        if not SKIP.search(r["url"]) and not old.get(k, {}).get("gone") and (not r["closes"] or r["closes"] >= day): hosts[r["url"].split("/")[2]].append(k)
+    def one(h):                                    # one request at a time to any one site
+        o = []
+        for k in hosts[h][:25]: o.append((k, look(rows[k]))); time.sleep(1)
+        return o
+    with ThreadPoolExecutor(12) as ex: seen = [x for h in ex.map(one, hosts) for x in h]
+    new = {k: v for k, v in old.items() if k in rows}
+    for k, s in seen:
+        v = dict(new.get(k, {}))
+        if s == "ok": v = {"ok": day}
+        elif s == "gone":                          # believed when a second day agrees
+            if v.get("miss") and v["miss"] != day: v["gone"] = day
+            else: v["miss"] = v.get("miss", day)
+        else: v.pop("miss", None)
+        new[k] = v
+    f.write_text(json.dumps(new, indent=1, sort_keys=True)); print({s: sum(x[1] == s for x in seen) for s in ("ok", "gone", "?")}, "of", len(rows))
+if __name__ == "__main__": main()
