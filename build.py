@@ -73,7 +73,7 @@ for e, rs in sorted(group.items(), key=lambda g: max(r["last"] for r in g[1]), r
         hook=rs[0]["en"], line="", about=[], people=[], site=site, scout=True, open=len(rs), checked=max(ok or [rs[0]["last"]]), failed=False, roles=rs))
 again = {m["id"] for m in replay(read()).values() if m["what"] == "again"}
 for c in out:
-    for r in c["roles"]: r["again"] = r["id"] in again; r["eat"] = ["champignon"] if r.pop("odd", 0) else ["chips"] if r.pop("easy", 0) else guess(r["en"], r.get("pay") or "", r["flags"], bool(c.get("inz")), not r["auto"])
+    for r in c["roles"]: r["again"] = r["id"] in again; r["eat"] = ["champignon"] if r.pop("odd", 0) else list(dict.fromkeys((["chips"] if r.pop("easy", 0) else []) + guess(r["en"], r.get("pay") or "", r["flags"], bool(c.get("inz")), not r["auto"])))
 count = {k: sum(k in r["eat"] for c in out for r in c["roles"]) for k in ("chips", "chicken", "cake", "champignon")}
 days = [l for l in ((DATA / "menu.jsonl").read_text().splitlines() if (DATA / "menu.jsonl").exists() else []) if json.loads(l)["day"] != day]
 (DATA / "menu.jsonl").write_text("\n".join(days + [json.dumps(dict(day=day, **count))]) + "\n")

@@ -1,4 +1,4 @@
-"""Chips: work that asks for little and starts soon. Writes data/casual.json, facts and link only.
+"""Chips: farm, kitchen, hotel and trade work that starts soon. Skilled jobs are shown too, and marked: people decide for themselves. Writes data/casual.json, facts and link only.
  - jobs.picknz.co.nz and seasonaljobs.co.nz: pages listed in their public sitemaps, facts from the JobPosting data each page carries for search engines, or from the page's own fact lines.
  - Accor hotels: the public SmartRecruiters feed.
 Only new or changed pages are read, one at a time to each site. A source that fails keeps its last good list."""
@@ -7,8 +7,8 @@ from concurrent.futures import ThreadPoolExecutor
 import requests
 from fetch import DATA, today
 H = {"User-Agent": "Mozilla/5.0 (compatible; daily job page)"}
-SKILLED = re.compile(r"\b(manager|management|supervisor|senior|lead(er|ing)?|2ic|chef|engineer|electrician|mechanic|technician|director|head|nurse|foreman|auditor|accountant|experienced|qualified|certified|specialist|marketing|developer|teacher|operator|driver|winemaker|viticulturist|agronomist|partner|administrator|carpenter|hammerhand|builder|scaffold(er|ing)?|skilled|electrical|commis|legal|accounts?|finance|caregiver|healthcare)s?\b|\btrades?(people|person)|for accommodation|accommodation for work|volunteer|expressions? of interest|\bEOI\b|\bRSE\b", re.I)
-HOTEL = re.compile(r"attendant|kitchen ?hand|porter|house ?(person|keep)|cleaner|steward|bartender|barista|guest service|concierge|food (&|and) beverage", re.I)
+SKILLED = re.compile(r"\b(manager|management|supervisor|senior|lead(er|ing)?|2ic|chef|engineer|electrician|mechanic|technician|director|head|nurse|foreman|auditor|accountant|experienced|qualified|certified|specialist|marketing|developer|teacher|operator|driver|winemaker|viticulturist|agronomist|partner|administrator|carpenter|hammerhand|builder|scaffold(er|ing)?|skilled|electrical|commis|legal|accounts?|finance|caregiver|healthcare)s?\b|\btrades?(people|person)", re.I)
+NOJOB = re.compile(r"for accommodation|accommodation for work|volunteer|expressions? of interest|\bEOI\b|\bRSE\b", re.I)     # no wage, no opening yet, or closed to the public
 MAX_AGE, MAX_PAGES = 45, 130
 MINIMUM = 23.95      # adult minimum wage since 1 April 2026; changes every April
 def get(u):
@@ -33,12 +33,12 @@ def place(x):
     if isinstance(a, str): p = [q.strip() for q in a.split(",") if q.strip() and not re.search(r"\d|new zealand", q, re.I)]; return p[-1] if p else "", "NZ" if re.search("new zealand", a, re.I) else ""
     a = a or {}; return clean(a.get("addressLocality") or a.get("addressRegion")), str(a.get("addressCountry") or "")
 def row(x, url):
-    """JobPosting -> our row, or None when it is not easy work in New Zealand"""
+    """JobPosting -> our row, or None when it is not a paid job in New Zealand"""
     t = clean(x.get("title")); c, land = place(x); body = f"{x.get('experienceRequirements') or ''} {re.sub(r'<[^>]+>', ' ', html.unescape(x.get('description') or ''))}"
     free = bool(re.search(r"no (previous |prior )?experience (is )?(required|needed|necessary|reqd)|(full )?training (is |will be )?(provided|given)", body, re.I)); org = x.get("hiringOrganization") or {}
     asks = re.search(r"\d\+? ?(years?|yrs?)", str(x.get("experienceRequirements") or ""), re.I)
-    if not t or SKILLED.search(t) or (asks and not free) or (land and not re.search(r"NZ|New Zealand", land, re.I)): return None
-    return dict(title=t, employer=clean(org.get("name") if isinstance(org, dict) else org) or "Employer named in the ad", city=c, url=url, posted=str(x.get("datePosted") or "")[:10], until=str(x.get("validThrough") or "")[:10], pay=hourly(x.get("pay")), flags=["noexp"] if free else [])
+    if not t or NOJOB.search(t) or (land and not re.search(r"NZ|New Zealand", land, re.I)): return None
+    return dict(title=t, employer=clean(org.get("name") if isinstance(org, dict) else org) or "Employer named in the ad", city=c, url=url, posted=str(x.get("datePosted") or "")[:10], until=str(x.get("validThrough") or "")[:10], pay=hourly(x.get("pay")), flags=["skill"] if SKILLED.search(t) or (asks and not free) else ["noexp"] if free else [])
 def board(sitemap, page, old, day):
     """read the sitemap, then only pages not read before or changed since"""
     L = re.findall(r"<loc>\s*(.*?)\s*</loc>(?:\s*<lastmod>(.*?)</lastmod>)?", get(sitemap).text, re.S); since = (dt.date.fromisoformat(day) - dt.timedelta(days=MAX_AGE)).isoformat()
@@ -60,9 +60,9 @@ def hotels(old, day):
     d = get("https://api.smartrecruiters.com/v1/companies/AccorHotel/postings?country=nz&limit=100").json()["content"]; out = {}
     for x in d:
         t = clean(x["name"]); level = (x.get("experienceLevel") or {}).get("label")
-        if SKILLED.search(t) or not HOTEL.search(t) or level in ("Executive", "Director", "Mid-Senior Level"): continue
+        if NOJOB.search(t): continue
         part = (x.get("typeOfEmployment") or {}).get("label") == "Part-time"
-        out["a" + x["id"]] = dict(mod="", row=dict(title=t + (" (part time)" if part and "part" not in t.lower() else ""), employer="Accor hotels", city=x["location"]["city"] if not re.search(r"\d", x["location"]["city"]) else "Auckland", url=f"https://jobs.smartrecruiters.com/AccorHotel/{x['id']}", posted=x["releasedDate"][:10], until="", pay="", flags=[]))
+        out["a" + x["id"]] = dict(mod="", row=dict(title=t + (" (part time)" if part and "part" not in t.lower() else ""), employer="Accor hotels", city=x["location"]["city"] if not re.search(r"\d", x["location"]["city"]) else "Auckland", url=f"https://jobs.smartrecruiters.com/AccorHotel/{x['id']}", posted=x["releasedDate"][:10], until="", pay="", flags=["skill"] if SKILLED.search(t) or level in ("Executive", "Director", "Mid-Senior Level") else []))
     if not out: raise ValueError("no hotel jobs")
     return out
 SOURCES = {"picknz": lambda o, d: board("https://jobs.picknz.co.nz/job-sitemap.xml", r"/job/[^/]+", o, d), "seasonaljobs": lambda o, d: board("https://seasonaljobs.co.nz/sitemap.xml", r"co\.nz/\d+/", o, d), "accor": hotels}
@@ -74,7 +74,7 @@ def main():
         except Exception as e: return n, dict(checked=was.get("checked", ""), error=type(e).__name__, pages=was.get("pages", {}))
     with ThreadPoolExecutor(3) as ex: new = dict(ex.map(one, SOURCES))
     f.write_text(json.dumps(new, ensure_ascii=False, indent=1, sort_keys=True))
-    for n, s in new.items(): print(n, len(s["pages"]), "read,", sum(bool(p["row"]) for p in s["pages"].values()), "easy", s["error"] or "")
+    for n, s in new.items(): print(n, len(s["pages"]), "read,", sum(bool(p["row"]) for p in s["pages"].values()), "jobs", s["error"] or "")
 def open_now(day):
     f = DATA / "casual.json"; seen, out = set(), {}; since = (dt.date.fromisoformat(day) - dt.timedelta(days=MAX_AGE)).isoformat()
     for n, s in (json.loads(f.read_text()) if f.exists() else {}).items():
