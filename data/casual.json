@@ -989,13 +989,15 @@
      "city": "Motueka",
      "employer": "AgFirst Consultants Nelson",
      "flags": [
-      "noexp"
+      "noexp",
+      "whv"
      ],
      "pay": "",
      "posted": "2026-11-10",
      "title": "Kiwifruit Flower Pickers Wanted",
      "until": "2027-02-08",
-     "url": "https://jobs.picknz.co.nz/job/kiwifruit-flower-pickers-wanted-4/"
+     "url": "https://jobs.picknz.co.nz/job/kiwifruit-flower-pickers-wanted-4/",
+     "who": "🏞️ Backpackers looking to fund their adventures – must have Working Holiday Visa"
     }
    },
    "15c9cacdf9": {
@@ -1008,7 +1010,8 @@
      "posted": "2026-11-12",
      "title": "Cherry Packhouse Team Members – Summer Seasonal Work",
      "until": "2027-02-10",
-     "url": "https://jobs.picknz.co.nz/job/cherry-packhouse-team-members-summer-seasonal-work/"
+     "url": "https://jobs.picknz.co.nz/job/cherry-packhouse-team-members-summer-seasonal-work/",
+     "who": ""
     }
    },
    "17e7d96799": {
@@ -1017,13 +1020,15 @@
      "city": "Gisborne",
      "employer": "De Costa Enterprises Ltd",
      "flags": [
-      "noexp"
+      "noexp",
+      "rights"
      ],
      "pay": "",
      "posted": "2026-10-22",
      "title": "Apple Tree Thinners - Gisborne 2026",
      "until": "2027-01-20",
-     "url": "https://jobs.picknz.co.nz/job/apple-tree-thinners-gisborne-2026/"
+     "url": "https://jobs.picknz.co.nz/job/apple-tree-thinners-gisborne-2026/",
+     "who": "Must have legal right to work in NZ (Valid Work Visa)"
     }
    },
    "18728f2057": {
@@ -1032,13 +1037,15 @@
      "city": "Motueka",
      "employer": "AgFirst Consultants Nelson",
      "flags": [
-      "noexp"
+      "noexp",
+      "whv"
      ],
      "pay": "",
      "posted": "2026-11-14",
      "title": "Kiwifruit Flower Pickers Wanted",
      "until": "2027-02-12",
-     "url": "https://jobs.picknz.co.nz/job/kiwifruit-flower-pickers-wanted-6/"
+     "url": "https://jobs.picknz.co.nz/job/kiwifruit-flower-pickers-wanted-6/",
+     "who": "🏞️ Backpackers looking to fund their adventures – must have Working Holiday Visa"
     }
    },
    "1a4d631eff": {
@@ -1051,7 +1058,8 @@
      "posted": "2026-11-25",
      "title": "Picker/Packer Raspberries",
      "until": "2027-02-23",
-     "url": "https://jobs.picknz.co.nz/job/picker-packer-raspberries-3/"
+     "url": "https://jobs.picknz.co.nz/job/picker-packer-raspberries-3/",
+     "who": ""
     }
    },
    "1c6ed99013": {
@@ -1059,12 +1067,15 @@
     "row": {
      "city": "Alexandra",
      "employer": "Leaning Rock Cherries Ltd",
-     "flags": [],
+     "flags": [
+      "whv"
+     ],
      "pay": "",
      "posted": "2026-12-28",
      "title": "Cherry Picker",
      "until": "2027-03-28",
-     "url": "https://jobs.picknz.co.nz/job/cherry-picker-19/"
+     "url": "https://jobs.picknz.co.nz/job/cherry-picker-19/",
+     "who": "Must have a working holiday visa"
     }
    },
    "2afa1b38b5": {
@@ -1077,7 +1088,8 @@
      "posted": "2026-11-25",
      "title": "Storeperson",
      "until": "2027-02-23",
-     "url": "https://jobs.picknz.co.nz/job/storeperson-2/"
+     "url": "https://jobs.picknz.co.nz/job/storeperson-2/",
+     "who": ""
     }
    },
    "394f45fd89": {
@@ -1085,12 +1097,15 @@
     "row": {
      "city": "Ashburton",
      "employer": "Farmhands",
-     "flags": [],
+     "flags": [
+      "rights"
+     ],
      "pay": "",
      "posted": "2026-10-23",
      "title": "Lily Bulbs - Scaling",
      "until": "2027-01-21",
-     "url": "https://jobs.picknz.co.nz/job/lily-bulbs-scaling-3/"
+     "url": "https://jobs.picknz.co.nz/job/lily-bulbs-scaling-3/",
+     "who": "We are accepting applications only from those eligible to work in New Zealand."
     }
    },
    "39cbfd2bd8": {
@@ -1103,7 +1118,8 @@
      "posted": "2026-12-03",
      "title": "Boysenberry Grader/Stackers - NIGHTSHIFT",
      "until": "2027-03-03",
-     "url": "https://jobs.picknz.co.nz/job/boysenberry-grader-stackers-nightshift/"
+     "url": "https://jobs.picknz.co.nz/job/boysenberry-grader-stackers-nightshift/",
+     "who": ""
     }
    },
    "3dfaa78bb6": {
@@ -1116,7 +1132,8 @@
      "posted": "2026-11-27",
      "title": "Permenant Vineyard Worker",
      "until": "2027-02-25",
-     "url": "https://jobs.picknz.co.nz/job/permenant-vineyard-worker/"
+     "url": "https://jobs.picknz.co.nz/job/permenant-vineyard-worker/",
+     "who": ""
     }
    },
    "417974feb8": {
@@ -1125,13 +1142,15 @@
      "city": "Motueka",
      "employer": "AgFirst Consultants Nelson",
      "flags": [
-      "noexp"
+      "noexp",
+      "whv"
      ],
      "pay": "",
      "posted": "2026-11-08",
      "title": "Kiwifruit Flower Pickers Wanted",
      "until": "2027-02-06",
-     "url": "https://jobs.picknz.co.nz/job/kiwifruit-flower-pickers-wanted-3/"
+     "url": "https://jobs.picknz.co.nz/job/kiwifruit-flower-pickers-wanted-3/",
+     "who": "🏞️ Backpackers looking to fund their adventures – must have Working Holiday Visa"
     }
    },
    "5a29bdae4a": {
@@ -1146,7 +1165,8 @@
      "posted": "2026-10-18",
      "title": "Storeperson",
      "until": "2027-01-16",
-     "url": "https://jobs.picknz.co.nz/job/storeperson/"
+     "url": "https://jobs.picknz.co.nz/job/storeperson/",
+     "who": ""
     }
    },
    "5c92fc244c": {
@@ -1155,13 +1175,15 @@
      "city": "Hastings",
      "employer": "Pick Hawkes Bay",
      "flags": [
-      "noexp"
+      "noexp",
+      "rights"
      ],
      "pay": "",
      "posted": "2026-10-07",
      "title": "Fruit Thinners Hawkes Bay 26/27 Season",
      "until": "2027-01-05",
-     "url": "https://jobs.picknz.co.nz/job/fruit-thinners-hawkes-bay-26-27-season/"
+     "url": "https://jobs.picknz.co.nz/job/fruit-thinners-hawkes-bay-26-27-season/",
+     "who": "Must be CURRENTLY in NZ with current work visa."
     }
    },
    "6f0fbcd4a8": {
@@ -1170,13 +1192,15 @@
      "city": "Motueka",
      "employer": "AgFirst Consultants Nelson",
      "flags": [
-      "noexp"
+      "noexp",
+      "whv"
      ],
      "pay": "",
      "posted": "2026-11-12",
      "title": "Kiwifruit Flower Pickers Wanted",
      "until": "2027-02-10",
-     "url": "https://jobs.picknz.co.nz/job/kiwifruit-flower-pickers-wanted-5/"
+     "url": "https://jobs.picknz.co.nz/job/kiwifruit-flower-pickers-wanted-5/",
+     "who": "🏞️ Backpackers looking to fund their adventures – must have Working Holiday Visa"
     }
    },
    "712941cadf": {
@@ -1185,13 +1209,15 @@
      "city": "Motueka",
      "employer": "K&F McLean",
      "flags": [
-      "noexp"
+      "noexp",
+      "rights"
      ],
      "pay": "",
      "posted": "2026-11-17",
      "title": "2027 Packhouse Positions - Seasonal Extra Apply NOW",
      "until": "2027-04-03",
-     "url": "https://jobs.picknz.co.nz/job/2027-packhouse-positions-seasonal-extra-apply-now/"
+     "url": "https://jobs.picknz.co.nz/job/2027-packhouse-positions-seasonal-extra-apply-now/",
+     "who": "You must be NZ citizen/resident or have current work visa to be able to apply for this position."
     }
    },
    "78ca1d45ea": {
@@ -1200,13 +1226,15 @@
      "city": "Roxburgh",
      "employer": "Berryland",
      "flags": [
-      "noexp"
+      "noexp",
+      "rights"
      ],
      "pay": "",
      "posted": "2026-12-27",
      "title": "Berry Pickers",
      "until": "2027-03-27",
-     "url": "https://jobs.picknz.co.nz/job/berry-pickers-3/"
+     "url": "https://jobs.picknz.co.nz/job/berry-pickers-3/",
+     "who": "Must hold a valid work visa or NZ citizen."
     }
    },
    "82230cf89f": {
@@ -1219,7 +1247,8 @@
      "posted": "2026-12-21",
      "title": "Cherry Picker - Starting 27th December",
      "until": "2027-03-21",
-     "url": "https://jobs.picknz.co.nz/job/cherry-picker-starting-27th-december/"
+     "url": "https://jobs.picknz.co.nz/job/cherry-picker-starting-27th-december/",
+     "who": ""
     }
    },
    "88942d5418": {
@@ -1231,12 +1260,15 @@
     "row": {
      "city": "Cambridge",
      "employer": "Kanes Strawberries",
-     "flags": [],
+     "flags": [
+      "rights"
+     ],
      "pay": "",
      "posted": "2026-11-29",
      "title": "Strawberry Picker Wanted",
      "until": "2027-02-27",
-     "url": "https://jobs.picknz.co.nz/job/strawberry-picker-wanted-7/"
+     "url": "https://jobs.picknz.co.nz/job/strawberry-picker-wanted-7/",
+     "who": "A valid visa/right to work in New Zealand"
     }
    },
    "981362c27e": {
@@ -1251,7 +1283,8 @@
      "posted": "2026-11-30",
      "title": "Orchard Harvest Roles",
      "until": "2027-02-28",
-     "url": "https://jobs.picknz.co.nz/job/orchard-harvest-roles/"
+     "url": "https://jobs.picknz.co.nz/job/orchard-harvest-roles/",
+     "who": ""
     }
    },
    "a1f7021640": {
@@ -1260,13 +1293,15 @@
      "city": "Appleby",
      "employer": "Pipiroa Fruits Ltd",
      "flags": [
-      "noexp"
+      "noexp",
+      "rights"
      ],
      "pay": "",
      "posted": "2026-12-08",
      "title": "Gold Kiwifruit Thinning",
      "until": "2027-03-08",
-     "url": "https://jobs.picknz.co.nz/job/gold-kiwifruit-thinning/"
+     "url": "https://jobs.picknz.co.nz/job/gold-kiwifruit-thinning/",
+     "who": "You must be a New Zealander or have a valid working visa AND be IN New Zealand."
     }
    },
    "a5a9083bef": {
@@ -1279,7 +1314,8 @@
      "posted": "2026-12-27",
      "title": "Cherry pickers",
      "until": "2027-03-27",
-     "url": "https://jobs.picknz.co.nz/job/cherry-pickers-13/"
+     "url": "https://jobs.picknz.co.nz/job/cherry-pickers-13/",
+     "who": ""
     }
    },
    "a7276be63d": {
@@ -1292,7 +1328,8 @@
      "posted": "2026-12-29",
      "title": "Cherry Pickers 5th January Central Cherry Orchard",
      "until": "2027-03-29",
-     "url": "https://jobs.picknz.co.nz/job/cherry-pickers-5th-january-central-cherry-orchard/"
+     "url": "https://jobs.picknz.co.nz/job/cherry-pickers-5th-january-central-cherry-orchard/",
+     "who": ""
     }
    },
    "ab2bea5c59": {
@@ -1301,13 +1338,15 @@
      "city": "Motueka",
      "employer": "K&F McLean",
      "flags": [
-      "skill"
+      "skill",
+      "rights"
      ],
      "pay": "",
      "posted": "2026-12-14",
      "title": "2027 Harvest - Multiple positions - 2IC, pickers, cloth rollers",
      "until": "2027-04-20",
-     "url": "https://jobs.picknz.co.nz/job/2027-harvest-multiple-positions-2ic-pickers/"
+     "url": "https://jobs.picknz.co.nz/job/2027-harvest-multiple-positions-2ic-pickers/",
+     "who": "You must be NZ citizen/resident or have current work visa to be able to apply for positions above."
     }
    },
    "ada584b55d": {
@@ -1315,12 +1354,15 @@
     "row": {
      "city": "Tarras and Pisa",
      "employer": "Deep Creek Fruits",
-     "flags": [],
+     "flags": [
+      "rights"
+     ],
      "pay": "",
      "posted": "2026-12-28",
      "title": "Cherry Picking",
      "until": "2027-03-28",
-     "url": "https://jobs.picknz.co.nz/job/cherry-picking-7/"
+     "url": "https://jobs.picknz.co.nz/job/cherry-picking-7/",
+     "who": "Currently based in New Zealand with the legal right to work here."
     }
    },
    "bdfbfc3995": {
@@ -1329,13 +1371,15 @@
      "city": "Paengaroa",
      "employer": "Olivers Horticulture Ltd",
      "flags": [
-      "noexp"
+      "noexp",
+      "rights"
      ],
      "pay": "",
      "posted": "2026-12-09",
      "title": "Summer Work - Summer work starting 5th January 2027",
      "until": "2027-03-09",
-     "url": "https://jobs.picknz.co.nz/job/summer-work-summer-work-starting-5th-january-2027/"
+     "url": "https://jobs.picknz.co.nz/job/summer-work-summer-work-starting-5th-january-2027/",
+     "who": "A valid working visa, NZ bank account and IRD number are required."
     }
    },
    "bfb400ced9": {
@@ -1344,13 +1388,15 @@
      "city": "Mahana",
      "employer": "Dominion Point Patnership",
      "flags": [
-      "noexp"
+      "noexp",
+      "rights"
      ],
      "pay": "",
      "posted": "2026-11-24",
      "title": "Apple Thinners",
      "until": "2027-02-22",
-     "url": "https://jobs.picknz.co.nz/job/apple-thinners-20/"
+     "url": "https://jobs.picknz.co.nz/job/apple-thinners-20/",
+     "who": "Must hold NZ citizenship, residency, or a valid NZ work visa (proof of eligibility required)."
     }
    },
    "c5ea04e9dc": {
@@ -1359,13 +1405,15 @@
      "city": "Roxburgh",
      "employer": "Berryland",
      "flags": [
-      "noexp"
+      "noexp",
+      "rights"
      ],
      "pay": "",
      "posted": "2026-11-28",
      "title": "Fruit Stall Worker / Picker",
      "until": "2027-02-26",
-     "url": "https://jobs.picknz.co.nz/job/fruit-stall-worker-picker/"
+     "url": "https://jobs.picknz.co.nz/job/fruit-stall-worker-picker/",
+     "who": "You must hold a valid work visa or be an NZ citizen."
     }
    },
    "c9b7fad747": {
@@ -1373,12 +1421,15 @@
     "row": {
      "city": "Hope",
      "employer": "Vibrant Earth Ltd",
-     "flags": [],
+     "flags": [
+      "rights"
+     ],
      "pay": "",
      "posted": "2026-11-18",
      "title": "Nursery Potting person",
      "until": "2027-02-16",
-     "url": "https://jobs.picknz.co.nz/job/nursery-potting-person-3/"
+     "url": "https://jobs.picknz.co.nz/job/nursery-potting-person-3/",
+     "who": "NZ citizen, permanent resident or valid NZ work visa required."
     }
    },
    "cac192e43d": {
@@ -1387,13 +1438,15 @@
      "city": "Motueka",
      "employer": "AgFirst Consultants Nelson",
      "flags": [
-      "noexp"
+      "noexp",
+      "whv"
      ],
      "pay": "",
      "posted": "2026-10-09",
      "title": "Kiwifruit Flower Pickers Wanted",
      "until": "2027-01-07",
-     "url": "https://jobs.picknz.co.nz/job/kiwifruit-flower-pickers-wanted/"
+     "url": "https://jobs.picknz.co.nz/job/kiwifruit-flower-pickers-wanted/",
+     "who": "🏞️ Backpackers looking to fund their adventures – must have Working Holiday Visa"
     }
    },
    "cb0b8d0656": {
@@ -1406,7 +1459,8 @@
      "posted": "2026-10-28",
      "title": "Summer Apple Thinning",
      "until": "2027-01-26",
-     "url": "https://jobs.picknz.co.nz/job/summer-apple-thinning/"
+     "url": "https://jobs.picknz.co.nz/job/summer-apple-thinning/",
+     "who": ""
     }
    },
    "cca7d181bd": {
@@ -1421,7 +1475,8 @@
      "posted": "2026-11-12",
      "title": "Quality Control Lead (Day to Evening) 2026-27",
      "until": "2027-02-10",
-     "url": "https://jobs.picknz.co.nz/job/quality-control-lead-day-to-evening-2026-27/"
+     "url": "https://jobs.picknz.co.nz/job/quality-control-lead-day-to-evening-2026-27/",
+     "who": ""
     }
    },
    "cdff86f1ad": {
@@ -1434,7 +1489,8 @@
      "posted": "2026-12-27",
      "title": "Cherry Picker - Starting 29th December",
      "until": "2027-03-27",
-     "url": "https://jobs.picknz.co.nz/job/cherry-picker-starting-29th-december/"
+     "url": "https://jobs.picknz.co.nz/job/cherry-picker-starting-29th-december/",
+     "who": ""
     }
    },
    "cf2850971a": {
@@ -1447,7 +1503,8 @@
      "posted": "2026-11-16",
      "title": "Apple Thinning",
      "until": "2027-02-14",
-     "url": "https://jobs.picknz.co.nz/job/apple-thinning-18/"
+     "url": "https://jobs.picknz.co.nz/job/apple-thinning-18/",
+     "who": ""
     }
    },
    "e04ba0bc2e": {
@@ -1459,12 +1516,15 @@
     "row": {
      "city": "Richmond",
      "employer": "Heartland Fruit",
-     "flags": [],
+     "flags": [
+      "rights"
+     ],
      "pay": "",
      "posted": "2026-11-15",
      "title": "Packhouse positions are available for the 2027 season, starting in the middle of February",
      "until": "2027-02-13",
-     "url": "https://jobs.picknz.co.nz/job/packhouse-positions-are-available-for-the-2027-season-starting-in-the-middle-of-february/"
+     "url": "https://jobs.picknz.co.nz/job/packhouse-positions-are-available-for-the-2027-season-starting-in-the-middle-of-february/",
+     "who": "Applicants for this position must have the current right to work in New Zealand."
     }
    },
    "e3efa21665": {
@@ -1472,12 +1532,15 @@
     "row": {
      "city": "Pukenui",
      "employer": "South Pacific Berries",
-     "flags": [],
+     "flags": [
+      "rights"
+     ],
      "pay": "",
      "posted": "2026-10-04",
      "title": "Blueberry Pickers",
      "until": "2027-01-02",
-     "url": "https://jobs.picknz.co.nz/job/blueberry-pickers-10/"
+     "url": "https://jobs.picknz.co.nz/job/blueberry-pickers-10/",
+     "who": "All applicants must be eligible to work in New Zealand, NZ citizens, permanent residents, Australian citizens or hold relevant and current work visas."
     }
    },
    "e6a0595e9a": {
@@ -1490,7 +1553,8 @@
      "posted": "2026-12-04",
      "title": "Stonefruit Packers",
      "until": "2027-03-04",
-     "url": "https://jobs.picknz.co.nz/job/stonefruit-packers-3/"
+     "url": "https://jobs.picknz.co.nz/job/stonefruit-packers-3/",
+     "who": ""
     }
    },
    "eaec0660f6": {
@@ -1505,7 +1569,8 @@
      "posted": "2026-11-18",
      "title": "Sweet Potato Planting",
      "until": "2027-02-16",
-     "url": "https://jobs.picknz.co.nz/job/sweet-potato-planting/"
+     "url": "https://jobs.picknz.co.nz/job/sweet-potato-planting/",
+     "who": ""
     }
    },
    "ec949eafd0": {
@@ -1514,13 +1579,15 @@
      "city": "Motueka",
      "employer": "Pollen Plus South Island Ltd",
      "flags": [
-      "noexp"
+      "noexp",
+      "whv"
      ],
      "pay": "",
      "posted": "2026-10-29",
      "title": "Kiwifruit Flower Pickers Wanted",
      "until": "2027-01-27",
-     "url": "https://jobs.picknz.co.nz/job/kiwifruit-flower-pickers-wanted-2/"
+     "url": "https://jobs.picknz.co.nz/job/kiwifruit-flower-pickers-wanted-2/",
+     "who": "🏞️ Backpackers looking to fund their adventures – must have Working Holiday Visa"
     }
    },
    "ee0e76095c": {
@@ -1533,7 +1600,8 @@
      "posted": "2026-12-29",
      "title": "Cherry Pickers 3rd January Central Cherry Orchard",
      "until": "2027-03-29",
-     "url": "https://jobs.picknz.co.nz/job/cherry-pickers-3rd-january-central-cherry-orchard-2/"
+     "url": "https://jobs.picknz.co.nz/job/cherry-pickers-3rd-january-central-cherry-orchard-2/",
+     "who": ""
     }
    },
    "f06955af77": {
@@ -1542,13 +1610,15 @@
      "city": "Tauranga",
      "employer": "Pukemapu Services Limited",
      "flags": [
-      "noexp"
+      "noexp",
+      "rights"
      ],
      "pay": "",
      "posted": "2026-11-19",
      "title": "28 Kiwifruit Orchard, Pukehina",
      "until": "2027-02-17",
-     "url": "https://jobs.picknz.co.nz/job/28-kiwifruit-orchard-pukehina/"
+     "url": "https://jobs.picknz.co.nz/job/28-kiwifruit-orchard-pukehina/",
+     "who": "Legal right to work in NZ (working holiday visa holders welcome)"
     }
    },
    "f7ec626bd9": {
@@ -1563,7 +1633,8 @@
      "posted": "2026-12-15",
      "title": "Bucket Runners",
      "until": "2027-03-15",
-     "url": "https://jobs.picknz.co.nz/job/bucket-runners/"
+     "url": "https://jobs.picknz.co.nz/job/bucket-runners/",
+     "who": ""
     }
    }
   }
@@ -1577,12 +1648,15 @@
     "row": {
      "city": "Picton",
      "employer": "Seabreeze",
-     "flags": [],
+     "flags": [
+      "rights"
+     ],
      "pay": "$25 an hour",
      "posted": "2026-12-26",
      "title": "Cafe / Restaurant Staff",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/944/Cafe-Restaurant-Staff"
+     "url": "https://seasonaljobs.co.nz/944/Cafe-Restaurant-Staff",
+     "who": "Working visa's mandatory ("
     }
    },
    "0188510951": {
@@ -1595,7 +1669,8 @@
      "posted": "2026-12-23",
      "title": "Housekeeping",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/910/Housekeeping"
+     "url": "https://seasonaljobs.co.nz/910/Housekeeping",
+     "who": "This Position is to start approx 10th Jan and can work 3 months minimum depending on your work visa can be longer."
     }
    },
    "055ee6d4da": {
@@ -1610,7 +1685,8 @@
      "posted": "2026-12-18",
      "title": "Sous Chef",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/862/Sous-Chef"
+     "url": "https://seasonaljobs.co.nz/862/Sous-Chef",
+     "who": ""
     }
    },
    "06448e90ed": {
@@ -1623,7 +1699,8 @@
      "posted": "2026-12-18",
      "title": "Factory Worker",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/866/Factory-Worker"
+     "url": "https://seasonaljobs.co.nz/866/Factory-Worker",
+     "who": ""
     }
    },
    "071e8a4e42": {
@@ -1638,7 +1715,8 @@
      "posted": "2026-12-13",
      "title": "Breakfast Chef",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/744/Breakfast-Chef"
+     "url": "https://seasonaljobs.co.nz/744/Breakfast-Chef",
+     "who": ""
     }
    },
    "080a2ede41": {
@@ -1647,13 +1725,15 @@
      "city": "Queenstown",
      "employer": "CleanBNB",
      "flags": [
-      "skill"
+      "skill",
+      "rights"
      ],
      "pay": "$26 an hour",
      "posted": "2026-12-16",
      "title": "Experienced Cleaners",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/850/Experienced-Cleaners"
+     "url": "https://seasonaljobs.co.nz/850/Experienced-Cleaners",
+     "who": "… valid for driving in New Zealand Your own reliable vehicle The legal right to work in New Zealand Enough English to read cleaning checklists and send simple …"
     }
    },
    "083dec4e42": {
@@ -1668,7 +1748,8 @@
      "posted": "2026-12-09",
      "title": "Store Manager - Superdry Queenstown",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/666/Store-Manager-Superdry-Queenstown"
+     "url": "https://seasonaljobs.co.nz/666/Store-Manager-Superdry-Queenstown",
+     "who": ""
     }
    },
    "087f9bef25": {
@@ -1681,7 +1762,8 @@
      "posted": "2026-12-25",
      "title": "Hostel All Rounder",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/923/Hostel-All-Rounder"
+     "url": "https://seasonaljobs.co.nz/923/Hostel-All-Rounder",
+     "who": ""
     }
    },
    "0890012327": {
@@ -1694,7 +1776,8 @@
      "posted": "2026-12-22",
      "title": "Bar Staff",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/911/Bar-Staff"
+     "url": "https://seasonaljobs.co.nz/911/Bar-Staff",
+     "who": ""
     }
    },
    "09b5a58a2c": {
@@ -1703,13 +1786,15 @@
      "city": "Rotorua",
      "employer": "Tradestaff",
      "flags": [
-      "skill"
+      "skill",
+      "rights"
      ],
      "pay": "$26 an hour",
      "posted": "2026-12-15",
      "title": "Hammerhand Rotorua/taupo",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/780/Hammerhand-Rotorua-taupo"
+     "url": "https://seasonaljobs.co.nz/780/Hammerhand-Rotorua-taupo",
+     "who": "A valid visa allowing you to work in New Zealand."
     }
    },
    "0be3e68e26": {
@@ -1722,7 +1807,8 @@
      "posted": "2026-12-10",
      "title": "Waitstaff",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/722/Waitstaff"
+     "url": "https://seasonaljobs.co.nz/722/Waitstaff",
+     "who": ""
     }
    },
    "0c5ce0ac8d": {
@@ -1731,13 +1817,15 @@
      "city": "Auckland",
      "employer": "Quinn Staff Recruiters",
      "flags": [
-      "skill"
+      "skill",
+      "rights"
      ],
      "pay": "$27 an hour",
      "posted": "2026-12-22",
      "title": "Legal Support Experience",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/896/Legal-Support-Experience"
+     "url": "https://seasonaljobs.co.nz/896/Legal-Support-Experience",
+     "who": "Previous experience in a legal support role Strong administration and organisational skills Confidence working in a professional office environment Valid NZ working rights"
     }
    },
    "0c78c5ccb6": {
@@ -1745,12 +1833,15 @@
     "row": {
      "city": "Tarras",
      "employer": "Deep Creek Fruits",
-     "flags": [],
+     "flags": [
+      "rights"
+     ],
      "pay": "",
      "posted": "2026-12-15",
      "title": "Cherry Picking Immediate Start",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/754/Cherry-Picking-Immediate-Start"
+     "url": "https://seasonaljobs.co.nz/754/Cherry-Picking-Immediate-Start",
+     "who": "Currently based in New Zealand with the legal right to work here."
     }
    },
    "0cc29a45b2": {
@@ -1759,13 +1850,15 @@
      "city": "Marlborough Sounds",
      "employer": "Marlborough Tour Company",
      "flags": [
-      "skill"
+      "skill",
+      "nosponsor"
      ],
      "pay": "$25 an hour",
      "posted": "2026-12-17",
      "title": "Chef De Partie/sous Chef",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/848/Chef-De-Partie-sous-Chef"
+     "url": "https://seasonaljobs.co.nz/848/Chef-De-Partie-sous-Chef",
+     "who": "Ko ngā wheako ōu Can start immediately and already has the right to live and work in New Zealand (no sponsorship available) Works well in a team and …"
     }
    },
    "10550c48f3": {
@@ -1774,13 +1867,15 @@
      "city": "Akaroa",
      "employer": "BUZZ Recruitment",
      "flags": [
-      "skill"
+      "skill",
+      "nosponsor"
      ],
      "pay": "$28 an hour",
      "posted": "2026-12-18",
      "title": "Chef De Partie Jnr Sous Sous Ch",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/863/Chef-De-Partie-Jnr-Sous-Sous-Ch"
+     "url": "https://seasonaljobs.co.nz/863/Chef-De-Partie-Jnr-Sous-Sous-Ch",
+     "who": "Working holidays are OK but Sponsorship is not"
     }
    },
    "109cb4c33e": {
@@ -1795,7 +1890,8 @@
      "posted": "2026-12-15",
      "title": "Tradespeople Wanted Hawkes Bay",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/827/Tradespeople-Wanted-Hawkes-Bay"
+     "url": "https://seasonaljobs.co.nz/827/Tradespeople-Wanted-Hawkes-Bay",
+     "who": ""
     }
    },
    "10b225b6bb": {
@@ -1810,7 +1906,8 @@
      "posted": "2026-12-10",
      "title": "Machine Operator",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/704/Machine-Operator"
+     "url": "https://seasonaljobs.co.nz/704/Machine-Operator",
+     "who": ""
     }
    },
    "1110b16b2a": {
@@ -1823,7 +1920,8 @@
      "posted": "2026-12-17",
      "title": "Waitress/waiter",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/858/Waitress-waiter"
+     "url": "https://seasonaljobs.co.nz/858/Waitress-waiter",
+     "who": ""
     }
    },
    "115b4f7b4a": {
@@ -1832,13 +1930,15 @@
      "city": "Arrowtown Queenstown",
      "employer": "Giovi Fine Food",
      "flags": [
-      "skill"
+      "skill",
+      "rights"
      ],
      "pay": "$26 an hour",
      "posted": "2026-12-02",
      "title": "Duty Manager Foh",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/503/Duty-Manager-Foh"
+     "url": "https://seasonaljobs.co.nz/503/Duty-Manager-Foh",
+     "who": "… the form below Plese, when applying specify position and location Must have nz work valid visa or nz residency"
     }
    },
    "12021b9df0": {
@@ -1853,7 +1953,8 @@
      "posted": "2026-12-15",
      "title": "Hammerhands/carpenters Taupo",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/826/Hammerhands-carpenters-Taupo"
+     "url": "https://seasonaljobs.co.nz/826/Hammerhands-carpenters-Taupo",
+     "who": "Perfect for backpackers, travellers and working holiday workers."
     }
    },
    "12bc5b7596": {
@@ -1866,7 +1967,8 @@
      "posted": "2026-12-27",
      "title": "Waiter/ Waitress",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/935/Waiter-Waitress"
+     "url": "https://seasonaljobs.co.nz/935/Waiter-Waitress",
+     "who": ""
     }
    },
    "12e886179c": {
@@ -1875,13 +1977,15 @@
      "city": "Akaroa",
      "employer": "Akaroa Beach Club",
      "flags": [
-      "skill"
+      "skill",
+      "visa"
      ],
      "pay": "$26 an hour",
      "posted": "2026-12-13",
      "title": "Cook / Chef",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/735/Cook-Chef"
+     "url": "https://seasonaljobs.co.nz/735/Cook-Chef",
+     "who": "Potential for employer sponsorship for the right candidate, subject to eligibility and immigration requirements."
     }
    },
    "13fd674fa6": {
@@ -1894,7 +1998,8 @@
      "posted": "2026-12-24",
      "title": "Waitstaff",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/906/Waitstaff"
+     "url": "https://seasonaljobs.co.nz/906/Waitstaff",
+     "who": ""
     }
    },
    "14547b88d0": {
@@ -1909,7 +2014,8 @@
      "posted": "2026-12-09",
      "title": "Kitchenhand/front Of House",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/665/Kitchenhand-front-Of-House"
+     "url": "https://seasonaljobs.co.nz/665/Kitchenhand-front-Of-House",
+     "who": ""
     }
    },
    "14f96fdc31": {
@@ -1922,7 +2028,8 @@
      "posted": "2026-11-18",
      "title": "Maintenance",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/430/Maintenance"
+     "url": "https://seasonaljobs.co.nz/430/Maintenance",
+     "who": ""
     }
    },
    "158362e3bd": {
@@ -1930,12 +2037,15 @@
     "row": {
      "city": "Fox Glacier",
      "employer": "High Peaks Hotel",
-     "flags": [],
+     "flags": [
+      "rights"
+     ],
      "pay": "$27 an hour",
      "posted": "2026-12-21",
      "title": "Reception/housekeeping Staff",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/903/Reception-housekeeping-Staff"
+     "url": "https://seasonaljobs.co.nz/903/Reception-housekeeping-Staff",
+     "who": "Applicants for this position should have NZ residency or a valid NZ work visa."
     }
    },
    "16e6853f84": {
@@ -1948,7 +2058,8 @@
      "posted": "2026-12-22",
      "title": "Barista Waitstaff Wanted",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/916/Barista-Waitstaff-Wanted"
+     "url": "https://seasonaljobs.co.nz/916/Barista-Waitstaff-Wanted",
+     "who": ""
     }
    },
    "17b974d4a1": {
@@ -1963,7 +2074,8 @@
      "posted": "2026-12-15",
      "title": "Tradespeople Wanted Tauranga",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/825/Tradespeople-Wanted-Tauranga"
+     "url": "https://seasonaljobs.co.nz/825/Tradespeople-Wanted-Tauranga",
+     "who": ""
     }
    },
    "186c371bad": {
@@ -1976,7 +2088,8 @@
      "posted": "2026-12-22",
      "title": "Office Support Jobs For Backpackers",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/894/Office-Support-Jobs-For-Backpackers"
+     "url": "https://seasonaljobs.co.nz/894/Office-Support-Jobs-For-Backpackers",
+     "who": ""
     }
    },
    "1994f56866": {
@@ -1984,12 +2097,15 @@
     "row": {
      "city": "Mangere",
      "employer": "NZ Rent A Car",
-     "flags": [],
+     "flags": [
+      "rights"
+     ],
      "pay": "",
      "posted": "2026-11-22",
      "title": "Groomer/ All Rounder",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/446/Groomer-All-Rounder"
+     "url": "https://seasonaljobs.co.nz/446/Groomer-All-Rounder",
+     "who": "A full driver's licence (manual or automatic) The right to work in NZ (working holiday visas welcome) A positive attitude and willingness to work h"
     }
    },
    "1d561840df": {
@@ -2004,7 +2120,8 @@
      "posted": "2026-12-07",
      "title": "Truck Driver",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/622/Truck-Driver"
+     "url": "https://seasonaljobs.co.nz/622/Truck-Driver",
+     "who": ""
     }
    },
    "1dcf80539e": {
@@ -2017,7 +2134,8 @@
      "posted": "2026-12-15",
      "title": "Civil Labourer Queenstown",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/820/Civil-Labourer-Queenstown"
+     "url": "https://seasonaljobs.co.nz/820/Civil-Labourer-Queenstown",
+     "who": ""
     }
    },
    "1e7e963a00": {
@@ -2029,12 +2147,15 @@
     "row": {
      "city": "Frankton Industrial Area",
      "employer": "European Bakery Ltd",
-     "flags": [],
+     "flags": [
+      "rights"
+     ],
      "pay": "",
      "posted": "2026-12-07",
      "title": "Baker",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/623/Baker"
+     "url": "https://seasonaljobs.co.nz/623/Baker",
+     "who": "We are seeking NZ residents/valid NZ work visas or working holiday visas for this role."
     }
    },
    "2473d236ee": {
@@ -2049,7 +2170,8 @@
      "posted": "2026-11-27",
      "title": "Stage/marquee Installers",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/466/Stage-marquee-Installers"
+     "url": "https://seasonaljobs.co.nz/466/Stage-marquee-Installers",
+     "who": ""
     }
    },
    "247556e281": {
@@ -2062,7 +2184,8 @@
      "posted": "2026-12-23",
      "title": "Taupo Gardener/groundsperson",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/909/Taupo-Gardener-groundsperson"
+     "url": "https://seasonaljobs.co.nz/909/Taupo-Gardener-groundsperson",
+     "who": ""
     }
    },
    "288030f25d": {
@@ -2075,7 +2198,8 @@
      "posted": "2026-11-26",
      "title": "Relief Milker Needed In Fairlie, Canterbury (rec-bp-sc)",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/460/Relief-Milker-Needed-In-Fairlie-Canterbury-rec-bp-sc-"
+     "url": "https://seasonaljobs.co.nz/460/Relief-Milker-Needed-In-Fairlie-Canterbury-rec-bp-sc-",
+     "who": ""
     }
    },
    "28b92d0c58": {
@@ -2090,7 +2214,8 @@
      "posted": "2026-12-15",
      "title": "Tradespeople Wanted Taupo",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/832/Tradespeople-Wanted-Taupo"
+     "url": "https://seasonaljobs.co.nz/832/Tradespeople-Wanted-Taupo",
+     "who": ""
     }
    },
    "2fa1ba8a41": {
@@ -2099,13 +2224,15 @@
      "city": "Rotorua",
      "employer": "Solitaire Lodge",
      "flags": [
-      "skill"
+      "skill",
+      "rights"
      ],
      "pay": "",
      "posted": "2026-12-22",
      "title": "Experienced Chef",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/879/Experienced-Chef"
+     "url": "https://seasonaljobs.co.nz/879/Experienced-Chef",
+     "who": "Must have a valid work Visa"
     }
    },
    "2fae0b9167": {
@@ -2118,7 +2245,8 @@
      "posted": "2026-12-18",
      "title": "Front Of House Wait Staff",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/867/Front-Of-House-Wait-Staff"
+     "url": "https://seasonaljobs.co.nz/867/Front-Of-House-Wait-Staff",
+     "who": ""
     }
    },
    "307d5cac27": {
@@ -2133,7 +2261,8 @@
      "posted": "2026-12-01",
      "title": "Experienced Front Of House / Section Waiter – The Esplanade",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/476/Experienced-Front-Of-House-Section-Waiter-The-Esplanade"
+     "url": "https://seasonaljobs.co.nz/476/Experienced-Front-Of-House-Section-Waiter-The-Esplanade",
+     "who": ""
     }
    },
    "31ea906345": {
@@ -2148,7 +2277,8 @@
      "posted": "2026-12-07",
      "title": "Packing Oysters",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/620/Packing-Oysters"
+     "url": "https://seasonaljobs.co.nz/620/Packing-Oysters",
+     "who": ""
     }
    },
    "32d661baeb": {
@@ -2163,7 +2293,8 @@
      "posted": "2026-12-17",
      "title": "Couple Or 2 Friends Wanted For Restaurant & Bar",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/801/Couple-Or-2-Friends-Wanted-For-Restaurant-Bar"
+     "url": "https://seasonaljobs.co.nz/801/Couple-Or-2-Friends-Wanted-For-Restaurant-Bar",
+     "who": ""
     }
    },
    "339aa76ad6": {
@@ -2178,7 +2309,8 @@
      "posted": "2026-12-17",
      "title": "Experienced Harvester Operator",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/853/Experienced-Harvester-Operator"
+     "url": "https://seasonaljobs.co.nz/853/Experienced-Harvester-Operator",
+     "who": ""
     }
    },
    "3485badde3": {
@@ -2186,12 +2318,15 @@
     "row": {
      "city": "Kumeu",
      "employer": "Best Berries Ltd",
-     "flags": [],
+     "flags": [
+      "rights"
+     ],
      "pay": "",
      "posted": "2026-12-17",
      "title": "Guest Services & Café Team",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/802/Guest-Services-Caf-Team"
+     "url": "https://seasonaljobs.co.nz/802/Guest-Services-Caf-Team",
+     "who": "Applicants must have a valid legal right to work in New Zealand."
     }
    },
    "358dbd6997": {
@@ -2204,7 +2339,8 @@
      "posted": "2026-12-18",
      "title": "Dairy Farmhand/ Calf Rearer",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/868/Dairy-Farmhand-Calf-Rearer"
+     "url": "https://seasonaljobs.co.nz/868/Dairy-Farmhand-Calf-Rearer",
+     "who": ""
     }
    },
    "376bebeef8": {
@@ -2219,7 +2355,8 @@
      "posted": "2026-12-25",
      "title": "Blue Kanu Duty Manager",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/921/Blue-Kanu-Duty-Manager"
+     "url": "https://seasonaljobs.co.nz/921/Blue-Kanu-Duty-Manager",
+     "who": ""
     }
    },
    "383eb2b3af": {
@@ -2228,13 +2365,16 @@
      "city": "Paihia",
      "employer": "PhatHouse Brewing Co.",
      "flags": [
-      "skill"
+      "skill",
+      "rights",
+      "visa"
      ],
      "pay": "",
      "posted": "2026-12-05",
      "title": "Chef",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/480/Chef"
+     "url": "https://seasonaljobs.co.nz/480/Chef",
+     "who": "NZ work rights required."
     }
    },
    "384461d040": {
@@ -2247,7 +2387,8 @@
      "posted": "2026-12-12",
      "title": "Grounds Person / Gardener",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/725/Grounds-Person-Gardener"
+     "url": "https://seasonaljobs.co.nz/725/Grounds-Person-Gardener",
+     "who": ""
     }
    },
    "3944d78910": {
@@ -2262,7 +2403,8 @@
      "posted": "2026-12-15",
      "title": "Tradespeople Wanted Wellington",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/828/Tradespeople-Wanted-Wellington"
+     "url": "https://seasonaljobs.co.nz/828/Tradespeople-Wanted-Wellington",
+     "who": ""
     }
    },
    "3b9a10390e": {
@@ -2275,7 +2417,8 @@
      "posted": "2026-12-17",
      "title": "Housekeeping",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/847/Housekeeping"
+     "url": "https://seasonaljobs.co.nz/847/Housekeeping",
+     "who": ""
     }
    },
    "3c1c19f38d": {
@@ -2283,12 +2426,15 @@
     "row": {
      "city": "Christchurch",
      "employer": "Spaceships Rentals",
-     "flags": [],
+     "flags": [
+      "rights"
+     ],
      "pay": "$25 an hour",
      "posted": "2026-12-17",
      "title": "Campervan Groomer",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/861/Campervan-Groomer"
+     "url": "https://seasonaljobs.co.nz/861/Campervan-Groomer",
+     "who": "Applicants for this position should have NZ residency or a valid NZ work visa and a FULL drivers license."
     }
    },
    "3d20494b50": {
@@ -2296,12 +2442,16 @@
     "row": {
      "city": "Arthurs Pass",
      "employer": "Wilderness Lodge Arthurs Pass",
-     "flags": [],
+     "flags": [
+      "rights",
+      "nosponsor"
+     ],
      "pay": "",
      "posted": "2026-12-23",
      "title": "Houskeeping & Food & Beverage Assistant",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/907/Houskeeping-Food-Beverage-Assistant"
+     "url": "https://seasonaljobs.co.nz/907/Houskeeping-Food-Beverage-Assistant",
+     "who": "You must already hold a valid visa or other entitlement to work in New Zealand for the full employment period. Visa sponsorship is not available."
     }
    },
    "3e6796046c": {
@@ -2314,7 +2464,8 @@
      "posted": "2026-12-15",
      "title": "Potting",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/753/Potting"
+     "url": "https://seasonaljobs.co.nz/753/Potting",
+     "who": ""
     }
    },
    "3e762702d2": {
@@ -2329,7 +2480,8 @@
      "posted": "2026-12-27",
      "title": "Planting",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/934/Planting"
+     "url": "https://seasonaljobs.co.nz/934/Planting",
+     "who": ""
     }
    },
    "3ea38f93ee": {
@@ -2344,7 +2496,8 @@
      "posted": "2026-11-25",
      "title": "Customer Support/ Barista Coffee",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/458/Customer-Support-Barista-Coffee"
+     "url": "https://seasonaljobs.co.nz/458/Customer-Support-Barista-Coffee",
+     "who": ""
     }
    },
    "3eaef07a20": {
@@ -2357,7 +2510,8 @@
      "posted": "2026-12-02",
      "title": "Trade Assistant Queenstown",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/497/Trade-Assistant-Queenstown"
+     "url": "https://seasonaljobs.co.nz/497/Trade-Assistant-Queenstown",
+     "who": ""
     }
    },
    "40bb307a6e": {
@@ -2370,7 +2524,8 @@
      "posted": "2026-12-11",
      "title": "Dishwasher Position",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/720/Dishwasher-Position"
+     "url": "https://seasonaljobs.co.nz/720/Dishwasher-Position",
+     "who": ""
     }
    },
    "40cd5b90d7": {
@@ -2383,7 +2538,8 @@
      "posted": "2026-12-17",
      "title": "Farm Assistant Taupo",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/839/Farm-Assistant-Taupo"
+     "url": "https://seasonaljobs.co.nz/839/Farm-Assistant-Taupo",
+     "who": ""
     }
    },
    "40df0ab236": {
@@ -2396,7 +2552,8 @@
      "posted": "2026-12-07",
      "title": "Exterior House Painter",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/621/Exterior-House-Painter"
+     "url": "https://seasonaljobs.co.nz/621/Exterior-House-Painter",
+     "who": ""
     }
    },
    "4179c20cd0": {
@@ -2409,7 +2566,8 @@
      "posted": "2026-12-14",
      "title": "Ordertaker Money Handler",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/798/Ordertaker-Money-Handler"
+     "url": "https://seasonaljobs.co.nz/798/Ordertaker-Money-Handler",
+     "who": ""
     }
    },
    "4187de88a6": {
@@ -2417,12 +2575,15 @@
     "row": {
      "city": "Kaiteriteri",
      "employer": "Kimi Ora Eco Resort",
-     "flags": [],
+     "flags": [
+      "rights"
+     ],
      "pay": "$27.50 an hour",
      "posted": "2026-12-22",
      "title": "Front Of House",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/918/Front-Of-House"
+     "url": "https://seasonaljobs.co.nz/918/Front-Of-House",
+     "who": "Proven Front of House experience Excellent communication and customer service skills Reliable and detail-oriented Valid New Zealand work visa"
     }
    },
    "41ae77f198": {
@@ -2435,7 +2596,8 @@
      "posted": "2026-12-22",
      "title": "Hospitality Staff Hahei Beach",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/915/Hospitality-Staff-Hahei-Beach"
+     "url": "https://seasonaljobs.co.nz/915/Hospitality-Staff-Hahei-Beach",
+     "who": ""
     }
    },
    "437b75fd53": {
@@ -2448,7 +2610,8 @@
      "posted": "2026-12-02",
      "title": "Watermelon Packing",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/474/Watermelon-Packing"
+     "url": "https://seasonaljobs.co.nz/474/Watermelon-Packing",
+     "who": ""
     }
    },
    "44049a18ad": {
@@ -2456,12 +2619,15 @@
     "row": {
      "city": "Te Anau",
      "employer": "FreshChoice Te Anau",
-     "flags": [],
+     "flags": [
+      "nosponsor"
+     ],
      "pay": "$23.95 an hour",
      "posted": "2026-12-22",
      "title": "Summer Supermarket Work Available",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/891/Summer-Supermarket-Work-Available-"
+     "url": "https://seasonaljobs.co.nz/891/Summer-Supermarket-Work-Available-",
+     "who": "Please note; unfortunately we are not able to offer sponsorship for any of the advertised roles, so applicants need to have a …"
     }
    },
    "443ec812da": {
@@ -2474,7 +2640,8 @@
      "posted": "2026-12-15",
      "title": "Front Desk Fox Glacier Guides",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/833/Front-Desk-Fox-Glacier-Guides"
+     "url": "https://seasonaljobs.co.nz/833/Front-Desk-Fox-Glacier-Guides",
+     "who": ""
     }
    },
    "45ed2c6e9b": {
@@ -2487,7 +2654,8 @@
      "posted": "2026-12-06",
      "title": "Reception",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/626/Reception"
+     "url": "https://seasonaljobs.co.nz/626/Reception",
+     "who": ""
     }
    },
    "46a203d069": {
@@ -2500,7 +2668,8 @@
      "posted": "2026-11-15",
      "title": "Stay For Free House And Pet Sit",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/418/Stay-For-Free-House-And-Pet-Sit"
+     "url": "https://seasonaljobs.co.nz/418/Stay-For-Free-House-And-Pet-Sit",
+     "who": ""
     }
    },
    "46e4eaebf8": {
@@ -2513,7 +2682,8 @@
      "posted": "2026-11-15",
      "title": "Cafe& Kitchen Assistnag",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/419/Cafe-Kitchen-Assistnag"
+     "url": "https://seasonaljobs.co.nz/419/Cafe-Kitchen-Assistnag",
+     "who": ""
     }
    },
    "4d128f78f5": {
@@ -2528,7 +2698,8 @@
      "posted": "2026-12-15",
      "title": "Pizza Chef/ Prep Chef",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/837/Pizza-Chef-Prep-Chef"
+     "url": "https://seasonaljobs.co.nz/837/Pizza-Chef-Prep-Chef",
+     "who": ""
     }
    },
    "4ea0261d3c": {
@@ -2537,13 +2708,15 @@
      "city": "Māngere",
      "employer": "Epic Campers Limited",
      "flags": [
-      "skill"
+      "skill",
+      "rights"
      ],
      "pay": "",
      "posted": "2026-11-16",
      "title": "Campervan Builder & Maintenance Tech – Auckland",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/426/Campervan-Builder-Maintenance-Tech-Auckland"
+     "url": "https://seasonaljobs.co.nz/426/Campervan-Builder-Maintenance-Tech-Auckland",
+     "who": "A working holiday visa with at least 11 months remaining, or other valid NZ work rights Bonus points"
     }
    },
    "4ebb4fd0e7": {
@@ -2556,7 +2729,8 @@
      "posted": "2026-12-20",
      "title": "Farm Help - Short Term",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/874/Farm-Help-Short-Term"
+     "url": "https://seasonaljobs.co.nz/874/Farm-Help-Short-Term",
+     "who": ""
     }
    },
    "4ffd269b64": {
@@ -2569,7 +2743,8 @@
      "posted": "2026-12-04",
      "title": "Building Labourer On Family Farm",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/481/Building-Labourer-On-Family-Farm"
+     "url": "https://seasonaljobs.co.nz/481/Building-Labourer-On-Family-Farm",
+     "who": ""
     }
    },
    "50aade8173": {
@@ -2577,12 +2752,15 @@
     "row": {
      "city": "Queenstown Lakefront",
      "employer": "Haka House Hostels",
-     "flags": [],
+     "flags": [
+      "rights"
+     ],
      "pay": "$24 an hour",
      "posted": "2026-12-17",
      "title": "Host / Housekeeper Queenstown",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/840/Host-Housekeeper-Queenstown"
+     "url": "https://seasonaljobs.co.nz/840/Host-Housekeeper-Queenstown",
+     "who": "… pride in their work Can work evenings and weekends Holds a valid NZ passport or work visa"
     }
    },
    "5221260594": {
@@ -2597,7 +2775,8 @@
      "posted": "2026-12-22",
      "title": "Roguing In Southland",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/887/Roguing-In-Southland"
+     "url": "https://seasonaljobs.co.nz/887/Roguing-In-Southland",
+     "who": ""
     }
    },
    "556747049c": {
@@ -2610,7 +2789,8 @@
      "posted": "2026-12-22",
      "title": "Housekeeper",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/883/Housekeeper"
+     "url": "https://seasonaljobs.co.nz/883/Housekeeper",
+     "who": ""
     }
    },
    "55d301eed7": {
@@ -2618,12 +2798,15 @@
     "row": {
      "city": "Moutere",
      "employer": "Eggers Hops Limited",
-     "flags": [],
+     "flags": [
+      "rights"
+     ],
      "pay": "$24 an hour",
      "posted": "2026-12-26",
      "title": "Casual Hop Farm Workers Wanted",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/942/Casual-Hop-Farm-Workers-Wanted"
+     "url": "https://seasonaljobs.co.nz/942/Casual-Hop-Farm-Workers-Wanted",
+     "who": "… farming, horticultural or practical work experience is an advantage A valid NZ working visa or the right to work in New Zealand Interested?"
     }
    },
    "5966b2877f": {
@@ -2632,13 +2815,15 @@
      "city": "Te Puke",
      "employer": "Pieters Horticulture",
      "flags": [
-      "noexp"
+      "noexp",
+      "whv"
      ],
      "pay": "$25.87 an hour",
      "posted": "2026-12-21",
      "title": "Kiwifruit Harvest 2027",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/889/Kiwifruit-Harvest-2027"
+     "url": "https://seasonaljobs.co.nz/889/Kiwifruit-Harvest-2027",
+     "who": "A current Working Holiday Visa and an IRD number Your own reliable transport (car or van)."
     }
    },
    "5aacbc802c": {
@@ -2646,12 +2831,15 @@
     "row": {
      "city": "Auckland CBD",
      "employer": "The Conservatory",
-     "flags": [],
+     "flags": [
+      "whv"
+     ],
      "pay": "$25.86 an hour",
      "posted": "2026-12-26",
      "title": "Wait Staff",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/947/Wait-Staff"
+     "url": "https://seasonaljobs.co.nz/947/Wait-Staff",
+     "who": "VALID WORKING HOLIDAY VISA ESSENTIAL The Conservatory bar and restaurant is looking for positive, hard working …"
     }
    },
    "5abc8b9375": {
@@ -2659,12 +2847,15 @@
     "row": {
      "city": "Hanmer Springs",
      "employer": "Insight Infotech Ltd",
-     "flags": [],
+     "flags": [
+      "whv"
+     ],
      "pay": "",
      "posted": "2026-12-17",
      "title": "House Keeper",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/864/House-Keeper"
+     "url": "https://seasonaljobs.co.nz/864/House-Keeper",
+     "who": "… week, (@ $23.95+8% holiday pay) so you must already hold a valid Working Holiday Visa and have an IRD number."
     }
    },
    "5aef5667f1": {
@@ -2677,7 +2868,8 @@
      "posted": "2026-12-09",
      "title": "Wine Ambassador",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/688/Wine-Ambassador"
+     "url": "https://seasonaljobs.co.nz/688/Wine-Ambassador",
+     "who": ""
     }
    },
    "5cd1454864": {
@@ -2686,13 +2878,15 @@
      "city": "Tauranga",
      "employer": "Tradestaff",
      "flags": [
-      "skill"
+      "skill",
+      "rights"
      ],
      "pay": "$26 an hour",
      "posted": "2026-12-17",
      "title": "Skilled Labourer Tauranga",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/807/Skilled-Labourer-Tauranga"
+     "url": "https://seasonaljobs.co.nz/807/Skilled-Labourer-Tauranga",
+     "who": "Working holiday visa holders are welcome!"
     }
    },
    "5dc788b1c3": {
@@ -2701,13 +2895,15 @@
      "city": "Dunedin",
      "employer": "AWF Ltd",
      "flags": [
-      "noexp"
+      "noexp",
+      "rights"
      ],
      "pay": "$23.95 an hour",
      "posted": "2026-12-14",
      "title": "Labouring Jobs In Dunedin",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/755/Labouring-Jobs-In-Dunedin"
+     "url": "https://seasonaljobs.co.nz/755/Labouring-Jobs-In-Dunedin",
+     "who": "… and willingness to work Reliability and a strong work ethic Valid NZ working rights / Working Holiday Visa Ideally, your own reliable transport to get to …"
     }
    },
    "5ed7d3082c": {
@@ -2715,12 +2911,15 @@
     "row": {
      "city": "Kaikoura",
      "employer": "Groper Garage Limited",
-     "flags": [],
+     "flags": [
+      "rights"
+     ],
      "pay": "$25 an hour",
      "posted": "2026-12-15",
      "title": "Front Of House Staff",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/787/Front-Of-House-Staff"
+     "url": "https://seasonaljobs.co.nz/787/Front-Of-House-Staff",
+     "who": "Relevant experience in hospitality A current work visa (for casual applicants) Availability for a minimum of 3 months (4 months …"
     }
    },
    "5f9dc5719a": {
@@ -2739,7 +2938,8 @@
      "posted": "2026-12-07",
      "title": "Carpenters",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/636/Carpenters"
+     "url": "https://seasonaljobs.co.nz/636/Carpenters",
+     "who": ""
     }
    },
    "60e19719f5": {
@@ -2752,7 +2952,8 @@
      "posted": "2026-12-03",
      "title": "Surf Instructor",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/479/Surf-Instructor"
+     "url": "https://seasonaljobs.co.nz/479/Surf-Instructor",
+     "who": ""
     }
    },
    "6199325cc5": {
@@ -2760,12 +2961,15 @@
     "row": {
      "city": "Nine Locations Throughout New Zealand",
      "employer": "XRACE",
-     "flags": [],
+     "flags": [
+      "rights"
+     ],
      "pay": "$25 an hour",
      "posted": "2026-12-10",
      "title": "Event Road Crew New Zealand Tour",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/700/Event-Road-Crew-New-Zealand-Tour"
+     "url": "https://seasonaljobs.co.nz/700/Event-Road-Crew-New-Zealand-Tour",
+     "who": "Has the legal right to work in New Zealand."
     }
    },
    "62bd08bf60": {
@@ -2778,7 +2982,8 @@
      "posted": "2026-12-18",
      "title": "Tongariro Hut Stay Help Wanted",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/860/Tongariro-Hut-Stay-Help-Wanted"
+     "url": "https://seasonaljobs.co.nz/860/Tongariro-Hut-Stay-Help-Wanted",
+     "who": ""
     }
    },
    "632226008b": {
@@ -2793,7 +2998,8 @@
      "posted": "2026-12-23",
      "title": "Housekeeper",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/913/Housekeeper"
+     "url": "https://seasonaljobs.co.nz/913/Housekeeper",
+     "who": ""
     }
    },
    "64b545ec06": {
@@ -2806,7 +3012,8 @@
      "posted": "2026-12-16",
      "title": "Food And Beverage Attendant",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/817/Food-And-Beverage-Attendant"
+     "url": "https://seasonaljobs.co.nz/817/Food-And-Beverage-Attendant",
+     "who": ""
     }
    },
    "652c8a20a7": {
@@ -2819,7 +3026,8 @@
      "posted": "2026-12-22",
      "title": "Casual Park Assistant",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/898/Casual-Park-Assistant"
+     "url": "https://seasonaljobs.co.nz/898/Casual-Park-Assistant",
+     "who": ""
     }
    },
    "65fbe3971a": {
@@ -2828,13 +3036,15 @@
      "city": "Picton",
      "employer": "Seabreeze",
      "flags": [
-      "skill"
+      "skill",
+      "rights"
      ],
      "pay": "$25 an hour",
      "posted": "2026-12-26",
      "title": "Grill Chef / Cook",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/943/Grill-Chef-Cook"
+     "url": "https://seasonaljobs.co.nz/943/Grill-Chef-Cook",
+     "who": "… work well as part of a team Must already have the legal right to work in New Zealand"
     }
    },
    "6ab419cd37": {
@@ -2847,7 +3057,8 @@
      "posted": "2026-12-27",
      "title": "Receptionist Weekly",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/940/Receptionist-Weekly"
+     "url": "https://seasonaljobs.co.nz/940/Receptionist-Weekly",
+     "who": ""
     }
    },
    "6aefe3aa7a": {
@@ -2856,13 +3067,15 @@
      "city": "Upper Moutere",
      "employer": "The Moutere Pub",
      "flags": [
-      "skill"
+      "skill",
+      "rights"
      ],
      "pay": "$30 an hour",
      "posted": "2026-12-13",
      "title": "Chef",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/742/Chef"
+     "url": "https://seasonaljobs.co.nz/742/Chef",
+     "who": "… own transport (we're 20 minutes from Motueka and 30 from Richmond) The right to work in NZ"
     }
    },
    "6c8fde1b19": {
@@ -2875,7 +3088,8 @@
      "posted": "2026-12-07",
      "title": "Holiday Park All-rounder Coupler",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/619/Holiday-Park-All-rounder-Coupler"
+     "url": "https://seasonaljobs.co.nz/619/Holiday-Park-All-rounder-Coupler",
+     "who": ""
     }
    },
    "6db9d5b9dd": {
@@ -2884,13 +3098,15 @@
      "city": "Te Anau",
      "employer": "Ditto",
      "flags": [
-      "skill"
+      "skill",
+      "rights"
      ],
      "pay": "$28 an hour",
      "posted": "2026-12-27",
      "title": "Chef/cook",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/938/Chef-cook"
+     "url": "https://seasonaljobs.co.nz/938/Chef-cook",
+     "who": "… good sense of humour Availability for the next 2–3 months Valid NZ working rights We're looking for someone who knows their way around a kitchen and …"
     }
    },
    "6ddf9014d3": {
@@ -2905,7 +3121,8 @@
      "posted": "2026-12-26",
      "title": "Chefs All Levels",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/932/Chefs-All-Levels"
+     "url": "https://seasonaljobs.co.nz/932/Chefs-All-Levels",
+     "who": ""
     }
    },
    "6f3a85497e": {
@@ -2920,7 +3137,8 @@
      "posted": "2026-11-27",
      "title": "Experienced Chef Needed For One Month, Accommodation And Travel Expenses Covered.",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/463/Experienced-Chef-Needed-For-One-Month-Accommodation-And-Travel-Expenses-Covered-"
+     "url": "https://seasonaljobs.co.nz/463/Experienced-Chef-Needed-For-One-Month-Accommodation-And-Travel-Expenses-Covered-",
+     "who": ""
     }
    },
    "70e6806b59": {
@@ -2935,7 +3153,8 @@
      "posted": "2026-12-25",
      "title": "Housekeeper / Commercial Cleaner",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/929/Housekeeper-Commercial-Cleaner"
+     "url": "https://seasonaljobs.co.nz/929/Housekeeper-Commercial-Cleaner",
+     "who": ""
     }
    },
    "736c811487": {
@@ -2944,13 +3163,15 @@
      "city": "Wellington",
      "employer": "Tradestaff",
      "flags": [
-      "skill"
+      "skill",
+      "rights"
      ],
      "pay": "$28 an hour",
      "posted": "2026-12-16",
      "title": "Electrical T A Wellington",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/810/Electrical-T-A-Wellington"
+     "url": "https://seasonaljobs.co.nz/810/Electrical-T-A-Wellington",
+     "who": "Valid working rights in New Zealand."
     }
    },
    "7404ad1625": {
@@ -2959,13 +3180,15 @@
      "city": "Wanaka",
      "employer": "Two Bulls Limited ta Monkeyfarm",
      "flags": [
-      "skill"
+      "skill",
+      "rights"
      ],
      "pay": "$28 an hour",
      "posted": "2026-12-13",
      "title": "Chef De Partie/cook",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/740/Chef-De-Partie-cook"
+     "url": "https://seasonaljobs.co.nz/740/Chef-De-Partie-cook",
+     "who": "… independently and under pressure Reliable, energetic and a team player Valid NZ working visa or work rights Available to start immediately!"
     }
    },
    "7528d0700c": {
@@ -2978,7 +3201,8 @@
      "posted": "2026-12-22",
      "title": "Housekeeping",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/914/Housekeeping"
+     "url": "https://seasonaljobs.co.nz/914/Housekeeping",
+     "who": ""
     }
    },
    "773ef31a68": {
@@ -2991,7 +3215,8 @@
      "posted": "2026-12-14",
      "title": "Jobs In Tauranga",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/792/Jobs-In-Tauranga"
+     "url": "https://seasonaljobs.co.nz/792/Jobs-In-Tauranga",
+     "who": ""
     }
    },
    "777133a5e7": {
@@ -3006,7 +3231,8 @@
      "posted": "2026-12-08",
      "title": "Wine Bar Chef De Partie",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/679/Wine-Bar-Chef-De-Partie"
+     "url": "https://seasonaljobs.co.nz/679/Wine-Bar-Chef-De-Partie",
+     "who": ""
     }
    },
    "77d1842fe2": {
@@ -3021,7 +3247,8 @@
      "posted": "2026-12-22",
      "title": "Bar Staff",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/902/Bar-Staff"
+     "url": "https://seasonaljobs.co.nz/902/Bar-Staff",
+     "who": ""
     }
    },
    "79a65d2500": {
@@ -3034,7 +3261,8 @@
      "posted": "2026-12-15",
      "title": "Housekeeping Professional",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/784/Housekeeping-Professional"
+     "url": "https://seasonaljobs.co.nz/784/Housekeeping-Professional",
+     "who": ""
     }
    },
    "7c3959c7a3": {
@@ -3049,7 +3277,8 @@
      "posted": "2026-12-02",
      "title": "Cafe Chef",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/505/Cafe-Chef"
+     "url": "https://seasonaljobs.co.nz/505/Cafe-Chef",
+     "who": "We’re also happy to consider someone on a Working Holiday Visa (WHV) who would like to spend the summer in Nelson."
     }
    },
    "7d9b3a6274": {
@@ -3058,13 +3287,15 @@
      "city": "Fox Glacier",
      "employer": "Bella Vista Motel",
      "flags": [
-      "noexp"
+      "noexp",
+      "rights"
      ],
      "pay": "$26.50 an hour",
      "posted": "2026-12-22",
      "title": "Motel Cleaners",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/917/Motel-Cleaners"
+     "url": "https://seasonaljobs.co.nz/917/Motel-Cleaners",
+     "who": "All applicants must be eligible to work in NZ and have an IRD tax number."
     }
    },
    "7e9eb41cb5": {
@@ -3072,12 +3303,15 @@
     "row": {
      "city": "Queenstown",
      "employer": "Ferg Foods",
-     "flags": [],
+     "flags": [
+      "rights"
+     ],
      "pay": "",
      "posted": "2026-12-07",
      "title": "Fergburger Kitchen Roles",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/627/Fergburger-Kitchen-Roles"
+     "url": "https://seasonaljobs.co.nz/627/Fergburger-Kitchen-Roles",
+     "who": "Visa: Working Holiday Visa holders are encouraged to apply, provided you have the appropriate right to work in New Zealand."
     }
    },
    "7eeabdd785": {
@@ -3092,7 +3326,8 @@
      "posted": "2026-12-18",
      "title": "Restaurant Supervisor",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/870/Restaurant-Supervisor"
+     "url": "https://seasonaljobs.co.nz/870/Restaurant-Supervisor",
+     "who": ""
     }
    },
    "7fd156608f": {
@@ -3100,12 +3335,15 @@
     "row": {
      "city": "Naseby",
      "employer": "Royal Hotel Naseby",
-     "flags": [],
+     "flags": [
+      "residents"
+     ],
      "pay": "$27 an hour",
      "posted": "2026-12-27",
      "title": "Kitchen Hand And Accommodation",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/941/Kitchen-Hand-And-Accommodation"
+     "url": "https://seasonaljobs.co.nz/941/Kitchen-Hand-And-Accommodation",
+     "who": "Must already be a New Zealand resident."
     }
    },
    "808f0912bd": {
@@ -3118,7 +3356,8 @@
      "posted": "2026-12-12",
      "title": "Housekeeper",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/713/Housekeeper"
+     "url": "https://seasonaljobs.co.nz/713/Housekeeper",
+     "who": ""
     }
    },
    "81ab96b0fe": {
@@ -3131,7 +3370,8 @@
      "posted": "2026-12-20",
      "title": "Summer Housekeeping Roles - Starts Available - 11.01.2027",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/873/Summer-Housekeeping-Roles-Starts-Available-11-01-2027"
+     "url": "https://seasonaljobs.co.nz/873/Summer-Housekeeping-Roles-Starts-Available-11-01-2027",
+     "who": ""
     }
    },
    "824fc796e1": {
@@ -3146,7 +3386,8 @@
      "posted": "2026-12-21",
      "title": "Tree Husbandry Orchard Work - Ashburton",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/872/Tree-Husbandry-Orchard-Work-Ashburton"
+     "url": "https://seasonaljobs.co.nz/872/Tree-Husbandry-Orchard-Work-Ashburton",
+     "who": ""
     }
    },
    "8261c1f865": {
@@ -3155,13 +3396,15 @@
      "city": "Wanaka",
      "employer": "MJ Hospo Co Ltd.",
      "flags": [
-      "skill"
+      "skill",
+      "rights"
      ],
      "pay": "",
      "posted": "2026-11-22",
      "title": "Experienced Cook / Kitchen Assistant",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/440/Experienced-Cook-Kitchen-Assistant"
+     "url": "https://seasonaljobs.co.nz/440/Experienced-Cook-Kitchen-Assistant",
+     "who": "… and team player attitude A passion for Mexican street food Valid NZ working rights About Burrito Craft: Since 2015, we’ve been serving flavour-packed burritos in Wanaka."
     }
    },
    "8261d1b7d0": {
@@ -3170,13 +3413,15 @@
      "city": "Hawkes Bay",
      "employer": "Tradestaff",
      "flags": [
-      "skill"
+      "skill",
+      "rights"
      ],
      "pay": "$27 an hour",
      "posted": "2026-12-16",
      "title": "Electrical T A Hawkes Bay",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/809/Electrical-T-A-Hawkes-Bay"
+     "url": "https://seasonaljobs.co.nz/809/Electrical-T-A-Hawkes-Bay",
+     "who": "Valid working rights in New Zealand."
     }
    },
    "82acb24844": {
@@ -3185,13 +3430,15 @@
      "city": "Waiheke Island",
      "employer": "Waiheke Distilling Co",
      "flags": [
-      "skill"
+      "skill",
+      "nosponsor"
      ],
      "pay": "$26 an hour",
      "posted": "2026-12-22",
      "title": "Assistant Manager Front Of House",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/878/Assistant-Manager-Front-Of-House"
+     "url": "https://seasonaljobs.co.nz/878/Assistant-Manager-Front-Of-House",
+     "who": "We don't offer sponsorship, therefore will need full working rights."
     }
    },
    "86d48f85f3": {
@@ -3204,7 +3451,8 @@
      "posted": "2026-12-26",
      "title": "Couple Or 2 Friends Foh",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/928/Couple-Or-2-Friends-Foh"
+     "url": "https://seasonaljobs.co.nz/928/Couple-Or-2-Friends-Foh",
+     "who": ""
     }
    },
    "87784a5877": {
@@ -3212,12 +3460,15 @@
     "row": {
      "city": "Queenstown",
      "employer": "Jones land management",
-     "flags": [],
+     "flags": [
+      "rights"
+     ],
      "pay": "$28 an hour",
      "posted": "2026-12-07",
      "title": "Gardeners Landscapers Wanted",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/659/Gardeners-Landscapers-Wanted"
+     "url": "https://seasonaljobs.co.nz/659/Gardeners-Landscapers-Wanted",
+     "who": "The right to work in New Zealand."
     }
    },
    "879433bb9a": {
@@ -3226,13 +3477,15 @@
      "city": "Kaikoura",
      "employer": "Groper Garage Limited",
      "flags": [
-      "skill"
+      "skill",
+      "rights"
      ],
      "pay": "",
      "posted": "2026-11-30",
      "title": "Chef/cook",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/469/Chef-cook"
+     "url": "https://seasonaljobs.co.nz/469/Chef-cook",
+     "who": "Must have NZ residency or a valid NZ work visa Pay based on experience 27-32/hour + 8% holiday pay Location: 50 West end Kaikōura"
     }
    },
    "87e521c053": {
@@ -3245,7 +3498,8 @@
      "posted": "2026-12-17",
      "title": "Kitchenhand",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/842/Kitchenhand"
+     "url": "https://seasonaljobs.co.nz/842/Kitchenhand",
+     "who": ""
     }
    },
    "8ab921326e": {
@@ -3260,7 +3514,8 @@
      "posted": "2026-12-15",
      "title": "Tradespeople Wanted Christchurch",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/830/Tradespeople-Wanted-Christchurch"
+     "url": "https://seasonaljobs.co.nz/830/Tradespeople-Wanted-Christchurch",
+     "who": ""
     }
    },
    "8acd4b8b78": {
@@ -3273,7 +3528,8 @@
      "posted": "2026-12-08",
      "title": "Apple Thinning Central Otago",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/668/Apple-Thinning-Central-Otago"
+     "url": "https://seasonaljobs.co.nz/668/Apple-Thinning-Central-Otago",
+     "who": ""
     }
    },
    "8c0b0f6123": {
@@ -3288,7 +3544,8 @@
      "posted": "2026-12-16",
      "title": "Scaffolding Labourers Taupo",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/804/Scaffolding-Labourers-Taupo"
+     "url": "https://seasonaljobs.co.nz/804/Scaffolding-Labourers-Taupo",
+     "who": ""
     }
    },
    "8cb36c411a": {
@@ -3303,7 +3560,8 @@
      "posted": "2026-12-09",
      "title": "Pizza Chef",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/663/Pizza-Chef"
+     "url": "https://seasonaljobs.co.nz/663/Pizza-Chef",
+     "who": ""
     }
    },
    "8d71f10603": {
@@ -3318,7 +3576,8 @@
      "posted": "2026-12-15",
      "title": "Carpenters Wanted Tauranga",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/824/Carpenters-Wanted-Tauranga"
+     "url": "https://seasonaljobs.co.nz/824/Carpenters-Wanted-Tauranga",
+     "who": ""
     }
    },
    "8e36cafbbe": {
@@ -3327,13 +3586,15 @@
      "city": "Wanaka",
      "employer": "MJ Hospo Co Ltd.",
      "flags": [
-      "skill"
+      "skill",
+      "rights"
      ],
      "pay": "",
      "posted": "2026-12-09",
      "title": "Experienced Cook / Kitchen Assistant",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/664/Experienced-Cook-Kitchen-Assistant"
+     "url": "https://seasonaljobs.co.nz/664/Experienced-Cook-Kitchen-Assistant",
+     "who": "… and team player attitude A passion for Mexican street food Valid NZ working rights About Burrito Craft: Since 2015, we’ve been serving flavour-packed burritos in Wanaka."
     }
    },
    "916f1dca06": {
@@ -3346,7 +3607,8 @@
      "posted": "2026-12-04",
      "title": "Vehicle Groomer / Cleaner",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/483/Vehicle-Groomer-Cleaner"
+     "url": "https://seasonaljobs.co.nz/483/Vehicle-Groomer-Cleaner",
+     "who": ""
     }
    },
    "91842e8e36": {
@@ -3359,7 +3621,8 @@
      "posted": "2026-12-15",
      "title": "Dishwasher/kitchenhand",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/800/Dishwasher-kitchenhand"
+     "url": "https://seasonaljobs.co.nz/800/Dishwasher-kitchenhand",
+     "who": ""
     }
    },
    "937f61c1f2": {
@@ -3374,7 +3637,8 @@
      "posted": "2026-12-15",
      "title": "Solar/electrical Work Tauranga",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/823/Solar-electrical-Work-Tauranga"
+     "url": "https://seasonaljobs.co.nz/823/Solar-electrical-Work-Tauranga",
+     "who": "Perfect for backpackers, working holiday makers, and overseas-qualified electricians."
     }
    },
    "94c42845e1": {
@@ -3387,7 +3651,8 @@
      "posted": "2026-12-01",
      "title": "House Assistant",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/579/House-Assistant"
+     "url": "https://seasonaljobs.co.nz/579/House-Assistant",
+     "who": ""
     }
    },
    "94fa54112f": {
@@ -3400,7 +3665,8 @@
      "posted": "2026-12-01",
      "title": "General Labourer",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/519/General-Labourer"
+     "url": "https://seasonaljobs.co.nz/519/General-Labourer",
+     "who": ""
     }
    },
    "95d9a39468": {
@@ -3415,7 +3681,8 @@
      "posted": "2026-12-25",
      "title": "Secure Now Your Job For March",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/922/Secure-Now-Your-Job-For-March"
+     "url": "https://seasonaljobs.co.nz/922/Secure-Now-Your-Job-For-March",
+     "who": ""
     }
    },
    "96050a0a32": {
@@ -3428,7 +3695,8 @@
      "posted": "2026-12-22",
      "title": "Barista",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/877/Barista"
+     "url": "https://seasonaljobs.co.nz/877/Barista",
+     "who": ""
     }
    },
    "9613bb4127": {
@@ -3436,12 +3704,15 @@
     "row": {
      "city": "Lake Tekapo",
      "employer": "Go Tekapo",
-     "flags": [],
+     "flags": [
+      "visa"
+     ],
      "pay": "$25 an hour",
      "posted": "2026-12-16",
      "title": "Bilingual Tour Guide/cs Role",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/834/Bilingual-Tour-Guide-cs-Role"
+     "url": "https://seasonaljobs.co.nz/834/Bilingual-Tour-Guide-cs-Role",
+     "who": "Can sponsor a work visa for the right candidate."
     }
    },
    "99507a42a0": {
@@ -3449,12 +3720,15 @@
     "row": {
      "city": "Taihape",
      "employer": "Gretna Hotel Taihape",
-     "flags": [],
+     "flags": [
+      "rights"
+     ],
      "pay": "",
      "posted": "2026-11-19",
      "title": "Bar & Restaurant Staff",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/435/Bar-Restaurant-Staff"
+     "url": "https://seasonaljobs.co.nz/435/Bar-Restaurant-Staff",
+     "who": "A valid New Zealand Working Holiday Visa (or current work rights)."
     }
    },
    "99dec44c09": {
@@ -3467,7 +3741,8 @@
      "posted": "2026-12-27",
      "title": "Wellington Motel Cleaner Needed",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/945/Wellington-Motel-Cleaner-Needed"
+     "url": "https://seasonaljobs.co.nz/945/Wellington-Motel-Cleaner-Needed",
+     "who": ""
     }
    },
    "9a2be288bf": {
@@ -3482,7 +3757,8 @@
      "posted": "2026-12-26",
      "title": "Organise Now Your Packhouse Job",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/948/Organise-Now-Your-Packhouse-Job"
+     "url": "https://seasonaljobs.co.nz/948/Organise-Now-Your-Packhouse-Job",
+     "who": ""
     }
    },
    "9a4b21120c": {
@@ -3499,7 +3775,8 @@
      "posted": "2026-12-15",
      "title": "Event Work The Coro Classic",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/818/Event-Work-The-Coro-Classic"
+     "url": "https://seasonaljobs.co.nz/818/Event-Work-The-Coro-Classic",
+     "who": ""
     }
    },
    "9ccc157831": {
@@ -3512,7 +3789,8 @@
      "posted": "2026-12-15",
      "title": "Kitchen Hand Dishwasher",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/838/Kitchen-Hand-Dishwasher"
+     "url": "https://seasonaljobs.co.nz/838/Kitchen-Hand-Dishwasher",
+     "who": ""
     }
    },
    "9d990ed037": {
@@ -3525,7 +3803,8 @@
      "posted": "2026-11-30",
      "title": "Kitchen Handc - Food Truck",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/470/Kitchen-Handc-Food-Truck"
+     "url": "https://seasonaljobs.co.nz/470/Kitchen-Handc-Food-Truck",
+     "who": ""
     }
    },
    "9e4da00c30": {
@@ -3534,13 +3813,15 @@
      "city": "Wellington",
      "employer": "Tradestaff",
      "flags": [
-      "skill"
+      "skill",
+      "rights"
      ],
      "pay": "$28 an hour",
      "posted": "2026-12-15",
      "title": "Hammerhand Wellington",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/778/Hammerhand-Wellington"
+     "url": "https://seasonaljobs.co.nz/778/Hammerhand-Wellington",
+     "who": "A valid visa allowing you to work in New Zealand."
     }
    },
    "9e6abc68b3": {
@@ -3548,12 +3829,15 @@
     "row": {
      "city": "Franz Josef",
      "employer": "Haka House Hostels",
-     "flags": [],
+     "flags": [
+      "rights"
+     ],
      "pay": "$24 an hour",
      "posted": "2026-12-20",
      "title": "Host / Housekeeper Franz Josef",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/875/Host-Housekeeper-Franz-Josef"
+     "url": "https://seasonaljobs.co.nz/875/Host-Housekeeper-Franz-Josef",
+     "who": "… pride in their work Can work evenings and weekends Holds a valid NZ passport or work visa"
     }
    },
    "9eb5d8b2da": {
@@ -3566,7 +3850,8 @@
      "posted": "2026-12-12",
      "title": "Cafe Attendant",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/746/Cafe-Attendant"
+     "url": "https://seasonaljobs.co.nz/746/Cafe-Attendant",
+     "who": ""
     }
    },
    "9fb49d2750": {
@@ -3575,13 +3860,15 @@
      "city": "Rotorua",
      "employer": "Tradestaff",
      "flags": [
-      "skill"
+      "skill",
+      "rights"
      ],
      "pay": "$28 an hour",
      "posted": "2026-12-16",
      "title": "Tradespeople Rotorua",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/779/Tradespeople-Rotorua"
+     "url": "https://seasonaljobs.co.nz/779/Tradespeople-Rotorua",
+     "who": "Valid working rights in New Zealand."
     }
    },
    "a50fcb3774": {
@@ -3590,13 +3877,15 @@
      "city": "Twizel",
      "employer": "Poppies cafe",
      "flags": [
-      "skill"
+      "skill",
+      "rights"
      ],
      "pay": "$27 an hour",
      "posted": "2026-12-25",
      "title": "Chef 40+hours Per Week",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/933/Chef-40-hours-Per-Week"
+     "url": "https://seasonaljobs.co.nz/933/Chef-40-hours-Per-Week",
+     "who": "Applicants unless New Zealand / Aus Citizens or Residents will need to have proof of a current/vaild NZ working visa to be considered."
     }
    },
    "a6e321f0f3": {
@@ -3609,7 +3898,8 @@
      "posted": "2026-12-17",
      "title": "Front Of House 25 Degrees",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/843/Front-Of-House-25-Degrees"
+     "url": "https://seasonaljobs.co.nz/843/Front-Of-House-25-Degrees",
+     "who": ""
     }
    },
    "a7cbac8115": {
@@ -3624,7 +3914,8 @@
      "posted": "2026-12-14",
      "title": "Fruit/confectionery Shop Market",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/799/Fruit-confectionery-Shop-Market"
+     "url": "https://seasonaljobs.co.nz/799/Fruit-confectionery-Shop-Market",
+     "who": ""
     }
    },
    "a938cf27b2": {
@@ -3639,7 +3930,8 @@
      "posted": "2026-12-15",
      "title": "Hammerhands/carpenters Christchurch",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/829/Hammerhands-carpenters-Christchurch"
+     "url": "https://seasonaljobs.co.nz/829/Hammerhands-carpenters-Christchurch",
+     "who": "Perfect for backpackers, travellers and working holiday workers."
     }
    },
    "aa70d898c6": {
@@ -3654,7 +3946,8 @@
      "posted": "2026-12-10",
      "title": "Electrician",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/707/Electrician"
+     "url": "https://seasonaljobs.co.nz/707/Electrician",
+     "who": ""
     }
    },
    "ac0ca87d00": {
@@ -3669,7 +3962,8 @@
      "posted": "2026-12-16",
      "title": "Cleaning Technician",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/831/Cleaning-Technician"
+     "url": "https://seasonaljobs.co.nz/831/Cleaning-Technician",
+     "who": ""
     }
    },
    "ac12dfdc8b": {
@@ -3682,7 +3976,8 @@
      "posted": "2026-12-10",
      "title": "Foh/ Bartender",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/699/Foh-Bartender"
+     "url": "https://seasonaljobs.co.nz/699/Foh-Bartender",
+     "who": ""
     }
    },
    "aee25e34d0": {
@@ -3690,12 +3985,15 @@
     "row": {
      "city": "Dunedin",
      "employer": "Manor on the Park",
-     "flags": [],
+     "flags": [
+      "whv"
+     ],
      "pay": "",
      "posted": "2026-12-19",
      "title": "Hostel Cleaner",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/881/Hostel-Cleaner"
+     "url": "https://seasonaljobs.co.nz/881/Hostel-Cleaner",
+     "who": "Under the new Government rules this is a paid job, so you must already hold a valid Working Holiday Visa and have an IRD number."
     }
    },
    "aee5dd3acc": {
@@ -3710,7 +4008,8 @@
      "posted": "2026-11-29",
      "title": "Tractor Driver/farm & Packhouse Worker",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/473/Tractor-Driver-farm-Packhouse-Worker"
+     "url": "https://seasonaljobs.co.nz/473/Tractor-Driver-farm-Packhouse-Worker",
+     "who": ""
     }
    },
    "b01253bf31": {
@@ -3725,7 +4024,8 @@
      "posted": "2026-12-25",
      "title": "Chef",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/930/Chef"
+     "url": "https://seasonaljobs.co.nz/930/Chef",
+     "who": ""
     }
    },
    "b036de9408": {
@@ -3734,13 +4034,15 @@
      "city": "Canterbury",
      "employer": "BB Dairies",
      "flags": [
-      "noexp"
+      "noexp",
+      "rights"
      ],
      "pay": "$27 an hour",
      "posted": "2026-12-26",
      "title": "Farm Assistant",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/946/Farm-Assistant"
+     "url": "https://seasonaljobs.co.nz/946/Farm-Assistant",
+     "who": "Applicants must hold a valid visa that allows you to work."
     }
    },
    "b1af806eb5": {
@@ -3753,7 +4055,8 @@
      "posted": "2026-11-17",
      "title": "Room Attendant/housekeeper - 24.00 Per Hour + 8% Holiday Pay",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/425/Room-Attendant-housekeeper-24-00-Per-Hour-8-Holiday-Pay"
+     "url": "https://seasonaljobs.co.nz/425/Room-Attendant-housekeeper-24-00-Per-Hour-8-Holiday-Pay",
+     "who": ""
     }
    },
    "b32b6919a5": {
@@ -3761,12 +4064,15 @@
     "row": {
      "city": "Te Anau",
      "employer": "Miles Better Pies",
-     "flags": [],
+     "flags": [
+      "rights"
+     ],
      "pay": "$30 an hour",
      "posted": "2026-12-15",
      "title": "Cafe Worker",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/789/Cafe-Worker"
+     "url": "https://seasonaljobs.co.nz/789/Cafe-Worker",
+     "who": "Must have the legal right to work in New Zealand."
     }
    },
    "b3dbaf078f": {
@@ -3779,7 +4085,8 @@
      "posted": "2026-12-14",
      "title": "Hostel Assistant",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/762/Hostel-Assistant"
+     "url": "https://seasonaljobs.co.nz/762/Hostel-Assistant",
+     "who": ""
     }
    },
    "b419ed711f": {
@@ -3792,7 +4099,8 @@
      "posted": "2026-12-17",
      "title": "Waitress / Bartender",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/851/Waitress-Bartender"
+     "url": "https://seasonaljobs.co.nz/851/Waitress-Bartender",
+     "who": ""
     }
    },
    "b7bfa24a3c": {
@@ -3805,7 +4113,8 @@
      "posted": "2026-12-16",
      "title": "Holiday Park Allrounder",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/815/Holiday-Park-Allrounder"
+     "url": "https://seasonaljobs.co.nz/815/Holiday-Park-Allrounder",
+     "who": ""
     }
    },
    "b807b2495c": {
@@ -3818,7 +4127,8 @@
      "posted": "2026-12-13",
      "title": "Cafe Job On Salmon Fishing Farm",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/724/Cafe-Job-On-Salmon-Fishing-Farm"
+     "url": "https://seasonaljobs.co.nz/724/Cafe-Job-On-Salmon-Fishing-Farm",
+     "who": ""
     }
    },
    "b8361a7ee1": {
@@ -3827,13 +4137,15 @@
      "city": "Picton",
      "employer": "New Zealand Job Finder",
      "flags": [
-      "skill"
+      "skill",
+      "rights"
      ],
      "pay": "",
      "posted": "2026-11-18",
      "title": "Admin/PA/Booking Agent",
      "until": "2027-04-30",
-     "url": "https://seasonaljobs.co.nz/428/Admin-PA-Booking-Agent"
+     "url": "https://seasonaljobs.co.nz/428/Admin-PA-Booking-Agent",
+     "who": "Applicants must hold a valid NZ work visa or be a NZ resident/citizen"
     }
    },
    "b87e7ae9f2": {
@@ -3841,12 +4153,15 @@
     "row": {
      "city": "Auckland",
      "employer": "Quinn Staff Recruiters",
-     "flags": [],
+     "flags": [
+      "rights"
+     ],
      "pay": "$27 an hour",
      "posted": "2026-12-22",
      "title": "Backpackers Wanted Insurance",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/895/Backpackers-Wanted-Insurance"
+     "url": "https://seasonaljobs.co.nz/895/Backpackers-Wanted-Insurance",
+     "who": "… communication skills Confidence working with clients and computer systems Valid New Zealand working rights Availability for temporary assignments You enjoy the travelling."
     }
    },
    "b8a8a85c38": {
@@ -3854,12 +4169,15 @@
     "row": {
      "city": "Picton",
      "employer": "Sequoia Lodge Backpackers",
-     "flags": [],
+     "flags": [
+      "whv"
+     ],
      "pay": "$24.52 an hour",
      "posted": "2026-12-19",
      "title": "Housekeeping Staff",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/871/Housekeeping-Staff"
+     "url": "https://seasonaljobs.co.nz/871/Housekeeping-Staff",
+     "who": "You will require a working holiday visa & have an IRD number."
     }
    },
    "bad8df3989": {
@@ -3867,12 +4185,15 @@
     "row": {
      "city": "Gisborne",
      "employer": "Wi Pere Trust",
-     "flags": [],
+     "flags": [
+      "rights"
+     ],
      "pay": "$26 an hour",
      "posted": "2026-12-21",
      "title": "Seasonal Workers 05/01/2027",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/885/Seasonal-Workers-05-01-2027"
+     "url": "https://seasonaljobs.co.nz/885/Seasonal-Workers-05-01-2027",
+     "who": "Applicants must have the right to work in New Zealand."
     }
    },
    "bbe995e977": {
@@ -3881,13 +4202,15 @@
      "city": "Taupo",
      "employer": "Tradestaff",
      "flags": [
-      "skill"
+      "skill",
+      "rights"
      ],
      "pay": "$26 an hour",
      "posted": "2026-12-15",
      "title": "Electrical Trade Assistants Taupo",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/781/Electrical-Trade-Assistants-Taupo"
+     "url": "https://seasonaljobs.co.nz/781/Electrical-Trade-Assistants-Taupo",
+     "who": "… preferred Physically fit & hands-on attitude Great communicator and team player Valid working rights in NZ Own transport preferred Travelling NZ?"
     }
    },
    "bca8082f8a": {
@@ -3900,7 +4223,8 @@
      "posted": "2026-11-24",
      "title": "Holiday Park All Rounds",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/450/Holiday-Park-All-Rounds"
+     "url": "https://seasonaljobs.co.nz/450/Holiday-Park-All-Rounds",
+     "who": ""
     }
    },
    "bd14f3b2e8": {
@@ -3909,13 +4233,16 @@
      "city": "Haast",
      "employer": "Wilderness Lodges of New Zealand",
      "flags": [
-      "skill"
+      "skill",
+      "rights",
+      "nosponsor"
      ],
      "pay": "",
      "posted": "2026-12-11",
      "title": "Chef De Partie",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/714/Chef-De-Partie"
+     "url": "https://seasonaljobs.co.nz/714/Chef-De-Partie",
+     "who": "Important: Applicants must already have the legal right to work in New Zealand. Unfortunately, we cannot offer visa sponsorship."
     }
    },
    "bea30f2e83": {
@@ -3930,7 +4257,8 @@
      "posted": "2026-12-17",
      "title": "Lavender Farm And Wilding Pine Crew",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/854/Lavender-Farm-And-Wilding-Pine-Crew"
+     "url": "https://seasonaljobs.co.nz/854/Lavender-Farm-And-Wilding-Pine-Crew",
+     "who": ""
     }
    },
    "c0988a810c": {
@@ -3945,7 +4273,8 @@
      "posted": "2026-11-24",
      "title": "Cafe Chef",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/451/Cafe-Chef"
+     "url": "https://seasonaljobs.co.nz/451/Cafe-Chef",
+     "who": ""
     }
    },
    "c23cdad469": {
@@ -3960,7 +4289,8 @@
      "posted": "2026-12-25",
      "title": "Chef De Partie",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/925/Chef-De-Partie"
+     "url": "https://seasonaljobs.co.nz/925/Chef-De-Partie",
+     "who": ""
     }
    },
    "c280b1bcff": {
@@ -3973,7 +4303,8 @@
      "posted": "2026-12-16",
      "title": "New Family Member Wanted",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/856/New-Family-Member-Wanted"
+     "url": "https://seasonaljobs.co.nz/856/New-Family-Member-Wanted",
+     "who": ""
     }
    },
    "c37a78c147": {
@@ -3986,7 +4317,8 @@
      "posted": "2026-11-23",
      "title": "Kitchen Hand",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/454/Kitchen-Hand"
+     "url": "https://seasonaljobs.co.nz/454/Kitchen-Hand",
+     "who": ""
     }
    },
    "c41b4d5b80": {
@@ -3999,7 +4331,8 @@
      "posted": "2026-12-17",
      "title": "Restaurant Jobs In Te Anau",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/855/Restaurant-Jobs-In-Te-Anau"
+     "url": "https://seasonaljobs.co.nz/855/Restaurant-Jobs-In-Te-Anau",
+     "who": ""
     }
    },
    "c4cf12e8ef": {
@@ -4012,7 +4345,8 @@
      "posted": "2026-11-22",
      "title": "Front Office Porter",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/448/Front-Office-Porter"
+     "url": "https://seasonaljobs.co.nz/448/Front-Office-Porter",
+     "who": ""
     }
    },
    "c72c77f90c": {
@@ -4025,7 +4359,8 @@
      "posted": "2026-12-26",
      "title": "Front Of House",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/949/Front-Of-House"
+     "url": "https://seasonaljobs.co.nz/949/Front-Of-House",
+     "who": ""
     }
    },
    "c8a3d79bb0": {
@@ -4038,7 +4373,8 @@
      "posted": "2026-12-22",
      "title": "Housekeeper",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/920/Housekeeper"
+     "url": "https://seasonaljobs.co.nz/920/Housekeeper",
+     "who": ""
     }
    },
    "c95cbb400e": {
@@ -4053,7 +4389,8 @@
      "posted": "2026-12-10",
      "title": "Engineer For Hop Harvest",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/685/Engineer-For-Hop-Harvest"
+     "url": "https://seasonaljobs.co.nz/685/Engineer-For-Hop-Harvest",
+     "who": ""
     }
    },
    "c97114b889": {
@@ -4066,7 +4403,8 @@
      "posted": "2026-12-12",
      "title": "Waitstaff Summer Job Luxury Lodge",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/743/Waitstaff-Summer-Job-Luxury-Lodge"
+     "url": "https://seasonaljobs.co.nz/743/Waitstaff-Summer-Job-Luxury-Lodge",
+     "who": ""
     }
    },
    "ca42384aa0": {
@@ -4075,13 +4413,15 @@
      "city": "Twizel",
      "employer": "Pako International",
      "flags": [
-      "skill"
+      "skill",
+      "visa"
      ],
      "pay": "",
      "posted": "2026-12-04",
      "title": "Baker/pastry Chef",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/482/Baker-pastry-Chef"
+     "url": "https://seasonaljobs.co.nz/482/Baker-pastry-Chef",
+     "who": "Sponsorship for AEW Visa available for the right candidate."
     }
    },
    "cd018c2f9f": {
@@ -4089,12 +4429,15 @@
     "row": {
      "city": "Central Otago Near Ranfurly",
      "employer": "Penny Royal",
-     "flags": [],
+     "flags": [
+      "rights"
+     ],
      "pay": "",
      "posted": "2026-12-06",
      "title": "Farm Assistant - General Farmand",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/625/Farm-Assistant-General-Farmand"
+     "url": "https://seasonaljobs.co.nz/625/Farm-Assistant-General-Farmand",
+     "who": "You need to be in NZ and have a legal right to work here."
     }
    },
    "cda790fbe0": {
@@ -4109,7 +4452,8 @@
      "posted": "2026-12-22",
      "title": "2nd Chef",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/901/2nd-Chef"
+     "url": "https://seasonaljobs.co.nz/901/2nd-Chef",
+     "who": ""
     }
    },
    "cdc0c8c57a": {
@@ -4122,7 +4466,8 @@
      "posted": "2026-12-17",
      "title": "Housekeeper",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/803/Housekeeper"
+     "url": "https://seasonaljobs.co.nz/803/Housekeeper",
+     "who": ""
     }
    },
    "cef0ffde23": {
@@ -4137,7 +4482,8 @@
      "posted": "2026-12-10",
      "title": "Laundry Worker",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/684/Laundry-Worker"
+     "url": "https://seasonaljobs.co.nz/684/Laundry-Worker",
+     "who": ""
     }
    },
    "d019c92c31": {
@@ -4145,12 +4491,15 @@
     "row": {
      "city": "Hawkes Bay",
      "employer": "Tradestaff",
-     "flags": [],
+     "flags": [
+      "rights"
+     ],
      "pay": "$26 an hour",
      "posted": "2026-12-17",
      "title": "Civil Labourer Hawkes Bay",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/806/Civil-Labourer-Hawkes-Bay"
+     "url": "https://seasonaljobs.co.nz/806/Civil-Labourer-Hawkes-Bay",
+     "who": "Working holiday visa holders are welcome!"
     }
    },
    "d2a4c89136": {
@@ -4159,13 +4508,16 @@
      "city": "Napier",
      "employer": "Tennyson Trading Company Ltd",
      "flags": [
-      "skill"
+      "skill",
+      "visa",
+      "rights"
      ],
      "pay": "$27 an hour",
      "posted": "2026-12-17",
      "title": "Chef De Partie",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/846/Chef-De-Partie"
+     "url": "https://seasonaljobs.co.nz/846/Chef-De-Partie",
+     "who": "We Offer A permanent or 3 month contract Potential sponsorship for long term visa Guaranteed 40 hours work per week Consistent roster"
     }
    },
    "d488236c9c": {
@@ -4173,12 +4525,15 @@
     "row": {
      "city": "Kaikōura",
      "employer": "The Kaikoura Seafood Bbq",
-     "flags": [],
+     "flags": [
+      "rights"
+     ],
      "pay": "",
      "posted": "2026-12-01",
      "title": "Customer Service/food Runner Kaikōura Seafood Bbq",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/475/Customer-Service-food-Runner-Kaik-ura-Seafood-Bbq"
+     "url": "https://seasonaljobs.co.nz/475/Customer-Service-food-Runner-Kaik-ura-Seafood-Bbq",
+     "who": "Applicants must have valid New Zealand working rights."
     }
    },
    "d4ab56cf15": {
@@ -4191,7 +4546,8 @@
      "posted": "2026-12-16",
      "title": "Milking Cows Assistant Needed",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/812/Milking-Cows-Assistant-Needed"
+     "url": "https://seasonaljobs.co.nz/812/Milking-Cows-Assistant-Needed",
+     "who": ""
     }
    },
    "d4efcd0ad5": {
@@ -4200,13 +4556,15 @@
      "city": "Kaikoura",
      "employer": "Coopers Catch Kaikoura Ltd",
      "flags": [
-      "noexp"
+      "noexp",
+      "rights"
      ],
      "pay": "",
      "posted": "2026-12-14",
      "title": "Kitchen Crew – Busy, Award-winning Fish & Chips Shop In Kaikōura (immediate Start)",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/730/Kitchen-Crew-Busy-Award-winning-Fish-Chips-Shop-In-Kaik-ura-immediate-Start-"
+     "url": "https://seasonaljobs.co.nz/730/Kitchen-Crew-Busy-Award-winning-Fish-Chips-Shop-In-Kaik-ura-immediate-Start-",
+     "who": "Valid NZ working holiday visa (or NZ residency) and an IRD number."
     }
    },
    "d5f2668ce4": {
@@ -4219,7 +4577,8 @@
      "posted": "2026-12-08",
      "title": "Swimming",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/667/Swimming"
+     "url": "https://seasonaljobs.co.nz/667/Swimming",
+     "who": ""
     }
    },
    "d929fbf6e4": {
@@ -4227,12 +4586,15 @@
     "row": {
      "city": "Kaikoura",
      "employer": "Alpine Pacific Holiday Park",
-     "flags": [],
+     "flags": [
+      "rights"
+     ],
      "pay": "$25 an hour",
      "posted": "2026-12-15",
      "title": "Housekeeper",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/777/Housekeeper"
+     "url": "https://seasonaljobs.co.nz/777/Housekeeper",
+     "who": "Must hold a valid New Zealand passport or work visa A good level of English and a positive attitude Interested?"
     }
    },
    "d9dcb8e4ac": {
@@ -4245,7 +4607,8 @@
      "posted": "2026-12-27",
      "title": "Cleaner/commercial Housekeeper",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/939/Cleaner-commercial-Housekeeper"
+     "url": "https://seasonaljobs.co.nz/939/Cleaner-commercial-Housekeeper",
+     "who": ""
     }
    },
    "dc961d1ab4": {
@@ -4258,7 +4621,8 @@
      "posted": "2026-11-16",
      "title": "Shop Fit Out Labourer New Plymouth",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/422/Shop-Fit-Out-Labourer-New-Plymouth"
+     "url": "https://seasonaljobs.co.nz/422/Shop-Fit-Out-Labourer-New-Plymouth",
+     "who": ""
     }
    },
    "dd6b2f5afb": {
@@ -4266,12 +4630,15 @@
     "row": {
      "city": "Lake Tekapo",
      "employer": "Lake Tekapo Village Motel",
-     "flags": [],
+     "flags": [
+      "rights"
+     ],
      "pay": "$24.50 an hour",
      "posted": "2026-12-19",
      "title": "Housekeepers / Support Accommo",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/880/Housekeepers-Support-Accommo"
+     "url": "https://seasonaljobs.co.nz/880/Housekeepers-Support-Accommo",
+     "who": "… another plus, but not essential :) Applicants for this position should have NZ residency or a valid NZ work visa."
     }
    },
    "dee8b4056f": {
@@ -4286,7 +4653,8 @@
      "posted": "2026-12-14",
      "title": "Room Attendant/guest Service Agent",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/764/Room-Attendant-guest-Service-Agent"
+     "url": "https://seasonaljobs.co.nz/764/Room-Attendant-guest-Service-Agent",
+     "who": ""
     }
    },
    "e1d489dd5a": {
@@ -4294,12 +4662,15 @@
     "row": {
      "city": "Rotorua CBD",
      "employer": "Hennessy's Irish Bar",
-     "flags": [],
+     "flags": [
+      "rights"
+     ],
      "pay": "",
      "posted": "2026-11-28",
      "title": "Hospitality Worker",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/468/Hospitality-Worker"
+     "url": "https://seasonaljobs.co.nz/468/Hospitality-Worker",
+     "who": "Have the legal right to work in New Zealand"
     }
    },
    "e2e7fe3b41": {
@@ -4314,7 +4685,8 @@
      "posted": "2026-12-21",
      "title": "Builder / Carpenter",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/904/Builder-Carpenter"
+     "url": "https://seasonaljobs.co.nz/904/Builder-Carpenter",
+     "who": ""
     }
    },
    "e316975ef8": {
@@ -4329,7 +4701,8 @@
      "posted": "2026-11-21",
      "title": "Kiwifruit Work",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/441/Kiwifruit-Work"
+     "url": "https://seasonaljobs.co.nz/441/Kiwifruit-Work",
+     "who": ""
     }
    },
    "e3df58f4ab": {
@@ -4342,7 +4715,8 @@
      "posted": "2026-12-26",
      "title": "Waitress And Kitchen Hands",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/931/Waitress-And-Kitchen-Hands"
+     "url": "https://seasonaljobs.co.nz/931/Waitress-And-Kitchen-Hands",
+     "who": ""
     }
    },
    "e574a20235": {
@@ -4355,7 +4729,8 @@
      "posted": "2026-12-11",
      "title": "Front Of House Pub",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/718/Front-Of-House-Pub"
+     "url": "https://seasonaljobs.co.nz/718/Front-Of-House-Pub",
+     "who": ""
     }
    },
    "e643b53e8f": {
@@ -4364,13 +4739,16 @@
      "city": "Haast",
      "employer": "Wilderness Lodges of New Zealand",
      "flags": [
-      "skill"
+      "skill",
+      "rights",
+      "nosponsor"
      ],
      "pay": "",
      "posted": "2026-12-09",
      "title": "Chef & Restaurant Manager – Couple Or Individual Welcome",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/662/Chef-Restaurant-Manager-Couple-Or-Individual-Welcome-"
+     "url": "https://seasonaljobs.co.nz/662/Chef-Restaurant-Manager-Couple-Or-Individual-Welcome-",
+     "who": "Applicants must already have the right to work in New Zealand. No visa sponsorship available."
     }
    },
    "e7939bf15c": {
@@ -4383,7 +4761,8 @@
      "posted": "2026-12-10",
      "title": "Food & Beverage Attendant",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/683/Food-Beverage-Attendant"
+     "url": "https://seasonaljobs.co.nz/683/Food-Beverage-Attendant",
+     "who": ""
     }
    },
    "e79838d306": {
@@ -4396,7 +4775,8 @@
      "posted": "2026-12-18",
      "title": "Shop Assistant",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/859/Shop-Assistant"
+     "url": "https://seasonaljobs.co.nz/859/Shop-Assistant",
+     "who": ""
     }
    },
    "ea99bdfaa0": {
@@ -4409,7 +4789,8 @@
      "posted": "2026-12-16",
      "title": "Housekeepers",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/816/Housekeepers"
+     "url": "https://seasonaljobs.co.nz/816/Housekeepers",
+     "who": ""
     }
    },
    "ea9d912e6f": {
@@ -4424,7 +4805,8 @@
      "posted": "2026-11-26",
      "title": "Piccolo Wine Bar - Skilled Floor Servers - January 2027",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/461/Piccolo-Wine-Bar-Skilled-Floor-Servers-January-2027"
+     "url": "https://seasonaljobs.co.nz/461/Piccolo-Wine-Bar-Skilled-Floor-Servers-January-2027",
+     "who": ""
     }
    },
    "eb890c4323": {
@@ -4439,7 +4821,8 @@
      "posted": "2026-12-15",
      "title": "Tradespeople Wanted Hawkes Bay",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/822/Tradespeople-Wanted-Hawkes-Bay"
+     "url": "https://seasonaljobs.co.nz/822/Tradespeople-Wanted-Hawkes-Bay",
+     "who": ""
     }
    },
    "ec29c696f3": {
@@ -4448,13 +4831,15 @@
      "city": "Wanaka",
      "employer": "Giovi Fine Food",
      "flags": [
-      "skill"
+      "skill",
+      "rights"
      ],
      "pay": "",
      "posted": "2026-11-20",
      "title": "Pasta & Pizza Chef",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/437/Pasta-Pizza-Chef"
+     "url": "https://seasonaljobs.co.nz/437/Pasta-Pizza-Chef",
+     "who": "Applicants must have NZ residency or a valid NZ work visa."
     }
    },
    "ec7dc4f643": {
@@ -4463,13 +4848,15 @@
      "city": "Tauranga",
      "employer": "Tradestaff",
      "flags": [
-      "skill"
+      "skill",
+      "rights"
      ],
      "pay": "$28 an hour",
      "posted": "2026-12-16",
      "title": "Electrical Trade Assistant Tauranga",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/808/Electrical-Trade-Assistant-Tauranga"
+     "url": "https://seasonaljobs.co.nz/808/Electrical-Trade-Assistant-Tauranga",
+     "who": "Valid working rights in New Zealand."
     }
    },
    "ed60c3bc02": {
@@ -4478,13 +4865,15 @@
      "city": "Onsen Hot Pools And Day Spa",
      "employer": "Onsen Hot Pools",
      "flags": [
-      "skill"
+      "skill",
+      "rights"
      ],
      "pay": "$29.70 an hour",
      "posted": "2026-12-22",
      "title": "Shuttle Bus Driver",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/899/Shuttle-Bus-Driver"
+     "url": "https://seasonaljobs.co.nz/899/Shuttle-Bus-Driver",
+     "who": "Must have New Zealand residency or a valid New Zealand work visa."
     }
    },
    "edd9fff3a4": {
@@ -4497,7 +4886,8 @@
      "posted": "2026-12-12",
      "title": "Maintenance Generalist Permanent",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/745/Maintenance-Generalist-Permanent"
+     "url": "https://seasonaljobs.co.nz/745/Maintenance-Generalist-Permanent",
+     "who": ""
     }
    },
    "eeb6013ead": {
@@ -4510,7 +4900,8 @@
      "posted": "2026-12-22",
      "title": "Guest Experience Attendant",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/900/Guest-Experience-Attendant"
+     "url": "https://seasonaljobs.co.nz/900/Guest-Experience-Attendant",
+     "who": ""
     }
    },
    "f22aa7d7aa": {
@@ -4523,7 +4914,8 @@
      "posted": "2026-12-01",
      "title": "Workshop Laborer",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/477/Workshop-Laborer"
+     "url": "https://seasonaljobs.co.nz/477/Workshop-Laborer",
+     "who": ""
     }
    },
    "f2ad138892": {
@@ -4536,7 +4928,8 @@
      "posted": "2026-12-26",
      "title": "2 Friends Or A Couple Start Asap",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/926/2-Friends-Or-A-Couple-Start-Asap"
+     "url": "https://seasonaljobs.co.nz/926/2-Friends-Or-A-Couple-Start-Asap",
+     "who": ""
     }
    },
    "f3002cca66": {
@@ -4549,7 +4942,8 @@
      "posted": "2026-12-18",
      "title": "Junior Restaurant Attendant",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/869/Junior-Restaurant-Attendant"
+     "url": "https://seasonaljobs.co.nz/869/Junior-Restaurant-Attendant",
+     "who": ""
     }
    },
    "f529c9de2c": {
@@ -4562,7 +4956,8 @@
      "posted": "2026-12-16",
      "title": "Cherry Pickers Wanted",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/835/Cherry-Pickers-Wanted"
+     "url": "https://seasonaljobs.co.nz/835/Cherry-Pickers-Wanted",
+     "who": ""
     }
    },
    "f54ebf6352": {
@@ -4571,13 +4966,15 @@
      "city": "Auckland",
      "employer": "Quinn Staff Recruiters",
      "flags": [
-      "skill"
+      "skill",
+      "rights"
      ],
      "pay": "$27 an hour",
      "posted": "2026-12-22",
      "title": "Temp Accounts Finance Support",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/893/Temp-Accounts-Finance-Support"
+     "url": "https://seasonaljobs.co.nz/893/Temp-Accounts-Finance-Support",
+     "who": "If you're confident with numbers, comfortable using accounting systems and have valid NZ working rights, let's connect."
     }
    },
    "f56e861d84": {
@@ -4586,13 +4983,15 @@
      "city": "Queenstown",
      "employer": "Praetorian",
      "flags": [
-      "skill"
+      "skill",
+      "rights"
      ],
      "pay": "$29 an hour",
      "posted": "2026-12-16",
      "title": "Kitchen Hand/commis Chef",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/813/Kitchen-Hand-commis-Chef"
+     "url": "https://seasonaljobs.co.nz/813/Kitchen-Hand-commis-Chef",
+     "who": "… a laugh Don't mind a mix of mornings and evenings Have the right to work in New Zealand (working holiday visas welcome!)"
     }
    },
    "f5e5c743ca": {
@@ -4601,13 +5000,15 @@
      "city": "Taupo",
      "employer": "Poronui",
      "flags": [
-      "skill"
+      "skill",
+      "rights"
      ],
      "pay": "$25 an hour",
      "posted": "2026-12-23",
      "title": "Luxury Lodge Chef",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/919/Luxury-Lodge-Chef"
+     "url": "https://seasonaljobs.co.nz/919/Luxury-Lodge-Chef",
+     "who": "Candidates for this position require a current full driving license, vehicle, New Zealand residency or a current work permit."
     }
    },
    "f78c4073ce": {
@@ -4620,7 +5021,8 @@
      "posted": "2026-12-27",
      "title": "Cherry Picking Starting Immediately",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/937/Cherry-Picking-Starting-Immediately"
+     "url": "https://seasonaljobs.co.nz/937/Cherry-Picking-Starting-Immediately",
+     "who": ""
     }
    },
    "f799db255f": {
@@ -4635,7 +5037,8 @@
      "posted": "2026-11-26",
      "title": "Experienced Wait Staff - No.7 Balmac - January 2027 Start",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/462/Experienced-Wait-Staff-No-7-Balmac-January-2027-Start"
+     "url": "https://seasonaljobs.co.nz/462/Experienced-Wait-Staff-No-7-Balmac-January-2027-Start",
+     "who": ""
     }
    },
    "fa77baacc8": {
@@ -4650,7 +5053,8 @@
      "posted": "2026-12-26",
      "title": "Couple Or 2 Friends Commis And Foh",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/927/Couple-Or-2-Friends-Commis-And-Foh"
+     "url": "https://seasonaljobs.co.nz/927/Couple-Or-2-Friends-Commis-And-Foh",
+     "who": ""
     }
    },
    "fa9e5e8847": {
@@ -4665,7 +5069,8 @@
      "posted": "2026-12-22",
      "title": "Caregivers / Healthcare Assistants",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/892/Caregivers-Healthcare-Assistants"
+     "url": "https://seasonaljobs.co.nz/892/Caregivers-Healthcare-Assistants",
+     "who": ""
     }
    },
    "fac1a5d678": {
@@ -4678,7 +5083,8 @@
      "posted": "2026-12-15",
      "title": "Flooring Labourer Wanaka",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/782/Flooring-Labourer-Wanaka"
+     "url": "https://seasonaljobs.co.nz/782/Flooring-Labourer-Wanaka",
+     "who": ""
     }
    },
    "fe62db2db3": {
@@ -4691,7 +5097,8 @@
      "posted": "2026-12-25",
      "title": "Lifeguard And Activities Attendant",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/924/Lifeguard-And-Activities-Attendant"
+     "url": "https://seasonaljobs.co.nz/924/Lifeguard-And-Activities-Attendant",
+     "who": ""
     }
    }
   }

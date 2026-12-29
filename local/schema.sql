@@ -61,6 +61,13 @@ CREATE TABLE IF NOT EXISTS tracked_job (
   saved    date NOT NULL,
   since    date NOT NULL
 );
+ALTER TABLE tracked_job ADD COLUMN IF NOT EXISTS then_job text NOT NULL DEFAULT '';   -- where to go next if nobody answers
+CREATE TABLE IF NOT EXISTS week_plan (
+  week   date PRIMARY KEY CHECK (extract(isodow FROM week) = 1),       -- always a Monday
+  days   text[] NOT NULL DEFAULT '{}',
+  place  text NOT NULL DEFAULT ''
+);
+CREATE TABLE IF NOT EXISTS week_job (week date NOT NULL REFERENCES week_plan ON DELETE CASCADE, job_id text NOT NULL, PRIMARY KEY (week, job_id));
 CREATE TABLE IF NOT EXISTS my_plate (job_id text NOT NULL, plate text NOT NULL, PRIMARY KEY (job_id, plate));
 CREATE TABLE IF NOT EXISTS my_plate_none (job_id text PRIMARY KEY);   -- "none of these" is an answer too
 CREATE TABLE IF NOT EXISTS project_step (project text NOT NULL, step smallint NOT NULL, PRIMARY KEY (project, step));
@@ -83,3 +90,9 @@ SELECT split_part(r.reason, ':', 1) AS about, substr(r.reason, strpos(r.reason, 
        array_agg(co.name ORDER BY c.at) AS companies
 FROM choice_reason r JOIN choice c USING (company_id) JOIN company co ON co.id = c.company_id
 GROUP BY 1, 2;
+
+-- Of the jobs you sent, how many answered: the numbers that count
+CREATE OR REPLACE VIEW answers AS
+SELECT count(*) AS sent, count(*) FILTER (WHERE stage >= 3) AS answered, count(*) FILTER (WHERE stage IN (4, 5)) AS interviews,
+       count(*) FILTER (WHERE stage = 2 AND since <= current_date - 21) AS silent
+FROM tracked_job WHERE stage >= 2;

@@ -9,7 +9,7 @@ import datetime as dt, json, os, pathlib, re, sys, time
 from concurrent.futures import ThreadPoolExecutor
 from zoneinfo import ZoneInfo
 import requests
-from extract import NZ, text, facts
+from extract import NZ, text, facts, rights
 ROOT = pathlib.Path(__file__).parent
 DATA = pathlib.Path(os.environ.get("XD_DATA", ROOT / "data"))
 ADS = pathlib.Path(os.environ.get("XD_ADS", ROOT / ".cache/ads.json"))   # full text for the writer; never committed
@@ -50,7 +50,7 @@ def parse(kind, j):
         if not row[2].startswith("https://"): raise ValueError("ad link is not https")
         rows[str(row[0])] = dict(title=row[1].strip(), url=row[2], places=places, posted=(row[3] or "")[:10], pay=row[5], deadline=(row[6] or "")[:10], **facts(row[1], text(row[4])))
         if row[7]: rows[str(row[0])]["kind"] = re.sub(r"^(\d+|NZ)\s*[-–]?\s*", "", row[7]).strip()[:40]
-        TEXT[row[2]] = text(row[4])
+        TEXT[row[2]] = text(row[4]); m, q = rights(TEXT[row[2]]); r = rows[str(row[0])]; r["flags"] += [x for x in m if x not in r["flags"] and not (x == "rights" and "visa" in r["flags"])]; r["who"] = q
     return rows
 
 def merge(old, rows, day):

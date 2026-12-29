@@ -20,7 +20,7 @@ def lines(i):
     if not w or "do" not in w: return {}
     written[i] = {k: w[k] for k in ("hook", "do", "need")}; return written[i]
 def site_role(c, k, j, extra):
-    return {**dict(id=f"{c}:{k}", en=j["title"], url=j["url"], posted=j["posted"], seen=j["seen"], pay=j["pay"], deadline=j["deadline"], flags=j["flags"], level=j["level"], cat=j["kind"],
+    return {**dict(id=f"{c}:{k}", en=j["title"], url=j["url"], posted=j["posted"], seen=j["seen"], pay=j["pay"], deadline=j["deadline"], flags=j["flags"], who=j.get("who"), level=j["level"], cat=j["kind"],
                    where=j["places"], want=j["tags"], auto=True), **lines(f"{c}:{k}"), **extra}
 out, legacy, closed = [], {}, {}
 copy = {c["id"]: c for c in COMPANIES} | {k: dict(id=k, name=n, site=s, src=s, scene="chart", about=[], people=[], roles=[]) for k, (n, s) in BARE.items()}
@@ -61,7 +61,7 @@ for k, r in scout.items():
     group.setdefault(r["employer"], []).append(dict(id=kid, en=t, url=r["url"], posted="", seen=r["first"], pay=pay and pay[1], deadline=r["closes"], closes=r["closes"], flags=[], level=f["level"], cat="",
         where=[r["city"]] if r["city"] else [], want=[], auto=True, eye="" if l.get("ok") else r["seen"], own=own, last=max(r["seen"], l.get("ok", ""))))
 for k, r in open_now(day).items():
-    group.setdefault(r["employer"], []).append(dict(id=k, en=r["title"], url=r["url"], posted=r["posted"], seen="", pay=r["pay"], deadline="", closes="", flags=r["flags"], level="", cat="", where=[r["city"]] if r["city"] else [], want=[], auto=True, eye="", own=False, last=r["ok"], easy=True))
+    group.setdefault(r["employer"], []).append(dict(id=k, en=r["title"], url=r["url"], posted=r["posted"], seen="", pay=r["pay"], deadline="", closes="", flags=r["flags"], who=r.get("who"), level="", cat="", where=[r["city"]] if r["city"] else [], want=[], auto=True, eye="", own=False, last=r["ok"], easy=True))
 for k, r in saved("odd.json").get("rows", {}).items():
     if r["closes"] and r["closes"] < day: continue
     group.setdefault(r["employer"], []).append(dict(id="o:" + k, en=r["title"], url=r["url"], posted="", seen=r["first"], pay=r["pay"], deadline=r["closes"], closes=r["closes"], flags=r["flags"], level="", cat="", where=[r["city"]] if r["city"] else [],

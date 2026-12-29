@@ -6,6 +6,7 @@ import datetime as dt, hashlib, html, json, re, time
 from concurrent.futures import ThreadPoolExecutor
 import requests
 from fetch import DATA, today
+from extract import rights, text
 H = {"User-Agent": "Mozilla/5.0 (compatible; daily job page)"}
 SKILLED = re.compile(r"\b(manager|management|supervisor|senior|lead(er|ing)?|2ic|chef|engineer|electrician|mechanic|technician|director|head|nurse|foreman|auditor|accountant|experienced|qualified|certified|specialist|marketing|developer|teacher|operator|driver|winemaker|viticulturist|agronomist|partner|administrator|carpenter|hammerhand|builder|scaffold(er|ing)?|skilled|electrical|commis|legal|accounts?|finance|caregiver|healthcare)s?\b|\btrades?(people|person)", re.I)
 NOJOB = re.compile(r"for accommodation|accommodation for work|volunteer|expressions? of interest|\bEOI\b|\bRSE\b", re.I)     # no wage, no opening yet, or closed to the public
@@ -37,8 +38,9 @@ def row(x, url):
     t = clean(x.get("title")); c, land = place(x); body = f"{x.get('experienceRequirements') or ''} {re.sub(r'<[^>]+>', ' ', html.unescape(x.get('description') or ''))}"
     free = bool(re.search(r"no (previous |prior )?experience (is )?(required|needed|necessary|reqd)|(full )?training (is |will be )?(provided|given)", body, re.I)); org = x.get("hiringOrganization") or {}
     asks = re.search(r"\d\+? ?(years?|yrs?)", str(x.get("experienceRequirements") or ""), re.I)
+    marks, q = rights(text(x.get("description")) + "\n" + str(x.get("experienceRequirements") or ""))
     if not t or NOJOB.search(t) or (land and not re.search(r"NZ|New Zealand", land, re.I)): return None
-    return dict(title=t, employer=clean(org.get("name") if isinstance(org, dict) else org) or "Employer named in the ad", city=c, url=url, posted=str(x.get("datePosted") or "")[:10], until=str(x.get("validThrough") or "")[:10], pay=hourly(x.get("pay")), flags=["skill"] if SKILLED.search(t) or (asks and not free) else ["noexp"] if free else [])
+    return dict(title=t, employer=clean(org.get("name") if isinstance(org, dict) else org) or "Employer named in the ad", city=c, url=url, posted=str(x.get("datePosted") or "")[:10], until=str(x.get("validThrough") or "")[:10], pay=hourly(x.get("pay")), flags=(["skill"] if SKILLED.search(t) or (asks and not free) else ["noexp"] if free else []) + marks, who=q)
 def board(sitemap, page, old, day):
     """read the sitemap, then only pages not read before or changed since"""
     L = re.findall(r"<loc>\s*(.*?)\s*</loc>(?:\s*<lastmod>(.*?)</lastmod>)?", get(sitemap).text, re.S); since = (dt.date.fromisoformat(day) - dt.timedelta(days=MAX_AGE)).isoformat()
@@ -47,8 +49,10 @@ def board(sitemap, page, old, day):
     out, read = {}, 0
     for u, m in L:
         k = hashlib.sha1(u.encode()).hexdigest()[:10]; w = old.get(k)
-        if w and w["mod"] == m: out[k] = w; continue
-        if read >= MAX_PAGES: continue
+        if w and w["mod"] == m and (not w["row"] or "who" in w["row"]): out[k] = w; continue
+        if read >= MAX_PAGES:                       # over the daily limit: keep what we know, read it another day
+            if w and w["mod"] == m: out[k] = w
+            continue
         read += 1; time.sleep(.3)
         try: t = get(u).text; x = posting(t) or shown(t, m)
         except requests.RequestException: 

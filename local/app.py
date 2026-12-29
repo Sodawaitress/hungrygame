@@ -11,7 +11,7 @@ import psycopg, psycopg.sql
 from fastapi import FastAPI, HTTPException, Request
 from fastapi.responses import FileResponse, HTMLResponse
 HERE = pathlib.Path(__file__).parent; ROOT = HERE.parent; KEPT = ROOT / ".cache" / "page.html"
-DB = os.environ.get("HUNGRY_DB", "postgresql://localhost/hungrygame"); PAGE = "https://sodawaitress.github.io/hungrygame/"; PORT = 8090
+DB = os.environ.get("HUNGRY_DB", "postgresql://localhost/hungrygame"); PAGE = "https://sodawaitress.github.io/hungrygame/"; PORT = int(os.environ.get("HUNGRY_PORT", 8090))
 HOSTS = {f"localhost:{PORT}", f"127.0.0.1:{PORT}"}
 def today(): return datetime.now(ZoneInfo("Pacific/Auckland")).date()
 def day(s): return date.fromisoformat(s[:10]) if s else None
@@ -53,7 +53,8 @@ def read():
         for j, p in g("SELECT job_id, plate FROM my_plate ORDER BY job_id, plate"): eat.setdefault(j, []).append(p)
         for p, n in g("SELECT project, step FROM project_step ORDER BY project, step"): built.setdefault(p, []).append(n)
         s = dict(have=[x for x, in g("SELECT skill FROM have_skill ORDER BY at, skill")], heart=[c for c, v in ch if v == "like"], **{"pass": [c for c, v in ch if v == "pass"]}, why=why, eat=eat, built=built,
-                 track={j: dict(t=t, co=co, url=u, stage=st, at=a.isoformat(), since=si.isoformat()) for j, t, co, u, st, a, si in g("SELECT job_id, title, company, url, stage, saved, since FROM tracked_job ORDER BY saved, job_id")})
+                 track={j: dict(t=t, co=co, url=u, stage=st, at=a.isoformat(), since=si.isoformat(), then=th) for j, t, co, u, st, a, si, th in g("SELECT job_id, title, company, url, stage, saved, since, then_job FROM tracked_job ORDER BY saved, job_id")})
+        s["plan"] = {w.isoformat(): dict(days=ds, place=pl, jobs=js) for w, ds, pl, js in g("SELECT week, days, place, array(SELECT job_id FROM week_job j WHERE j.week = p.week ORDER BY job_id) FROM week_plan p ORDER BY week")}
         used = any(s.values()) or con.execute("SELECT EXISTS (SELECT 1 FROM choice_event)").fetchone()[0]
     return s if used else None
 def write(s):
@@ -70,8 +71,11 @@ def write(s):
         q.executemany("INSERT INTO choice_reason (company_id, reason) VALUES (%s, %s) ON CONFLICT DO NOTHING", why)
         q.execute("DELETE FROM have_skill WHERE skill <> ALL(%s)", (s["have"],)); q.executemany("INSERT INTO have_skill (skill) VALUES (%s) ON CONFLICT DO NOTHING", [(x,) for x in s["have"]])
         q.execute("DELETE FROM tracked_job WHERE job_id <> ALL(%s)", (list(s["track"]),))
-        q.executemany("""INSERT INTO tracked_job (job_id, title, company, url, stage, saved, since) VALUES (%s, %s, %s, %s, %s, %s, %s)
-            ON CONFLICT (job_id) DO UPDATE SET stage = excluded.stage, since = excluded.since""", [(j, t["t"], t["co"], t["url"], t["stage"], day(t["at"]), day(t["since"])) for j, t in s["track"].items()])
+        q.executemany("""INSERT INTO tracked_job (job_id, title, company, url, stage, saved, since, then_job) VALUES (%s, %s, %s, %s, %s, %s, %s, %s)
+            ON CONFLICT (job_id) DO UPDATE SET stage = excluded.stage, since = excluded.since, then_job = excluded.then_job""", [(j, t["t"], t["co"], t["url"], t["stage"], day(t["at"]), day(t["since"]), t.get("then") or "") for j, t in s["track"].items()])
+        if "plan" in s:                                                   # a page from before the weekly plan sends none; keep what is here
+            q.execute("DELETE FROM week_plan"); q.executemany("INSERT INTO week_plan VALUES (%s, %s, %s)", [(day(w), p["days"], p["place"]) for w, p in s["plan"].items()])
+            q.executemany("INSERT INTO week_job VALUES (%s, %s) ON CONFLICT DO NOTHING", [(day(w), j) for w, p in s["plan"].items() for j in p["jobs"]])
         q.execute("DELETE FROM my_plate"); q.execute("DELETE FROM my_plate_none"); q.execute("DELETE FROM project_step")
         q.executemany("INSERT INTO my_plate VALUES (%s, %s) ON CONFLICT DO NOTHING", [(j, p) for j, ps in s["eat"].items() for p in ps]); q.executemany("INSERT INTO my_plate_none VALUES (%s)", [(j,) for j, ps in s["eat"].items() if not ps])
         q.executemany("INSERT INTO project_step VALUES (%s, %s) ON CONFLICT DO NOTHING", [(p, n) for p, ns in s["built"].items() for n in ns])
@@ -106,7 +110,7 @@ def picture(pic: str):
     return FileResponse(f)
 @app.put("/api/state")
 def save(s: dict):
-    if any(not isinstance(s.get(k), t) for k, t in SHAPE.items()): raise HTTPException(400, "not the page's state")
+    if any(not isinstance(s.get(k), t) for k, t in SHAPE.items()) or not isinstance(s.get("plan", {}), dict): raise HTTPException(400, "not the page's state")
     write(s); return {"ok": True}
 @app.get("/api/reasons")
 def reasons():
