@@ -2348,6 +2348,34 @@
    "Strong material science understanding"
   ]
  },
+ "rocketlab:8242852003": {
+  "do": [
+   "Perform clean-sheet design research and development for components",
+   "Lead small-to-medium design projects with stakeholder buy-in",
+   "Support build integration and test teams by resolving design questions"
+  ],
+  "hook": "Design spacecraft components from clean-sheet concepts",
+  "need": [
+   "Bachelor's degree in Aerospace Mechanical or Mechatronics Engineering",
+   "2+ years professional engineering experience",
+   "Proficiency with 3D CAD software ideally NX CAD and Teamcenter",
+   "Ability to work independently and prioritize tasks",
+   "Clear communication skills with technical and non-technical stakeholders"
+  ]
+ },
+ "rocketlab:8242854003": {
+  "do": [
+   "Maintain integrated program plan and delivery baselines",
+   "Partner with Production and Planning to align demand and delivery plans",
+   "Own the Reaction Wheel risk and opportunity register"
+  ],
+  "hook": "Maintain integrated program plan for Reaction Wheels",
+  "need": [
+   "Program and operations integration management",
+   "Technical fluency assessing requirements and capacity",
+   "Experience aligning cross-functional teams"
+  ]
+ },
  "tracksuit:77e7957b-fe8d-446f-b1c0-033ebf036dc9": {
   "do": [
    "Build cloud infrastructure",
