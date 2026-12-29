@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en-NZ"><head><meta charset="utf-8"><title>Company Crush</title>
+<html lang="en-NZ"><head><meta charset="utf-8"><title>Hungry Game</title>
 <meta name="claude:search" content="A page for people looking for work in New Zealand and thinking about migrating. Swipe through real companies, open one to see its story and live roles, tap what you already have, and watch your profile and next steps grow.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700;900&display=swap">
@@ -40,15 +40,17 @@ ul{margin:0;padding-left:1.2em}li{margin:4px 0}
 .pair{list-style:none;padding:0}.pair li{border-top:1px solid var(--line);padding:10px 0;margin:0}.pair b,.pair small{display:block}.pair small{font-size:15px;color:var(--soft)}
 .todo{list-style:none;padding:0}.todo li{border-top:1px solid var(--line);padding:14px 0;margin:0}.todo b{display:block}.todo button{border:2px solid var(--line);margin-top:4px}.todo button[aria-pressed=true]{background:var(--ink);color:var(--card);border-color:var(--ink)}
 pre{overflow-x:auto;background:var(--bg);border-radius:12px;padding:14px;font:13px/1.55 ui-monospace,Menlo,monospace;margin:8px 0}
+.menu{display:grid;grid-template-columns:1fr 1fr;gap:12px}.menu button{background:var(--card);border-radius:22px;padding:22px 12px;text-align:center;font-size:21px;font-weight:900}.menu span{display:block;font-size:54px;line-height:1.25}.menu small{display:block;font-size:15px;font-weight:500;color:var(--soft)}
+.ask{font-size:30px;line-height:1.15;margin:18px 0 20px}.eat{display:flex;gap:8px;margin:0 0 12px;flex-wrap:wrap}.eat button{border:2px solid var(--line);padding:6px 12px}.eat button[aria-pressed=true]{background:var(--ink);color:var(--card);border-color:var(--ink)}
 </style></head><body>
-<header><h1>Company Crush</h1><nav><button id="t-deck">Companies</button><button id="t-market">Market</button><button id="t-me">Me <span id="n"></span></button></nav></header>
+<header><h1>Hungry Game</h1><nav><button id="t-home">Menu</button><button id="t-market">Market</button><button id="t-me">Me <span id="n"></span></button></nav></header>
 <main><p id="old" class="warn" hidden></p><div id="m"></div></main>
 <script>
 {
 const D=/*DATA*/null,$=i=>document.getElementById(i);
 const el=(t,p={},...k)=>{const e=document.createElement(t);for(const a in p)a in e?e[a]=p[a]:e.setAttribute(a,p[a]);e.append(...k.flat(9).filter(x=>x!=null&&x!==false));return e};
 const ROLES=D.companies.flatMap(c=>c.roles.map(r=>({...r,c})));
-let S={have:[],like:[],heart:[],pass:[],track:{},built:{}},saved=true;
+let S={have:[],like:[],heart:[],pass:[],track:{},built:{},eat:{}},saved=true;
 try{S={...S,...JSON.parse(localStorage.getItem('xindong')||'{}')}}catch{saved=false}
 const keep=()=>{try{localStorage.setItem('xindong',JSON.stringify(S))}catch{saved=false}};
 const flip=(k,v)=>{S[k]=S[k].includes(v)?S[k].filter(x=>x!==v):[...S[k],v];keep()};
@@ -65,7 +67,9 @@ const live=D.companies.filter(c=>c.scout?c.roles.some(ok):days(c.checked)<=7);
 /* full companies and one-ad employers take turns, so the first minutes are never all of one kind */
 const mix=a=>{const x=a.filter(c=>!c.scout),y=a.filter(c=>c.scout),o=[];while(x.length||y.length){if(x.length)o.push(x.shift());if(y.length)o.push(y.shift())}return o};
 const has=x=>S.have.includes(x),hit=r=>r.want.filter(has).length;
-let view={p:'deck'},gain='',at='',told='';
+const EAT={chips:['🍟','Chips'],chicken:['🍗','Chicken'],cake:['🍰','Cake']},eat=r=>S.eat[r.id]||r.eat,fits=r=>mode==='combo'||eat(r).includes(mode),icons=r=>Object.keys(EAT).filter(k=>eat(r).includes(k)).map(k=>EAT[k][0]).join('');
+let mode='combo';
+let view={p:'home'},gain='',at='',told='';
 const go=v=>{view=v;gain=at=told='';draw();scrollTo(0,0);const h=$('m').querySelector('h2');if(h){h.tabIndex=-1;h.focus({preventScroll:true})}};
 
 const SC={
@@ -88,41 +92,42 @@ const SC={
 const scene=k=>{const s=SC[k],e=el('div');e.innerHTML=`<svg viewBox="0 0 400 210" aria-hidden="true"><path fill="${s[0]}" d="M0 0h400v210H0z"/><circle cx="342" cy="40" r="22" fill="#fff6e2" opacity=".75"/><path fill="${s[1]}" d="M0 124q60-46 124-14t132-10 144 6v104H0z"/><path fill="${s[2]}" d="M0 156q86-34 176-6t224-10v70H0z"/>${s[4]}<path fill="${s[3]}" d="M0 184q100-24 208-6t192-8v40H0z"/></svg>`;return e};
 
 /* Empty profile: every company, mixed. With a profile: closest first, every third one deliberately not close. Nothing is ever hidden. */
-const order=()=>{const a=live.filter(c=>!S.pass.includes(c.id)&&!S.heart.includes(c.id));if(!S.have.length)return mix(a);
+const order=(m=mode)=>{const was=mode;mode=m;const a=live.filter(c=>!S.pass.includes(c.id)&&!S.heart.includes(c.id)&&c.roles.some(r=>ok(r)&&fits(r)));mode=was;if(!S.have.length)return mix(a);
  const v=c=>Math.max(...c.roles.filter(r=>r.want.length>2).map(r=>hit(r)/r.want.length),0),b=mix(a).sort((x,y)=>v(y)-v(x)),o=[];
  while(b.length)o.push(o.length%3===2?b.pop():b.shift());return o};
 const ext=(t,u)=>el('a',{draggable:false,href:u,target:'_blank',rel:'noopener'},t);
 const back=(t,v)=>el('button',{className:'back',onclick:()=>go(v)},'‹ '+t);
 
-const next=()=>{const c=order()[0];return el('button',{id:'next',className:'next',onclick:()=>go(c?{p:'deck'}:{p:'me'})},c?'Next company ›':'That was all of them. See what I saved ›',c&&el('small',{},c.scout?c.name:c.hook))};
+const next=()=>{const c=order()[0];return el('button',{id:'next',className:'next',onclick:()=>go(c?{p:'deck'}:{p:'home'})},c?'Next ›':'Back to the menu ›',c&&el('small',{},c.scout?c.name:c.hook))};
+const home=()=>[el('h2',{className:'ask'},'What are you hungry for today?'),el('div',{className:'menu'},[...Object.entries(EAT),['combo',['🍟🍗🍰','Combo']]].map(([k,[i,t]])=>{const q=order(k);return el('button',{id:'m-'+k,onclick:()=>{mode=k;go({p:'deck'})}},el('span',{style:k==='combo'?'font-size:34px;line-height:2':''},i),t,el('small',{},`${q.length} to see`))}))];
 const deck=()=>{const q=order();
- if(!q.length)return[el('div',{className:'panel in'},el('h2',{},'You have seen them all'),el('p',{},'Companies you liked are under Me. You can go through the others again.'),el('button',{className:'big',onclick:()=>{S.pass=[];S.heart=[];keep();draw()}},'Start again'))];
+ if(!q.length)return[el('div',{className:'panel in'},el('h2',{},'Plate empty'),el('button',{className:'big',onclick:()=>go({p:'home'})},'Back to the menu'),el('button',{style:'width:100%;text-align:center;margin-top:8px',onclick:()=>{S.pass=[];keep();draw()}},'Show the ones I passed'))];
  const c=q[0],y=el('span',{className:'stamp yes'},'Like'),n=el('span',{className:'stamp no'},'Pass');
  const act=ok=>{flip(ok?'heart':'pass',c.id);ok?go({p:'co',c:c.id}):draw()};
- const k=el('article',{className:'card swipe'},scene(c.scene),y,n,el('div',{className:'in'},el('h2',{},c.hook),el('p',{className:'name'},c.name),el('p',{className:'meta'},c.scout?[c.place,many(c.open,'job')].filter(Boolean).join(' · '):`${c.place} · ${many(c.open,'job')} open${c.roles.some(fresh)?`, ${c.roles.filter(fresh).length} new`:''}`),el('p',{},c.line),c.warn&&el('p',{className:'warn'},'Citizenship matters here. Good to know before you go in.'),el('p',{className:'links',style:'margin:0'},c.site?ext('Company website',c.site):ext('Original ad',c.roles[0].url))));
+ const k=el('article',{className:'card swipe'},scene(c.scene),y,n,el('div',{className:'in'},el('h2',{},c.hook),el('p',{className:'name'},c.name),el('p',{className:'meta'},c.scout?[c.place,many(c.open,'job')].filter(Boolean).join(' · '):`${c.place} · ${many(c.open,'job')} open${c.roles.some(fresh)?`, ${c.roles.filter(fresh).length} new`:''}`),mode!=='combo'&&!c.scout&&el('p',{},c.roles.filter(r=>ok(r)&&fits(r)).slice(0,3).map(r=>r.en).join(', ')),el('p',{},c.line),c.warn&&el('p',{className:'warn'},'Citizenship matters here. Good to know before you go in.'),el('p',{className:'links',style:'margin:0'},c.site?ext('Company website',c.site):ext('Original ad',c.roles[0].url))));
  let x0=null,y0,dx=0,on=false;const reset=()=>{x0=null;k.style.transform='';y.style.opacity=n.style.opacity=0};
  k.onpointerdown=e=>{if(e.button)return;x0=e.clientX;y0=e.clientY;dx=0;on=false};
  k.onpointermove=e=>{if(x0===null)return;dx=e.clientX-x0;if(!on&&Math.abs(dx)>8&&Math.abs(dx)>Math.abs(e.clientY-y0)){on=true;k.setPointerCapture(e.pointerId)}
   if(on){k.style.transform=`translateX(${dx}px) rotate(${dx/28}deg)`;y.style.opacity=Math.min(1,Math.max(0,dx/90));n.style.opacity=Math.min(1,Math.max(0,-dx/90))}};
  k.onpointerup=()=>{on&&Math.abs(dx)>95?act(dx>0):reset()};k.onpointercancel=reset;
- return[el('p',{className:'say'},S.have.length?'Closest to you first, with something unexpected every third one.':`You have not added anything yet, so all ${q.length} are open to you.`),k,
+ return[back(mode==='combo'?'🍟🍗🍰 Combo':EAT[mode].join(' '),{p:'home'}),k,
   el('div',{className:'acts'},el('button',{id:'b-no',onclick:()=>act(false)},'Pass'),el('button',{id:'b-yes',className:'main',onclick:()=>act(true)},'Like, look inside'))]};
 
 const FLAG={visa:['Visa sponsorship mentioned',0],noexp:['No experience required',0],nationality:['Citizenship rules',1],us:['US citizenship required',1]};
 const tags=(r,co)=>el('div',{},fresh(r)&&el('span',{className:'tag'},r.c.scout?'Newly listed here':'New'),r.level==='entry'&&el('span',{className:'tag'},'Entry level'),r.flags.filter(f=>co||f!=='nationality').map(f=>el('span',{className:'tag'+(FLAG[f][1]?' hot':'')},FLAG[f][0])));
-const line=r=>el('li',{},el('button',{onclick:()=>go({p:'role',r:r.id,from:view})},r.en,el('small',{},r.hook||(r.deadline?`Closes ${md(r.deadline)}`:[r.cat,r.posted&&'posted '+ago(r.posted)].filter(Boolean).join(' · '))),hit(r)>0&&el('small',{},`You have ${hit(r)} of ${r.want.length}`),tags(r)));
+const line=r=>el('li',{},el('button',{onclick:()=>go({p:'role',r:r.id,from:view})},r.en+' '+icons(r),el('small',{},r.hook||(r.deadline?`Closes ${md(r.deadline)}`:[r.cat,r.posted&&'posted '+ago(r.posted)].filter(Boolean).join(' · '))),hit(r)>0&&el('small',{},`You have ${hit(r)} of ${r.want.length}`),tags(r)));
 const sure=c=>c.eye?`Seen on ${md(c.eye)}. This site cannot be rechecked automatically, so open the ad before you apply.`:c.failed||days(c.checked)>0?`Last confirmed open ${md(c.checked)}.`:'Confirmed open today.';
 const co=()=>{const c=D.companies.find(c=>c.id===view.c),R=ROLES.filter(r=>r.c.id===c.id),main=R.filter(r=>!r.auto),
-  w=r=>(fresh(r)?4:0)+(r.flags.includes('visa')?3:0)+(r.flags.includes('noexp')?3:0)+(r.level==='entry'?2:0)-(r.level==='senior'?1:0)+Math.min(hit(r),3)-(r.flags.includes('us')?9:0),
+  w=r=>(mode!=='combo'&&fits(r)?20:0)+(fresh(r)?4:0)+(r.flags.includes('visa')?3:0)+(r.flags.includes('noexp')?3:0)+(r.level==='entry'?2:0)-(r.level==='senior'?1:0)+Math.min(hit(r),3)-(r.flags.includes('us')?9:0),
   more=R.filter(r=>r.auto).sort((a,b)=>w(b)-w(a)||(b.posted>a.posted?1:-1)),n=view.all?more.length:8;
- return[back('Companies',{p:'deck'}),el('article',{className:'card'},scene(c.scene),el('div',{className:'in'},el('h2',{},c.name),el('p',{},c.line),el('p',{className:'links',style:'margin:0'},c.site?ext('Company website',c.site):ext('Original ad',c.roles[0].url)),c.warn&&el('p',{className:'warn'},c.warn),
+ return[back(mode==='combo'?'Combo':EAT[mode][1],{p:'deck'}),el('article',{className:'card'},scene(c.scene),el('div',{className:'in'},el('h2',{},c.name),el('p',{},c.line),el('p',{className:'links',style:'margin:0'},c.site?ext('Company website',c.site):ext('Original ad',c.roles[0].url)),c.warn&&el('p',{className:'warn'},c.warn),
   c.about.length>0&&[el('h3',{},'You may not know'),el('ul',{},c.about.map(t=>el('li',{},t)))],c.people.length>0&&[el('h3',{},'How far people go here'),el('ul',{},c.people.map(t=>el('li',{},t)))],
   main.length>0&&[el('h3',{},'Look inside'),el('ul',{className:'rows'},main.map(line))],
   more.length>0&&[el('h3',{},main.length?'Other open jobs':'Open jobs'),el('ul',{className:'rows'},more.slice(0,n).map(line)),more.length>n&&el('button',{id:'more',onclick:()=>{view={...view,all:1};const y=scrollY;draw();scrollTo(0,y)}},`Show ${more.length-n} more`)],
   !c.scout&&el('p',{className:'meta',style:'margin-top:14px'},sure(c)),c.inz&&el('p',{className:'meta'},`${c.inz} was on the Immigration New Zealand accredited employer list on ${md(D.inz)}. Check again before you apply.`),c.src&&el('p',{className:'links'},ext('Careers page',c.src)))),next()]};
 
 const role=()=>{const r=ROLES.find(r=>r.id===view.r);if(!r)return me();const on=S.track[r.id],left=r.want.filter(x=>!has(x)),got=r.want.length-left.length;
- return[back(view.from?.p==='me'?'Me':r.c.name,view.from?.p==='me'?{p:'me'}:{p:'co',c:r.c.id,all:view.from?.all}),el('article',{className:'panel in'},el('h2',{},r.en),el('p',{className:'meta'},[r.c.name,r.cat,r.where.join(', ')].filter(Boolean).join(' · ')),r.hook&&el('p',{className:'name'},r.hook),tags(r,1),
+ return[back(view.from?.p==='me'?'Me':r.c.name,view.from?.p==='me'?{p:'me'}:{p:'co',c:r.c.id,all:view.from?.all}),el('article',{className:'panel in'},el('h2',{},r.en),el('p',{className:'meta'},[r.c.name,r.cat,r.where.join(', ')].filter(Boolean).join(' · ')),r.hook&&el('p',{className:'name'},r.hook),el('div',{className:'eat'},Object.entries(EAT).map(([k,[i,t]])=>el('button',{id:'e-'+k,'aria-pressed':String(eat(r).includes(k)),onclick:()=>{const a=eat(r);S.eat[r.id]=a.includes(k)?a.filter(x=>x!==k):[...a,k];keep();draw();$('e-'+k).focus({preventScroll:true})}},i+' '+t))),tags(r,1),
   el('p',{className:'meta'},(r.posted?`Posted ${ago(r.posted)}. `:'')+(r.deadline?`Closes ${md(r.deadline)}. `:r.c.scout?'Closing date not seen. ':'No closing date in the ad. ')+sure(r.eye!==undefined?r:r.c)),r.c.warn&&el('p',{className:'warn'},r.c.warn),
   !r.do&&el('p',{},'What you do each day and who they are looking for is in the original ad.'),
   r.do&&[el('h3',{},'What you will do'),el('ul',{},r.do.map(t=>el('li',{},t))),r.note&&el('p',{className:'meta',style:'margin-top:8px'},r.note)],
@@ -175,7 +180,7 @@ const mrow=r=>el('li',{},el('div',{},el('b',{},r.name),el('small',{},r.jobs.toLo
 const MON='January February March April May June July August September October November December'.split(' ');
 const market=()=>{const k=D.market,[y,m]=k.month.split('.');return[el('article',{className:'panel in'},el('h2',{},'Filled jobs by industry, 3-year change'),el('p',{className:'meta'},`${MON[m-1]} ${y} compared with ${MON[m-1]} ${y-3}`),el('ul',{className:'mk'},mrow({...k.all,name:'All industries'}),k.rows.map(mrow)),
  el('p',{className:'meta',style:'margin-top:14px'},'These are filled jobs, not job ads. Updated monthly. The latest three months are provisional. Source: Stats NZ, Employment indicators.'+(k.checked?` Checked ${md(k.checked)}.`:'')))]};
-const draw=()=>{$('n').textContent=S.have.length||'';$('t-deck').setAttribute('aria-current',!['me','market'].includes(view.p));$('t-market').setAttribute('aria-current',view.p==='market');$('t-me').setAttribute('aria-current',view.p==='me');$('m').replaceChildren(...({deck,co,role,me,market,build})[view.p]().filter(Boolean))};
-$('t-deck').onclick=()=>go({p:'deck'});$('t-me').onclick=()=>go({p:'me'});$('t-market').onclick=()=>go({p:'market'});if(days(D.day)>2){$('old').hidden=false;$('old').textContent=`This page was last updated on ${md(D.day)}. Some jobs may have closed.`}keep();draw();
+const draw=()=>{$('n').textContent=S.have.length||'';$('t-home').setAttribute('aria-current',!['me','market'].includes(view.p));$('t-market').setAttribute('aria-current',view.p==='market');$('t-me').setAttribute('aria-current',view.p==='me');$('m').replaceChildren(...({home,deck,co,role,me,market,build})[view.p]().filter(Boolean))};
+$('t-home').onclick=()=>go({p:'home'});$('t-me').onclick=()=>go({p:'me'});$('t-market').onclick=()=>go({p:'market'});if(days(D.day)>2){$('old').hidden=false;$('old').textContent=`This page was last updated on ${md(D.day)}. Some jobs may have closed.`}keep();draw();
 }
 </script></body></html>

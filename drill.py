@@ -39,6 +39,9 @@ def spent(*a, json=None, **k):
 writer.Spent = type("Spent", (fetch.requests.RequestException,), {}); writer.MODEL = writer.ONLINE[0]; writer.requests.post = staticmethod(spent); (fetch.DATA / "copy.json").unlink(); writer.main()
 assert [c["by"] for c in json.loads((fetch.DATA / "copy.json").read_text()).values()] == [writer.ONLINE[1]]; print("PASS the daily quota used up: the next model takes over")
 writer.requests.post = staticmethod(lambda *a, **k: type("R", (), dict(status_code=200, raise_for_status=lambda s: None, json=lambda s: {"choices": [{"finish_reason": "length", "message": {"content": '{"do": ["Repair solar collars", "Record test results"]}'}}]}))()); assert writer.ask("T", "b") == {}; print("PASS an answer that was cut off is not used")
+from menu import guess
+assert guess("Assistant Penguin Keeper (Casual)") == ["chips", "cake"] and guess("Drama Tutor", "contractor, $60/h") == ["cake"]
+assert guess("Analyst", "$95-105k") == ["chicken"] and guess("Analyst", "$60-70k", accredited=True) == [] and guess("Engineer", flags=["nationality"], accredited=True) == []; print("PASS menu: low pay or citizenship rules are never chicken")
 import links
 links.SKIP = __import__("re").compile("never"); links.time = writer.time
 (fetch.DATA / "scout.json").write_text(json.dumps({"k": dict(title="T", url="https://x.nz/job/1", closes="")}))

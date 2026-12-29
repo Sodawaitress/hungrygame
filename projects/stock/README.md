@@ -1,6 +1,6 @@
 # Stock: a small inventory system
 
-ASP.NET Core MVC, Entity Framework Core, SQLite or SQL Server. The working version behind the project guide on [Company Crush](https://sodawaitress.github.io/hungrygame/).
+ASP.NET Core MVC, Entity Framework Core, SQLite or SQL Server. The working version behind the project guide on [Hungry Game](https://sodawaitress.github.io/hungrygame/).
 
     cd Stock.Web && dotnet run          # opens with three sample products
     cd Stock.Tests && dotnet test       # add TEST_SQLSERVER="Server=..." to run on SQL Server

@@ -6,6 +6,7 @@ from writer import sig
 from extract import TAGS, facts
 from links import SKIP, REPOST
 from project import PROJECTS
+from menu import guess
 HOSTED = re.compile(r"smartrecruiters|ashbyhq|applynow|qjumpers|staffcv|careercentre|icims|jobs\.govt\.nz|myworkday|lever\.co|greenhouse", re.I)
 ROOT = pathlib.Path(__file__).parent
 assert set(TAGS) <= set(HAVE)
@@ -62,6 +63,8 @@ for e, rs in sorted(group.items(), key=lambda g: max(r["last"] for r in g[1]), r
     ok = [links[r["id"][2:]]["ok"] for r in rs if not r["eye"]]
     out.append(dict(id="e-" + hashlib.sha1(e.lower().encode()).hexdigest()[:8], name=e, place=", ".join(dict.fromkeys(w for r in rs for w in r["where"])), scene=next((s for s, p in SCENE if re.search(p, words + " " + e.lower())), "town"),
         hook=rs[0]["en"], line="", about=[], people=[], site=site, scout=True, open=len(rs), checked=max(ok or [rs[0]["last"]]), failed=False, roles=rs))
+for c in out:
+    for r in c["roles"]: r["eat"] = guess(r["en"], r.get("pay") or "", r["flags"], bool(c.get("inz")), not r["auto"])
 data = json.dumps(dict(day=day, have=HAVE, kind=KIND, companies=out, legacy=legacy, closed=closed, market=market, inz=INZ_CHECKED, projects=PROJECTS), ensure_ascii=False).replace("<", "\\u003c")
 (ROOT / "site").mkdir(exist_ok=True); [shutil.copy(ROOT / "projects" / p["pic"], ROOT / "site" / p["pic"]) for p in PROJECTS]; tmp = ROOT / "site/index.tmp"
 tmp.write_text((ROOT / "template.html").read_text().replace("/*DATA*/null", data)); tmp.replace(ROOT / "site/index.html")

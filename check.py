@@ -26,6 +26,7 @@ else:
     need(all(r["url"].startswith("https://") and r["en"] for r in roles), "role without title or https link")
     need(set(d["legacy"].values()) <= set(ids), "old likes point nowhere"); need(len(d["market"]["rows"]) == 19, "market table incomplete")
     need(all((ROOT / "site" / p["pic"]).exists() and p["sample"] for p in d["projects"]), "project guide lost its picture or code")
+    for k in ("chips", "chicken", "cake"): need(sum(k in r["eat"] for r in roles) >= 5, f"almost nothing on the menu: {k}")
     han = sorted(set(re.findall(r"[\u3000-\u9fff\uff00-\uffef]+", page))); need(not han, f"not English: {han[:5]}")
     if shutil.which("node"):
         with tempfile.NamedTemporaryFile("w", suffix=".js") as f:

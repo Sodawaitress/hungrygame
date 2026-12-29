@@ -1,4 +1,4 @@
-# Company Crush（心动公司）
+# Hungry Game（心动公司）
 
 每天自己更新的求职页：读公司公开的招聘数据，算出谁新开、谁关了，生成一个网页。
 
@@ -10,6 +10,7 @@
 - `build.py` 生成 `site/index.html`。还没写到的岗位也会上，只列事实。
 - `check.py` 网页有问题就不上线；`check.py --health` 有东西悄悄停更就报错，GitHub 会发邮件。
 - `drill.py` 故意弄坏来试，不联网。
+- `menu.py` 先猜每个岗位是 Chips / Chicken / Cake，网页上自己贴的标签优先。
 - `project.py` 项目指南（手写）。广告里有对应技能的岗位会显示。页面上的代码从 `projects/` 里跑过测试的程序直接截取。
 - `projects/stock/` C# 库存小系统。`stock.yml` 每次改动在 SQLite 和 SQL Server 上各测一遍。
 - `.github/workflows/watchdog.yml` 傍晚看线上的网页是不是今天的。不是就补跑一次，并报错发邮件；还在跑就不插手。
