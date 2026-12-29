@@ -16,6 +16,12 @@ Use only words that appear in the ad. Plain English. No praise, no slogans, noth
 STOP = set("a an and the to of in on for with from by at as or our their your you them they it its this that is are be will into across how what who when where new using use while other each all any such than then so up out over about including include".split())
 OFF = re.compile(r"visa|sponsor|citizen|residen|work rights|right to work|salary|\$|\b(no|not|never|without|don't|isn't)\b|world.class|passion|rockstar|exciting", re.I)
 words = lambda s: [re.sub(r"iz(e|es|ed|ing|ation)$", r"is\1", w) for w in re.findall(r"[a-z0-9āēīōū+#]+", s.lower())]   # organize = organise
+def why(e):
+    """status and short reason only; never the request, which carries the key"""
+    x = getattr(e, "response", None)
+    if x is None: return type(e).__name__
+    try: j = x.json()["error"]; return f"{x.status_code} {j.get('code') or j.get('type')}"
+    except (ValueError, KeyError, TypeError, AttributeError): return str(x.status_code)
 def sound(line, ad, lo, hi):
     """rule check: right length, no forbidden topic, every word and number found in the ad"""
     if not isinstance(line, str) or OFF.search(line): return False
@@ -57,18 +63,19 @@ def main():
         s = sig(a["title"], a["body"]); a["sig"] = s
         if s not in copy or (copy[s].get("bad", 0) in (1, 2) and copy[s].get("on") != a["day"]): todo.setdefault(s, a)
     live = {a["sig"] for a in ads.values()}; copy = {s: c for s, c in copy.items() if s in live}
-    start = time.time(); done = lost = err = 0
+    start = time.time(); done = lost = err = 0; last = ""
     for s, a in sorted(todo.items(), key=lambda x: (x[1]["level"] == "senior", x[1]["level"] != "entry", x[1]["title"])):
         if time.time() - start > BUDGET or err >= 3: break
         t = time.time()
         try: raw = ask(a["title"], a["body"])
-        except (requests.RequestException, KeyError) as e: err += 1; print("writer:", type(e).__name__); continue
-        if raw is None: err += 1; continue
+        except (requests.RequestException, KeyError) as e: err += 1; last = why(e); print("writer:", last); continue
+        if raw is None: err += 1; last = "429 busy"; continue
         err = 0; c = keep(raw, a["title"], a["body"])
         if c: copy[s] = {**c, "by": MODEL}; done += 1
         else: copy[s] = dict(bad=copy.get(s, {}).get("bad", 0) + 1, on=a["day"]); lost += 1
         if KEY: time.sleep(max(0, 10 - (time.time() - t)))         # 12,000 tokens a minute, about 1,900 an ad
         store(f, copy)
     store(f, copy)
+    (DATA / "writer.json").write_text(json.dumps(dict(model=MODEL, wrote=done, left=len(todo) - done - lost, error=last if err >= 3 else "")))
     print(f"{MODEL}: wrote {done}, refused {lost}, left {len(todo) - done - lost}")
 if __name__ == "__main__": main()
