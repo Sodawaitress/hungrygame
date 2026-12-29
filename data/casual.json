@@ -874,6 +874,10 @@
     "mod": "2026-12-16T00:00:00+01:00",
     "row": null
    },
+   "083dec4e42": {
+    "mod": "2026-12-09T00:00:00+01:00",
+    "row": null
+   },
    "087f9bef25": {
     "mod": "2026-12-25T00:00:00+01:00",
     "row": {
@@ -904,6 +908,19 @@
     "mod": "2026-12-15T00:00:00+01:00",
     "row": null
    },
+   "0be3e68e26": {
+    "mod": "2026-12-10T00:00:00+01:00",
+    "row": {
+     "city": "Omokoroa",
+     "employer": "Manuela",
+     "flags": [],
+     "pay": "$25 an hour",
+     "posted": "2026-12-10",
+     "title": "Waitstaff",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/722/Waitstaff"
+    }
+   },
    "0c5ce0ac8d": {
     "mod": "2026-12-22T00:00:00+01:00",
     "row": null
@@ -933,6 +950,10 @@
     "mod": "2026-12-15T00:00:00+01:00",
     "row": null
    },
+   "10b225b6bb": {
+    "mod": "2026-12-10T00:00:00+01:00",
+    "row": null
+   },
    "1110b16b2a": {
     "mod": "2026-12-17T00:00:00+01:00",
     "row": {
@@ -945,6 +966,10 @@
      "until": "",
      "url": "https://seasonaljobs.co.nz/858/Waitress-waiter"
     }
+   },
+   "115b4f7b4a": {
+    "mod": "2026-12-02T00:00:00+01:00",
+    "row": null
    },
    "12021b9df0": {
     "mod": "2026-12-15T00:00:00+01:00",
@@ -978,6 +1003,34 @@
      "title": "Waitstaff",
      "until": "",
      "url": "https://seasonaljobs.co.nz/906/Waitstaff"
+    }
+   },
+   "14547b88d0": {
+    "mod": "2026-12-09T00:00:00+01:00",
+    "row": {
+     "city": "Fox Glacier",
+     "employer": "Betsey Jane",
+     "flags": [
+      "noexp"
+     ],
+     "pay": "",
+     "posted": "2026-12-09",
+     "title": "Kitchenhand/front Of House",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/665/Kitchenhand-front-Of-House"
+    }
+   },
+   "14f96fdc31": {
+    "mod": "2026-11-18T00:00:00+01:00",
+    "row": {
+     "city": "Arthurs Point",
+     "employer": "Pounamu cleaning and maintenance",
+     "flags": [],
+     "pay": "",
+     "posted": "2026-11-18",
+     "title": "Maintenance",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/430/Maintenance"
     }
    },
    "158362e3bd": {
@@ -1023,6 +1076,23 @@
      "url": "https://seasonaljobs.co.nz/894/Office-Support-Jobs-For-Backpackers"
     }
    },
+   "1994f56866": {
+    "mod": "2026-11-22T00:00:00+01:00",
+    "row": {
+     "city": "Mangere",
+     "employer": "NZ Rent A Car",
+     "flags": [],
+     "pay": "",
+     "posted": "2026-11-22",
+     "title": "Groomer/ All Rounder",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/446/Groomer-All-Rounder"
+    }
+   },
+   "1d561840df": {
+    "mod": "2026-12-07T00:00:00+01:00",
+    "row": null
+   },
    "1dcf80539e": {
     "mod": "2026-12-15T00:00:00+01:00",
     "row": {
@@ -1040,6 +1110,34 @@
     "mod": "2026-12-13T00:00:00+01:00",
     "row": null
    },
+   "22b16fb1e2": {
+    "mod": "2026-12-07T00:00:00+01:00",
+    "row": {
+     "city": "Frankton Industrial Area",
+     "employer": "European Bakery Ltd",
+     "flags": [],
+     "pay": "",
+     "posted": "2026-12-07",
+     "title": "Baker",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/623/Baker"
+    }
+   },
+   "2473d236ee": {
+    "mod": "2026-11-27T00:00:00+01:00",
+    "row": {
+     "city": "albany",
+     "employer": "stage nz ltd",
+     "flags": [
+      "noexp"
+     ],
+     "pay": "",
+     "posted": "2026-11-27",
+     "title": "Stage/marquee Installers",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/466/Stage-marquee-Installers"
+    }
+   },
    "247556e281": {
     "mod": "2026-12-23T00:00:00+01:00",
     "row": {
@@ -1051,6 +1149,19 @@
      "title": "Taupo Gardener/groundsperson",
      "until": "",
      "url": "https://seasonaljobs.co.nz/909/Taupo-Gardener-groundsperson"
+    }
+   },
+   "288030f25d": {
+    "mod": "2026-11-26T00:00:00+01:00",
+    "row": {
+     "city": "Fairlie",
+     "employer": "FRENZ Recruitment and Immigration",
+     "flags": [],
+     "pay": "",
+     "posted": "2026-11-26",
+     "title": "Relief Milker Needed In Fairlie, Canterbury (rec-bp-sc)",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/460/Relief-Milker-Needed-In-Fairlie-Canterbury-rec-bp-sc-"
     }
    },
    "28b92d0c58": {
@@ -1072,6 +1183,25 @@
      "title": "Front Of House Wait Staff",
      "until": "",
      "url": "https://seasonaljobs.co.nz/867/Front-Of-House-Wait-Staff"
+    }
+   },
+   "307d5cac27": {
+    "mod": "2026-12-01T00:00:00+01:00",
+    "row": null
+   },
+   "31ea906345": {
+    "mod": "2026-12-07T00:00:00+01:00",
+    "row": {
+     "city": "Blenheim",
+     "employer": "Marlborough Oysters Ltd",
+     "flags": [
+      "noexp"
+     ],
+     "pay": "",
+     "posted": "2026-12-07",
+     "title": "Packing Oysters",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/620/Packing-Oysters"
     }
    },
    "32d661baeb": {
@@ -1122,6 +1252,23 @@
    "376bebeef8": {
     "mod": "2026-12-25T00:00:00+01:00",
     "row": null
+   },
+   "383eb2b3af": {
+    "mod": "2026-12-05T00:00:00+01:00",
+    "row": null
+   },
+   "384461d040": {
+    "mod": "2026-12-12T00:00:00+01:00",
+    "row": {
+     "city": "Russell",
+     "employer": "Eagles Nest",
+     "flags": [],
+     "pay": "",
+     "posted": "2026-12-12",
+     "title": "Grounds Person / Gardener",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/725/Grounds-Person-Gardener"
+    }
    },
    "3944d78910": {
     "mod": "2026-12-15T00:00:00+01:00",
@@ -1194,6 +1341,47 @@
      "url": "https://seasonaljobs.co.nz/934/Planting"
     }
    },
+   "3ea38f93ee": {
+    "mod": "2026-11-25T00:00:00+01:00",
+    "row": {
+     "city": "Te Anau",
+     "employer": "Trackside Pukekohe 2018 Ltd",
+     "flags": [
+      "noexp"
+     ],
+     "pay": "",
+     "posted": "2026-11-25",
+     "title": "Customer Support/ Barista Coffee",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/458/Customer-Support-Barista-Coffee"
+    }
+   },
+   "3eaef07a20": {
+    "mod": "2026-12-02T00:00:00+01:00",
+    "row": {
+     "city": "Queenstown",
+     "employer": "Hays Specialist Recruitment",
+     "flags": [],
+     "pay": "$30 an hour",
+     "posted": "2026-12-02",
+     "title": "Trade Assistant Queenstown",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/497/Trade-Assistant-Queenstown"
+    }
+   },
+   "40bb307a6e": {
+    "mod": "2026-12-11T00:00:00+01:00",
+    "row": {
+     "city": "Kaikoura",
+     "employer": "Zephyr restaurant",
+     "flags": [],
+     "pay": "$24 an hour",
+     "posted": "2026-12-11",
+     "title": "Dishwasher Position",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/720/Dishwasher-Position"
+    }
+   },
    "40cd5b90d7": {
     "mod": "2026-12-17T00:00:00+01:00",
     "row": {
@@ -1205,6 +1393,19 @@
      "title": "Farm Assistant Taupo",
      "until": "",
      "url": "https://seasonaljobs.co.nz/839/Farm-Assistant-Taupo"
+    }
+   },
+   "40df0ab236": {
+    "mod": "2026-12-07T00:00:00+01:00",
+    "row": {
+     "city": "Pauanui",
+     "employer": "Woodyard",
+     "flags": [],
+     "pay": "",
+     "posted": "2026-12-07",
+     "title": "Exterior House Painter",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/621/Exterior-House-Painter"
     }
    },
    "4179c20cd0": {
@@ -1246,6 +1447,19 @@
      "url": "https://seasonaljobs.co.nz/915/Hospitality-Staff-Hahei-Beach"
     }
    },
+   "437b75fd53": {
+    "mod": "2026-12-02T00:00:00+01:00",
+    "row": {
+     "city": "Northland",
+     "employer": "Fieldco",
+     "flags": [],
+     "pay": "",
+     "posted": "2026-12-02",
+     "title": "Watermelon Packing",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/474/Watermelon-Packing"
+    }
+   },
    "44049a18ad": {
     "mod": "2026-12-22T00:00:00+01:00",
     "row": {
@@ -1272,8 +1486,51 @@
      "url": "https://seasonaljobs.co.nz/833/Front-Desk-Fox-Glacier-Guides"
     }
    },
+   "45ed2c6e9b": {
+    "mod": "2026-12-06T00:00:00+01:00",
+    "row": {
+     "city": "Whitianga",
+     "employer": "Whitianga Campground",
+     "flags": [],
+     "pay": "",
+     "posted": "2026-12-06",
+     "title": "Reception",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/626/Reception"
+    }
+   },
+   "46a203d069": {
+    "mod": "2026-11-15T00:00:00+01:00",
+    "row": {
+     "city": "Western hights",
+     "employer": "Slabbert",
+     "flags": [],
+     "pay": "",
+     "posted": "2026-11-15",
+     "title": "Stay For Free House And Pet Sit",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/418/Stay-For-Free-House-And-Pet-Sit"
+    }
+   },
+   "46e4eaebf8": {
+    "mod": "2026-11-15T00:00:00+01:00",
+    "row": {
+     "city": "Te Anau",
+     "employer": "Little More Limited t/a Olive Tree Cafe",
+     "flags": [],
+     "pay": "",
+     "posted": "2026-11-15",
+     "title": "Cafe& Kitchen Assistnag",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/419/Cafe-Kitchen-Assistnag"
+    }
+   },
    "4d128f78f5": {
     "mod": "2026-12-15T00:00:00+01:00",
+    "row": null
+   },
+   "4ea0261d3c": {
+    "mod": "2026-11-16T00:00:00+01:00",
     "row": null
    },
    "4ebb4fd0e7": {
@@ -1287,6 +1544,19 @@
      "title": "Farm Help - Short Term",
      "until": "",
      "url": "https://seasonaljobs.co.nz/874/Farm-Help-Short-Term"
+    }
+   },
+   "4ffd269b64": {
+    "mod": "2026-12-04T00:00:00+01:00",
+    "row": {
+     "city": "Matakohe/Ruawai",
+     "employer": "Bamforth",
+     "flags": [],
+     "pay": "",
+     "posted": "2026-12-04",
+     "title": "Building Labourer On Family Farm",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/481/Building-Labourer-On-Family-Farm"
     }
    },
    "50aade8173": {
@@ -1384,6 +1654,19 @@
      "url": "https://seasonaljobs.co.nz/864/House-Keeper"
     }
    },
+   "5aef5667f1": {
+    "mod": "2026-12-09T00:00:00+01:00",
+    "row": {
+     "city": "Blenheim",
+     "employer": "Hunter's Wines (NZ) Ltd",
+     "flags": [],
+     "pay": "$30 an hour",
+     "posted": "2026-12-09",
+     "title": "Wine Ambassador",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/688/Wine-Ambassador"
+    }
+   },
    "5cd1454864": {
     "mod": "2026-12-17T00:00:00+01:00",
     "row": null
@@ -1414,6 +1697,40 @@
      "title": "Front Of House Staff",
      "until": "",
      "url": "https://seasonaljobs.co.nz/787/Front-Of-House-Staff"
+    }
+   },
+   "5f9dc5719a": {
+    "mod": "2026-11-30T00:00:00+01:00",
+    "row": null
+   },
+   "6029b9e67c": {
+    "mod": "2026-12-07T00:00:00+01:00",
+    "row": null
+   },
+   "60e19719f5": {
+    "mod": "2026-12-03T00:00:00+01:00",
+    "row": {
+     "city": "Auckland/Piha Beach",
+     "employer": "Piha Surf Academy",
+     "flags": [],
+     "pay": "",
+     "posted": "2026-12-03",
+     "title": "Surf Instructor",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/479/Surf-Instructor"
+    }
+   },
+   "6199325cc5": {
+    "mod": "2026-12-10T00:00:00+01:00",
+    "row": {
+     "city": "Nine Locations Throughout New Zealand",
+     "employer": "XRACE",
+     "flags": [],
+     "pay": "$25 an hour",
+     "posted": "2026-12-10",
+     "title": "Event Road Crew New Zealand Tour",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/700/Event-Road-Crew-New-Zealand-Tour"
     }
    },
    "62bd08bf60": {
@@ -1491,12 +1808,29 @@
     "mod": "2026-12-13T00:00:00+01:00",
     "row": null
    },
+   "6c8fde1b19": {
+    "mod": "2026-12-07T00:00:00+01:00",
+    "row": {
+     "city": "Franz Josef",
+     "employer": "Franz Josef TOP 10",
+     "flags": [],
+     "pay": "",
+     "posted": "2026-12-07",
+     "title": "Holiday Park All-rounder Coupler",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/619/Holiday-Park-All-rounder-Coupler"
+    }
+   },
    "6db9d5b9dd": {
     "mod": "2026-12-27T00:00:00+01:00",
     "row": null
    },
    "6ddf9014d3": {
     "mod": "2026-12-26T00:00:00+01:00",
+    "row": null
+   },
+   "6f3a85497e": {
+    "mod": "2026-11-27T00:00:00+01:00",
     "row": null
    },
    "70e6806b59": {
@@ -1548,6 +1882,10 @@
      "url": "https://seasonaljobs.co.nz/792/Jobs-In-Tauranga"
     }
    },
+   "777133a5e7": {
+    "mod": "2026-12-08T00:00:00+01:00",
+    "row": null
+   },
    "77d1842fe2": {
     "mod": "2026-12-22T00:00:00+01:00",
     "row": {
@@ -1576,6 +1914,10 @@
      "url": "https://seasonaljobs.co.nz/784/Housekeeping-Professional"
     }
    },
+   "7c3959c7a3": {
+    "mod": "2026-12-02T00:00:00+01:00",
+    "row": null
+   },
    "7d9b3a6274": {
     "mod": "2026-12-22T00:00:00+01:00",
     "row": {
@@ -1589,6 +1931,19 @@
      "title": "Motel Cleaners",
      "until": "",
      "url": "https://seasonaljobs.co.nz/917/Motel-Cleaners"
+    }
+   },
+   "7e9eb41cb5": {
+    "mod": "2026-12-07T00:00:00+01:00",
+    "row": {
+     "city": "Queenstown",
+     "employer": "Ferg Foods",
+     "flags": [],
+     "pay": "",
+     "posted": "2026-12-07",
+     "title": "Fergburger Kitchen Roles",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/627/Fergburger-Kitchen-Roles"
     }
    },
    "7eeabdd785": {
@@ -1649,6 +2004,10 @@
      "url": "https://seasonaljobs.co.nz/872/Tree-Husbandry-Orchard-Work-Ashburton"
     }
    },
+   "8261c1f865": {
+    "mod": "2026-11-22T00:00:00+01:00",
+    "row": null
+   },
    "8261d1b7d0": {
     "mod": "2026-12-16T00:00:00+01:00",
     "row": null
@@ -1670,6 +2029,23 @@
      "url": "https://seasonaljobs.co.nz/928/Couple-Or-2-Friends-Foh"
     }
    },
+   "87784a5877": {
+    "mod": "2026-12-07T00:00:00+01:00",
+    "row": {
+     "city": "Queenstown",
+     "employer": "Jones land management",
+     "flags": [],
+     "pay": "$28 an hour",
+     "posted": "2026-12-07",
+     "title": "Gardeners Landscapers Wanted",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/659/Gardeners-Landscapers-Wanted"
+    }
+   },
+   "879433bb9a": {
+    "mod": "2026-11-30T00:00:00+01:00",
+    "row": null
+   },
    "87e521c053": {
     "mod": "2026-12-17T00:00:00+01:00",
     "row": {
@@ -1687,13 +2063,47 @@
     "mod": "2026-12-15T00:00:00+01:00",
     "row": null
    },
+   "8acd4b8b78": {
+    "mod": "2026-12-08T00:00:00+01:00",
+    "row": {
+     "city": "Roxburgh",
+     "employer": "Prunus Orchards Ltd",
+     "flags": [],
+     "pay": "$23.95 an hour",
+     "posted": "2026-12-08",
+     "title": "Apple Thinning Central Otago",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/668/Apple-Thinning-Central-Otago"
+    }
+   },
    "8c0b0f6123": {
     "mod": "2026-12-16T00:00:00+01:00",
+    "row": null
+   },
+   "8cb36c411a": {
+    "mod": "2026-12-09T00:00:00+01:00",
     "row": null
    },
    "8d71f10603": {
     "mod": "2026-12-15T00:00:00+01:00",
     "row": null
+   },
+   "8e36cafbbe": {
+    "mod": "2026-12-09T00:00:00+01:00",
+    "row": null
+   },
+   "916f1dca06": {
+    "mod": "2026-12-04T00:00:00+01:00",
+    "row": {
+     "city": "Yaldhurst",
+     "employer": "Wicked Campers",
+     "flags": [],
+     "pay": "",
+     "posted": "2026-12-04",
+     "title": "Vehicle Groomer / Cleaner",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/483/Vehicle-Groomer-Cleaner"
+    }
    },
    "91842e8e36": {
     "mod": "2026-12-15T00:00:00+01:00",
@@ -1711,6 +2121,32 @@
    "937f61c1f2": {
     "mod": "2026-12-15T00:00:00+01:00",
     "row": null
+   },
+   "94c42845e1": {
+    "mod": "2026-12-01T00:00:00+01:00",
+    "row": {
+     "city": "National Park",
+     "employer": "Howards Mountain Lodge",
+     "flags": [],
+     "pay": "",
+     "posted": "2026-12-01",
+     "title": "House Assistant",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/579/House-Assistant"
+    }
+   },
+   "94fa54112f": {
+    "mod": "2026-12-01T00:00:00+01:00",
+    "row": {
+     "city": "Nelson",
+     "employer": "A-Temp Recruitment",
+     "flags": [],
+     "pay": "$24 an hour",
+     "posted": "2026-12-01",
+     "title": "General Labourer",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/519/General-Labourer"
+    }
    },
    "95d9a39468": {
     "mod": "2026-12-25T00:00:00+01:00",
@@ -1751,6 +2187,19 @@
      "title": "Bilingual Tour Guide/cs Role",
      "until": "",
      "url": "https://seasonaljobs.co.nz/834/Bilingual-Tour-Guide-cs-Role"
+    }
+   },
+   "99507a42a0": {
+    "mod": "2026-11-19T00:00:00+01:00",
+    "row": {
+     "city": "Taihape",
+     "employer": "Gretna Hotel Taihape",
+     "flags": [],
+     "pay": "",
+     "posted": "2026-11-19",
+     "title": "Bar & Restaurant Staff",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/435/Bar-Restaurant-Staff"
     }
    },
    "99dec44c09": {
@@ -1811,6 +2260,19 @@
      "url": "https://seasonaljobs.co.nz/838/Kitchen-Hand-Dishwasher"
     }
    },
+   "9d990ed037": {
+    "mod": "2026-11-30T00:00:00+01:00",
+    "row": {
+     "city": "Wanaka",
+     "employer": "MJ Hospo Co Ltd.",
+     "flags": [],
+     "pay": "",
+     "posted": "2026-11-30",
+     "title": "Kitchen Handc - Food Truck",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/470/Kitchen-Handc-Food-Truck"
+    }
+   },
    "9e4da00c30": {
     "mod": "2026-12-15T00:00:00+01:00",
     "row": null
@@ -1826,6 +2288,19 @@
      "title": "Host / Housekeeper Franz Josef",
      "until": "",
      "url": "https://seasonaljobs.co.nz/875/Host-Housekeeper-Franz-Josef"
+    }
+   },
+   "9eb5d8b2da": {
+    "mod": "2026-12-12T00:00:00+01:00",
+    "row": {
+     "city": "New Plymouth",
+     "employer": "Bratwurst Bros.",
+     "flags": [],
+     "pay": "$25 an hour",
+     "posted": "2026-12-12",
+     "title": "Cafe Attendant",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/746/Cafe-Attendant"
     }
    },
    "9fb49d2750": {
@@ -1868,9 +2343,26 @@
     "mod": "2026-12-15T00:00:00+01:00",
     "row": null
    },
+   "aa70d898c6": {
+    "mod": "2026-12-10T00:00:00+01:00",
+    "row": null
+   },
    "ac0ca87d00": {
     "mod": "2026-12-16T00:00:00+01:00",
     "row": null
+   },
+   "ac12dfdc8b": {
+    "mod": "2026-12-10T00:00:00+01:00",
+    "row": {
+     "city": "Queenstown",
+     "employer": "The World Bar",
+     "flags": [],
+     "pay": "$25 an hour",
+     "posted": "2026-12-10",
+     "title": "Foh/ Bartender",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/699/Foh-Bartender"
+    }
    },
    "aee25e34d0": {
     "mod": "2026-12-19T00:00:00+01:00",
@@ -1884,6 +2376,10 @@
      "until": "",
      "url": "https://seasonaljobs.co.nz/881/Hostel-Cleaner"
     }
+   },
+   "aee5dd3acc": {
+    "mod": "2026-11-29T00:00:00+01:00",
+    "row": null
    },
    "b01253bf31": {
     "mod": "2026-12-25T00:00:00+01:00",
@@ -1902,6 +2398,19 @@
      "title": "Farm Assistant",
      "until": "",
      "url": "https://seasonaljobs.co.nz/946/Farm-Assistant"
+    }
+   },
+   "b1af806eb5": {
+    "mod": "2026-11-17T00:00:00+01:00",
+    "row": {
+     "city": "Kaikōura",
+     "employer": "Sudima",
+     "flags": [],
+     "pay": "",
+     "posted": "2026-11-17",
+     "title": "Room Attendant/housekeeper - 24.00 Per Hour + 8% Holiday Pay",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/425/Room-Attendant-housekeeper-24-00-Per-Hour-8-Holiday-Pay"
     }
    },
    "b32b6919a5": {
@@ -1969,6 +2478,10 @@
      "url": "https://seasonaljobs.co.nz/724/Cafe-Job-On-Salmon-Fishing-Farm"
     }
    },
+   "b8361a7ee1": {
+    "mod": "2026-11-18T00:00:00+01:00",
+    "row": null
+   },
    "b87e7ae9f2": {
     "mod": "2026-12-22T00:00:00+01:00",
     "row": {
@@ -2012,6 +2525,23 @@
     "mod": "2026-12-15T00:00:00+01:00",
     "row": null
    },
+   "bca8082f8a": {
+    "mod": "2026-11-24T00:00:00+01:00",
+    "row": {
+     "city": "Turangi",
+     "employer": "Tongariro Holiday Park",
+     "flags": [],
+     "pay": "",
+     "posted": "2026-11-24",
+     "title": "Holiday Park All Rounds",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/450/Holiday-Park-All-Rounds"
+    }
+   },
+   "bd14f3b2e8": {
+    "mod": "2026-12-11T00:00:00+01:00",
+    "row": null
+   },
    "bea30f2e83": {
     "mod": "2026-12-17T00:00:00+01:00",
     "row": {
@@ -2026,6 +2556,10 @@
      "until": "",
      "url": "https://seasonaljobs.co.nz/854/Lavender-Farm-And-Wilding-Pine-Crew"
     }
+   },
+   "c0988a810c": {
+    "mod": "2026-11-24T00:00:00+01:00",
+    "row": null
    },
    "c23cdad469": {
     "mod": "2026-12-25T00:00:00+01:00",
@@ -2044,6 +2578,19 @@
      "url": "https://seasonaljobs.co.nz/856/New-Family-Member-Wanted"
     }
    },
+   "c37a78c147": {
+    "mod": "2026-11-23T00:00:00+01:00",
+    "row": {
+     "city": "Oamaru",
+     "employer": "Scotts Brewing Co.",
+     "flags": [],
+     "pay": "",
+     "posted": "2026-11-23",
+     "title": "Kitchen Hand",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/454/Kitchen-Hand"
+    }
+   },
    "c41b4d5b80": {
     "mod": "2026-12-17T00:00:00+01:00",
     "row": {
@@ -2055,6 +2602,19 @@
      "title": "Restaurant Jobs In Te Anau",
      "until": "",
      "url": "https://seasonaljobs.co.nz/855/Restaurant-Jobs-In-Te-Anau"
+    }
+   },
+   "c4cf12e8ef": {
+    "mod": "2026-11-22T00:00:00+01:00",
+    "row": {
+     "city": "CBD",
+     "employer": "Distinction Christchurch Hotel",
+     "flags": [],
+     "pay": "",
+     "posted": "2026-11-22",
+     "title": "Front Office Porter",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/448/Front-Office-Porter"
     }
    },
    "c72c77f90c": {
@@ -2083,6 +2643,40 @@
      "url": "https://seasonaljobs.co.nz/920/Housekeeper"
     }
    },
+   "c95cbb400e": {
+    "mod": "2026-12-10T00:00:00+01:00",
+    "row": null
+   },
+   "c97114b889": {
+    "mod": "2026-12-12T00:00:00+01:00",
+    "row": {
+     "city": "Taupo",
+     "employer": "Huka Lodge",
+     "flags": [],
+     "pay": "$28.50 an hour",
+     "posted": "2026-12-12",
+     "title": "Waitstaff Summer Job Luxury Lodge",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/743/Waitstaff-Summer-Job-Luxury-Lodge"
+    }
+   },
+   "ca42384aa0": {
+    "mod": "2026-12-04T00:00:00+01:00",
+    "row": null
+   },
+   "cd018c2f9f": {
+    "mod": "2026-12-06T00:00:00+01:00",
+    "row": {
+     "city": "Central Otago Near Ranfurly",
+     "employer": "Penny Royal",
+     "flags": [],
+     "pay": "",
+     "posted": "2026-12-06",
+     "title": "Farm Assistant - General Farmand",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/625/Farm-Assistant-General-Farmand"
+    }
+   },
    "cda790fbe0": {
     "mod": "2026-12-22T00:00:00+01:00",
     "row": null
@@ -2098,6 +2692,21 @@
      "title": "Housekeeper",
      "until": "",
      "url": "https://seasonaljobs.co.nz/803/Housekeeper"
+    }
+   },
+   "cef0ffde23": {
+    "mod": "2026-12-10T00:00:00+01:00",
+    "row": {
+     "city": "Twizel",
+     "employer": "Pako International",
+     "flags": [
+      "noexp"
+     ],
+     "pay": "",
+     "posted": "2026-12-10",
+     "title": "Laundry Worker",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/684/Laundry-Worker"
     }
    },
    "d019c92c31": {
@@ -2116,6 +2725,19 @@
    "d2a4c89136": {
     "mod": "2026-12-17T00:00:00+01:00",
     "row": null
+   },
+   "d488236c9c": {
+    "mod": "2026-12-01T00:00:00+01:00",
+    "row": {
+     "city": "Kaikōura",
+     "employer": "The Kaikoura Seafood Bbq",
+     "flags": [],
+     "pay": "",
+     "posted": "2026-12-01",
+     "title": "Customer Service/food Runner Kaikōura Seafood Bbq",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/475/Customer-Service-food-Runner-Kaik-ura-Seafood-Bbq"
+    }
    },
    "d4ab56cf15": {
     "mod": "2026-12-16T00:00:00+01:00",
@@ -2145,6 +2767,19 @@
      "url": "https://seasonaljobs.co.nz/730/Kitchen-Crew-Busy-Award-winning-Fish-Chips-Shop-In-Kaik-ura-immediate-Start-"
     }
    },
+   "d5f2668ce4": {
+    "mod": "2026-12-08T00:00:00+01:00",
+    "row": {
+     "city": "Morrinsville",
+     "employer": "Morrinsville School",
+     "flags": [],
+     "pay": "",
+     "posted": "2026-12-08",
+     "title": "Swimming",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/667/Swimming"
+    }
+   },
    "d929fbf6e4": {
     "mod": "2026-12-15T00:00:00+01:00",
     "row": {
@@ -2169,6 +2804,19 @@
      "title": "Cleaner/commercial Housekeeper",
      "until": "",
      "url": "https://seasonaljobs.co.nz/939/Cleaner-commercial-Housekeeper"
+    }
+   },
+   "dc961d1ab4": {
+    "mod": "2026-11-16T00:00:00+01:00",
+    "row": {
+     "city": "New Plymouth",
+     "employer": "Micael Envision",
+     "flags": [],
+     "pay": "",
+     "posted": "2026-11-16",
+     "title": "Shop Fit Out Labourer New Plymouth",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/422/Shop-Fit-Out-Labourer-New-Plymouth"
     }
    },
    "dd6b2f5afb": {
@@ -2199,9 +2847,37 @@
      "url": "https://seasonaljobs.co.nz/764/Room-Attendant-guest-Service-Agent"
     }
    },
+   "e1d489dd5a": {
+    "mod": "2026-11-28T00:00:00+01:00",
+    "row": {
+     "city": "Rotorua CBD",
+     "employer": "Hennessy's Irish Bar",
+     "flags": [],
+     "pay": "",
+     "posted": "2026-11-28",
+     "title": "Hospitality Worker",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/468/Hospitality-Worker"
+    }
+   },
    "e2e7fe3b41": {
     "mod": "2026-12-21T00:00:00+01:00",
     "row": null
+   },
+   "e316975ef8": {
+    "mod": "2026-11-21T00:00:00+01:00",
+    "row": {
+     "city": "Opotiki",
+     "employer": "Opotiki",
+     "flags": [
+      "noexp"
+     ],
+     "pay": "",
+     "posted": "2026-11-21",
+     "title": "Kiwifruit Work",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/441/Kiwifruit-Work"
+    }
    },
    "e3df58f4ab": {
     "mod": "2026-12-26T00:00:00+01:00",
@@ -2214,6 +2890,36 @@
      "title": "Waitress And Kitchen Hands",
      "until": "",
      "url": "https://seasonaljobs.co.nz/931/Waitress-And-Kitchen-Hands"
+    }
+   },
+   "e574a20235": {
+    "mod": "2026-12-11T00:00:00+01:00",
+    "row": {
+     "city": "Akaroa",
+     "employer": "Madeira Hospitality Ltd.",
+     "flags": [],
+     "pay": "$24 an hour",
+     "posted": "2026-12-11",
+     "title": "Front Of House Pub",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/718/Front-Of-House-Pub"
+    }
+   },
+   "e643b53e8f": {
+    "mod": "2026-12-09T00:00:00+01:00",
+    "row": null
+   },
+   "e7939bf15c": {
+    "mod": "2026-12-10T00:00:00+01:00",
+    "row": {
+     "city": "Queenstown Central",
+     "employer": "Millennium Hotels and Resorts New Zealand",
+     "flags": [],
+     "pay": "",
+     "posted": "2026-12-10",
+     "title": "Food & Beverage Attendant",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/683/Food-Beverage-Attendant"
     }
    },
    "e79838d306": {
@@ -2242,8 +2948,16 @@
      "url": "https://seasonaljobs.co.nz/816/Housekeepers"
     }
    },
+   "ea9d912e6f": {
+    "mod": "2026-11-26T00:00:00+01:00",
+    "row": null
+   },
    "eb890c4323": {
     "mod": "2026-12-15T00:00:00+01:00",
+    "row": null
+   },
+   "ec29c696f3": {
+    "mod": "2026-11-20T00:00:00+01:00",
     "row": null
    },
    "ec7dc4f643": {
@@ -2253,6 +2967,19 @@
    "ed60c3bc02": {
     "mod": "2026-12-22T00:00:00+01:00",
     "row": null
+   },
+   "edd9fff3a4": {
+    "mod": "2026-12-12T00:00:00+01:00",
+    "row": {
+     "city": "Canterbury",
+     "employer": "Tekapo Springs",
+     "flags": [],
+     "pay": "$29 an hour",
+     "posted": "2026-12-12",
+     "title": "Maintenance Generalist Permanent",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/745/Maintenance-Generalist-Permanent"
+    }
    },
    "eeb6013ead": {
     "mod": "2026-12-22T00:00:00+01:00",
@@ -2265,6 +2992,19 @@
      "title": "Guest Experience Attendant",
      "until": "",
      "url": "https://seasonaljobs.co.nz/900/Guest-Experience-Attendant"
+    }
+   },
+   "f22aa7d7aa": {
+    "mod": "2026-12-01T00:00:00+01:00",
+    "row": {
+     "city": "Mount Maunganui",
+     "employer": "Sanderson group",
+     "flags": [],
+     "pay": "",
+     "posted": "2026-12-01",
+     "title": "Workshop Laborer",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/477/Workshop-Laborer"
     }
    },
    "f2ad138892": {
@@ -2330,6 +3070,10 @@
      "until": "",
      "url": "https://seasonaljobs.co.nz/937/Cherry-Picking-Starting-Immediately"
     }
+   },
+   "f799db255f": {
+    "mod": "2026-11-26T00:00:00+01:00",
+    "row": null
    },
    "fa77baacc8": {
     "mod": "2026-12-26T00:00:00+01:00",
