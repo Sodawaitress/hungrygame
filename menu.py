@@ -4,6 +4,7 @@ import re
 EASY = re.compile(r"\bcasual\b|part.?time|\bseasonal\b|\bsummer\b|\b0\.\d+ ?FTE|\b\d+(\.\d+)? ?h(ours)?(/| (a|per) )week|\blabourer\b|\bpicker\b|\bpacker\b|farm assistant|\bcleaner\b|\bbarista\b|\bretail assistant\b|\busher\b|front of house|\bapprentice\b", re.I)
 HARD = re.compile(r"\b(senior|lead|manager|director|head|principal|curator|tutor|lecturer|technologist|educator|scientist|registered)\b", re.I)
 LOVE = re.compile(r"ranger|biodivers|conserv|ecolog|keeper|animal (care|shelter|health)|penguin|whale|zoo|museum|curator|collection|exhibition|gallery|heritage|theatre|festival|drama|\bfilm\b|garden|forest|geolog|geomorph|volcan|drone|\buav\b|illustrat|\bartist\b|creative", re.I)
+LOW = 25                                       # fewer jobs than this on one plate: time to find another source
 LINE = 35.0                                    # INZ Skilled Migrant median wage used in content.py, dollars an hour
 def hourly(pay):
     """Lowest pay in the ad as dollars an hour, or None when it cannot be read safely."""

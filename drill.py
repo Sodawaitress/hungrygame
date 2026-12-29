@@ -39,6 +39,13 @@ def spent(*a, json=None, **k):
 writer.Spent = type("Spent", (fetch.requests.RequestException,), {}); writer.MODEL = writer.ONLINE[0]; writer.requests.post = staticmethod(spent); (fetch.DATA / "copy.json").unlink(); writer.main()
 assert [c["by"] for c in json.loads((fetch.DATA / "copy.json").read_text()).values()] == [writer.ONLINE[1]]; print("PASS the daily quota used up: the next model takes over")
 writer.requests.post = staticmethod(lambda *a, **k: type("R", (), dict(status_code=200, raise_for_status=lambda s: None, json=lambda s: {"choices": [{"finish_reason": "length", "message": {"content": '{"do": ["Repair solar collars", "Record test results"]}'}}]}))()); assert writer.ask("T", "b") == {}; print("PASS an answer that was cut off is not used")
+import moves
+def book(j, day): os.environ["XD_TODAY"] = day; (fetch.DATA / "scout.json").write_text("{}"); (fetch.DATA / "openings.json").write_text(json.dumps({"co": {"jobs": {k: dict(title=t, posted="", seen=day) for k, t in j.items()}}})); moves.main()
+f = fetch.DATA / "moves.jsonl"; f.unlink(missing_ok=True); kept = {n: (fetch.DATA / n).read_text() if (fetch.DATA / n).exists() else None for n in ("scout.json", "openings.json")}; was_day = os.environ.get("XD_TODAY")
+book({"1": "Cook", "2": "Baker"}, "2030-01-01"); book({"2": "Baker", "3": "Waiter"}, "2030-01-02"); book({"2": "Baker", "3": "Waiter", "9": "Cook"}, "2030-01-20"); book({"2": "Baker", "3": "Waiter", "9": "Cook"}, "2030-01-20")
+assert [m["what"] for m in moves.read()] == ["count", "count", "out", "in", "again"]; print("PASS stock book: arrivals, exits and a reposted job, and a second run adds nothing")
+for n, t in kept.items(): (fetch.DATA / n).unlink() if t is None else (fetch.DATA / n).write_text(t)
+os.environ.pop("XD_TODAY") if was_day is None else os.environ.__setitem__("XD_TODAY", was_day)
 from menu import guess
 assert guess("Assistant Penguin Keeper (Casual)") == ["chips", "cake"] and guess("Drama Tutor", "contractor, $60/h") == ["cake"]
 assert guess("Analyst", "$95-105k") == ["chicken"] and guess("Analyst", "$60-70k", accredited=True) == [] and guess("Engineer", flags=["nationality"], accredited=True) == []; print("PASS menu: low pay or citizenship rules are never chicken")

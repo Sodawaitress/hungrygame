@@ -13,6 +13,9 @@ if "--health" in sys.argv:
     if sc.exists(): last = max(r["seen"] for r in json.loads(sc.read_text()).values()); need(age(last) < 4, f"scout: nothing new since {last}")
     w, n = json.loads((DATA / "written.json").read_text()), sum(len(s.get("jobs", {})) for s in state.values()); need(len(w) >= n * .6, f"writer: only {len(w)} of {n} jobs have lines, is Llama answering?")
     wf = DATA / "writer.json"; wr = json.loads(wf.read_text()) if wf.exists() else {}; need(not wr.get("error"), f"writer: the model refused to answer ({wr.get('error')}), {wr.get('left')} ads waiting")
+    from menu import LOW
+    m = [json.loads(l) for l in (DATA / "menu.jsonl").read_text().splitlines()][-2:]      # said once, on the day it drops, not every day after
+    if len(m) == 2: [need(m[1][k] >= LOW or m[0][k] < LOW, f"menu: only {m[1][k]} {k} left, find another source") for k in ("chips", "chicken", "cake")]
     need(age(market.get("checked")) < 7, f"market: not checked since {market.get('checked')} ({market.get('error')})")
     need(market.get("month", "") >= (D(day) - dt.timedelta(days=100)).strftime("%Y.%m"), f"market: newest month is {market.get('month')}")
 else:

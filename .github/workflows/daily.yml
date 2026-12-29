@@ -22,6 +22,7 @@ jobs:
       - run: python market.py
       - run: python links.py
         continue-on-error: true
+      - run: python moves.py     # who arrived, who left
       - run: python writer.py    # Llama on Groq, same key name as the stock site
         continue-on-error: true
         env: {GROQ_API_KEY: '${{ secrets.GROQ_API_KEY }}'}
