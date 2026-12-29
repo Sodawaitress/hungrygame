@@ -1,10 +1,11 @@
 """data/*.json + content.py -> site/index.html. Ads Llama has not written yet still appear, built from facts alone."""
-import hashlib, json, pathlib, re, datetime as dt
+import hashlib, json, pathlib, re, shutil, datetime as dt
 from content import HAVE, KIND, COMPANIES, BARE, INZ_CHECKED
 from fetch import DATA, ADS, today
 from writer import sig
 from extract import TAGS, facts
 from links import SKIP, REPOST
+from project import PROJECTS
 HOSTED = re.compile(r"smartrecruiters|ashbyhq|applynow|qjumpers|staffcv|careercentre|icims|jobs\.govt\.nz|myworkday|lever\.co|greenhouse", re.I)
 ROOT = pathlib.Path(__file__).parent
 assert set(TAGS) <= set(HAVE)
@@ -61,8 +62,8 @@ for e, rs in sorted(group.items(), key=lambda g: max(r["last"] for r in g[1]), r
     ok = [links[r["id"][2:]]["ok"] for r in rs if not r["eye"]]
     out.append(dict(id="e-" + hashlib.sha1(e.lower().encode()).hexdigest()[:8], name=e, place=", ".join(dict.fromkeys(w for r in rs for w in r["where"])), scene=next((s for s, p in SCENE if re.search(p, words + " " + e.lower())), "town"),
         hook=rs[0]["en"], line="", about=[], people=[], site=site, scout=True, open=len(rs), checked=max(ok or [rs[0]["last"]]), failed=False, roles=rs))
-data = json.dumps(dict(day=day, have=HAVE, kind=KIND, companies=out, legacy=legacy, closed=closed, market=market, inz=INZ_CHECKED), ensure_ascii=False).replace("<", "\\u003c")
-(ROOT / "site").mkdir(exist_ok=True); tmp = ROOT / "site/index.tmp"
+data = json.dumps(dict(day=day, have=HAVE, kind=KIND, companies=out, legacy=legacy, closed=closed, market=market, inz=INZ_CHECKED, projects=PROJECTS), ensure_ascii=False).replace("<", "\\u003c")
+(ROOT / "site").mkdir(exist_ok=True); [shutil.copy(ROOT / "projects" / p["pic"], ROOT / "site" / p["pic"]) for p in PROJECTS]; tmp = ROOT / "site/index.tmp"
 tmp.write_text((ROOT / "template.html").read_text().replace("/*DATA*/null", data)); tmp.replace(ROOT / "site/index.html")
 (DATA / "written.json").write_text(json.dumps(written, ensure_ascii=False, indent=1, sort_keys=True))
 print(len(out), "companies,", sum(len(c["roles"]) for c in out), "roles,", len(written), "written")
