@@ -22,6 +22,7 @@ h2{font-size:25px;line-height:1.25;font-weight:900;margin:0 0 10px;text-wrap:bal
 p{margin:0 0 10px}.meta{color:var(--soft);font-size:15px}.name{font-weight:700;margin:0}
 ul{margin:0;padding-left:1.2em}li{margin:4px 0}
 .warn{color:var(--hot);font-weight:700;font-size:15px}
+.why{margin:14px 0}.why .name{margin:0}
 .stamp{position:absolute;top:22px;font-size:30px;font-weight:900;padding:2px 14px;border-radius:10px;background:var(--card);opacity:0;pointer-events:none}
 .yes{left:18px;color:var(--hot);rotate:-8deg}.no{right:18px;rotate:8deg}
 .acts{display:grid;grid-template-columns:1fr 1.6fr;gap:10px;margin:16px 0}.acts button{background:var(--card);min-height:54px;text-align:center}.acts .main,.big{background:var(--hot)!important;color:var(--onhot)}
@@ -44,15 +45,16 @@ pre{overflow-x:auto;background:var(--bg);border-radius:12px;padding:14px;font:13
 .ask{font-size:30px;line-height:1.15;margin:18px 0 20px}.eat{display:flex;gap:8px;margin:0 0 12px;flex-wrap:wrap}.eat button{border:2px solid var(--line);padding:6px 12px}.eat button[aria-pressed=true]{background:var(--ink);color:var(--card);border-color:var(--ink)}
 </style></head><body>
 <header><h1>Hungry Game</h1><nav><button id="t-home">Menu</button><button id="t-market">Market</button><button id="t-me">Me <span id="n"></span></button></nav></header>
-<main><p id="old" class="warn" hidden></p><div id="m"></div></main>
+<main><p id="old" class="warn" hidden></p><p id="off" class="warn" hidden>Not saved. Is the database running?</p><div id="m"></div></main>
 <script>
 {
 const D=/*DATA*/null,$=i=>document.getElementById(i);
 const el=(t,p={},...k)=>{const e=document.createElement(t);for(const a in p)a in e?e[a]=p[a]:e.setAttribute(a,p[a]);e.append(...k.flat(9).filter(x=>x!=null&&x!==false));return e};
 const ROLES=D.companies.flatMap(c=>c.roles.map(r=>({...r,c})));
-let S={have:[],like:[],heart:[],pass:[],track:{},built:{},eat:{}},saved=true;
-try{S={...S,...JSON.parse(localStorage.getItem('xindong')||'{}')}}catch{saved=false}
-const keep=()=>{try{localStorage.setItem('xindong',JSON.stringify(S))}catch{saved=false}};
+let S={have:[],like:[],heart:[],pass:[],track:{},built:{},eat:{},why:{}},saved=true;const DB='HG' in window;let sending=Promise.resolve(),lost=false;
+try{S={...S,...JSON.parse(localStorage.getItem('xindong')||'{}'),...(window.HG||{})}}catch{saved=false}
+const keep=()=>{try{localStorage.setItem('xindong',JSON.stringify(S))}catch{saved=false}
+ if(DB){const b=JSON.stringify(S);sending=sending.then(()=>fetch('/api/state',{method:'PUT',headers:{'Content-Type':'application/json'},body:b})).then(r=>{lost=!r.ok},()=>{lost=true}).then(()=>{const o=$('off');if(o)o.hidden=!lost})}};
 const flip=(k,v)=>{S[k]=S[k].includes(v)?S[k].filter(x=>x!==v):[...S[k],v];keep()};
 const now=new Date().toLocaleDateString('en-CA',{timeZone:'Pacific/Auckland'}),days=d=>Math.round((Date.parse(now)-Date.parse(d))/864e5),md=d=>new Date(d+'T12:00Z').toLocaleDateString('en-NZ',{day:'numeric',month:'short',timeZone:'UTC'}),many=(n,w)=>`${n} ${w}${n===1?'':'s'}`;
 const ago=d=>{const n=days(d);return n<=0?'today':n===1?'yesterday':n+' days ago'};
@@ -103,10 +105,15 @@ const back=(t,v)=>el('button',{className:'back',onclick:()=>go(v)},'‹ '+t);
 
 const next=()=>{const c=order()[0];return el('button',{id:'next',className:'next',onclick:()=>go(c?{p:'deck'}:{p:'home'})},c?'Next ›':'Back to the menu ›',c&&el('small',{},c.scout?c.name:c.hook))};
 const home=()=>[el('h2',{className:'ask'},'What are you hungry for today?'),el('div',{className:'menu'},[...Object.entries(EAT),['combo',['🍟🍗🍰🍄','Combo']]].map(([k,[i,t]])=>{const q=order(k);return el('button',{id:'m-'+k,onclick:()=>{mode=k;go({p:'deck'})}},el('span',{style:k==='combo'?'font-size:34px;line-height:2':''},i),t,el('small',{},`${q.length} to see`),k!=='combo'&&D.low.includes(k)&&el('small',{className:'warn'},'Running low'))}))];
+/* the reasons you can tap come from the job itself; tapping none means nothing is assumed */
+const WORK={drone:'Maps and drones',bird:'Animals and nature',rock:'Science',kids:'Teaching',dress:'Design',museum:'Museums and art',stage:'Theatre and events',plant:'Plants and outdoors',chart:'Data and software'};
+const about=c=>{const r=first(c)||c.roles[0],w=WORK[c.scene]||(r.cat!=='Other'&&r.cat);return[w&&['work',w],r.where[0]&&['place',r.where[0]],r.pay&&['pay','The pay'],/part.?time|casual|h\/week|FTE/i.test(r.en)&&['hours','Part time'],r.flags.includes('noexp')&&['level','No experience needed'],r.flags.includes('skill')&&['level','Asks for experience'],r.level==='senior'&&['level','Senior level'],c.roles.length===1&&['title','This job title'],['company','The company']].filter(Boolean)};
+const why=(id,ask)=>{const c=D.companies.find(c=>c.id===id);if(!c)return null;const on=S.why[id]||[];
+ return el('div',{className:'why'},el('p',{className:'name'},ask),el('div',{className:'chips'},about(c).map(([k,t],i)=>{const v=k+':'+t;return el('button',{id:'y'+i,'aria-pressed':String(on.includes(v)),onclick:()=>{const a=on.includes(v)?on.filter(x=>x!==v):[...on,v];if(a.length)S.why[id]=a;else delete S.why[id];keep();const y=scrollY;draw();scrollTo(0,y);$('y'+i).focus({preventScroll:true})}},t)})))};
 const deck=()=>{const q=order();
  if(!q.length)return[el('div',{className:'panel in'},el('h2',{},'Plate empty'),el('button',{className:'big',onclick:()=>go({p:'home'})},'Back to the menu'),el('button',{style:'width:100%;text-align:center;margin-top:8px',onclick:()=>{S.pass=[];keep();draw()}},'Show the ones I passed'))];
  const c=q[0],y=el('span',{className:'stamp yes'},'Like'),n=el('span',{className:'stamp no'},'Pass');
- const act=ok=>{flip(ok?'heart':'pass',c.id);ok?go({p:'co',c:c.id}):draw()};
+ const act=ok=>{flip(ok?'heart':'pass',c.id);ok?go({p:'co',c:c.id,liked:1}):go({p:'deck',no:c.id})};
  const k=el('article',{className:'card swipe'},scene(c.scene),y,n,el('div',{className:'in'},(r=>rank(r)<2&&el('p',{className:'warn',style:'margin:0 0 6px'},rank(r)===0?soon(due(r)):'New'))(first(c)),el('h2',{},c.scout?first(c).en:c.hook),el('p',{className:'name'},c.name),el('p',{className:'meta'},c.scout?[c.place,many(c.open,'job')].filter(Boolean).join(' · '):`${c.place} · ${many(c.open,'job')} open${c.roles.some(fresh)?`, ${c.roles.filter(fresh).length} new`:''}`),mode!=='combo'&&!c.scout&&el('p',{},c.roles.filter(r=>ok(r)&&fits(r)).slice(0,3).map(r=>r.en).join(', ')),el('p',{},c.line),c.warn&&el('p',{className:'warn'},'Citizenship matters here. Good to know before you go in.'),el('p',{className:'links',style:'margin:0'},c.site?ext('Company website',c.site):ext('Original ad',c.roles[0].url))));
  let x0=null,y0,dx=0,on=false;const reset=()=>{x0=null;k.style.transform='';y.style.opacity=n.style.opacity=0};
  k.onpointerdown=e=>{if(e.button)return;x0=e.clientX;y0=e.clientY;dx=0;on=false};
@@ -114,7 +121,7 @@ const deck=()=>{const q=order();
   if(on){k.style.transform=`translateX(${dx}px) rotate(${dx/28}deg)`;y.style.opacity=Math.min(1,Math.max(0,dx/90));n.style.opacity=Math.min(1,Math.max(0,-dx/90))}};
  k.onpointerup=()=>{on&&Math.abs(dx)>95?act(dx>0):reset()};k.onpointercancel=reset;
  return[back(mode==='combo'?'🍟🍗🍰🍄 Combo':EAT[mode].join(' '),{p:'home'}),k,
-  el('div',{className:'acts'},el('button',{id:'b-no',onclick:()=>act(false)},'Pass'),el('button',{id:'b-yes',className:'main',onclick:()=>act(true)},'Like, look inside'))]};
+  el('div',{className:'acts'},el('button',{id:'b-no',onclick:()=>act(false)},'Pass'),el('button',{id:'b-yes',className:'main',onclick:()=>act(true)},'Like, look inside')),view.no&&why(view.no,`Passed ${D.companies.find(c=>c.id===view.no)?.name}. What put you off?`)]};
 
 const FLAG={visa:['Visa sponsorship mentioned',0],noexp:['No experience required',0],skill:['Asks for skills or experience',0],nationality:['Citizenship rules',1],us:['US citizenship required',1],residents:['NZ citizens and residents only',1],nzbased:['Must live in New Zealand',0],ask:['Check who can apply',0],unpaid:['Unpaid',0],lowpay:['Pay starts below the minimum wage',1]};
 const tags=(r,co)=>el('div',{},due(r)!==null&&due(r)<=14&&el('span',{className:'tag hot'},soon(due(r))),r.again&&el('span',{className:'tag'},'Posted again'),stale(r)&&el('span',{className:'tag'},`Open ${days(r.posted)} days`),fresh(r)&&el('span',{className:'tag'},r.c.scout?'Newly listed here':'New'),r.level==='entry'&&el('span',{className:'tag'},'Entry level'),r.flags.filter(f=>co||f!=='nationality').map(f=>el('span',{className:'tag'+(FLAG[f][1]?' hot':'')},FLAG[f][0])));
@@ -123,7 +130,7 @@ const sure=c=>c.eye?`Seen on ${md(c.eye)}. This site cannot be rechecked automat
 const co=()=>{const c=D.companies.find(c=>c.id===view.c),R=ROLES.filter(r=>r.c.id===c.id),main=R.filter(r=>!r.auto),
   w=r=>(mode!=='combo'&&fits(r)?20:0)+(due(r)!==null&&due(r)<=14?6:0)-(stale(r)?3:0)+(fresh(r)?4:0)+(r.flags.includes('visa')?3:0)+(r.flags.includes('noexp')?3:0)+(r.level==='entry'?2:0)-(r.level==='senior'?1:0)+Math.min(hit(r),3)-(r.flags.includes('us')?9:0),
   more=R.filter(r=>r.auto).sort((a,b)=>w(b)-w(a)||(b.posted>a.posted?1:-1)),n=view.all?more.length:8;
- return[back(mode==='combo'?'Combo':EAT[mode][1],{p:'deck'}),el('article',{className:'card'},scene(c.scene),el('div',{className:'in'},el('h2',{},c.name),el('p',{},c.line),el('p',{className:'links',style:'margin:0'},c.site?ext('Company website',c.site):ext('Original ad',c.roles[0].url)),c.warn&&el('p',{className:'warn'},c.warn),
+ return[back(mode==='combo'?'Combo':EAT[mode][1],{p:'deck'}),S.heart.includes(c.id)&&why(c.id,'What caught your eye?'),el('article',{className:'card'},scene(c.scene),el('div',{className:'in'},el('h2',{},c.name),el('p',{},c.line),el('p',{className:'links',style:'margin:0'},c.site?ext('Company website',c.site):ext('Original ad',c.roles[0].url)),c.warn&&el('p',{className:'warn'},c.warn),
   c.about.length>0&&[el('h3',{},'You may not know'),el('ul',{},c.about.map(t=>el('li',{},t)))],c.people.length>0&&[el('h3',{},'How far people go here'),el('ul',{},c.people.map(t=>el('li',{},t)))],
   main.length>0&&[el('h3',{},'Look inside'),el('ul',{className:'rows'},main.map(line))],
   more.length>0&&[el('h3',{},main.length?'Other open jobs':'Open jobs'),el('ul',{className:'rows'},more.slice(0,n).map(line)),more.length>n&&el('button',{id:'more',onclick:()=>{view={...view,all:1};const y=scrollY;draw();scrollTo(0,y)}},`Show ${more.length-n} more`)],
@@ -164,6 +171,10 @@ const track=([id,t])=>{const r=ROLES.find(r=>r.id===id),off=D.closed[id],w=t.sta
   r&&ok(r)?el('p',{},(r.eye?`Seen open on ${md(r.eye)}. Cannot be rechecked automatically.`:days(r.c.checked)>0?`Last confirmed open ${md(r.c.checked)}.`:'Still open today.')+(r.deadline?` Closes ${md(r.deadline)}.`:'')+w):el('p',{className:'warn'},(r?`Closed on ${md(r.closes)}.`:off?`Taken down on ${md(off)}.`:'No longer listed.')+w),
   el('div',{className:'steps'},STAGES.map((s,i)=>el('button',{'aria-pressed':String(t.stage===i),onclick:()=>{S.track[id]={...t,stage:i,since:now};keep();draw()}},s))),
   el('div',{style:'display:flex;justify-content:space-between;align-items:center'},r?el('button',{className:'quiet',onclick:()=>go({p:'role',r:id,from:{p:'me'}})},'Open job'):el('span',{className:'quiet links'},ext('Original link',t.url)),el('button',{className:'quiet',onclick:()=>{delete S.track[id];keep();draw()}},'Stop tracking')))};
+const copyOut=()=>{const a=el('a',{href:URL.createObjectURL(new Blob([JSON.stringify({app:'hungrygame',day:now,state:S})],{type:'application/json'})),download:`hungry-game-${now}.json`});a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1e3)};
+const takeIn=t=>{let j;try{j=JSON.parse(t)}catch{}const n=j?.app==='hungrygame'&&j.state,A=k=>Array.isArray(n[k])?n[k].filter(x=>typeof x==='string'):[],O=k=>n[k]&&typeof n[k]==='object'&&!Array.isArray(n[k])?n[k]:{};if(!n){told='That file is not a copy from this page.';return}
+ const u=k=>[...new Set([...S[k],...A(k)])];S={...S,have:u('have'),heart:u('heart'),pass:u('pass').filter(x=>!u('heart').includes(x))};for(const k of['track','built','eat','why'])S[k]={...O(k),...S[k]};keep();told='Copy loaded. What you already had here is kept.'};
+const copyIn=()=>{const i=el('input',{type:'file',accept:'.json,application/json'});i.onchange=async()=>{takeIn(await i.files[0].text());draw()};i.click()};
 const me=()=>{const dl=([id,t])=>{const r=ROLES.find(r=>r.id===id);return t.stage<2&&r?due(r)??999:999},T=Object.entries(S.track).sort((a,b)=>dl(a)-dl(b)||b[1].stage-a[1].stage||(b[1].at>a[1].at?1:-1)),L=ROLES.filter(r=>S.track[r.id]&&r.kind),near=ROLES.filter(r=>hit(r)&&(r.c.scout?ok(r):days(r.c.checked)<=7)&&(!r.auto||r.want.length>2)&&!r.flags.includes('us')).sort((a,b)=>hit(b)/b.want.length-hit(a)/a.want.length||hit(b)-hit(a)).slice(0,5),cnt={};
  for(const r of L)for(const k of r.kind)cnt[k]=(cnt[k]||0)+1;const top=Object.entries(cnt).sort((a,b)=>b[1]-a[1]).filter((e,i,a)=>e[1]===a[0][1]&&e[1]>1).map(e=>D.kind[e[0]]);
  const miss={};for(const r of near)for(const x of r.want)if(!has(x))miss[x]=(miss[x]||0)+1;const next=Object.entries(miss).sort((a,b)=>b[1]-a[1])[0];
@@ -175,7 +186,7 @@ const me=()=>{const dl=([id,t])=>{const r=ROLES.find(r=>r.id===id);return t.stag
   next&&next[1]>1&&[el('h3',{},'Next step'),el('p',{},`${next[1]} of these jobs are missing the same thing: ${D.have[next[0]]}.`)],
   L.length>0&&[el('h3',{},'Jobs you saved'),el('p',{},top.length?`What they share: ${top.join(', ')}.`:'Save a few more to see what they share.'),top.length>0&&el('p',{className:'meta'},'Counted from the jobs you chose. Not a personality test.')],
   H.length>0&&[el('h3',{},'Companies you liked'),el('ul',{className:'rows'},H.map(c=>el('li',{},el('button',{onclick:()=>go({p:'co',c:c.id})},c.name,el('small',{},c.hook)))))],
-  el('p',{className:'meta',style:'margin-top:20px'},saved?'Saved only in this browser, on this device.':'Nothing can be saved here. It is gone when you close the page.'))]};
+  el('p',{className:'meta',style:'margin-top:20px'},DB?'Saved in the database on this computer.':saved?'Saved only in this browser, on this device.':'Nothing can be saved here. It is gone when you close the page.'),el('div',{className:'acts'},el('button',{id:'out',onclick:copyOut},'Save a copy'),el('button',{id:'in',onclick:copyIn},'Load a copy')),el('p',{className:'meta',role:'status'},told))]};
 
 const pct=v=>(v>0?'+':v<0?'−':'')+Math.abs(v).toFixed(1)+'%',dir=v=>v>0?'up':v<0?'down':'';
 const spark=(a,v)=>{const X=i=>2+i*72/(a.length-1),Y=n=>32-(Math.min(115,Math.max(85,n))-85),e=el('span');e.innerHTML=`<svg viewBox="0 0 76 34" class="${dir(v)}" aria-hidden="true"><path d="M2 17h72" stroke="var(--line)" stroke-width="1.5"/><polyline points="${a.map((n,i)=>X(i).toFixed(1)+','+Y(+n).toFixed(1)).join(' ')}" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/></svg>`;return e};

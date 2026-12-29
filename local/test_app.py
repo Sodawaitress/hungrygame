@@ -1,0 +1,28 @@
+"""Runs against a throwaway database that is dropped at the end. Needs PostgreSQL running. python local/test_app.py"""
+import os, sys, pathlib
+os.environ["HUNGRY_DB"] = "postgresql://localhost/hungrygame_test"; sys.path.insert(0, str(pathlib.Path(__file__).parent)); sys.argv.append("--site")
+import json, psycopg, app
+from concurrent.futures import ThreadPoolExecutor
+def drop():
+    with psycopg.connect("postgresql://localhost/postgres", autocommit=True) as c: c.execute("DROP DATABASE IF EXISTS hungrygame_test WITH (FORCE)")
+def one(s, *a):
+    with psycopg.connect(app.DB) as c: return c.execute(s, a).fetchone()[0]
+def page(n, gone=()): return "const D=" + json.dumps(dict(companies=[dict(id=f"c{i}", name=f"Co {i}", place="Nelson", scene="plant", roles=[dict(id=f"j{i}", en=f"Job {i}", url="https://x", where=["Nelson"], pay=None, posted="2030-01-01", deadline="", eat=["chips"], flags=["skill"], want=["sql"])]) for i in range(n) if i not in gone])) + ",x"
+drop()
+try:
+    app.ensure(); app.ensure(); assert app.read() is None; app.load(page(60)); app.load(page(60)); assert one("SELECT count(*) FROM job") == 60 and one("SELECT count(*) FROM job_tag") == 180; print("PASS loading twice doubles nothing")
+    s = dict(have=["sql"], heart=["c1", "c2", "old"], **{"pass": ["c3"]}, why={"c1": ["place:Nelson", "pay:The pay"], "c3": ["place:Nelson"]}, eat={"j1": ["cake"], "j2": []}, built={"stock": [0, 2]}, track={"j1": dict(t="Job 1", co="Co 1", url="https://x", stage=2, at="2030-01-01", since="2030-01-02")})
+    app.write(s); r = app.read(); assert {k: sorted(v) if isinstance(v, list) else v for k, v in r.items()} == {k: sorted(v) if isinstance(v, list) else {a: sorted(b) if isinstance(b, list) else b for a, b in v.items()} for k, v in s.items()}, r; print("PASS what goes in comes back the same, even a company the page has lost")
+    t = one("SELECT at FROM choice WHERE company_id = 'c1'"); app.write({**s, "heart": ["c1", "old"], "pass": ["c3", "c2"]}); app.write({**s, "heart": ["c1"], "pass": ["c3"]})
+    assert one("SELECT at FROM choice WHERE company_id = 'c1'") == t and one("SELECT string_agg(coalesce(was, '-') || '>' || coalesce(became, '-'), ' ' ORDER BY id) FROM choice_event WHERE company_id = 'c2'") == "->like like>pass pass>-"; print("PASS every change of mind is in the book, and what did not change keeps its time")
+    assert one("SELECT liked || ',' || passed FROM reasons_so_far WHERE what = 'Nelson'") == "1,1"; print("PASS reasons are counted from both sides")
+    app.load(page(60, gone={1})); assert one("SELECT open FROM job WHERE id = 'j1'") is False and "c1" in app.read()["heart"]
+    try: app.load(page(5)); assert False
+    except ValueError: assert one("SELECT count(*) FROM job WHERE open") == 59
+    print("PASS a job that left is closed but the like stays; a broken page changes nothing")
+    try: app.write({**s, "track": {"j1": {**s["track"]["j1"], "stage": 99}}, "have": []}); assert False
+    except psycopg.errors.CheckViolation: assert app.read()["have"] == ["sql"]
+    print("PASS a bad save is refused whole")
+    with ThreadPoolExecutor(8) as ex: list(ex.map(lambda i: app.write({**s, "have": [f"k{i}"]}), range(24)))
+    assert one("SELECT count(*) FROM have_skill") == 1; print("PASS many tabs at once: one clean result")
+finally: drop()

@@ -1,0 +1,1174 @@
+{
+ "ad.lines": {
+  "version": 1,
+  "who": "open",
+  "where": "any",
+  "story": "US-04",
+  "does": "Shorten one job ad into a hook, what you do and what they ask for.",
+  "input": {
+   "type": "object",
+   "properties": {
+    "title": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 200
+    },
+    "body": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 6000
+    }
+   },
+   "required": [
+    "title",
+    "body"
+   ],
+   "additionalProperties": false
+  },
+  "output": {
+   "type": "object",
+   "properties": {
+    "hook": {
+     "type": "string",
+     "maxLength": 120
+    },
+    "do": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 120
+     },
+     "minItems": 2,
+     "maxItems": 3
+    },
+    "need": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 100
+     },
+     "minItems": 0,
+     "maxItems": 5
+    }
+   },
+   "required": [
+    "hook",
+    "do",
+    "need"
+   ],
+   "additionalProperties": false
+  },
+  "rules": [
+   "words_in_ad"
+  ],
+  "otherwise": "Show the facts only."
+ },
+ "ad.needs": {
+  "version": 1,
+  "who": "open",
+  "where": "any",
+  "story": "US-04",
+  "does": "Sort what one ad asks for: must have, nice to have, licences.",
+  "input": {
+   "type": "object",
+   "properties": {
+    "title": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 200
+    },
+    "body": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 6000
+    }
+   },
+   "required": [
+    "title",
+    "body"
+   ],
+   "additionalProperties": false
+  },
+  "output": {
+   "type": "object",
+   "properties": {
+    "must": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "what": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 120
+       },
+       "quote": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 300
+       }
+      },
+      "required": [
+       "what",
+       "quote"
+      ],
+      "additionalProperties": false
+     },
+     "minItems": 0,
+     "maxItems": 20
+    },
+    "nice": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "what": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 120
+       },
+       "quote": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 300
+       }
+      },
+      "required": [
+       "what",
+       "quote"
+      ],
+      "additionalProperties": false
+     },
+     "minItems": 0,
+     "maxItems": 20
+    },
+    "licence": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "what": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 120
+       },
+       "quote": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 300
+       }
+      },
+      "required": [
+       "what",
+       "quote"
+      ],
+      "additionalProperties": false
+     },
+     "minItems": 0,
+     "maxItems": 20
+    },
+    "years": {
+     "anyOf": [
+      {
+       "type": "integer",
+       "minimum": 0,
+       "maximum": 30
+      },
+      {
+       "type": "null"
+      }
+     ]
+    }
+   },
+   "required": [
+    "must",
+    "nice",
+    "licence",
+    "years"
+   ],
+   "additionalProperties": false
+  },
+  "rules": [
+   "quote_in_ad"
+  ],
+  "otherwise": "Say the ad was not read."
+ },
+ "job.occupation": {
+  "version": 1,
+  "who": "open",
+  "where": "any",
+  "story": "US-16",
+  "does": "Pick the occupation one job belongs to, from a short list, or none.",
+  "input": {
+   "type": "object",
+   "properties": {
+    "title": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 200
+    },
+    "employer": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 120
+    },
+    "candidates": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "code": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 12
+       },
+       "name": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 150
+       },
+       "about": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 300
+       }
+      },
+      "required": [
+       "code",
+       "name",
+       "about"
+      ],
+      "additionalProperties": false
+     },
+     "minItems": 1,
+     "maxItems": 15
+    }
+   },
+   "required": [
+    "title",
+    "employer",
+    "candidates"
+   ],
+   "additionalProperties": false
+  },
+  "output": {
+   "type": "object",
+   "properties": {
+    "code": {
+     "anyOf": [
+      {
+       "type": "string",
+       "minLength": 1,
+       "maxLength": 12
+      },
+      {
+       "type": "null"
+      }
+     ]
+    }
+   },
+   "required": [
+    "code"
+   ],
+   "additionalProperties": false
+  },
+  "rules": [
+   "code_from_candidates"
+  ],
+  "otherwise": "Leave the job unmatched."
+ },
+ "evidence.tidy": {
+  "version": 1,
+  "who": "open",
+  "where": "this computer only",
+  "story": "US-11",
+  "does": "Tidy one answer about something you did. Adds nothing.",
+  "input": {
+   "type": "object",
+   "properties": {
+    "question": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 300
+    },
+    "answer": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 3000
+    }
+   },
+   "required": [
+    "question",
+    "answer"
+   ],
+   "additionalProperties": false
+  },
+  "output": {
+   "type": "object",
+   "properties": {
+    "did": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 300
+    },
+    "how": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 300
+    },
+    "result": {
+     "anyOf": [
+      {
+       "type": "string",
+       "minLength": 1,
+       "maxLength": 300
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "ask_next": {
+     "anyOf": [
+      {
+       "type": "string",
+       "minLength": 1,
+       "maxLength": 200
+      },
+      {
+       "type": "null"
+      }
+     ]
+    }
+   },
+   "required": [
+    "did",
+    "how",
+    "result",
+    "ask_next"
+   ],
+   "additionalProperties": false
+  },
+  "rules": [
+   "words_in_answer"
+  ],
+  "otherwise": "Keep the answer as written."
+ },
+ "ideal.weekly": {
+  "version": 1,
+  "who": "claude",
+  "where": "schedule",
+  "story": "US-07",
+  "does": "Read weeks of likes, passes and reasons. Say what you seem to want, with the jobs that show it.",
+  "input": {
+   "type": "object",
+   "properties": {
+    "from_day": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 10
+    },
+    "to_day": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 10
+    },
+    "choices": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "id": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 80
+       },
+       "verdict": {
+        "enum": [
+         "like",
+         "pass"
+        ]
+       },
+       "at": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 30
+       },
+       "title": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 200
+       },
+       "place": {
+        "type": "string",
+        "maxLength": 200
+       },
+       "reasons": {
+        "type": "array",
+        "items": {
+         "type": "string",
+         "minLength": 1,
+         "maxLength": 100
+        },
+        "minItems": 0,
+        "maxItems": 20
+       }
+      },
+      "required": [
+       "id",
+       "verdict",
+       "at",
+       "title",
+       "place",
+       "reasons"
+      ],
+      "additionalProperties": false
+     },
+     "minItems": 1,
+     "maxItems": 2000
+    },
+    "counts": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "what": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 120
+       },
+       "liked": {
+        "type": "integer"
+       },
+       "passed": {
+        "type": "integer"
+       }
+      },
+      "required": [
+       "what",
+       "liked",
+       "passed"
+      ],
+      "additionalProperties": false
+     },
+     "minItems": 0,
+     "maxItems": 300
+    },
+    "your_edits": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "said": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 300
+       },
+       "now": {
+        "anyOf": [
+         {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 300
+         },
+         {
+          "type": "null"
+         }
+        ]
+       }
+      },
+      "required": [
+       "said",
+       "now"
+      ],
+      "additionalProperties": false
+     },
+     "minItems": 0,
+     "maxItems": 200
+    }
+   },
+   "required": [
+    "from_day",
+    "to_day",
+    "choices",
+    "counts",
+    "your_edits"
+   ],
+   "additionalProperties": false
+  },
+  "output": {
+   "type": "object",
+   "properties": {
+    "want": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "say": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 200
+       },
+       "because": {
+        "type": "array",
+        "items": {
+         "type": "string",
+         "minLength": 1,
+         "maxLength": 80
+        },
+        "minItems": 1,
+        "maxItems": 200
+       }
+      },
+      "required": [
+       "say",
+       "because"
+      ],
+      "additionalProperties": false
+     },
+     "minItems": 0,
+     "maxItems": 6
+    },
+    "never": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "say": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 200
+       },
+       "because": {
+        "type": "array",
+        "items": {
+         "type": "string",
+         "minLength": 1,
+         "maxLength": 80
+        },
+        "minItems": 1,
+        "maxItems": 200
+       }
+      },
+      "required": [
+       "say",
+       "because"
+      ],
+      "additionalProperties": false
+     },
+     "minItems": 0,
+     "maxItems": 6
+    },
+    "unsure": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "ask": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 200
+       },
+       "because": {
+        "type": "array",
+        "items": {
+         "type": "string",
+         "minLength": 1,
+         "maxLength": 80
+        },
+        "minItems": 1,
+        "maxItems": 200
+       }
+      },
+      "required": [
+       "ask",
+       "because"
+      ],
+      "additionalProperties": false
+     },
+     "minItems": 0,
+     "maxItems": 4
+    },
+    "changed": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200
+     },
+     "minItems": 0,
+     "maxItems": 5
+    }
+   },
+   "required": [
+    "want",
+    "never",
+    "unsure",
+    "changed"
+   ],
+   "additionalProperties": false
+  },
+  "rules": [
+   "ids_from_input",
+   "three_or_more_ids",
+   "your_edits_win"
+  ],
+  "otherwise": "Keep last week's."
+ },
+ "route.monthly": {
+  "version": 1,
+  "who": "claude",
+  "where": "schedule",
+  "story": "US-17, US-18",
+  "does": "Weigh the gaps already counted from open jobs against your time and ideal type. Choose what to learn first.",
+  "input": {
+   "type": "object",
+   "properties": {
+    "months": {
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 60
+    },
+    "hours_a_week": {
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 80
+    },
+    "ideal": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200
+     },
+     "minItems": 0,
+     "maxItems": 20
+    },
+    "have": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 100
+     },
+     "minItems": 0,
+     "maxItems": 200
+    },
+    "gaps": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "id": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 80
+       },
+       "what": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 120
+       },
+       "opens_jobs": {
+        "type": "integer"
+       },
+       "months_needed": {
+        "anyOf": [
+         {
+          "type": "number"
+         },
+         {
+          "type": "null"
+         }
+        ]
+       },
+       "job_ids": {
+        "type": "array",
+        "items": {
+         "type": "string",
+         "minLength": 1,
+         "maxLength": 80
+        },
+        "minItems": 1,
+        "maxItems": 200
+       }
+      },
+      "required": [
+       "id",
+       "what",
+       "opens_jobs",
+       "months_needed",
+       "job_ids"
+      ],
+      "additionalProperties": false
+     },
+     "minItems": 1,
+     "maxItems": 60
+    }
+   },
+   "required": [
+    "months",
+    "hours_a_week",
+    "ideal",
+    "have",
+    "gaps"
+   ],
+   "additionalProperties": false
+  },
+  "output": {
+   "type": "object",
+   "properties": {
+    "first": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "gap": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 80
+       },
+       "why": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 300
+       },
+       "first_step": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 300
+       },
+       "leaves_you_with": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 200
+       }
+      },
+      "required": [
+       "gap",
+       "why",
+       "first_step",
+       "leaves_you_with"
+      ],
+      "additionalProperties": false
+     },
+     "minItems": 1,
+     "maxItems": 3
+    },
+    "later": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80
+     },
+     "minItems": 0,
+     "maxItems": 10
+    },
+    "out_of_reach": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "gap": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 80
+       },
+       "why": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 200
+       }
+      },
+      "required": [
+       "gap",
+       "why"
+      ],
+      "additionalProperties": false
+     },
+     "minItems": 0,
+     "maxItems": 10
+    }
+   },
+   "required": [
+    "first",
+    "later",
+    "out_of_reach"
+   ],
+   "additionalProperties": false
+  },
+  "rules": [
+   "gaps_from_input",
+   "no_new_numbers"
+  ],
+  "otherwise": "Show the counted list in order."
+ },
+ "letter.review": {
+  "version": 1,
+  "who": "claude",
+  "where": "schedule",
+  "story": "US-12",
+  "does": "Read your own draft against one ad and your evidence. Point out, explain, never rewrite the whole.",
+  "input": {
+   "type": "object",
+   "properties": {
+    "title": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 200
+    },
+    "needs": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "id": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 20
+       },
+       "what": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 200
+       }
+      },
+      "required": [
+       "id",
+       "what"
+      ],
+      "additionalProperties": false
+     },
+     "minItems": 1,
+     "maxItems": 30
+    },
+    "evidence": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "id": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 20
+       },
+       "text": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 900
+       }
+      },
+      "required": [
+       "id",
+       "text"
+      ],
+      "additionalProperties": false
+     },
+     "minItems": 0,
+     "maxItems": 60
+    },
+    "draft": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 8000
+    }
+   },
+   "required": [
+    "title",
+    "needs",
+    "evidence",
+    "draft"
+   ],
+   "additionalProperties": false
+  },
+  "output": {
+   "type": "object",
+   "properties": {
+    "needs": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "id": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 20
+       },
+       "state": {
+        "enum": [
+         "shown",
+         "have_but_not_shown",
+         "missing"
+        ]
+       },
+       "evidence": {
+        "type": "array",
+        "items": {
+         "type": "string",
+         "minLength": 1,
+         "maxLength": 20
+        },
+        "minItems": 0,
+        "maxItems": 10
+       }
+      },
+      "required": [
+       "id",
+       "state",
+       "evidence"
+      ],
+      "additionalProperties": false
+     },
+     "minItems": 1,
+     "maxItems": 30
+    },
+    "notes": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "quote": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 300
+       },
+       "problem": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 200
+       },
+       "try_this": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 300
+       }
+      },
+      "required": [
+       "quote",
+       "problem",
+       "try_this"
+      ],
+      "additionalProperties": false
+     },
+     "minItems": 0,
+     "maxItems": 8
+    }
+   },
+   "required": [
+    "needs",
+    "notes"
+   ],
+   "additionalProperties": false
+  },
+  "rules": [
+   "ids_from_input",
+   "quote_in_draft",
+   "shown_needs_evidence"
+  ],
+  "otherwise": "Say it has not been read yet."
+ },
+ "sources.monthly": {
+  "version": 1,
+  "who": "claude",
+  "where": "schedule",
+  "story": "US-03",
+  "does": "Look at which industries are thin on the page and suggest the next source to check.",
+  "input": {
+   "type": "object",
+   "properties": {
+    "industries": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "name": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 100
+       },
+       "nz_share": {
+        "type": "number"
+       },
+       "page_share": {
+        "type": "number"
+       },
+       "jobs": {
+        "type": "integer"
+       }
+      },
+      "required": [
+       "name",
+       "nz_share",
+       "page_share",
+       "jobs"
+      ],
+      "additionalProperties": false
+     },
+     "minItems": 1,
+     "maxItems": 30
+    },
+    "have": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 120
+     },
+     "minItems": 0,
+     "maxItems": 60
+    }
+   },
+   "required": [
+    "industries",
+    "have"
+   ],
+   "additionalProperties": false
+  },
+  "output": {
+   "type": "object",
+   "properties": {
+    "next": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "industry": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 100
+       },
+       "source": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 150
+       },
+       "url": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 300
+       },
+       "allowed": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 300
+       }
+      },
+      "required": [
+       "industry",
+       "source",
+       "url",
+       "allowed"
+      ],
+      "additionalProperties": false
+     },
+     "minItems": 0,
+     "maxItems": 5
+    }
+   },
+   "required": [
+    "next"
+   ],
+   "additionalProperties": false
+  },
+  "rules": [
+   "industry_from_input",
+   "page_opens"
+  ],
+  "otherwise": "Keep the counted list."
+ },
+ "open.audit": {
+  "version": 1,
+  "who": "claude",
+  "where": "schedule",
+  "story": "US-16",
+  "does": "Mark a weekly sample of what the open model wrote. This is how we know it is good enough.",
+  "input": {
+   "type": "object",
+   "properties": {
+    "sample": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "id": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 80
+       },
+       "task": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 40
+       },
+       "input": {
+        "type": "object"
+       },
+       "output": {
+        "type": "object"
+       }
+      },
+      "required": [
+       "id",
+       "task",
+       "input",
+       "output"
+      ],
+      "additionalProperties": false
+     },
+     "minItems": 1,
+     "maxItems": 50
+    }
+   },
+   "required": [
+    "sample"
+   ],
+   "additionalProperties": false
+  },
+  "output": {
+   "type": "object",
+   "properties": {
+    "marks": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "id": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 80
+       },
+       "right": {
+        "type": "boolean"
+       },
+       "why": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 200
+       }
+      },
+      "required": [
+       "id",
+       "right",
+       "why"
+      ],
+      "additionalProperties": false
+     },
+     "minItems": 1,
+     "maxItems": 50
+    }
+   },
+   "required": [
+    "marks"
+   ],
+   "additionalProperties": false
+  },
+  "rules": [
+   "ids_from_input",
+   "every_id_marked"
+  ],
+  "otherwise": "No mark this week."
+ }
+}

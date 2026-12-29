@@ -1,0 +1,85 @@
+-- Two halves: what is on the shelf (company, job...) and what you did with it (choice, have_skill...).
+-- Safe to run again: it only creates what is missing.
+CREATE TABLE IF NOT EXISTS company (
+  id          text PRIMARY KEY,
+  name        text NOT NULL,
+  place       text NOT NULL DEFAULT '',
+  scene       text NOT NULL DEFAULT '',
+  open        boolean NOT NULL DEFAULT true,          -- still on the page today; never deleted, so old choices keep their company
+  first_seen  date NOT NULL,
+  last_seen   date NOT NULL
+);
+CREATE TABLE IF NOT EXISTS job (
+  id          text PRIMARY KEY,
+  company_id  text NOT NULL REFERENCES company,
+  title       text NOT NULL,
+  url         text NOT NULL,
+  city        text NOT NULL DEFAULT '',
+  pay         text NOT NULL DEFAULT '',
+  posted      date,
+  closes      date,
+  open        boolean NOT NULL DEFAULT true,
+  first_seen  date NOT NULL,
+  last_seen   date NOT NULL
+);
+CREATE INDEX IF NOT EXISTS job_by_company ON job (company_id) WHERE open;
+CREATE INDEX IF NOT EXISTS job_by_closing ON job (closes) WHERE open;
+-- chips, chicken, cake, champignon | noexp, skill, visa... | sql, python...
+CREATE TABLE IF NOT EXISTS job_tag (
+  job_id  text NOT NULL REFERENCES job ON DELETE CASCADE,
+  kind    text NOT NULL CHECK (kind IN ('plate', 'mark', 'skill')),
+  tag     text NOT NULL,
+  PRIMARY KEY (job_id, kind, tag)
+);
+CREATE INDEX IF NOT EXISTS job_tag_lookup ON job_tag (kind, tag);
+
+CREATE TABLE IF NOT EXISTS choice (                    -- one current answer for each company
+  company_id  text PRIMARY KEY REFERENCES company,
+  verdict     text NOT NULL CHECK (verdict IN ('like', 'pass')),
+  at          timestamptz NOT NULL DEFAULT now()
+);
+CREATE TABLE IF NOT EXISTS choice_reason (
+  company_id  text NOT NULL REFERENCES choice ON DELETE CASCADE,
+  reason      text NOT NULL,                           -- 'place:Queenstown', 'work:Plants and outdoors'
+  at          timestamptz NOT NULL DEFAULT now(),
+  PRIMARY KEY (company_id, reason)
+);
+CREATE TABLE IF NOT EXISTS choice_event (              -- every change of mind, written by the trigger below, never edited
+  id          bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+  company_id  text NOT NULL,
+  was         text,
+  became      text,
+  at          timestamptz NOT NULL DEFAULT now()
+);
+CREATE TABLE IF NOT EXISTS have_skill (skill text PRIMARY KEY, at timestamptz NOT NULL DEFAULT now());
+CREATE TABLE IF NOT EXISTS tracked_job (
+  job_id   text PRIMARY KEY,                           -- no foreign key: a saved ad may be gone before the database ever saw it
+  title    text NOT NULL,
+  company  text NOT NULL,
+  url      text NOT NULL,
+  stage    smallint NOT NULL DEFAULT 0 CHECK (stage BETWEEN 0 AND 9),
+  saved    date NOT NULL,
+  since    date NOT NULL
+);
+CREATE TABLE IF NOT EXISTS my_plate (job_id text NOT NULL, plate text NOT NULL, PRIMARY KEY (job_id, plate));
+CREATE TABLE IF NOT EXISTS my_plate_none (job_id text PRIMARY KEY);   -- "none of these" is an answer too
+CREATE TABLE IF NOT EXISTS project_step (project text NOT NULL, step smallint NOT NULL, PRIMARY KEY (project, step));
+
+CREATE OR REPLACE FUNCTION note_choice() RETURNS trigger LANGUAGE plpgsql AS $$
+BEGIN
+  IF TG_OP = 'UPDATE' AND NEW.verdict = OLD.verdict THEN RETURN NULL; END IF;
+  INSERT INTO choice_event (company_id, was, became) VALUES (
+    CASE WHEN TG_OP = 'DELETE' THEN OLD.company_id ELSE NEW.company_id END,
+    CASE WHEN TG_OP <> 'INSERT' THEN OLD.verdict END,
+    CASE WHEN TG_OP <> 'DELETE' THEN NEW.verdict END);
+  RETURN NULL;
+END $$;
+CREATE OR REPLACE TRIGGER choice_noted AFTER INSERT OR UPDATE OR DELETE ON choice FOR EACH ROW EXECUTE FUNCTION note_choice();
+
+-- What your reasons say so far, with the evidence: the start of US-07
+CREATE OR REPLACE VIEW reasons_so_far AS
+SELECT split_part(r.reason, ':', 1) AS about, substr(r.reason, strpos(r.reason, ':') + 1) AS what,
+       count(*) FILTER (WHERE c.verdict = 'like') AS liked, count(*) FILTER (WHERE c.verdict = 'pass') AS passed,
+       array_agg(co.name ORDER BY c.at) AS companies
+FROM choice_reason r JOIN choice c USING (company_id) JOIN company co ON co.id = c.company_id
+GROUP BY 1, 2;

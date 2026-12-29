@@ -1,0 +1,104 @@
+openapi: 3.1.0
+info:
+  title: Hungry Game AI tasks
+  version: 1.0.0
+  description: >
+    One door for every AI job. The page asks for a task by name and never knows which model did it.
+    What each task takes and gives back is in tasks.json. Designed, not built yet.
+servers: [{url: http://localhost:8090}]
+paths:
+  /api/ai/tasks:
+    post:
+      operationId: askForTask
+      summary: Ask for a task
+      description: Send the same Idempotency-Key again and you get the same task back, not a second one.
+      parameters:
+        - {name: Idempotency-Key, in: header, required: true, schema: {type: string, maxLength: 80}}
+      requestBody:
+        required: true
+        content: {application/json: {schema: {$ref: '#/components/schemas/Ask'}}}
+      responses:
+        '202':
+          description: Taken. Look again at Location.
+          headers: {Location: {schema: {type: string}}, Retry-After: {schema: {type: integer}}}
+          content: {application/json: {schema: {$ref: '#/components/schemas/Task'}}}
+        '409': {$ref: '#/components/responses/Problem'}
+        '422': {$ref: '#/components/responses/Problem'}
+        '429': {$ref: '#/components/responses/Problem'}
+    get:
+      operationId: listTasks
+      summary: List tasks, newest first
+      parameters:
+        - {name: task, in: query, schema: {type: string}}
+        - {name: state, in: query, schema: {$ref: '#/components/schemas/State'}}
+        - {name: limit, in: query, schema: {type: integer, minimum: 1, maximum: 100, default: 20}}
+        - {name: before, in: query, description: id of the last one you have, schema: {type: string, format: uuid}}
+      responses:
+        '200':
+          description: Tasks
+          content: {application/json: {schema: {type: object, required: [tasks], properties: {tasks: {type: array, items: {$ref: '#/components/schemas/Task'}}}}}}
+  /api/ai/tasks/{id}:
+    get:
+      operationId: readTask
+      summary: Read one task and its answer
+      parameters: [{$ref: '#/components/parameters/id'}]
+      responses:
+        '200': {description: The task, content: {application/json: {schema: {$ref: '#/components/schemas/Task'}}}}
+        '404': {$ref: '#/components/responses/Problem'}
+  /api/ai/tasks/{id}/verdict:
+    put:
+      operationId: judgeTask
+      summary: Say whether the answer is right. Your word wins.
+      parameters: [{$ref: '#/components/parameters/id'}]
+      requestBody:
+        required: true
+        content: {application/json: {schema: {$ref: '#/components/schemas/Verdict'}}}
+      responses:
+        '200': {description: The task, content: {application/json: {schema: {$ref: '#/components/schemas/Task'}}}}
+        '404': {$ref: '#/components/responses/Problem'}
+        '409': {$ref: '#/components/responses/Problem'}
+components:
+  parameters:
+    id: {name: id, in: path, required: true, schema: {type: string, format: uuid}}
+  responses:
+    Problem:
+      description: What went wrong, in the standard shape (RFC 9457)
+      content: {application/problem+json: {schema: {$ref: '#/components/schemas/Problem'}}}
+  schemas:
+    State: {type: string, enum: [waiting, working, done, refused, failed]}
+    Ask:
+      type: object
+      required: [task, input]
+      additionalProperties: false
+      properties:
+        task: {type: string, examples: [ideal.weekly]}
+        input: {type: object, description: Must fit the task's input in tasks.json}
+    Verdict:
+      type: object
+      required: [verdict]
+      additionalProperties: false
+      properties:
+        verdict: {type: string, enum: [right, edited, wrong]}
+        output: {type: object, description: Only for edited}
+    Task:
+      type: object
+      required: [id, task, version, state, asked_at]
+      properties:
+        id: {type: string, format: uuid}
+        task: {type: string}
+        version: {type: integer}
+        state: {$ref: '#/components/schemas/State'}
+        output: {type: [object, 'null']}
+        verdict: {type: [string, 'null'], enum: [right, edited, wrong, null]}
+        problem: {oneOf: [{$ref: '#/components/schemas/Problem'}, {type: 'null'}]}
+        asked_at: {type: string, format: date-time}
+        done_at: {type: [string, 'null'], format: date-time}
+        made_by: {type: [string, 'null'], description: The model that really answered, even after a fallback}
+    Problem:
+      type: object
+      required: [type, title, status]
+      properties:
+        type: {type: string}
+        title: {type: string}
+        status: {type: integer}
+        detail: {type: string}

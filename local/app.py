@@ -1,0 +1,115 @@
+"""Hungry Game on your own computer. The same page, but your likes, reasons and saved jobs go into PostgreSQL.
+  python local/app.py            open http://localhost:8090   (today's page from the internet, or the last one kept)
+  python local/app.py --site     use site/index.html built here instead
+Only this computer can reach it."""
+import json, os, pathlib, sys
+from contextlib import asynccontextmanager
+from datetime import date, datetime
+from urllib.request import urlopen
+from zoneinfo import ZoneInfo
+import psycopg, psycopg.sql
+from fastapi import FastAPI, HTTPException, Request
+from fastapi.responses import FileResponse, HTMLResponse
+HERE = pathlib.Path(__file__).parent; ROOT = HERE.parent; KEPT = ROOT / ".cache" / "page.html"
+DB = os.environ.get("HUNGRY_DB", "postgresql://localhost/hungrygame"); PAGE = "https://sodawaitress.github.io/hungrygame/"; PORT = 8090
+HOSTS = {f"localhost:{PORT}", f"127.0.0.1:{PORT}"}
+def today(): return datetime.now(ZoneInfo("Pacific/Auckland")).date()
+def day(s): return date.fromisoformat(s[:10]) if s else None
+def ensure():
+    """make the database the first time, then the tables"""
+    try: con = psycopg.connect(DB)
+    except psycopg.OperationalError as e:
+        if "does not exist" not in str(e): raise
+        base, name = DB.rsplit("/", 1)
+        with psycopg.connect(base + "/postgres", autocommit=True) as c: c.execute(psycopg.sql.SQL("CREATE DATABASE {}").format(psycopg.sql.Identifier(name)))
+        con = psycopg.connect(DB)
+    with con: con.execute((HERE / "schema.sql").read_text())
+    con.close()
+def facts(page):
+    i = page.index("const D=") + 8; return json.JSONDecoder().raw_decode(page, i)[0]
+def load(page):
+    """today's page -> company, job, job_tag. Run twice, nothing doubles. What left the page is marked, not deleted."""
+    d = facts(page); now = today(); C = d["companies"]; J = [(c["id"], r) for c in C for r in c["roles"]]
+    if len(J) < 50: raise ValueError(f"only {len(J)} jobs on the page, keeping what we have")
+    with psycopg.connect(DB) as con, con.cursor() as q:
+        q.executemany("""INSERT INTO company (id, name, place, scene, first_seen, last_seen) VALUES (%s, %s, %s, %s, %s, %s)
+            ON CONFLICT (id) DO UPDATE SET name = excluded.name, place = excluded.place, scene = excluded.scene, open = true, last_seen = excluded.last_seen""",
+            [(c["id"], c["name"], c.get("place") or "", c.get("scene") or "", now, now) for c in C])
+        q.executemany("""INSERT INTO job (id, company_id, title, url, city, pay, posted, closes, first_seen, last_seen) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+            ON CONFLICT (id) DO UPDATE SET company_id = excluded.company_id, title = excluded.title, url = excluded.url, city = excluded.city, pay = excluded.pay,
+              posted = excluded.posted, closes = excluded.closes, open = true, last_seen = excluded.last_seen""",
+            [(r["id"], c, r["en"], r["url"], ", ".join(r["where"]), r.get("pay") or "", day(r.get("posted")), day(r.get("deadline")), now, now) for c, r in J])
+        ids = [r["id"] for _, r in J]
+        q.execute("UPDATE job SET open = false WHERE open AND id <> ALL(%s)", (ids,)); q.execute("UPDATE company SET open = false WHERE open AND id <> ALL(%s)", ([c["id"] for c in C],))
+        q.execute("DELETE FROM job_tag WHERE job_id = ANY(%s)", (ids,))
+        q.executemany("INSERT INTO job_tag VALUES (%s, %s, %s) ON CONFLICT DO NOTHING", [(r["id"], k, t) for _, r in J for k, f in (("plate", "eat"), ("mark", "flags"), ("skill", "want")) for t in r[f]])
+    return len(C), len(J)
+def read():
+    """tables -> the shape the page uses; None when nothing was ever saved here"""
+    with psycopg.connect(DB) as con:
+        g = lambda s: con.execute(s).fetchall(); ch = g("SELECT company_id, verdict FROM choice ORDER BY at, company_id"); why = {}
+        for c, r in g("SELECT company_id, reason FROM choice_reason ORDER BY at, reason"): why.setdefault(c, []).append(r)
+        eat = {j: [] for j, in g("SELECT job_id FROM my_plate_none")}; built = {}
+        for j, p in g("SELECT job_id, plate FROM my_plate ORDER BY job_id, plate"): eat.setdefault(j, []).append(p)
+        for p, n in g("SELECT project, step FROM project_step ORDER BY project, step"): built.setdefault(p, []).append(n)
+        s = dict(have=[x for x, in g("SELECT skill FROM have_skill ORDER BY at, skill")], heart=[c for c, v in ch if v == "like"], **{"pass": [c for c, v in ch if v == "pass"]}, why=why, eat=eat, built=built,
+                 track={j: dict(t=t, co=co, url=u, stage=st, at=a.isoformat(), since=si.isoformat()) for j, t, co, u, st, a, si in g("SELECT job_id, title, company, url, stage, saved, since FROM tracked_job ORDER BY saved, job_id")})
+        used = any(s.values()) or con.execute("SELECT EXISTS (SELECT 1 FROM choice_event)").fetchone()[0]
+    return s if used else None
+def write(s):
+    """the page's whole state -> tables, all or nothing. Rows that did not change keep their time."""
+    like, no = set(s["heart"]), set(s["pass"]) - set(s["heart"]); picked = like | no; now = today()
+    with psycopg.connect(DB) as con, con.cursor() as q:
+        q.execute("SELECT pg_advisory_xact_lock(8090)")                     # two open tabs take turns
+        q.executemany("INSERT INTO company (id, name, open, first_seen, last_seen) VALUES (%s, %s, false, %s, %s) ON CONFLICT DO NOTHING", [(c, c, now, now) for c in picked])
+        q.execute("DELETE FROM choice WHERE company_id <> ALL(%s)", (list(picked),))
+        q.executemany("""INSERT INTO choice (company_id, verdict) VALUES (%s, %s)
+            ON CONFLICT (company_id) DO UPDATE SET verdict = excluded.verdict, at = now() WHERE choice.verdict <> excluded.verdict""", [(c, "like" if c in like else "pass") for c in picked])
+        why = [(c, r) for c, rs in s["why"].items() if c in picked for r in rs]
+        q.execute("DELETE FROM choice_reason r WHERE NOT EXISTS (SELECT 1 FROM unnest(%s::text[], %s::text[]) n(c, w) WHERE n.c = r.company_id AND n.w = r.reason)", ([c for c, _ in why], [w for _, w in why]))
+        q.executemany("INSERT INTO choice_reason (company_id, reason) VALUES (%s, %s) ON CONFLICT DO NOTHING", why)
+        q.execute("DELETE FROM have_skill WHERE skill <> ALL(%s)", (s["have"],)); q.executemany("INSERT INTO have_skill (skill) VALUES (%s) ON CONFLICT DO NOTHING", [(x,) for x in s["have"]])
+        q.execute("DELETE FROM tracked_job WHERE job_id <> ALL(%s)", (list(s["track"]),))
+        q.executemany("""INSERT INTO tracked_job (job_id, title, company, url, stage, saved, since) VALUES (%s, %s, %s, %s, %s, %s, %s)
+            ON CONFLICT (job_id) DO UPDATE SET stage = excluded.stage, since = excluded.since""", [(j, t["t"], t["co"], t["url"], t["stage"], day(t["at"]), day(t["since"])) for j, t in s["track"].items()])
+        q.execute("DELETE FROM my_plate"); q.execute("DELETE FROM my_plate_none"); q.execute("DELETE FROM project_step")
+        q.executemany("INSERT INTO my_plate VALUES (%s, %s) ON CONFLICT DO NOTHING", [(j, p) for j, ps in s["eat"].items() for p in ps]); q.executemany("INSERT INTO my_plate_none VALUES (%s)", [(j,) for j, ps in s["eat"].items() if not ps])
+        q.executemany("INSERT INTO project_step VALUES (%s, %s) ON CONFLICT DO NOTHING", [(p, n) for p, ns in s["built"].items() for n in ns])
+SHAPE = {"have": list, "heart": list, "pass": list, "why": dict, "track": dict, "eat": dict, "built": dict}
+def page(site=False):
+    if site: return (ROOT / "site" / "index.html").read_text()
+    try: t = urlopen(PAGE, timeout=20).read().decode(); facts(t); KEPT.parent.mkdir(exist_ok=True); KEPT.write_text(t); return t
+    except (OSError, ValueError) as e:
+        if not KEPT.exists(): raise
+        print("no fresh page, using the last one:", type(e).__name__); return KEPT.read_text()
+now_showing = {"day": None, "html": ""}
+def current():
+    if now_showing["day"] != datetime.now().strftime("%F %H"):      # look for a newer page once an hour
+        t = page("--site" in sys.argv); print("%d companies, %d jobs in the database" % load(t)); now_showing.update(day=datetime.now().strftime("%F %H"), html=t)
+    return now_showing["html"]
+@asynccontextmanager
+async def start(_): ensure(); current(); yield
+app = FastAPI(lifespan=start, docs_url=None, redoc_url=None)
+@app.middleware("http")
+async def only_here(r: Request, go):
+    o = r.headers.get("origin")
+    if r.headers.get("host") not in HOSTS or (o and o.split("//")[-1] not in HOSTS): return HTMLResponse("This page only answers its own computer.", 403)
+    return await go(r)
+@app.get("/", response_class=HTMLResponse)
+def home():
+    s = json.dumps(read(), ensure_ascii=False).replace("<", "\\u003c")
+    return HTMLResponse(current().replace("<script>", f"<script>window.HG={s}</script>\n<script>", 1), headers={"Cache-Control": "no-store"})
+@app.get("/{pic}.png")
+def picture(pic: str):
+    f = ROOT / "projects" / (pathlib.Path(pic).name + ".png")
+    if not f.exists(): raise HTTPException(404)
+    return FileResponse(f)
+@app.put("/api/state")
+def save(s: dict):
+    if any(not isinstance(s.get(k), t) for k, t in SHAPE.items()): raise HTTPException(400, "not the page's state")
+    write(s); return {"ok": True}
+@app.get("/api/reasons")
+def reasons():
+    with psycopg.connect(DB) as c: return [dict(about=a, what=w, liked=l, passed=p, companies=n) for a, w, l, p, n in c.execute("SELECT * FROM reasons_so_far ORDER BY liked + passed DESC, what")]
+if __name__ == "__main__":
+    import uvicorn; uvicorn.run(app, host="127.0.0.1", port=PORT, log_level="warning")
