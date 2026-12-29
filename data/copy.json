@@ -1198,10 +1198,6 @@
    "Global brand consistency"
   ]
  },
- "5b33ff487796": {
-  "bad": 1,
-  "on": "2026-12-29"
- },
  "5ca933bfb4a5": {
   "by": "qwen2.5:7b-instruct",
   "do": [
@@ -1368,19 +1364,6 @@
    "Experience with test data"
   ]
  },
- "659e694cf6b8": {
-  "by": "qwen2.5:7b-instruct",
-  "do": [
-   "Action edits",
-   "Work closely with support",
-   "Keep farmers informed"
-  ],
-  "hook": "",
-  "need": [
-   "Obsess over details",
-   "Tech-savvy"
-  ]
- },
  "65c56087514e": {
   "by": "qwen2.5:7b-instruct",
   "do": [
@@ -1450,20 +1433,6 @@
    "3+ years relevant industry experience",
    "Pneumatics and fluids experience",
    "Understanding of electrical systems"
-  ]
- },
- "69becfb86e0a": {
-  "by": "qwen2.5:7b-instruct",
-  "do": [
-   "Monitor and improve data quality",
-   "Support data platform infrastructure",
-   "Collaborate with cross-functional teams"
-  ],
-  "hook": "Build and maintain data pipelines",
-  "need": [
-   "Strong SQL skills",
-   "Experience using Python",
-   "Understanding of data pipelines"
   ]
  },
  "6aa5b330a9ad": {
@@ -1802,20 +1771,6 @@
    "Degree in Mechanical or Aerospace Engineering",
    "Expertise with structural FEA packages",
    "Expertise with engineering programming and data analysis"
-  ]
- },
- "8310b00fa339": {
-  "by": "qwen2.5:7b-instruct",
-  "do": [
-   "Deliver high-quality support",
-   "Manage cases to resolution",
-   "Communicate product functionality"
-  ],
-  "hook": "",
-  "need": [
-   "Technical troubleshooting",
-   "Customer communication",
-   "Product knowledge"
   ]
  },
  "83a2831553aa": {
@@ -2450,20 +2405,6 @@
    "Experience developing research protocols",
    "Ownership of operational budgets",
    "Analytical and problem-solving skills"
-  ]
- },
- "b9f58e912361": {
-  "by": "qwen2.5:7b-instruct",
-  "do": [
-   "Set up, run and monitor hardware tests",
-   "Move, install and reconfigure collars",
-   "Own the day-to-day maintenance of lab equipment"
-  ],
-  "hook": "Set up and run tests",
-  "need": [
-   "Hands-on experience",
-   "Practical hands-on skills",
-   "Genuine care for accuracy"
   ]
  },
  "bb1c7bbbf6e4": {
