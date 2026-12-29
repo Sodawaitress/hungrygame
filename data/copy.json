@@ -1198,6 +1198,20 @@
    "Global brand consistency"
   ]
  },
+ "5b33ff487796": {
+  "by": "openai/gpt-oss-120b",
+  "do": [
+   "Hire, lead and develop Enterprise Launch Reps",
+   "Own APAC enterprise launch playbook and run rollouts",
+   "Partner with Sales, Product and Engineering to shape roadmap"
+  ],
+  "hook": "",
+  "need": [
+   "Leading customer‑facing teams",
+   "Owning large multi‑site rollouts",
+   "Operational rigour"
+  ]
+ },
  "5ca933bfb4a5": {
   "by": "qwen2.5:7b-instruct",
   "do": [
@@ -1364,6 +1378,10 @@
    "Experience with test data"
   ]
  },
+ "659e694cf6b8": {
+  "bad": 1,
+  "on": "2026-12-29"
+ },
  "65c56087514e": {
   "by": "qwen2.5:7b-instruct",
   "do": [
@@ -1433,6 +1451,20 @@
    "3+ years relevant industry experience",
    "Pneumatics and fluids experience",
    "Understanding of electrical systems"
+  ]
+ },
+ "69becfb86e0a": {
+  "by": "openai/gpt-oss-120b",
+  "do": [
+   "Migrate legacy pipelines into modern architectures",
+   "Monitor and improve data quality",
+   "Collaborate with cross‑functional teams to deliver datasets"
+  ],
+  "hook": "Build and maintain data pipelines ingesting data",
+  "need": [
+   "Strong SQL skills",
+   "Python for scripts",
+   "Understanding of data pipelines"
   ]
  },
  "6aa5b330a9ad": {
@@ -1771,6 +1803,22 @@
    "Degree in Mechanical or Aerospace Engineering",
    "Expertise with structural FEA packages",
    "Expertise with engineering programming and data analysis"
+  ]
+ },
+ "8310b00fa339": {
+  "by": "openai/gpt-oss-120b",
+  "do": [
+   "Deliver high-quality technical support through tickets, chat, and outbound engagement",
+   "Identify root causes and provide effective solutions or workarounds",
+   "Maintain accurate case documentation and communicate professionally"
+  ],
+  "hook": "Investigate complex customer issues",
+  "need": [
+   "Strong troubleshooting capabilities",
+   "Customer communication skills",
+   "Product knowledge of Cin7 ecosystem",
+   "Experience with AI-enabled support tools",
+   "Ability to manage customer expectations"
   ]
  },
  "83a2831553aa": {
@@ -2405,6 +2453,20 @@
    "Experience developing research protocols",
    "Ownership of operational budgets",
    "Analytical and problem-solving skills"
+  ]
+ },
+ "b9f58e912361": {
+  "by": "openai/gpt-oss-120b",
+  "do": [
+   "Set up, run and monitor hardware tests",
+   "Move, install and reconfigure collars across test setups",
+   "Own the day-to-day maintenance of lab equipment"
+  ],
+  "hook": "Set up and run hardware tests",
+  "need": [
+   "Hands‑on experience in lab or workshop",
+   "Practical hands‑on skills with tools and test equipment",
+   "Strong sense of ownership and bias for action"
   ]
  },
  "bb1c7bbbf6e4": {

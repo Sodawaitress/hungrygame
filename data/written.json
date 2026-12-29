@@ -50,6 +50,21 @@
    "AI as a force multiplier"
   ]
  },
+ "cin7:61f79cac-f3c4-4376-a5d4-75d0c6db9f00": {
+  "do": [
+   "Deliver high-quality technical support through tickets, chat, and outbound engagement",
+   "Identify root causes and provide effective solutions or workarounds",
+   "Maintain accurate case documentation and communicate professionally"
+  ],
+  "hook": "Investigate complex customer issues",
+  "need": [
+   "Strong troubleshooting capabilities",
+   "Customer communication skills",
+   "Product knowledge of Cin7 ecosystem",
+   "Experience with AI-enabled support tools",
+   "Ability to manage customer expectations"
+  ]
+ },
  "cin7:b2d29a3b-c97e-4729-a951-a8a51b687103": {
   "do": [
    "Write API-driven features",
@@ -504,6 +519,19 @@
    "Good judgement"
   ]
  },
+ "halter:6ab9cfd9-725e-43c3-9daa-19c4bc05d144": {
+  "do": [
+   "Set up, run and monitor hardware tests",
+   "Move, install and reconfigure collars across test setups",
+   "Own the day-to-day maintenance of lab equipment"
+  ],
+  "hook": "Set up and run hardware tests",
+  "need": [
+   "Hands‑on experience in lab or workshop",
+   "Practical hands‑on skills with tools and test equipment",
+   "Strong sense of ownership and bias for action"
+  ]
+ },
  "halter:6ea71334-532d-4580-81d1-426d44f2f9cf": {
   "do": [
    "Contribute to talent strategy",
@@ -944,6 +972,19 @@
    "3 years end-to-end payroll",
    "New Zealand payroll knowledge",
    "Meticulous accuracy"
+  ]
+ },
+ "halter:cdfe1073-6735-4f31-89e1-381ddcbbbd06": {
+  "do": [
+   "Hire, lead and develop Enterprise Launch Reps",
+   "Own APAC enterprise launch playbook and run rollouts",
+   "Partner with Sales, Product and Engineering to shape roadmap"
+  ],
+  "hook": "",
+  "need": [
+   "Leading customer‑facing teams",
+   "Owning large multi‑site rollouts",
+   "Operational rigour"
   ]
  },
  "halter:cf044a73-d710-4c2b-9295-7eb62128f23e": {
@@ -3001,6 +3042,19 @@
    "Influencer or sampling programmes",
    "Organised and reliable",
    "Ownership mindset"
+  ]
+ },
+ "zuru:8b54d1db-4a13-4ad1-8b8f-9363c5e862cb": {
+  "do": [
+   "Migrate legacy pipelines into modern architectures",
+   "Monitor and improve data quality",
+   "Collaborate with cross‑functional teams to deliver datasets"
+  ],
+  "hook": "Build and maintain data pipelines ingesting data",
+  "need": [
+   "Strong SQL skills",
+   "Python for scripts",
+   "Understanding of data pipelines"
   ]
  },
  "zuru:929e560f-7910-4918-80de-46080e4cb652": {
