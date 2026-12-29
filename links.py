@@ -34,7 +34,7 @@ def main():
         elif s == "gone":                          # believed when a second day agrees
             if v.get("miss") and v["miss"] != day: v["gone"] = day
             else: v["miss"] = v.get("miss", day)
-        else: v.pop("miss", None)
+        # no answer proves nothing: an earlier "looks closed" stays until the ad is really seen again
         new[k] = v
     f.write_text(json.dumps(new, indent=1, sort_keys=True)); print({s: sum(x[1] == s for x in seen) for s in ("ok", "gone", "?")}, "of", len(rows))
 if __name__ == "__main__": main()

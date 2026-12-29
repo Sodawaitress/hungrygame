@@ -33,3 +33,8 @@ def gone(*a, json=None, **k):
     return type("R", (), dict(status_code=200, raise_for_status=lambda s: None, json=lambda s: {"choices": [{"message": {"content": '{"do": ["Repair solar collars", "Record test results"]}'}}]}))()
 E.response = type("X", (), dict(status_code=404, json=lambda s: {"error": {"code": "model_not_found"}}))(); writer.KEY, writer.MODEL = "x", writer.ONLINE[0]; writer.requests.post = staticmethod(gone); writer.time = type("T", (), dict(time=staticmethod(lambda: 0), sleep=staticmethod(lambda s: None)))
 fetch.ADS.write_text(json.dumps({"a:1": dict(title="T", body=ad_text, level="", day="2027-02-09")})); writer.main(); assert [c["by"] for c in json.loads((fetch.DATA / "copy.json").read_text()).values()] == [writer.ONLINE[1]]; print("PASS a retired model is replaced by the next one")
+import links
+links.SKIP = __import__("re").compile("never"); links.time = writer.time
+(fetch.DATA / "scout.json").write_text(json.dumps({"k": dict(title="T", url="https://x.nz/job/1", closes="")}))
+def visit(day, answer): os.environ["XD_TODAY"] = day; links.look = lambda r: answer; links.main(); return json.loads((fetch.DATA / "links.json").read_text())["k"]
+assert visit("2027-02-10", "gone") == {"miss": "2027-02-10"} and visit("2027-02-10", "?") == {"miss": "2027-02-10"} and visit("2027-02-11", "gone")["gone"] == "2027-02-11"; print("PASS a site that does not answer never reopens a closed ad")

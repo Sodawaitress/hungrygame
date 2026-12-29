@@ -35,7 +35,7 @@ def sound(line, ad, lo, hi):
         if not any(h.startswith(x if len(x) < 5 else x[:max(4, len(x) - 3)]) for h in have): return False
     return True
 def keep(raw, title, body):
-    ad = title + "\n" + body; tidy = lambda s: re.sub(r"\s+", " ", s).strip(" .-•") if isinstance(s, str) else s
+    ad = title + "\n" + body; tidy = lambda s: re.sub(r"\s+", " ", s.replace("\u2011", "-")).strip(" .-•") if isinstance(s, str) else s
     def pick(k, lo, hi, n):
         v = raw.get(k); o = []
         for s in map(tidy, v if isinstance(v, list) else []):
