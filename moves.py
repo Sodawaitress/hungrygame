@@ -11,6 +11,8 @@ def shelf(day):
         for k, j in s.get("jobs", {}).items(): out[f"{c}:{k}"] = (c, j["title"], j["posted"] or j["seen"] or day)
     for k, r in load("scout.json").items():
         if not links.get(k, {}).get("gone") and not (r["closes"] and r["closes"] < day): out["s:" + k] = (r["employer"], r["title"], r["first"])
+    for k, r in load("odd.json").get("rows", {}).items():
+        if not r["closes"] or r["closes"] >= day: out["o:" + k] = (r["employer"], r["title"], r["first"])
     return out
 def read():
     f = DATA / "moves.jsonl"; return [json.loads(l) for l in f.read_text().splitlines()] if f.exists() else []

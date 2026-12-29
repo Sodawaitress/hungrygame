@@ -19,4 +19,5 @@ def guess(title, pay="", flags=(), accredited=False, picked=False):
     chips = bool(EASY.search(title) and not HARD.search(title)) or "noexp" in flags
     bound = {"us", "nationality"} & set(flags); h = hourly(pay); short = re.search(r"casual|part.?time|FTE|/week|contractor|seasonal", f"{title} {pay}", re.I)
     chicken = not bound and not short and (h >= LINE if h else accredited or "visa" in flags)
+    if re.search(r"\(volunteer|artist.in.residence|\bresidency\b", title, re.I): return ["champignon"]
     return [k for k, v in (("chips", chips), ("chicken", chicken), ("cake", picked or bool(LOVE.search(title)))) if v]

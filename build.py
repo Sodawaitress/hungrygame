@@ -44,7 +44,7 @@ for cid, c in copy.items():
                 "hook": c.get("hook") or f"{n} kinds of jobs open in New Zealand", "line": c.get("line") or "", "checked": s["checked"], "failed": bool(s.get("error"))})
 # employers seen by the daily scout; ads that look closed are held back at once and called closed when a second day agrees
 scout, links = saved("scout.json"), saved("links.json"); have = {c["name"].lower() for c in out}; group = {}
-SCENE = [("drone", r"gis|geospatial|spatial|drone|uav|survey|sensor"), ("bird", r"ranger|biodivers|conserv|ecolog|keeper|animal|penguin|game officer|whale|captain"), ("museum", r"museum|curator|collection|exhibition|gallery|heritage|preparator"),
+SCENE = [("drone", r"gis|geospatial|spatial|drone|uav|survey|sensor"), ("bird", r"ranger|biodivers|conserv|ecolog|keeper|animal|penguin|game officer|whale|captain"), ("museum", r"residen|mural|museum|curator|collection|exhibition|gallery|heritage|preparator"),
          ("stage", r"theatre|event|\bav\b|production|film|drama|venue"), ("kids", r"educat|tutor|teacher|learning|lecturer|kaiako|school"), ("plant", r"garden|horticult|nursery|environment|plant|forest|arborist|vegetation|farm"),
          ("rock", r"geolog|laborator|scien|metallurg|geomorph|water"), ("dress", r"design|art|brand|content|marketing|merchandis"), ("chart", r"data|analyst|insight|software|developer|system|\bai\b")]
 ALIAS = {"MPI": "Ministry for Primary Industries", "MSD": "Ministry of Social Development", "Auckland International Airport": "Auckland Airport", "Auckland War Memorial Museum": "Auckland Museum", "Aratoi Wairarapa Museum of Art and History": "Aratoi Wairarapa Museum"}
@@ -59,18 +59,22 @@ for k, r in scout.items():
     pay = re.search(r"\s*\(([^()]*\$[^()]*)\)", r["title"]); t = r["title"].replace(pay[0], "") if pay else r["title"]
     group.setdefault(r["employer"], []).append(dict(id=kid, en=t, url=r["url"], posted="", seen=r["first"], pay=pay and pay[1], deadline=r["closes"], closes=r["closes"], flags=[], level=f["level"], cat="",
         where=[r["city"]] if r["city"] else [], want=[], auto=True, eye="" if l.get("ok") else r["seen"], own=own, last=max(r["seen"], l.get("ok", ""))))
+for k, r in saved("odd.json").get("rows", {}).items():
+    if r["closes"] and r["closes"] < day: continue
+    group.setdefault(r["employer"], []).append(dict(id="o:" + k, en=r["title"], url=r["url"], posted="", seen=r["first"], pay=r["pay"], deadline=r["closes"], closes=r["closes"], flags=r["flags"], level="", cat="", where=[r["city"]] if r["city"] else [],
+        want=[], auto=True, eye="" if r["ok"] == day else r["ok"], own=False, last=r["ok"], odd=True, **({"do": r["do"], "need": r["need"]} if "do" in r else {})))
 for e, rs in sorted(group.items(), key=lambda g: max(r["last"] for r in g[1]), reverse=True):
     rs.sort(key=lambda r: r["last"], reverse=True); words = " ".join(r["en"] for r in rs).lower(); site = next(("/".join(r["url"].split("/")[:3]) + "/" for r in rs if r["own"]), "")
-    ok = [links[r["id"][2:]]["ok"] for r in rs if not r["eye"]]
+    ok = [links.get(r["id"][2:], {}).get("ok") or r["last"] for r in rs if not r["eye"]]
     out.append(dict(id="e-" + hashlib.sha1(e.lower().encode()).hexdigest()[:8], name=e, place=", ".join(dict.fromkeys(w for r in rs for w in r["where"])), scene=next((s for s, p in SCENE if re.search(p, words + " " + e.lower())), "town"),
         hook=rs[0]["en"], line="", about=[], people=[], site=site, scout=True, open=len(rs), checked=max(ok or [rs[0]["last"]]), failed=False, roles=rs))
 again = {m["id"] for m in replay(read()).values() if m["what"] == "again"}
 for c in out:
-    for r in c["roles"]: r["again"] = r["id"] in again; r["eat"] = guess(r["en"], r.get("pay") or "", r["flags"], bool(c.get("inz")), not r["auto"])
-count = {k: sum(k in r["eat"] for c in out for r in c["roles"]) for k in ("chips", "chicken", "cake")}
+    for r in c["roles"]: r["again"] = r["id"] in again; r["eat"] = ["champignon"] if r.pop("odd", 0) else guess(r["en"], r.get("pay") or "", r["flags"], bool(c.get("inz")), not r["auto"])
+count = {k: sum(k in r["eat"] for c in out for r in c["roles"]) for k in ("chips", "chicken", "cake", "champignon")}
 days = [l for l in ((DATA / "menu.jsonl").read_text().splitlines() if (DATA / "menu.jsonl").exists() else []) if json.loads(l)["day"] != day]
 (DATA / "menu.jsonl").write_text("\n".join(days + [json.dumps(dict(day=day, **count))]) + "\n")
-data = json.dumps(dict(day=day, have=HAVE, kind=KIND, companies=out, legacy=legacy, closed=closed, market=market, inz=INZ_CHECKED, projects=PROJECTS, low=[k for k in count if count[k] < LOW]), ensure_ascii=False).replace("<", "\\u003c")
+data = json.dumps(dict(day=day, have=HAVE, kind=KIND, companies=out, legacy=legacy, closed=closed, market=market, inz=INZ_CHECKED, projects=PROJECTS, low=[k for k in count if k != "champignon" and count[k] < LOW]), ensure_ascii=False).replace("<", "\\u003c")
 (ROOT / "site").mkdir(exist_ok=True); [shutil.copy(ROOT / "projects" / p["pic"], ROOT / "site" / p["pic"]) for p in PROJECTS]; tmp = ROOT / "site/index.tmp"
 tmp.write_text((ROOT / "template.html").read_text().replace("/*DATA*/null", data)); tmp.replace(ROOT / "site/index.html")
 (DATA / "written.json").write_text(json.dumps(written, ensure_ascii=False, indent=1, sort_keys=True))

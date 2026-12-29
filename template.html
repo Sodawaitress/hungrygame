@@ -40,7 +40,7 @@ ul{margin:0;padding-left:1.2em}li{margin:4px 0}
 .pair{list-style:none;padding:0}.pair li{border-top:1px solid var(--line);padding:10px 0;margin:0}.pair b,.pair small{display:block}.pair small{font-size:15px;color:var(--soft)}
 .todo{list-style:none;padding:0}.todo li{border-top:1px solid var(--line);padding:14px 0;margin:0}.todo b{display:block}.todo button{border:2px solid var(--line);margin-top:4px}.todo button[aria-pressed=true]{background:var(--ink);color:var(--card);border-color:var(--ink)}
 pre{overflow-x:auto;background:var(--bg);border-radius:12px;padding:14px;font:13px/1.55 ui-monospace,Menlo,monospace;margin:8px 0}
-.menu{display:grid;grid-template-columns:1fr 1fr;gap:12px}.menu button{background:var(--card);border-radius:22px;padding:22px 12px;text-align:center;font-size:21px;font-weight:900}.menu span{display:block;font-size:54px;line-height:1.25}.menu small{display:block;font-size:15px;font-weight:500;color:var(--soft)}
+.menu{display:grid;grid-template-columns:1fr 1fr;gap:12px}.menu button:last-child{grid-column:1/-1}.menu button{background:var(--card);border-radius:22px;padding:22px 12px;text-align:center;font-size:21px;font-weight:900}.menu span{display:block;font-size:54px;line-height:1.25}.menu small{display:block;font-size:15px;font-weight:500;color:var(--soft)}
 .ask{font-size:30px;line-height:1.15;margin:18px 0 20px}.eat{display:flex;gap:8px;margin:0 0 12px;flex-wrap:wrap}.eat button{border:2px solid var(--line);padding:6px 12px}.eat button[aria-pressed=true]{background:var(--ink);color:var(--card);border-color:var(--ink)}
 </style></head><body>
 <header><h1>Hungry Game</h1><nav><button id="t-home">Menu</button><button id="t-market">Market</button><button id="t-me">Me <span id="n"></span></button></nav></header>
@@ -67,7 +67,7 @@ const live=D.companies.filter(c=>c.scout?c.roles.some(ok):days(c.checked)<=7);
 /* full companies and one-ad employers take turns, so the first minutes are never all of one kind */
 const mix=a=>{const x=a.filter(c=>!c.scout),y=a.filter(c=>c.scout),o=[];while(x.length||y.length){if(x.length)o.push(x.shift());if(y.length)o.push(y.shift())}return o};
 const has=x=>S.have.includes(x),hit=r=>r.want.filter(has).length;
-const EAT={chips:['🍟','Chips'],chicken:['🍗','Chicken'],cake:['🍰','Cake']},eat=r=>S.eat[r.id]||r.eat,fits=r=>mode==='combo'||eat(r).includes(mode),icons=r=>Object.keys(EAT).filter(k=>eat(r).includes(k)).map(k=>EAT[k][0]).join('');
+const EAT={chips:['🍟','Chips'],chicken:['🍗','Chicken'],cake:['🍰','Cake'],champignon:['🍄','Champignon']},eat=r=>S.eat[r.id]||r.eat,fits=r=>mode==='combo'||eat(r).includes(mode),icons=r=>Object.keys(EAT).filter(k=>eat(r).includes(k)).map(k=>EAT[k][0]).join('');
 let mode='combo';
 let view={p:'home'},gain='',at='',told='';
 const go=v=>{view=v;gain=at=told='';draw();scrollTo(0,0);const h=$('m').querySelector('h2');if(h){h.tabIndex=-1;h.focus({preventScroll:true})}};
@@ -102,7 +102,7 @@ const ext=(t,u)=>el('a',{draggable:false,href:u,target:'_blank',rel:'noopener'},
 const back=(t,v)=>el('button',{className:'back',onclick:()=>go(v)},'‹ '+t);
 
 const next=()=>{const c=order()[0];return el('button',{id:'next',className:'next',onclick:()=>go(c?{p:'deck'}:{p:'home'})},c?'Next ›':'Back to the menu ›',c&&el('small',{},c.scout?c.name:c.hook))};
-const home=()=>[el('h2',{className:'ask'},'What are you hungry for today?'),el('div',{className:'menu'},[...Object.entries(EAT),['combo',['🍟🍗🍰','Combo']]].map(([k,[i,t]])=>{const q=order(k);return el('button',{id:'m-'+k,onclick:()=>{mode=k;go({p:'deck'})}},el('span',{style:k==='combo'?'font-size:34px;line-height:2':''},i),t,el('small',{},`${q.length} to see`),k!=='combo'&&D.low.includes(k)&&el('small',{className:'warn'},'Running low'))}))];
+const home=()=>[el('h2',{className:'ask'},'What are you hungry for today?'),el('div',{className:'menu'},[...Object.entries(EAT),['combo',['🍟🍗🍰🍄','Combo']]].map(([k,[i,t]])=>{const q=order(k);return el('button',{id:'m-'+k,onclick:()=>{mode=k;go({p:'deck'})}},el('span',{style:k==='combo'?'font-size:34px;line-height:2':''},i),t,el('small',{},`${q.length} to see`),k!=='combo'&&D.low.includes(k)&&el('small',{className:'warn'},'Running low'))}))];
 const deck=()=>{const q=order();
  if(!q.length)return[el('div',{className:'panel in'},el('h2',{},'Plate empty'),el('button',{className:'big',onclick:()=>go({p:'home'})},'Back to the menu'),el('button',{style:'width:100%;text-align:center;margin-top:8px',onclick:()=>{S.pass=[];keep();draw()}},'Show the ones I passed'))];
  const c=q[0],y=el('span',{className:'stamp yes'},'Like'),n=el('span',{className:'stamp no'},'Pass');
@@ -113,10 +113,10 @@ const deck=()=>{const q=order();
  k.onpointermove=e=>{if(x0===null)return;dx=e.clientX-x0;if(!on&&Math.abs(dx)>8&&Math.abs(dx)>Math.abs(e.clientY-y0)){on=true;k.setPointerCapture(e.pointerId)}
   if(on){k.style.transform=`translateX(${dx}px) rotate(${dx/28}deg)`;y.style.opacity=Math.min(1,Math.max(0,dx/90));n.style.opacity=Math.min(1,Math.max(0,-dx/90))}};
  k.onpointerup=()=>{on&&Math.abs(dx)>95?act(dx>0):reset()};k.onpointercancel=reset;
- return[back(mode==='combo'?'🍟🍗🍰 Combo':EAT[mode].join(' '),{p:'home'}),k,
+ return[back(mode==='combo'?'🍟🍗🍰🍄 Combo':EAT[mode].join(' '),{p:'home'}),k,
   el('div',{className:'acts'},el('button',{id:'b-no',onclick:()=>act(false)},'Pass'),el('button',{id:'b-yes',className:'main',onclick:()=>act(true)},'Like, look inside'))]};
 
-const FLAG={visa:['Visa sponsorship mentioned',0],noexp:['No experience required',0],nationality:['Citizenship rules',1],us:['US citizenship required',1]};
+const FLAG={visa:['Visa sponsorship mentioned',0],noexp:['No experience required',0],nationality:['Citizenship rules',1],us:['US citizenship required',1],residents:['NZ citizens and residents only',1],nzbased:['Must live in New Zealand',0],ask:['Check who can apply',0],unpaid:['Unpaid',0]};
 const tags=(r,co)=>el('div',{},due(r)!==null&&due(r)<=14&&el('span',{className:'tag hot'},soon(due(r))),r.again&&el('span',{className:'tag'},'Posted again'),stale(r)&&el('span',{className:'tag'},`Open ${days(r.posted)} days`),fresh(r)&&el('span',{className:'tag'},r.c.scout?'Newly listed here':'New'),r.level==='entry'&&el('span',{className:'tag'},'Entry level'),r.flags.filter(f=>co||f!=='nationality').map(f=>el('span',{className:'tag'+(FLAG[f][1]?' hot':'')},FLAG[f][0])));
 const line=r=>el('li',{},el('button',{onclick:()=>go({p:'role',r:r.id,from:view})},r.en+' '+icons(r),el('small',{},r.hook||(r.deadline?`Closes ${md(r.deadline)}`:[r.cat,r.posted&&'posted '+ago(r.posted)].filter(Boolean).join(' · '))),hit(r)>0&&el('small',{},`You have ${hit(r)} of ${r.want.length}`),tags(r)));
 const sure=c=>c.eye?`Seen on ${md(c.eye)}. This site cannot be rechecked automatically, so open the ad before you apply.`:c.failed||days(c.checked)>0?`Last confirmed open ${md(c.checked)}.`:'Confirmed open today.';

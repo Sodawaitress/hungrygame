@@ -22,6 +22,8 @@ jobs:
       - run: python market.py
       - run: python links.py
         continue-on-error: true
+      - run: python odd.py       # residencies and other unusual work
+        continue-on-error: true
       - run: python moves.py     # who arrived, who left
       - run: python writer.py    # Llama on Groq, same key name as the stock site
         continue-on-error: true
