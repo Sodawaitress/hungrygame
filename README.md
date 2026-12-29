@@ -10,6 +10,7 @@
 - `build.py` 生成 `site/index.html`。还没写到的岗位也会上，只列事实。
 - `check.py` 网页有问题就不上线；`check.py --health` 有东西悄悄停更就报错，GitHub 会发邮件。
 - `drill.py` 故意弄坏来试，不联网。
+- `.github/workflows/watchdog.yml` 傍晚看线上的网页是不是今天的。不是就补跑一次，并报错发邮件；还在跑就不插手。
 - `.github/workflows/daily.yml` 每天跑两次，第二次是补漏。
 
 加一家公司：在 `companies.json` 写上它的招聘系统，再在 `content.py` 写介绍，或只在 `BARE` 里写名字和网站。

@@ -33,6 +33,12 @@ def gone(*a, json=None, **k):
     return type("R", (), dict(status_code=200, raise_for_status=lambda s: None, json=lambda s: {"choices": [{"message": {"content": '{"do": ["Repair solar collars", "Record test results"]}'}}]}))()
 E.response = type("X", (), dict(status_code=404, json=lambda s: {"error": {"code": "model_not_found"}}))(); writer.KEY, writer.MODEL = "x", writer.ONLINE[0]; writer.requests.post = staticmethod(gone); writer.time = type("T", (), dict(time=staticmethod(lambda: 0), sleep=staticmethod(lambda s: None)))
 fetch.ADS.write_text(json.dumps({"a:1": dict(title="T", body=ad_text, level="", day="2027-02-09")})); writer.main(); assert [c["by"] for c in json.loads((fetch.DATA / "copy.json").read_text()).values()] == [writer.ONLINE[1]]; print("PASS a retired model is replaced by the next one")
+def spent(*a, json=None, **k):
+    if json["model"] == writer.ONLINE[0]: return type("R", (), dict(status_code=429, text="Rate limit reached on tokens per day", headers={}))()
+    return gone(json=json)
+writer.Spent = type("Spent", (fetch.requests.RequestException,), {}); writer.MODEL = writer.ONLINE[0]; writer.requests.post = staticmethod(spent); (fetch.DATA / "copy.json").unlink(); writer.main()
+assert [c["by"] for c in json.loads((fetch.DATA / "copy.json").read_text()).values()] == [writer.ONLINE[1]]; print("PASS the daily quota used up: the next model takes over")
+writer.requests.post = staticmethod(lambda *a, **k: type("R", (), dict(status_code=200, raise_for_status=lambda s: None, json=lambda s: {"choices": [{"finish_reason": "length", "message": {"content": '{"do": ["Repair solar collars", "Record test results"]}'}}]}))()); assert writer.ask("T", "b") == {}; print("PASS an answer that was cut off is not used")
 import links
 links.SKIP = __import__("re").compile("never"); links.time = writer.time
 (fetch.DATA / "scout.json").write_text(json.dumps({"k": dict(title="T", url="https://x.nz/job/1", closes="")}))
