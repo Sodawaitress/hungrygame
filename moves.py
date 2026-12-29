@@ -1,6 +1,7 @@
 """The stock book for jobs. data/moves.jsonl gets one line whenever a job arrives or leaves; lines are added, never edited.
 Replaying the lines must give exactly the jobs that are open now, so a mistake shows up the same day."""
 import json
+from casual import open_now
 from fetch import DATA, today
 def load(n):
     f = DATA / n; return json.loads(f.read_text()) if f.exists() else {}
@@ -11,6 +12,7 @@ def shelf(day):
         for k, j in s.get("jobs", {}).items(): out[f"{c}:{k}"] = (c, j["title"], j["posted"] or j["seen"] or day)
     for k, r in load("scout.json").items():
         if not links.get(k, {}).get("gone") and not (r["closes"] and r["closes"] < day): out["s:" + k] = (r["employer"], r["title"], r["first"])
+    for k, r in open_now(day).items(): out[k] = (r["employer"], r["title"], r["posted"] or day)
     for k, r in load("odd.json").get("rows", {}).items():
         if not r["closes"] or r["closes"] >= day: out["o:" + k] = (r["employer"], r["title"], r["first"])
     return out

@@ -11,6 +11,7 @@
 - `check.py` 网页有问题就不上线；`check.py --health` 有东西悄悄停更就报错，GitHub 会发邮件。
 - `drill.py` 故意弄坏来试，不联网。
 - `moves.py` 岗位的进出账本。`data/moves.jsonl` 只加不改，重放一遍必须正好等于现在开着的岗位，对不上当天就报错。
+- `casual.py` Chips：摘果、包装、酒店零工。读 PickNZ、seasonaljobs 的网站地图和 Accor 的公开接口，只读新的页面。
 - `odd.py` Champignon：艺术驻地、委托创作、护林小屋志愿者。每天读 patronage.nz 的公开接口，手写的几条每天去官网看是否还开着。
 - `menu.py` 先猜每个岗位是 Chips / Chicken / Cake / Champignon，网页上自己贴的标签优先。
 - `project.py` 项目指南（手写）。广告里有对应技能的岗位会显示。页面上的代码从 `projects/` 里跑过测试的程序直接截取。

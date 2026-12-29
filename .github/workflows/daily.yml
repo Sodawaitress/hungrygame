@@ -4,6 +4,7 @@ on:
   schedule:
     - cron: '17 16 * * *'   # about 5 am in New Zealand; GitHub often starts hours late
     - cron: '17 23 * * *'   # second chance the same NZ day; safe to run twice
+  push: {branches: [main], paths: [data/scout.json]}      # the daily scout arrived: refresh the page at once
   workflow_dispatch:
 permissions: {contents: write, pages: write, id-token: write}
 concurrency: {group: daily}
@@ -21,6 +22,8 @@ jobs:
       - run: python fetch.py
       - run: python market.py
       - run: python links.py
+        continue-on-error: true
+      - run: python casual.py    # picking, packing, hotels
         continue-on-error: true
       - run: python odd.py       # residencies and other unusual work
         continue-on-error: true
