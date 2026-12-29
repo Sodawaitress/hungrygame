@@ -50,19 +50,6 @@
    "AI as a force multiplier"
   ]
  },
- "cin7:61f79cac-f3c4-4376-a5d4-75d0c6db9f00": {
-  "do": [
-   "Deliver high-quality support",
-   "Manage cases to resolution",
-   "Communicate product functionality"
-  ],
-  "hook": "",
-  "need": [
-   "Technical troubleshooting",
-   "Customer communication",
-   "Product knowledge"
-  ]
- },
  "cin7:b2d29a3b-c97e-4729-a951-a8a51b687103": {
   "do": [
    "Write API-driven features",
@@ -515,19 +502,6 @@
    "Customer-facing experience",
    "Technical curiosity",
    "Good judgement"
-  ]
- },
- "halter:6ab9cfd9-725e-43c3-9daa-19c4bc05d144": {
-  "do": [
-   "Set up, run and monitor hardware tests",
-   "Move, install and reconfigure collars",
-   "Own the day-to-day maintenance of lab equipment"
-  ],
-  "hook": "Set up and run tests",
-  "need": [
-   "Hands-on experience",
-   "Practical hands-on skills",
-   "Genuine care for accuracy"
   ]
  },
  "halter:6ea71334-532d-4580-81d1-426d44f2f9cf": {
@@ -1047,18 +1021,6 @@
   "need": [
    "Infrastructure as code",
    "Backend systems experience"
-  ]
- },
- "halter:e6fd6e6f-238a-4154-aad7-dba818c4ba79": {
-  "do": [
-   "Action edits",
-   "Work closely with support",
-   "Keep farmers informed"
-  ],
-  "hook": "",
-  "need": [
-   "Obsess over details",
-   "Tech-savvy"
   ]
  },
  "halter:f06737d8-3257-47c6-824d-8b3bc659c793": {
@@ -3039,19 +3001,6 @@
    "Influencer or sampling programmes",
    "Organised and reliable",
    "Ownership mindset"
-  ]
- },
- "zuru:8b54d1db-4a13-4ad1-8b8f-9363c5e862cb": {
-  "do": [
-   "Monitor and improve data quality",
-   "Support data platform infrastructure",
-   "Collaborate with cross-functional teams"
-  ],
-  "hook": "Build and maintain data pipelines",
-  "need": [
-   "Strong SQL skills",
-   "Experience using Python",
-   "Understanding of data pipelines"
   ]
  },
  "zuru:929e560f-7910-4918-80de-46080e4cb652": {
