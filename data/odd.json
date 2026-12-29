@@ -1,0 +1,177 @@
+{
+ "checked": "2026-12-30",
+ "error": null,
+ "rows": {
+  "13414a37-553": {
+   "city": "Ōamaru",
+   "closes": "2027-01-26",
+   "employer": "Hynds Foundation",
+   "first": "2026-12-30",
+   "flags": [
+    "nzbased"
+   ],
+   "ok": "2026-12-30",
+   "pay": "$650 NZD gross per week (13 weeks) + up to $5,000 NZD materials allowance",
+   "title": "Crucible Artist Residency 2027",
+   "url": "https://www.hyndsfoundation.nz/crucible-artist-residency/"
+  },
+  "709d32cf-357": {
+   "city": "Featherston",
+   "closes": "2027-01-10",
+   "employer": "Featherston Booktown",
+   "first": "2026-12-30",
+   "flags": [
+    "nzbased"
+   ],
+   "ok": "2026-12-30",
+   "pay": "$2,000 NZD (stipend $1,500 + travel contribution $500)",
+   "title": "Card Cottage Writers' Residency",
+   "url": "https://www.booktown.org.nz/cardcottageresidency"
+  },
+  "8f7e6588-253": {
+   "city": "Christchurch",
+   "closes": "2027-01-28",
+   "employer": "Grace Butler Memorial Foundation",
+   "first": "2026-12-30",
+   "flags": [
+    "residents"
+   ],
+   "ok": "2026-12-30",
+   "pay": "$25,000 NZD",
+   "title": "Grace Butler Memorial Foundation Residency",
+   "url": "https://gracebutleraward.org.nz/Media%20Releases/Expressions%20of%20interest%20for%20the%202027%20Grace%20Butler%20Memorial%20Foundation%20Award%20at%20Ara%20are%20Now%20Open"
+  },
+  "b16462d5-cc8": {
+   "city": "Auckland",
+   "closes": "2027-02-15",
+   "employer": "Auckland Council",
+   "first": "2026-12-30",
+   "flags": [
+    "residents"
+   ],
+   "ok": "2026-12-30",
+   "pay": "$600 NZD per week (GST excl) + free accommodation",
+   "title": "Auckland Regional Parks Artist in Residence 2027",
+   "url": "https://www.aucklandcouncil.govt.nz/en/arts-culture-heritage/arts/artists-in-residence/apply-artist-residence.html"
+  },
+  "ca7e980c-0e2": {
+   "city": "Whanganui",
+   "closes": "2027-01-15",
+   "employer": "Te Whare o Rehua Sarjeant Gallery",
+   "first": "2026-12-30",
+   "flags": [
+    "residents"
+   ],
+   "ok": "2026-12-30",
+   "pay": "$25,000 NZD (stipend of $6,250/month for four months)",
+   "title": "Tylee Cottage Residency 2027",
+   "url": "https://sarjeant.org.nz/tylee-residency/"
+  },
+  "e6c787b3-144": {
+   "city": "Auckland",
+   "closes": "2027-01-06",
+   "employer": "KiwiRail",
+   "first": "2026-12-30",
+   "flags": [
+    "nzbased"
+   ],
+   "ok": "2026-12-30",
+   "pay": "",
+   "title": "KiwiRail Auckland Mural Commission – Onehunga, Ellerslie & Remuera",
+   "url": "https://patronage.nz/opportunities/kiwirail-kiwirail-auckland-mural-commission-onehunga-ellerslie-remuer-2027"
+  },
+  "h-62d17f89": {
+   "city": "Welcome Flat, West Coast",
+   "closes": "",
+   "do": [
+    "Greet trampers and check bookings",
+    "Pass on the daily weather forecast",
+    "Clean the hut, with some light track work, about 4 hours a day"
+   ],
+   "employer": "Department of Conservation",
+   "first": "2026-12-30",
+   "flags": [
+    "unpaid",
+    "ask"
+   ],
+   "need": [
+    "At least 20 years old",
+    "First aid training",
+    "Fit enough to carry a heavy pack for 6 hours",
+    "New Zealand outdoor experience",
+    "A police record check"
+   ],
+   "ok": "2026-12-30",
+   "pay": "",
+   "title": "Hut warden at the hot springs, two weeks to a month",
+   "url": "https://www.doc.govt.nz/get-involved/volunteer/in-your-region/west-coast/welcome-flat-hut-volunteer-warden/"
+  },
+  "h-689bee03": {
+   "city": "Purau, Banks Peninsula",
+   "closes": "",
+   "do": [
+    "Make your own work in a cottage with a small studio above Purau Bay"
+   ],
+   "employer": "Stoddart Cottage Trust",
+   "first": "2026-12-30",
+   "flags": [
+    "ask"
+   ],
+   "need": [
+    "You live outside the Diamond Harbour and Southern Banks Peninsula area",
+    "Your own transport",
+    "The cottage is free; you share the cost of power and water"
+   ],
+   "ok": "2026-12-30",
+   "pay": "",
+   "title": "Artist residency, one month in a hill cottage",
+   "url": "https://www.stoddartcottage.nz/artist-residency"
+  },
+  "h-a7cbde59": {
+   "city": "Taranaki",
+   "closes": "",
+   "do": [
+    "Help visitors and check hut tickets",
+    "Keep the hut and toilets clean"
+   ],
+   "employer": "Department of Conservation",
+   "first": "2026-12-30",
+   "flags": [
+    "unpaid",
+    "ask"
+   ],
+   "need": [
+    "Experienced tramper with a high level of fitness",
+    "Fluent English",
+    "A police record check"
+   ],
+   "ok": "2026-12-30",
+   "pay": "",
+   "title": "Hut warden on the mountain, holidays and summer weekends",
+   "url": "https://www.doc.govt.nz/get-involved/volunteer/in-your-region/taranaki/te-papa-kura-o-taranaki-hut-wardens/"
+  },
+  "h-f0eccd35": {
+   "city": "Coromandel",
+   "closes": "2026-12-31",
+   "do": [
+    "Work on your own project in a potters' village, any art form and any level",
+    "Help out 8 to 10 hours a week",
+    "Leave one work for the programme"
+   ],
+   "employer": "Driving Creek",
+   "first": "2026-12-30",
+   "flags": [
+    "ask"
+   ],
+   "need": [
+    "No fee, and basic accommodation is free",
+    "Artists are chosen four times a year",
+    "Residents in 2026 included artists from Argentina and Australia"
+   ],
+   "ok": "2026-12-30",
+   "pay": "",
+   "title": "Artist residency, 2 to 6 weeks",
+   "url": "https://drivingcreek.nz/pottery-and-residency/"
+  }
+ }
+}
