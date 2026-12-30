@@ -169,8 +169,8 @@ const blanksOf = (item) =>
         : ['where', 'did', 'so'];
 
 const scarFor = (item) =>
-  newestCards().find(([, company]) => item.list.some((need) => company.needs.includes(need.id))) ||
-  (item.k !== 'other' && newestCards().find(([, company]) => company.group === item.k));
+  newestCards().find(([, scar]) => item.list.some((need) => scar.needs.includes(need.id))) ||
+  (item.k !== 'other' && newestCards().find(([, scar]) => scar.group === item.k));
 
 /* finished words for one answer, or '' while something is still blank */
 const answerText = (job, item) => {
@@ -224,289 +224,305 @@ const letterParagraphs = (job) => {
   ].filter(Boolean);
 };
 
-const casePage = () => {
-  const job = JOBS.find((job) => job.id === view.r);
-  if (!job) return weekPage();
-  const company = job.c,
-    read = needsOf(job).length > 0 || job.licence?.length > 0,
-    cases = casesOf(job),
-    thisPage = () => ({ p: 'chase', r: job.id, from: view.from }),
-    key = (item) => job.id + '|' + item.id;
-  const fillBlank = (item, blank, value) => {
-    const draft = state.drafts[key(item)],
-      before = draft || {
-        title: job.en,
-        company: company.name,
-        need: item.list.map((need) => need.quote || need.what).join(' '),
-        v: [],
-        at: TODAY,
-      };
-    state.drafts[key(item)] = { ...before, at: TODAY, fill: { ...before.fill, [blank]: value } };
-  };
-  /* a filled answer becomes a scar, so the next company gets it for free */
-  const learn = (item) => {
-    const draft = state.drafts[key(item)],
-      blanks = draft.fill;
-    if (CASES[item.k][2] && blanksOf(item).every((blank) => blanks[blank]?.trim())) {
-      const cardKey = draft.card && state.cards[draft.card] ? draft.card : 'k-' + Date.now(),
-        cardBefore = state.cards[cardKey];
-      state.cards[cardKey] = {
-        group: item.k,
-        did: `At ${blanks.where.trim()}, I ${blanks.did.trim()}`,
-        how: cardBefore?.how || '',
-        result: blanks.so.trim(),
-        needs: [...new Set([...(cardBefore?.needs || []), ...item.list.map((need) => need.id)])],
-        raw: [
-          { q: 'Where?', a: blanks.where },
-          { q: 'What did I do?', a: blanks.did },
-          { q: 'What changed?', a: blanks.so },
-        ],
-        at: TODAY,
-      };
-      draft.card = cardKey;
-    }
-    if (answerText(job, item) && state.track[job.id]?.stage === 0)
-      state.track[job.id] = { ...state.track[job.id], stage: 1, since: TODAY };
-  };
-  const wanted = cases.filter((item) => !state.drafts[key(item)]?.fill?.out),
-    tallyText = () =>
-      `${wanted.filter((item) => answerText(job, item)).length} of ${wanted.length} ready`,
-    letterBox = el('div'),
-    tally = el('p', { className: 'gain', role: 'status' }),
-    refresh = () => {
-      letterBox.replaceChildren(...[sendPanel(job)].flat(3).filter(Boolean));
-      letterBox.parentNode && (letterBox.parentNode.hidden = !letterBox.childNodes.length);
-      tally.textContent = tallyText();
+const caseKey = (job, item) => job.id + '|' + item.id;
+const isLeftOut = (job, item) => !!state.drafts[caseKey(job, item)]?.fill?.out;
+const isFilled = (item, blanks) => blanksOf(item).every((blank) => blanks[blank]?.trim());
+
+const fillBlank = (job, item, blank, value) => {
+  const key = caseKey(job, item),
+    before = state.drafts[key] || {
+      title: job.en,
+      company: job.c.name,
+      need: item.list.map((need) => need.quote || need.what).join(' '),
+      v: [],
+      at: TODAY,
     };
-  const blankField = (item, blank, hint) => {
-    const field = el('textarea', {
-        id: `f-${item.id}-${blank}`,
-        className: 'gap',
-        rows: 1,
-        maxLength: 600,
-        lang: 'en-NZ',
-        spellcheck: true,
-        placeholder: hint,
-        'aria-label': hint,
-        value: state.drafts[key(item)]?.fill?.[blank] || '',
-      }),
-      fitHeight = () => {
-        field.style.height = 'auto';
-        field.style.height = field.scrollHeight + 2 + 'px';
-      };
-    field.oninput = () => {
-      fillBlank(item, blank, field.value);
-      fitHeight();
-      clearTimeout(typingTimer);
-      typingTimer = setTimeout(() => {
-        saveState();
-        refresh();
-      }, 700);
+  state.drafts[key] = { ...before, at: TODAY, fill: { ...before.fill, [blank]: value } };
+};
+
+/* a filled answer becomes a scar, so the next company gets it for free */
+const learnFromAnswer = (job, item) => {
+  const draft = state.drafts[caseKey(job, item)],
+    blanks = draft.fill;
+  if (CASES[item.k][2] && isFilled(item, blanks)) {
+    const scarKey = draft.card && state.cards[draft.card] ? draft.card : 'k-' + Date.now(),
+      before = state.cards[scarKey];
+    state.cards[scarKey] = {
+      group: item.k,
+      did: `At ${blanks.where.trim()}, I ${blanks.did.trim()}`,
+      how: before?.how || '',
+      result: blanks.so.trim(),
+      needs: [...new Set([...(before?.needs || []), ...item.list.map((need) => need.id)])],
+      raw: [
+        { q: 'Where?', a: blanks.where },
+        { q: 'What did I do?', a: blanks.did },
+        { q: 'What changed?', a: blanks.so },
+      ],
+      at: TODAY,
     };
-    field.onchange = () => {
-      clearTimeout(typingTimer);
-      fillBlank(item, blank, field.value);
-      learn(item);
+    draft.card = scarKey;
+  }
+  if (answerText(job, item) && state.track[job.id]?.stage === 0)
+    state.track[job.id] = { ...state.track[job.id], stage: 1, since: TODAY };
+};
+
+/* one blank to fill in. It saves while I type, and learns when I leave it */
+const blankField = (job, item, blank, hint, refresh) => {
+  const field = el('textarea', {
+      id: `f-${item.id}-${blank}`,
+      className: 'gap',
+      rows: 1,
+      maxLength: 600,
+      lang: 'en-NZ',
+      spellcheck: true,
+      placeholder: hint,
+      'aria-label': hint,
+      value: state.drafts[caseKey(job, item)]?.fill?.[blank] || '',
+    }),
+    fitHeight = () => {
+      field.style.height = 'auto';
+      field.style.height = field.scrollHeight + 2 + 'px';
+    };
+  field.oninput = () => {
+    fillBlank(job, item, blank, field.value);
+    fitHeight();
+    clearTimeout(typingTimer);
+    typingTimer = setTimeout(() => {
       saveState();
       refresh();
-    };
-    requestAnimationFrame(fitHeight);
-    return field;
+    }, 700);
   };
-  const caseItem = (item) => {
-    const draft = state.drafts[key(item)],
-      [question, claim, hint] = CASES[item.k],
-      scar = hint && scarFor(item),
-      unusedScar = !draft?.v?.length && !Object.values(draft?.fill || {}).some(Boolean) && scar,
-      leaveOut = el(
-        'button',
-        {
-          id: 'o-' + item.id,
-          onclick: () =>
-            updateAndFocus('n', () => {
-              fillBlank(item, 'out', 1);
-              saveState();
-            }),
-        },
-        'Leave it out',
-      );
-    const body =
-      draft?.v?.length || unusedScar
+  field.onchange = () => {
+    clearTimeout(typingTimer);
+    fillBlank(job, item, blank, field.value);
+    learnFromAnswer(job, item);
+    saveState();
+    refresh();
+  };
+  requestAnimationFrame(fitHeight);
+  return field;
+};
+
+const leaveOutButton = (job, item) =>
+  el(
+    'button',
+    {
+      id: 'o-' + item.id,
+      onclick: () =>
+        updateAndFocus('n', () => {
+          fillBlank(job, item, 'out', 1);
+          saveState();
+        }),
+    },
+    'Leave it out',
+  );
+
+/* the sentence with holes in it, a different one for each kind of question */
+const blankSentence = (job, item, refresh) => {
+  const [, claim, hint] = CASES[item.k],
+    line = (text) => el('p', {}, text),
+    blank = (name, hint) => blankField(job, item, name, hint, refresh),
+    leaveOut = () => el('div', { className: 'do' }, leaveOutButton(job, item));
+  if (item.k === 'why')
+    return [
+      line(`I want to work at ${companyShortName(job.c.name)} because`),
+      blank('why', 'what they do that I care about'),
+      line('I already know this world:'),
+      blank('near', 'I ran…, I studied…, I use…'),
+    ];
+  if (item.k === 'paper') {
+    const workRight = isWorkRight(item.list[0].what);
+    return [
+      line(workRight ? 'I can work in New Zealand:' : claim),
+      blank(
+        'paper',
+        workRight ? 'the exact visa, and until when' : 'the exact name on the paper',
+      ),
+      leaveOut(),
+    ];
+  }
+  if (item.k === 'years')
+    return [
+      line(claim),
+      blank('n', 'how many'),
+      line('years of'),
+      blank('of', 'what kind of work'),
+      leaveOut(),
+    ];
+  return [
+    line(claim),
+    line('At'),
+    blank('where', 'which shop, school, project or job'),
+    line('I'),
+    blank('did', hint),
+    blank('so', 'What changed? A number is best.'),
+    leaveOut(),
+  ];
+};
+
+/* already answered, by my own two versions or by a scar I had */
+const finishedAnswer = (job, item, scar) => {
+  const here = { p: 'chase', r: job.id, from: view.from };
+  return [
+    el('p', { className: 'text' }, answerText(job, item)),
+    el(
+      'div',
+      { className: 'do' },
+      scar
         ? [
-            el('p', { className: 'text' }, answerText(job, item)),
+            el('button', { onclick: () => goTo({ p: 'card', k: scar[0], from: here }) }, 'My scar'),
             el(
-              'div',
-              { className: 'do' },
-              unusedScar
-                ? el(
-                    'button',
-                    { onclick: () => goTo({ p: 'card', k: unusedScar[0], from: thisPage() }) },
-                    'My scar',
-                  )
-                : cardFor(item.id) &&
-                    el(
-                      'button',
-                      {
-                        onclick: () =>
-                          goTo({ p: 'write', r: job.id, n: item.id, from: thisPage() }),
-                      },
-                      'My two versions',
-                    ),
-              unusedScar &&
-                el(
-                  'button',
-                  {
-                    id: 'u-' + item.id,
-                    onclick: () =>
-                      updateAndFocus('f-' + item.id + '-where', () => {
-                        fillBlank(item, 'where', ' ');
-                        saveState();
-                      }),
-                  },
-                  'Use another',
-                ),
-              item.k !== 'why' && leaveOut,
+              'button',
+              {
+                id: 'u-' + item.id,
+                onclick: () =>
+                  updateAndFocus('f-' + item.id + '-where', () => {
+                    fillBlank(job, item, 'where', ' ');
+                    saveState();
+                  }),
+              },
+              'Use another',
             ),
           ]
-        : item.k === 'why'
-          ? [
-              el('p', {}, `I want to work at ${companyShortName(company.name)} because`),
-              blankField(item, 'why', 'what they do that I care about'),
-              el('p', {}, 'I already know this world:'),
-              blankField(item, 'near', 'I ran…, I studied…, I use…'),
-            ]
-          : item.k === 'paper'
-            ? [
-                el('p', {}, isWorkRight(item.list[0].what) ? 'I can work in New Zealand:' : claim),
-                blankField(
-                  item,
-                  'paper',
-                  isWorkRight(item.list[0].what)
-                    ? 'the exact visa, and until when'
-                    : 'the exact name on the paper',
-                ),
-                el('div', { className: 'do' }, leaveOut),
-              ]
-            : item.k === 'years'
-              ? [
-                  el('p', {}, claim),
-                  blankField(item, 'n', 'how many'),
-                  el('p', {}, 'years of'),
-                  blankField(item, 'of', 'what kind of work'),
-                  el('div', { className: 'do' }, leaveOut),
-                ]
-              : [
-                  el('p', {}, claim),
-                  el('p', {}, 'At'),
-                  blankField(item, 'where', 'which shop, school, project or job'),
-                  el('p', {}, 'I'),
-                  blankField(item, 'did', hint),
-                  blankField(item, 'so', 'What changed? A number is best.'),
-                  el('div', { className: 'do' }, leaveOut),
-                ];
-    return el(
-      'li',
-      { className: 'need case' },
-      el('h3', {}, question),
-      item.list.length > 0 &&
-        el(
-          'p',
-          { className: 'said' },
-          item.list.slice(0, 3).map((need) => el('span', {}, need.quote || need.what)),
-        ),
-      body,
-    );
-  };
-  const papers = papersFor(job);
-  if (papers?.parts.length && letterFile(papers)) {
-    const part = papers.parts.find((part) => part.id === view.at);
-    if (part)
-      return placePage(papers, part, { p: 'chase', r: job.id, from: view.from }, 'My letter');
-  }
-  if (papers?.parts.length && letterFile(papers))
-    return [
-      backButton(PAGE_NAMES[view.from?.p] || 'Arena', view.from || { p: 'week' }),
+        : cardFor(item.id) &&
+            el(
+              'button',
+              { onclick: () => goTo({ p: 'write', r: job.id, n: item.id, from: here }) },
+              'My two versions',
+            ),
+      item.k !== 'why' && leaveOutButton(job, item),
+    ),
+  ];
+};
+
+const caseItem = (job, item, refresh) => {
+  const draft = state.drafts[caseKey(job, item)],
+    [question, , hint] = CASES[item.k],
+    versions = draft?.v?.length,
+    touched = Object.values(draft?.fill || {}).some(Boolean),
+    scar = hint && !versions && !touched && scarFor(item);
+  return el(
+    'li',
+    { className: 'need case' },
+    el('h3', {}, question),
+    item.list.length > 0 &&
       el(
-        'div',
-        { className: 'split stack' },
-        el('div', { className: 'stack' }, letterLand(job, papers)),
-        el(
-          'div',
-          { className: 'stack' },
-          el(
-            'article',
-            { className: 'panel in' },
-            openingLine(company.say || papers.say, company.name),
-            el('h2', {}, job.en),
-            el('p', { className: 'name' }, company.name),
-            jobTags(job, 1),
-            company.line ? el('p', {}, company.line) : whoTheyAre(company),
-          ),
-          el('article', { className: 'panel in' }, papersPanel(job, papers)),
-        ),
+        'p',
+        { className: 'said' },
+        item.list.slice(0, 3).map((need) => el('span', {}, need.quote || need.what)),
       ),
-    ];
-  const wantCount = wanted.length - 1;
-  refresh();
-  const sendBox = el('article', { className: 'panel in' }, letterBox);
-  sendBox.hidden = !letterBox.childNodes.length;
+    versions || scar ? finishedAnswer(job, item, scar) : blankSentence(job, item, refresh),
+  );
+};
+
+const caseTitle = (count, wasRead) => {
+  if (wasRead)
+    return count === 1
+      ? 'They want one thing. I am it.'
+      : `They want ${count} things. I am all ${count}.`;
+  return count
+    ? `Jobs like this want ${count} things most. I am all ${count}.`
+    : 'I make my case';
+};
+
+const backToArena = () =>
+  backButton(PAGE_NAMES[view.from?.p] || 'Arena', view.from || { p: 'week' });
+
+/* a job I am writing a real letter for: the letter is the page */
+const letterPage = (job, papers) => {
+  const company = job.c;
   return [
-    backButton(PAGE_NAMES[view.from?.p] || 'Arena', view.from || { p: 'week' }),
+    backToArena(),
     el(
       'div',
       { className: 'split stack' },
+      el('div', { className: 'stack' }, letterLand(job, papers)),
       el(
         'div',
         { className: 'stack' },
         el(
           'article',
           { className: 'panel in' },
-          GAME_ON && [monsterCard(company, job), healthBar(job)],
-          openingLine(company.say, company.name),
+          openingLine(company.say || papers.say, company.name),
           el('h2', {}, job.en),
           el('p', { className: 'name' }, company.name),
           jobTags(job, 1),
-          el('h3', {}, 'Who are they?'),
           company.line ? el('p', {}, company.line) : whoTheyAre(company),
-          el(
-            'p',
-            { className: 'links' },
-            externalLink('Original ad', job.url),
-            company.site && externalLink('Company website', company.site),
-          ),
-          !read && askedFor(job),
         ),
-        sendBox,
+        el('article', { className: 'panel in' }, papersPanel(job, papers)),
       ),
+    ),
+  ];
+};
+
+const theirSide = (job, wasRead) => {
+  const company = job.c;
+  return el(
+    'article',
+    { className: 'panel in' },
+    GAME_ON && [monsterCard(company, job), healthBar(job)],
+    openingLine(company.say, company.name),
+    el('h2', {}, job.en),
+    el('p', { className: 'name' }, company.name),
+    jobTags(job, 1),
+    el('h3', {}, 'Who are they?'),
+    company.line ? el('p', {}, company.line) : whoTheyAre(company),
+    el(
+      'p',
+      { className: 'links' },
+      externalLink('Original ad', job.url),
+      company.site && externalLink('Company website', company.site),
+    ),
+    !wasRead && askedFor(job),
+  );
+};
+
+const casePage = () => {
+  const job = JOBS.find((job) => job.id === view.r);
+  if (!job) return weekPage();
+  const papers = papersFor(job);
+  if (papers?.parts.length && letterFile(papers)) {
+    const part = papers.parts.find((part) => part.id === view.at);
+    return part
+      ? placePage(papers, part, { p: 'chase', r: job.id, from: view.from }, 'My letter')
+      : letterPage(job, papers);
+  }
+  const wasRead = needsOf(job).length > 0 || job.licence?.length > 0,
+    cases = casesOf(job),
+    wanted = cases.filter((item) => !isLeftOut(job, item)),
+    letterBox = el('div'),
+    sendBox = el('article', { className: 'panel in' }, letterBox),
+    tally = el('p', { className: 'gain', role: 'status' }),
+    refresh = () => {
+      letterBox.replaceChildren(...[sendPanel(job)].flat(3).filter(Boolean));
+      sendBox.hidden = !letterBox.childNodes.length;
+      const ready = wanted.filter((item) => answerText(job, item)).length;
+      tally.textContent = `${ready} of ${wanted.length} ready`;
+    },
+    bringBack = () =>
+      updateAndFocus('n', () => {
+        for (const item of cases) if (isLeftOut(job, item)) fillBlank(job, item, 'out', 0);
+        saveState();
+      });
+  refresh();
+  return [
+    backToArena(),
+    el(
+      'div',
+      { className: 'split stack' },
+      el('div', { className: 'stack' }, theirSide(job, wasRead), sendBox),
       el(
         'article',
         { className: 'panel in' },
-        el(
-          'h2',
-          {},
-          read
-            ? wantCount === 1
-              ? 'They want one thing. I am it.'
-              : `They want ${wantCount} things. I am all ${wantCount}.`
-            : wantCount
-              ? `Jobs like this want ${wantCount} things most. I am all ${wantCount}.`
-              : 'I make my case',
-        ),
+        el('h2', {}, caseTitle(wanted.length - 1, wasRead)),
         tally,
-        el('ul', { style: 'padding:0;margin:0' }, wanted.map(caseItem)),
+        el(
+          'ul',
+          { style: 'padding:0;margin:0' },
+          wanted.map((item) => caseItem(job, item, refresh)),
+        ),
         wanted.length < cases.length &&
-          el(
-            'button',
-            {
-              onclick: () =>
-                updateAndFocus('n', () => {
-                  for (const item of cases)
-                    if (state.drafts[key(item)]?.fill?.out) fillBlank(item, 'out', 0);
-                  saveState();
-                }),
-            },
-            `Bring back ${cases.length - wanted.length}`,
-          ),
+          el('button', { onclick: bringBack }, `Bring back ${cases.length - wanted.length}`),
       ),
     ),
     nextBar(),

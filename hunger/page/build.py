@@ -191,7 +191,9 @@ def feed_employers(words, old_likes, closed):
     companies = [
         *COMPANIES,
         *(
-            dict(id=key, name=name, site=site, src=site, scene="chart", about=[], people=[], roles=[])
+            dict(
+                id=key, name=name, site=site, src=site, scene="chart", about=[], people=[], roles=[]
+            )
             for key, (name, site) in BARE.items()
         ),
     ]

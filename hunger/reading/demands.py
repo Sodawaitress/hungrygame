@@ -23,7 +23,7 @@ SOFT = re.compile(
     re.I,
 )
 ASK = re.compile(
-    rf"""\b(must (be|have|hold|speak|bring|own|possess|commit|provide|enjoy|love|pass|love|work)|(experience|references?|fitness|transport|english|vehicle|car|qualification|availability|knowledge|flexibility|licen[cs]e\w*|skills?|attitude|boots|gear|certificat\w+)\b[^.!?]{{0,50}}\b(is|are|be|would be)? ?(an? )?(required|essential|preferred|necessary|needed|a must|important|advantage|bonus|plus|desirable|beneficial|helpful|useful)|(looking for|seeking|after|need|want|require|searching for)\b[^.!?]{{0,60}}\b(reliable|motivated|enthusias\w+|experienced|hard.?working|hardworking|friendly|energetic|passionate|skilled|positive|dedicated|fit|qualified|honest|committed|keen|efficient|organi[sz]ed|proactive|people who|someone who|person who|someone with|people with)|(need|required?|have|able|expected|happy|willing|comfortable) to (be (able|physically|available|fit|reliable)|have|hold|commit|work|lift|start|drive|stand|speak|follow|pass)|(ability|able|willing(ness)?) to\b|(good|strong|excellent|great|high|sound|basic|conversational|fluent)( level of| standard of)?( \w+)?( and \w+)? (english|fitness|communication|attitude|work ethic|attention|people skills|customer service skills|time management|organisational|team player)|(minimum|at least|previous|prior|proven|\d\+?) ?[^.!?]{{0,25}}(experience|years)|physically (fit|able)|attention to detail|own (transport|vehicle|car|tools)|reliable (transport|vehicle|car)|no (previous |prior )?experience)\b""",
+    r"""\b(must (be|have|hold|speak|bring|own|possess|commit|provide|enjoy|love|pass|love|work)|(experience|references?|fitness|transport|english|vehicle|car|qualification|availability|knowledge|flexibility|licen[cs]e\w*|skills?|attitude|boots|gear|certificat\w+)\b[^.!?]{0,50}\b(is|are|be|would be)? ?(an? )?(required|essential|preferred|necessary|needed|a must|important|advantage|bonus|plus|desirable|beneficial|helpful|useful)|(looking for|seeking|after|need|want|require|searching for)\b[^.!?]{0,60}\b(reliable|motivated|enthusias\w+|experienced|hard.?working|hardworking|friendly|energetic|passionate|skilled|positive|dedicated|fit|qualified|honest|committed|keen|efficient|organi[sz]ed|proactive|people who|someone who|person who|someone with|people with)|(need|required?|have|able|expected|happy|willing|comfortable) to (be (able|physically|available|fit|reliable)|have|hold|commit|work|lift|start|drive|stand|speak|follow|pass)|(ability|able|willing(ness)?) to\b|(good|strong|excellent|great|high|sound|basic|conversational|fluent)( level of| standard of)?( \w+)?( and \w+)? (english|fitness|communication|attitude|work ethic|attention|people skills|customer service skills|time management|organisational|team player)|(minimum|at least|previous|prior|proven|\d\+?) ?[^.!?]{0,25}(experience|years)|physically (fit|able)|attention to detail|own (transport|vehicle|car|tools)|reliable (transport|vehicle|car)|no (previous |prior )?experience)\b""",
     re.I,
 )
 LICENCE = re.compile(
@@ -31,7 +31,7 @@ LICENCE = re.compile(
     re.I,
 )
 RIGHTS = re.compile(
-    rf"work(ing)? (rights|visa|permit|holiday)|right to (live and )?work|visa\b|citizen|permanent residen|eligible to work|entitled to work|sponsorship|ITAR|export control",
+    r"work(ing)? (rights|visa|permit|holiday)|right to (live and )?work|visa\b|citizen|permanent residen|eligible to work|entitled to work|sponsorship|ITAR|export control",
     re.I,
 )
 AWAY = re.compile(
@@ -93,7 +93,12 @@ TOPICS = [
     ),
 ]
 TOPICS = [(topic, re.compile(pattern, re.I)) for topic, pattern in TOPICS]
-topic_of = lambda line: next((topic for topic, pattern in TOPICS if pattern.search(line)), "other")
+
+
+def topic_of(line):
+    return next((topic for topic, pattern in TOPICS if pattern.search(line)), "other")
+
+
 BULLET = re.compile(r"^[\s•·▪●○◦‣*\-–—✅✔✓➤►→🏞️🌱⭐☀✨👉]+|^\(?\d{1,2}[.)]\s+")
 
 
@@ -178,119 +183,140 @@ def shorten(line):
     return line[:1].upper() + line[1:]
 
 
-def read_demands(body, strict=False):
-    lines = split_lines(body)
-    state = ""
-    found = []
-    has_heading = False
-    for index, line in enumerate(lines):
+SENTENCE_END = re.compile(r"(?<=[.!?])\s+(?=[A-Z])")
+NO_EXPERIENCE = re.compile(
+    r"\bno (previous |prior |relevant )?experience\b[^.]{0,20}(needed|required|necessary)?|experience (is )?not (required|needed|necessary|essential)",
+    re.I,
+)
+ONLY_A_TITLE = re.compile(
+    r"(must|nice to|you) haves?|(core |key )?(competenc\w+|skills|requirements|attributes|experience|qualifications)( required)?"
+)
+
+
+def lines_under_headings(lines):
+    """[(line, 'must' or 'nice')] and whether there was a clear 'you need' heading"""
+    found, state, has_heading = [], "", False
+    for line in lines:
         kind = heading_kind(line)
         if kind == "label":
             continue
         if kind:
             state = "" if kind == "stop" else kind
             has_heading |= kind == "must"
-            continue
-        if state and VOICE.search(line):
+        elif state and VOICE.search(line):
             state = ""
-            continue
-        if state:
+        elif state:
             found.append((line, state))
-    if not has_heading or not any(item[1] == "must" for item in found):
-        found = (
-            [(line, "ask") for line in lines]
-            if not found
-            else [(line, "ask") for line in lines if (line, "nice") not in found]
-            + [item for item in found if item[1] == "nice"]
-        )
-    if strict and not has_heading:
-        return None
-    demands, licences, seen = [], [], set()
+    return found, has_heading
 
-    def keep_line(target, sentence, must, ask=False):
-        quote = re.sub(r"\s+", " ", BULLET.sub("", sentence)).strip()
-        starts_at = len(quote) > 118 and (
-            LICENCE.search(quote) if target is licences else ask and ASK.search(quote)
+
+def lines_to_read(lines, found, has_heading):
+    """with no list of demands under a heading, every line has to say by itself that it asks for something ('ask')"""
+    if has_heading and any(how == "must" for _, how in found):
+        return found
+    nice = [item for item in found if item[1] == "nice"]
+    return [(line, "ask") for line in lines if (line, "nice") not in nice] + nice
+
+
+def is_demand(sentence, how):
+    if (
+        RIGHTS.search(sentence)
+        or AWAY.search(sentence)
+        or len(sentence.split()) > 60
+        or sentence.endswith("?")
+        or NO_EXPERIENCE.search(sentence)  # that is good news, shown as a mark, not a demand
+    ):
+        return False
+    if how == "ask":
+        about_the_job = re.match(r"\W*(you will be|the position)", sentence, re.I)
+        return not about_the_job and bool(ASK.search(sentence) or LICENCE.search(sentence))
+    return len(sentence.split()) >= 2 or bool(re.search(r"[A-Z#+]", sentence))
+
+
+def is_must(sentence, how):
+    if how == "nice":
+        return False
+    firm = re.search(r"\b(minimum|at least|must|need to have)\b", sentence, re.I)
+    return not SOFT.search(sentence) or bool(firm)
+
+
+class Demands:
+    """what was found so far; the same demand said twice is kept once"""
+
+    def __init__(self):
+        self.needs, self.licences, self.seen = [], [], set()
+
+    def is_new(self, words, key):
+        return (
+            len(words) >= 4
+            and not ONLY_A_TITLE.fullmatch(key)
+            and key not in self.seen
+            and not any(
+                (key in other or other in key) and min(len(key), len(other)) > 18
+                for other in self.seen
+            )
         )
+
+    def add(self, sentence, must, licence=False, ask=False):
+        quote = re.sub(r"\s+", " ", BULLET.sub("", sentence)).strip()
+        starts_at = None
+        if len(quote) > 118:  # a long line is cut to the part that asks
+            starts_at = LICENCE.search(quote) if licence else ask and ASK.search(quote)
         words = shorten(quote[starts_at.start() :] if starts_at else quote)
         key = re.sub(r"\W+", " ", words.lower()).strip()
-        if (
-            len(words) < 4
-            or re.fullmatch(
-                r"(must|nice to|you) haves?|(core |key )?(competenc\w+|skills|requirements|attributes|experience|qualifications)( required)?",
-                key,
-            )
-            or key in seen
-            or any(key in other or other in key for other in seen if min(len(key), len(other)) > 18)
-        ):
+        if not self.is_new(words, key):
             return
-        seen.add(key)
-        quote = quote if len(quote) <= 300 else quote[:296].rsplit(" ", 1)[0] + " …"
-        target.append(
-            dict(
-                what=words,
-                **({"quote": quote} if quote.strip(" .;:,-–") != words else {}),
-                must=must,
-                **({} if target is licences else {"group": topic_of(words)}),
-            )
-        )
+        self.seen.add(key)
+        if len(quote) > 300:
+            quote = quote[:296].rsplit(" ", 1)[0] + " …"
+        demand = dict(what=words)
+        if quote.strip(" .;:,-–") != words:
+            demand["quote"] = quote
+        demand["must"] = must
+        if licence:
+            self.licences.append(demand)
+        else:
+            self.needs.append({**demand, "group": topic_of(words)})
 
-    for line, how in found:
-        parts = [part for part in re.split(r"(?<=[.!?])\s+(?=[A-Z])", line) if part]
-        for sentence in parts if how == "ask" or len(line) > 160 else [line]:
+
+def add_licences(demands, lines):
+    """a licence counts wherever the ad names it"""
+    for line in lines:
+        for sentence in SENTENCE_END.split(line):
             if (
-                RIGHTS.search(sentence)
-                or AWAY.search(sentence)
-                or (how == "ask" and re.match(r"\W*(you will be|the position)", sentence, re.I))
-                or len(sentence.split()) > 60
-                or sentence.endswith("?")
+                LICENCE.search(sentence)
+                and not AWAY.search(sentence)
+                and not RIGHTS.search(sentence)
+                and len(sentence.split()) < 40
             ):
-                continue
-            if re.search(
-                r"\bno (previous |prior |relevant )?experience\b[^.]{0,20}(needed|required|necessary)?|experience (is )?not (required|needed|necessary|essential)",
-                sentence,
-                re.I,
-            ):
-                continue  # that is good news, shown as a mark, not a demand
-            if how == "ask" and not ASK.search(sentence) and not LICENCE.search(sentence):
-                continue
-            if how != "ask" and len(sentence.split()) < 2 and not re.search(r"[A-Z#+]", sentence):
-                continue
-            keep_line(
-                licences if LICENCE.search(sentence) else demands,
-                sentence,
-                how != "nice"
-                and (
-                    not SOFT.search(sentence)
-                    or bool(re.search(r"\b(minimum|at least|must|need to have)\b", sentence, re.I))
-                ),
-                how == "ask",
-            )
-    for sentence in (
-        part for line in lines for part in re.split(r"(?<=[.!?])\s+(?=[A-Z])", line)
-    ):  # a licence counts wherever the ad names it
-        if (
-            LICENCE.search(sentence)
-            and not AWAY.search(sentence)
-            and not RIGHTS.search(sentence)
-            and len(sentence.split()) < 40
-        ):
-            keep_line(licences, sentence, not SOFT.search(sentence), True)
-    if (
-        not demands
-        and not licences
-        and (
-            has_heading
-            or re.search(
-                r"\b(experience|skills?|must|essential|require[sd]?|looking for|ability)\b",
-                body,
-                re.I,
-            )
-        )
-        and not re.search(r"no (previous |prior )?experience", body, re.I)
-    ):
+                demands.add(sentence, not SOFT.search(sentence), licence=True, ask=True)
+
+
+def surely_asks(body, has_heading):
+    """the ad talks about demands, so finding none means we failed to read it"""
+    talks = re.search(
+        r"\b(experience|skills?|must|essential|require[sd]?|looking for|ability)\b", body, re.I
+    )
+    return (has_heading or talks) and not re.search(r"no (previous |prior )?experience", body, re.I)
+
+
+def read_demands(body, strict=False):
+    """an ad's text -> what it asks for, in its own words. None when it could not be read"""
+    lines = split_lines(body)
+    found, has_heading = lines_under_headings(lines)
+    if strict and not has_heading:
         return None
-    return dict(needs=demands[:30], licence=licences[:6])
+    demands = Demands()
+    for line, how in lines_to_read(lines, found, has_heading):
+        split = how == "ask" or len(line) > 160
+        for sentence in filter(None, SENTENCE_END.split(line)) if split else [line]:
+            if is_demand(sentence, how):
+                licence = bool(LICENCE.search(sentence))
+                demands.add(sentence, is_must(sentence, how), licence, how == "ask")
+    add_licences(demands, lines)
+    if not demands.needs and not demands.licences and surely_asks(body, has_heading):
+        return None
+    return dict(needs=demands.needs[:30], licence=demands.licences[:6])
 
 
 def with_ids(job_id, demands):

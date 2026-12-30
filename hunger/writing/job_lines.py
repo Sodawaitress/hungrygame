@@ -5,7 +5,7 @@ Every line is checked by rule before it is kept: all its words and numbers must 
 import hashlib, json, os, re, time
 import requests
 from hunger.page.companies import COMPANIES
-from hunger.paths import DATA, ADS
+from hunger.paths import ADS, DATA, read_json
 
 KEY = os.environ.get("GROQ_API_KEY", "")
 LOCAL_ADDRESS = os.environ.get("OLLAMA_URL", "http://localhost:11434")
@@ -27,10 +27,14 @@ FORBIDDEN = re.compile(
     r"visa|sponsor|citizen|residen|work rights|right to work|salary|\$|\b(no|not|never|without|don't|isn't)\b|world.class|passion|rockstar|exciting",
     re.I,
 )
-words_of = lambda text: [
-    re.sub(r"iz(e|es|ed|ing|ation)$", r"is\1", word)
-    for word in re.findall(r"[a-z0-9āēīōū+#]+", text.lower())
-]  # organize = organise
+
+
+def words_of(text):
+    """the words, small letters, organize = organise"""
+    return [
+        re.sub(r"iz(e|es|ed|ing|ation)$", r"is\1", word)
+        for word in re.findall(r"[a-z0-9āēīōū+#]+", text.lower())
+    ]
 
 
 def error_reason(error):
@@ -72,11 +76,11 @@ def is_sound(line, ad, fewest, most):
 
 def keep_sound_lines(raw, title, body):
     ad = title + "\n" + body
-    tidied = lambda line: (
-        re.sub(r"\s+", " ", line.replace("\u2011", "-")).strip(" .-•")
-        if isinstance(line, str)
-        else line
-    )
+
+    def tidied(line):
+        if not isinstance(line, str):
+            return line
+        return re.sub(r"\s+", " ", line.replace("\u2011", "-")).strip(" .-•")
 
     def pick(part, fewest, most, limit):
         answers = raw.get(part)
@@ -161,92 +165,91 @@ SHOWN_FIRST = tuple(
 )  # jobs shown first on a company page are written first
 
 
-def main():
+def needs_writing(ads, written):
+    """the ads with no lines yet, or refused once or twice on an earlier day; jobs shown first go first"""
+    todo = {}
+    for ad in ads.values():
+        before = written.get(ad["sig"])
+        try_again = before and before.get("bad", 0) in (1, 2) and before.get("on") != ad["day"]
+        if not before or try_again:
+            todo.setdefault(ad["sig"], ad)
+    return sorted(
+        todo.values(),
+        key=lambda ad: (
+            not ad["title"].startswith(SHOWN_FIRST),
+            ad["level"] == "senior",
+            ad["level"] != "entry",
+            ad["title"],
+        ),
+    )
+
+
+def next_model(error):
+    """used up or gone: go on with the next model, True when there is one"""
     global MODEL
+    reason = error_reason(error)
+    gone = isinstance(error, QuotaUsedUp) or "model" in reason or reason.startswith("404")
+    if KEY and gone and MODEL in ONLINE_MODELS[:-1]:
+        MODEL = ONLINE_MODELS[ONLINE_MODELS.index(MODEL) + 1]
+        return True
+    return False
+
+
+def write_lines(queue, written, file):
+    """ask for each ad until the time is up or three questions in a row fail -> (wrote, refused, last error)"""
+    start = time.time()
+    wrote = refused = errors = 0
+    last_error = ""
+    while queue and time.time() - start <= SECONDS_ALLOWED and errors < 3:
+        ad = queue.pop(0)
+        asked_at = time.time()
+        try:
+            answer = ask_model(ad["title"], ad["body"])
+        except (requests.RequestException, KeyError) as error:
+            last_error = error_reason(error)
+            print("writer:", MODEL, last_error)
+            if next_model(error):
+                queue.insert(0, ad)
+            else:
+                errors += 1
+            continue
+        if answer is None:
+            errors += 1
+            last_error = "429 busy"
+            continue
+        errors = 0
+        lines = keep_sound_lines(answer, ad["title"], ad["body"])
+        if lines:
+            written[ad["sig"]] = {**lines, "by": MODEL}
+            wrote += 1
+        else:
+            times = written.get(ad["sig"], {}).get("bad", 0) + 1
+            written[ad["sig"]] = dict(bad=times, on=ad["day"])
+            refused += 1
+        if KEY:  # stay under the free limit of tokens a minute
+            time.sleep(max(0, 18 - (time.time() - asked_at)))
+        save_lines(file, written)
+    return wrote, refused, last_error if errors >= 3 else ""
+
+
+def main():
     if not ADS.exists():
         print("no ads to write")
         return
     ads = json.loads(ADS.read_text())
+    for ad in ads.values():
+        ad["sig"] = ad_signature(ad["title"], ad["body"])
     file = DATA / "copy.json"
-    written_lines = json.loads(file.read_text()) if file.exists() else {}
-    todo = {}
-    for key, ad in ads.items():
-        signature = ad_signature(ad["title"], ad["body"])
-        ad["sig"] = signature
-        if signature not in written_lines or (
-            written_lines[signature].get("bad", 0) in (1, 2)
-            and written_lines[signature].get("on") != ad["day"]
-        ):
-            todo.setdefault(signature, ad)
     live = {ad["sig"] for ad in ads.values()}
-    written_lines = {
-        signature: lines for signature, lines in written_lines.items() if signature in live
-    }
-    start = time.time()
-    done = lost = err = 0
-    last = ""
-    todo_later = []
-    queue = [
-        ad
-        for _, ad in sorted(
-            todo.items(),
-            key=lambda item: (
-                not item[1]["title"].startswith(SHOWN_FIRST),
-                item[1]["level"] == "senior",
-                item[1]["level"] != "entry",
-                item[1]["title"],
-            ),
-        )
-    ]
-    while queue or todo_later:
-        ad = todo_later.pop() if todo_later else queue.pop(0)
-        signature = ad["sig"]
-        if time.time() - start > SECONDS_ALLOWED or err >= 3:
-            break
-        started = time.time()
-        try:
-            answer = ask_model(ad["title"], ad["body"])
-        except (requests.RequestException, KeyError) as error:
-            last = error_reason(error)
-            print("writer:", MODEL, last)
-            gone = isinstance(error, QuotaUsedUp) or "model" in last or last.startswith("404")
-            if KEY and gone and MODEL in ONLINE_MODELS[:-1]:
-                MODEL = ONLINE_MODELS[ONLINE_MODELS.index(MODEL) + 1]
-                todo_later.append(ad)
-                continue
-            err += 1
-            continue
-        if answer is None:
-            err += 1
-            last = "429 busy"
-            continue
-        err = 0
-        lines = keep_sound_lines(answer, ad["title"], ad["body"])
-        if lines:
-            written_lines[signature] = {**lines, "by": MODEL}
-            done += 1
-        else:
-            written_lines[signature] = dict(
-                bad=written_lines.get(signature, {}).get("bad", 0) + 1, on=ad["day"]
-            )
-            lost += 1
-        if KEY:
-            time.sleep(
-                max(0, 18 - (time.time() - started))
-            )  # stay under the free limit of tokens a minute
-        save_lines(file, written_lines)
-    save_lines(file, written_lines)
-    (DATA / "writer.json").write_text(
-        json.dumps(
-            dict(
-                model=MODEL,
-                wrote=done,
-                left=len(todo) - done - lost,
-                error=last if err >= 3 else "",
-            )
-        )
-    )
-    print(f"{MODEL}: wrote {done}, refused {lost}, left {len(todo) - done - lost}")
+    written = {sig: lines for sig, lines in read_json(file).items() if sig in live}
+    queue = needs_writing(ads, written)
+    waiting = len(queue)
+    wrote, refused, error = write_lines(queue, written, file)
+    save_lines(file, written)
+    left = waiting - wrote - refused
+    report = dict(model=MODEL, wrote=wrote, left=left, error=error)
+    (DATA / "writer.json").write_text(json.dumps(report))
+    print(f"{MODEL}: wrote {wrote}, refused {refused}, left {left}")
 
 
 if __name__ == "__main__":

@@ -24,7 +24,10 @@ TITLES = [
 ]
 api = APIRouter()
 one_at_a_time = threading.Lock()
-fingerprint = lambda text: hashlib.sha256(text.encode()).hexdigest()[:16]
+
+
+def fingerprint(text):
+    return hashlib.sha256(text.encode()).hexdigest()[:16]
 
 
 def folder_for_ad(url):
@@ -89,7 +92,10 @@ def to_html(text):
     import markdown
 
     page = html.escape(text, quote=False).replace("&gt; ", "> ")
-    with_bold = lambda text: re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", text)
+
+    def with_bold(text):
+        return re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", text)
+
     page = re.sub(
         r"\[([^\[\]]*)\]\{\.muted\}",
         lambda found: f'<span class="muted">{with_bold(found[1])}</span>',

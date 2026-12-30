@@ -4,7 +4,7 @@ import json, re, time
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
 import requests
-from hunger.paths import DATA, today
+from hunger.paths import DATA, read_json, today
 from hunger.reading.ad_facts import plain_text
 from hunger.sources.casual_work import job_posting
 from hunger.reading.demands import read_demands, RULES_VERSION
@@ -23,31 +23,29 @@ SAYS_CLOSED = re.compile(
 )
 
 
+def text_around_job(page_html):
+    """the page's text without menus, scripts and footers"""
+    return plain_text(
+        re.sub(
+            r"<!--.*?-->|<(script|style|nav|header|footer|select).*?</\1>",
+            "",
+            page_html,
+            flags=re.S,
+        )
+    )
+
+
 def demands_on_page(page_html):
     """what the employer's own page asks for: the job data it carries for search engines, else only lines under a clear heading"""
-    posting = job_posting(page_html)
-    body = plain_text((posting or {}).get("description"))
+    body = plain_text((job_posting(page_html) or {}).get("description"))
     found = read_demands(body) if len(body) > 200 else None
-    if not found and re.search(r"required cookies|cookies are required", body or page_html, re.I):
-        page_html = re.sub(r"(?is)<div[^>]*(cookie|consent).*", "", page_html)
-    found = found or read_demands(
-        plain_text(
-            re.sub(
-                r"<!--.*?-->|<(script|style|nav|header|footer|select).*?</\1>",
-                "",
-                page_html,
-                flags=re.S,
-            )
-        ),
-        strict=True,
-    )
-    return (
-        found
-        if found
-        and (found["needs"] or found["licence"])
-        and "cookie" not in json.dumps(found).lower()
-        else None
-    )
+    if not found:
+        if re.search(r"required cookies|cookies are required", body or page_html, re.I):
+            page_html = re.sub(r"(?is)<div[^>]*(cookie|consent).*", "", page_html)
+        found = read_demands(text_around_job(page_html), strict=True)
+    if not found or not (found["needs"] or found["licence"]):
+        return None
+    return None if "cookie" in json.dumps(found).lower() else found
 
 
 demands_read, employer_says, page_texts = {}, {}, {}
@@ -55,18 +53,7 @@ demands_read, employer_says, page_texts = {}, {}, {}
 
 def main_text(page_html):
     body = plain_text((job_posting(page_html) or {}).get("description"))
-    return (
-        body
-        if len(body) > 200
-        else plain_text(
-            re.sub(
-                r"<!--.*?-->|<(script|style|nav|header|footer|select).*?</\1>",
-                "",
-                page_html,
-                flags=re.S,
-            )
-        )
-    )
+    return body if len(body) > 200 else text_around_job(page_html)
 
 
 def visit(ad):
@@ -96,72 +83,83 @@ def visit(ad):
         is_employers_site = not REPOSTING_SITES.search(ad["url"])
         body = main_text(reply.text)
         employer_says[ad["url"]] = employer_sentence(body, ad["employer"], is_employers_site)
-        page_texts.update(
-            {ad["url"]: dict(who=ad["employer"], body=body)} if is_employers_site else {}
-        )
-    return "ok" if names_the_job and not REPOSTING_SITES.search(ad["url"]) else "?"
+        if is_employers_site:
+            page_texts[ad["url"]] = dict(who=ad["employer"], body=body)
+            return "ok"
+    return "?"
 
 
-def main():
-    ads = json.loads((DATA / "scout.json").read_text())
-    file = DATA / "links.json"
-    before = json.loads(file.read_text()) if file.exists() else {}
-    day = today()
-    hosts = defaultdict(list)
+def pages_to_visit(ads, before, day):
+    """site -> the ads to look at there"""
+    sites = defaultdict(list)
     for key, ad in ads.items():
-        if (
-            not NEVER_VISIT.search(ad["url"])
-            and not before.get(key, {}).get("gone")
-            and (not ad["closes"] or ad["closes"] >= day)
-        ):
-            hosts[ad["url"].split("/")[2]].append(key)
+        known_closed = before.get(key, {}).get("gone") or (ad["closes"] and ad["closes"] < day)
+        if not known_closed and not NEVER_VISIT.search(ad["url"]):
+            sites[ad["url"].split("/")[2]].append(key)
+    return sites
 
-    def visit_site(site):  # one request at a time to any one site
+
+def visit_all(ads, sites):
+    """[(ad, 'ok' / 'gone' / '?')], one request at a time to any one site"""
+
+    def visit_site(site):
         answers = []
-        for key in hosts[site][:25]:
+        for key in sites[site][:25]:
             answers.append((key, visit(ads[key])))
             time.sleep(1)
         return answers
 
     with ThreadPoolExecutor(12) as pool:
-        answers = [answer for site in pool.map(visit_site, hosts) for answer in site]
-    after = {key: entry for key, entry in before.items() if key in ads}
+        return [answer for answers in pool.map(visit_site, sites) for answer in answers]
+
+
+def forget_shared_pages(ads):
+    """one page for several jobs: whose demands are they? leave it"""
     urls = [ad["url"] for ad in ads.values()]
-    for url in list(demands_read):  # one page for several jobs: whose demands are they? leave it
-        if (
-            urls.count(url) > 1
-            or sum(demands_read[url] == found for found in demands_read.values()) > 1
-        ):
+    for url in list(demands_read):
+        same = sum(demands_read[url] == found for found in demands_read.values())
+        if urls.count(url) > 1 or same > 1:
             demands_read[url] = None
+
+
+def new_entry(old, status, url, day):
+    """what we know about one link after today's visit"""
+    entry = dict(old)
+    if status == "ok":
+        entry = {"ok": day}
+    elif status == "gone":  # believed when a second day agrees
+        if entry.get("miss") and entry["miss"] != day:
+            entry["gone"] = day
+        else:
+            entry["miss"] = entry.get("miss", day)
+    # no answer proves nothing: an earlier "looks closed" stays until the ad is really seen again
+    sentence = (employer_says.get(url) if status != "gone" else "") or old.get("us")
+    if sentence:
+        entry["us"] = sentence
+    if status != "gone" and demands_read.get(url):
+        entry["asks"], entry["rules"] = demands_read[url], RULES_VERSION
+    elif old.get("rules") == RULES_VERSION:
+        entry["asks"], entry["rules"] = old["asks"], RULES_VERSION
+    return entry
+
+
+def main():
+    file, day = DATA / "links.json", today()
+    ads = json.loads((DATA / "scout.json").read_text())
+    before = read_json(file)
+    answers = visit_all(ads, pages_to_visit(ads, before, day))
+    forget_shared_pages(ads)
+    after = {key: entry for key, entry in before.items() if key in ads}
     for key, status in answers:
-        entry = dict(after.get(key, {}))
-        if status == "ok":
-            entry = {"ok": day}
-        elif status == "gone":  # believed when a second day agrees
-            if entry.get("miss") and entry["miss"] != day:
-                entry["gone"] = day
-            else:
-                entry["miss"] = entry.get("miss", day)
-        # no answer proves nothing: an earlier "looks closed" stays until the ad is really seen again
-        sentence = employer_says.get(ads[key]["url"]) if status != "gone" else ""
-        sentence = sentence or before.get(key, {}).get("us")
-        if sentence:
-            entry["us"] = sentence
-        after[key] = entry
-        if status != "gone" and demands_read.get(ads[key]["url"]):
-            entry["asks"], entry["rules"] = demands_read[ads[key]["url"]], RULES_VERSION
-        elif before.get(key, {}).get("rules") == RULES_VERSION:
-            entry["asks"], entry["rules"] = before[key]["asks"], RULES_VERSION
+        after[key] = new_entry(before.get(key, {}), status, ads[key]["url"], day)
+    # read by employer_line.py in the same run, never committed
     PAGES.parent.mkdir(exist_ok=True)
-    PAGES.write_text(
-        json.dumps(page_texts, ensure_ascii=False)
-    )  # read by voice.py in the same run, never committed
+    PAGES.write_text(json.dumps(page_texts, ensure_ascii=False))
     file.write_text(json.dumps(after, indent=1, sort_keys=True))
-    print(
-        {status: sum(answer[1] == status for answer in answers) for status in ("ok", "gone", "?")},
-        "of",
-        len(ads),
-    )
+    count = {
+        status: sum(answer[1] == status for answer in answers) for status in ("ok", "gone", "?")
+    }
+    print(count, "of", len(ads))
 
 
 if __name__ == "__main__":

@@ -203,9 +203,11 @@ def read_pasted_ad(text):
         "Requirements:\n" + text if has_no_heading and len(text) < 2500 else text
     ) or dict(needs=[], licence=[])
     quote = who_can_apply(text)[1]
-    as_row = lambda need, group: dict(
-        what=need["what"], quote=need.get("quote") or need["what"], must=need["must"], group=group
-    )
+
+    def as_row(need, group):
+        quote = need.get("quote") or need["what"]
+        return dict(what=need["what"], quote=quote, must=need["must"], group=group)
+
     return (
         [as_row(need, need["group"]) for need in demands["needs"]]
         + [as_row(need, "paper") for need in demands["licence"]]

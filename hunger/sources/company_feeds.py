@@ -71,9 +71,7 @@ def from_greenhouse(item):
 
 def from_lever(item):
     about = item["categories"]
-    lists = "".join(
-        f"<h3>{part['text']}</h3>{part['content']}" for part in item.get("lists", [])
-    )
+    lists = "".join(f"<h3>{part['text']}</h3>{part['content']}" for part in item.get("lists", []))
     created = dt.datetime.fromtimestamp(item["createdAt"] / 1000, dt.timezone.utc)
     return dict(
         id=item["id"],

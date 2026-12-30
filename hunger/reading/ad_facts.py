@@ -52,9 +52,12 @@ def plain_text(ad_html):
 def read_facts(title, body):
     lines = body.split("\n")
     flags = []
-    any_line_says = lambda pattern, unless=r"\b(not|unable|cannot|no)\b": any(
-        re.search(pattern, line, re.I) and not re.search(unless, line, re.I) for line in lines
-    )
+
+    def any_line_says(pattern, unless=r"\b(not|unable|cannot|no)\b"):
+        return any(
+            re.search(pattern, line, re.I) and not re.search(unless, line, re.I) for line in lines
+        )
+
     if any_line_says(
         r"(open to|consider|provide)[^.]{0,40}visa sponsorship|visa (sponsorship|assistance)[^.]{0,30}(provided|available|offered)"
     ):
@@ -139,7 +142,6 @@ def who_can_apply(body):
             new_marks.append("nosponsor")
         elif sponsor:
             new_marks.append("visa")
-        working_holiday = re.search(r"working holiday", quote, re.I)
         any_visa = re.search(
             r"(work(ing)?|valid|relevant|current|open|holiday) (work |working |NZ |New Zealand |relevant |and )*(visa|permit)|right to (live and )?work|work(ing)? rights|(eligible|entitled) to work",
             quote,

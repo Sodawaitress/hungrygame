@@ -108,10 +108,10 @@ const thingsAt = (papers, part) => {
     .sort((one, other) => hashOf(one.id) - hashOf(other.id));
 };
 
-const placePage = (papers, part, home, name) => {
+/* where I write. It saves by itself, and `insert` puts words at the cursor */
+const writingField = (papers, part) => {
   let saveTimer;
-  const index = papers.parts.indexOf(part),
-    key = draftKey(papers.dir, part.id),
+  const key = draftKey(papers.dir, part.id),
     saveNote = el('span', { className: 'meta', role: 'status' }),
     field = el('textarea', {
       id: 'w-' + part.id,
@@ -127,91 +127,186 @@ const placePage = (papers, part, home, name) => {
       if (readDraft(key) !== null)
         savePart(papers, part, field.value, (text) => (saveNote.textContent = text));
     },
-    noteBox = el('div');
+    insert = (text) => {
+      const cursor = field.selectionStart ?? field.value.length,
+        before = field.value.slice(0, cursor),
+        after = cursor + text.length + 1;
+      field.value =
+        before + (cursor && !/\s$/.test(before) ? ' ' : '') + text + field.value.slice(cursor);
+      field.setSelectionRange(after, after);
+      field.oninput();
+      field.dispatchEvent(new Event('input'));
+      field.focus();
+    };
   field.oninput = () => {
     storeDraft(key, field.value);
-    saveNote.textContent =
-      part.max && part.max - field.value.length < 60 ? `${part.max - field.value.length} left` : '';
+    const left = part.max && part.max - field.value.length;
+    saveNote.textContent = part.max && left < 60 ? `${left} left` : '';
     clearTimeout(saveTimer);
     saveTimer = setTimeout(save, 800);
   };
   field.onblur = save;
   if (readDraft(key) !== null) save();
-  const insert = (text) => {
-    const cursor = field.selectionStart ?? field.value.length;
-    field.value =
-      field.value.slice(0, cursor) +
-      (cursor && !/\s$/.test(field.value.slice(0, cursor)) ? ' ' : '') +
-      text +
-      field.value.slice(cursor);
-    field.setSelectionRange(cursor + text.length + 1, cursor + text.length + 1);
-    field.oninput();
-    field.dispatchEvent(new Event('input'));
-    field.focus();
-  };
-  /* anything in my pocket can be dragged into my text, or tapped on a phone */
-  const pocketButton = (text, className, ...kids) =>
+  return { field, saveNote, insert };
+};
+
+/* polish, one phrase at a time: I take it or mine stays */
+const polishNotes = (part, field) => {
+  const box = el('div'),
+    done = (note) => {
+      part.notes = part.notes.filter((other) => other !== note);
+      show();
+    },
+    take = (note) => {
+      field.value = field.value.replace(note.from, () => note.to);
+      field.oninput();
+      done(note);
+    },
+    noteCard = (note) =>
+      el(
+        'div',
+        { className: 'note' },
+        el('p', {}, el('del', {}, note.from), ' ', el('ins', {}, note.to)),
+        el('p', { className: 'meta' }, note.why),
+        el(
+          'div',
+          { className: 'do' },
+          el('button', { onclick: () => take(note) }, 'I take it'),
+          el('button', { onclick: () => done(note) }, 'Mine stays'),
+        ),
+      ),
+    show = () =>
+      box.replaceChildren(
+        ...part.notes
+          .filter((note) => note.from && field.value.split(note.from).length === 2)
+          .map(noteCard),
+      );
+  show();
+  return box;
+};
+
+/* a line I copy from a real person's page; it can be kept */
+const keptLineField = (part, whenKept) => {
+  const input = el('input', {
+    className: 'field',
+    maxLength: 600,
+    lang: 'en',
+    placeholder: 'A line I like',
+    'aria-label': 'A line I like',
+    onkeydown: async (event) => {
+      if (event.key !== 'Enter' || event.isComposing || !input.value.trim()) return;
+      try {
+        part.kept = await callApi('/api/line', { id: part.id, text: input.value });
+        input.value = '';
+        whenKept();
+      } catch {
+        input.setAttribute('aria-invalid', 'true');
+      }
+    },
+  });
+  return input;
+};
+
+const nameOfThing = (thing) =>
+  thing.v?.who || thing.where || (thing.old ? 'Me, before' : THINGS[thing.k][1]);
+
+/* what I am holding: read it, use it, or leave it */
+const thingInHand = (part, thing, { insert, close, leave, whenKept }) =>
+  [
+    el(
+      'div',
+      { className: 'do' },
+      thingPicture(thing.k),
+      el('p', { className: 'name' }, nameOfThing(thing)),
+      el('button', { 'aria-label': 'I close it', onclick: close }, icon('cross')),
+    ),
+    thing.v
+      ? [
+          el('p', { className: 'meta' }, thing.v.when),
+          el('p', {}, thing.v.move),
+          el('div', { className: 'do' }, externalLink('Read it', thing.v.url)),
+          keptLineField(part, whenKept),
+        ]
+      : el('p', { className: 'text' }, thing.t),
+    thing.w?.why && el('p', { className: 'meta' }, thing.w.why),
+    el(
+      'div',
+      { className: 'do' },
+      !thing.v &&
+        el('button', { className: 'main', onclick: () => insert(thing.t) }, 'Into my words'),
+      el('button', { onclick: leave }, 'I leave it here'),
+    ),
+  ]
+    .flat()
+    .filter(Boolean);
+
+/* anything in my pocket can be dragged into my text, or tapped on a phone */
+const pocketButton = (text, className, insert, ...picture) =>
+  el(
+    'button',
+    {
+      className,
+      draggable: true,
+      ondragstart: (event) => event.dataTransfer.setData('text/plain', text),
+      onclick: () => insert(text),
+    },
+    ...picture,
+    text,
+  );
+
+const keptLine = (part, line, insert, whenDropped) =>
+  el(
+    'div',
+    { className: 'kept' },
+    pocketButton(line, 'shape', insert),
     el(
       'button',
       {
-        className: className,
-        draggable: true,
-        ondragstart: (box) => box.dataTransfer.setData('text/plain', text),
-        onclick: () => insert(text),
+        'aria-label': 'I drop this line',
+        onclick: async () => {
+          try {
+            part.kept = await callApi('/api/line', { id: part.id, text: line, drop: 1 });
+            whenDropped();
+          } catch {}
+        },
       },
-      ...kids,
-      text,
-    );
-  const showPolish = () =>
-    noteBox.replaceChildren(
-      ...part.notes
-        .filter((note) => note.from && field.value.split(note.from).length === 2)
-        .map((note) =>
-          el(
-            'div',
-            { className: 'note' },
-            el('p', {}, el('del', {}, note.from), ' ', el('ins', {}, note.to)),
-            el('p', { className: 'meta' }, note.why),
-            el(
-              'div',
-              { className: 'do' },
-              el(
-                'button',
-                {
-                  onclick: () => {
-                    field.value = field.value.replace(note.from, () => note.to);
-                    part.notes = part.notes.filter((other) => other !== note);
-                    field.oninput();
-                    showPolish();
-                  },
-                },
-                'I take it',
-              ),
-              el(
-                'button',
-                {
-                  onclick: () => {
-                    part.notes = part.notes.filter((thing) => thing !== note);
-                    showPolish();
-                  },
-                },
-                'Mine stays',
-              ),
-            ),
-          ),
-        ),
-    );
-  showPolish();
+      icon('cross'),
+    ),
+  );
+
+/* things lie on the ground, always at the same spot; I pick them up and they are in my pocket */
+const thingOnGround = (thing, picked, pickUp) => {
+  const hash = hashOf(thing.id);
+  return el(
+    'button',
+    {
+      className: 'thing' + (picked ? ' gone' : ''),
+      'aria-label': THINGS[thing.k][0],
+      disabled: picked,
+      style: `translate:${(hash % 13) - 6}px ${((hash >>> 4) % 15) - 7}px;rotate:${((hash >>> 8) % 50) - 25}deg`,
+      onclick: pickUp,
+    },
+    thingPicture(thing.k),
+  );
+};
+
+const groundAndPocket = (papers, part, insert) => {
   const things = thingsAt(papers, part),
     ground = el('div', { className: 'ground' }),
     found = el('div', { className: 'found', tabIndex: -1 }),
     pocket = el('div', { className: 'pocket' }),
     warning = el('p', { className: 'warn', role: 'status' }),
-    isPicked = (text) => part.pocket.includes(text.id);
+    isPicked = (thing) => part.pocket.includes(thing.id),
+    pickAll = el(
+      'button',
+      { className: 'every', onclick: () => carry({ add: things.map((thing) => thing.id) }) },
+      'I pick up everything',
+    ),
+    scenery = el('div', {}, ground, pickAll);
   const carry = async (change) => {
     const before = part.pocket;
     part.pocket = change.drop
-      ? before.filter((text) => text !== change.drop)
+      ? before.filter((id) => id !== change.drop)
       : [...new Set([...before, ...change.add])];
     arrange();
     try {
@@ -223,164 +318,63 @@ const placePage = (papers, part, home, name) => {
     }
     arrange();
   };
-  const keptLineField = (text) => {
-    const input = el('input', {
-      className: 'field',
-      maxLength: 600,
-      lang: 'en',
-      placeholder: 'A line I like',
-      'aria-label': 'A line I like',
-      onkeydown: async (box) => {
-        if (box.key !== 'Enter' || box.isComposing || !input.value.trim()) return;
-        try {
-          part.kept = await callApi('/api/line', { id: part.id, text: input.value });
-          input.value = '';
-          arrange();
-        } catch {
-          input.setAttribute('aria-invalid', 'true');
-        }
-      },
-    });
-    return input;
-  };
-  const pickUp = (text) => {
+  const close = () => found.replaceChildren();
+  const lookAt = (thing) => {
+    const leave = () => {
+      close();
+      carry({ drop: thing.id });
+    };
     found.replaceChildren(
-      ...[
-        el(
-          'div',
-          { className: 'do' },
-          thingPicture(text.k),
-          el(
-            'p',
-            { className: 'name' },
-            text.v
-              ? text.v.who
-              : text.where
-                ? text.where
-                : text.old
-                  ? 'Me, before'
-                  : THINGS[text.k][1],
-          ),
-          el(
-            'button',
-            { 'aria-label': 'I close it', onclick: () => found.replaceChildren() },
-            icon('cross'),
-          ),
-        ),
-        text.v
-          ? [
-              el('p', { className: 'meta' }, text.v.when),
-              el('p', {}, text.v.move),
-              el('div', { className: 'do' }, externalLink('Read it', text.v.url)),
-              keptLineField(text),
-            ]
-          : el('p', { className: 'text' }, text.t),
-        text.w?.why && el('p', { className: 'meta' }, text.w.why),
-        el(
-          'div',
-          { className: 'do' },
-          !text.v &&
-            el('button', { className: 'main', onclick: () => insert(text.t) }, 'Into my words'),
-          el(
-            'button',
-            {
-              onclick: () => {
-                found.replaceChildren();
-                carry({ drop: text.id });
-              },
-            },
-            'I leave it here',
-          ),
-        ),
-      ]
-        .flat()
-        .filter(Boolean),
+      ...thingInHand(part, thing, { insert, close, leave, whenKept: arrange }),
     );
     found.focus({ preventScroll: true });
     found.scrollIntoView({ block: 'nearest' });
   };
-  const arrange = () => {
-    const left = things.filter((text) => !isPicked(text));
-    ground.hidden = !left.length;
-    ground.replaceChildren(
-      ...things.map((text) => {
-        const hash = hashOf(text.id);
-        return el(
+  const pocketThing = (thing) =>
+    thing.v || thing.t.length > 90
+      ? el(
           'button',
-          {
-            className: 'thing' + (isPicked(text) ? ' gone' : ''),
-            'aria-label': THINGS[text.k][0],
-            disabled: isPicked(text),
-            style: `translate:${(hash % 13) - 6}px ${((hash >>> 4) % 15) - 7}px;rotate:${((hash >>> 8) % 50) - 25}deg`,
-            onclick: () => {
-              pickUp(text);
-              carry({ add: [text.id] });
-            },
-          },
-          thingPicture(text.k),
-        );
-      }),
+          { className: 'fact', onclick: () => lookAt(thing) },
+          thingPicture(thing.k),
+          thing.v ? thing.t : thing.t.slice(0, 60) + '…',
+        )
+      : pocketButton(thing.t, 'fact', insert, thingPicture(thing.k));
+  const arrange = () => {
+    const picked = things.filter(isPicked),
+      left = things.length - picked.length;
+    ground.hidden = !left;
+    pickAll.hidden = left < 2;
+    ground.replaceChildren(
+      ...things.map((thing) =>
+        thingOnGround(thing, isPicked(thing), () => {
+          lookAt(thing);
+          carry({ add: [thing.id] });
+        }),
+      ),
     );
-    pickAll.hidden = left.length < 2;
-    const picked = things.filter(isPicked);
-    pocket.replaceChildren(
-      ...(picked.length + part.kept.length
-        ? [
-            el('p', { className: 'name' }, 'In my pocket'),
-            el(
-              'div',
-              { className: 'true' },
-              picked.map((text) =>
-                text.v || text.t.length > 90
-                  ? el(
-                      'button',
-                      { className: 'fact', onclick: () => pickUp(text) },
-                      thingPicture(text.k),
-                      text.v ? text.t : text.t.slice(0, 60) + '…',
-                    )
-                  : pocketButton(text.t, 'fact', thingPicture(text.k)),
-              ),
-            ),
-            part.kept.map((line) =>
-              el(
-                'div',
-                { className: 'kept' },
-                pocketButton(line, 'shape'),
-                el(
-                  'button',
-                  {
-                    'aria-label': 'I drop this line',
-                    onclick: async () => {
-                      try {
-                        part.kept = await callApi('/api/line', {
-                          id: part.id,
-                          text: line,
-                          drop: 1,
-                        });
-                        arrange();
-                      } catch {}
-                    },
-                  },
-                  icon('cross'),
-                ),
-              ),
-            ),
-          ]
-        : []),
-    );
+    pocket.replaceChildren();
+    if (picked.length + part.kept.length)
+      pocket.append(
+        el('p', { className: 'name' }, 'In my pocket'),
+        el('div', { className: 'true' }, picked.map(pocketThing)),
+        ...part.kept.map((line) => keptLine(part, line, insert, arrange)),
+      );
   };
-  const pickAll = el(
-    'button',
-    { className: 'every', onclick: () => carry({ add: things.map((text) => text.id) }) },
-    'I pick up everything',
-  );
   arrange();
-  const forager = wordForager(papers, part, field),
+  return { scenery, found, pocket, warning };
+};
+
+/* one place in the letter: a question, what lies around it, and my words */
+const placePage = (papers, part, home, name) => {
+  const index = papers.parts.indexOf(part),
+    { field, saveNote, insert } = writingField(papers, part),
+    noteBox = polishNotes(part, field),
+    { scenery, found, pocket, warning } = groundAndPocket(papers, part, insert),
+    forager = wordForager(papers, part, field),
     clock = (running) => {
       forager.clock(running);
       for (const box of [scenery, pocket, found]) box.classList.toggle('away', running);
-    },
-    scenery = el('div', {}, ground, pickAll);
+    };
   return [
     backButton(name, home),
     el(

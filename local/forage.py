@@ -425,7 +425,10 @@ def my_pantry():
 @api.put("/api/pantry")
 def keep(body: dict):
     word = one_word(body.get("word") if isinstance(body.get("word"), str) else "")
-    text_of = lambda key, limit: body[key].strip()[:limit] if isinstance(body.get(key), str) else ""
+
+    def text_of(key, limit):
+        return body[key].strip()[:limit] if isinstance(body.get(key), str) else ""
+
     met_raw = body.get("met") if isinstance(body.get("met"), dict) else {}
     met = (
         {key: str(met_raw.get(key) or "")[:500] for key in ("who", "text", "url")}

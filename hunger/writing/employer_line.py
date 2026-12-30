@@ -5,7 +5,7 @@ import hashlib, json, os, re, time
 from collections import Counter
 import requests
 from hunger.writing import job_lines as writer
-from hunger.paths import DATA, ADS
+from hunger.paths import ADS, DATA, read_json, write_json
 from hunger.page.companies import COMPANIES, BARE
 
 SAME_EMPLOYER = {
@@ -21,7 +21,7 @@ SLOGANS = re.compile(
     re.I,
 )
 DULL_TOPICS = re.compile(
-    rf"\b(salary|benefits?|leave|insurance|visa|citizen\w*|residen\w+|sponsor\w*|appl(y|ying|ication|icants?|ied)|candidates?|resume|cv|cover letter|recruit\w*|interview|privacy|cookies?|equal|discriminat\w+|disabilit\w+|gender|years|experience|qualification|degree|responsib\w+|stakeholders?|requirements?|deadline|closing|contact|email|position|vacancy|office|hybrid|remote|shares?|equity|health|parental|wellbeing|snacks?|kiwisaver)\b|https?:|@|\$|\d%",
+    r"\b(salary|benefits?|leave|insurance|visa|citizen\w*|residen\w+|sponsor\w*|appl(y|ying|ication|icants?|ied)|candidates?|resume|cv|cover letter|recruit\w*|interview|privacy|cookies?|equal|discriminat\w+|disabilit\w+|gender|years|experience|qualification|degree|responsib\w+|stakeholders?|requirements?|deadline|closing|contact|email|position|vacancy|office|hybrid|remote|shares?|equity|health|parental|wellbeing|snacks?|kiwisaver)\b|https?:|@|\$|\d%",
     re.I,
 )
 WEBSITE_TALK = re.compile(
@@ -79,15 +79,19 @@ def gather_lines():
     return lines_by_employer, text_by_url
 
 
+def words_in(line):
+    return set(re.findall(r"[a-zāēīōū]{4,}", line))
+
+
 def most_unusual(lines, times_used, limit=24):
     """the lines with the least usual words come first; one line used in many ads counts once"""
     address_of = {}
     for line, url in lines:
         address_of.setdefault(line, url)
-    unusual = lambda line: (
-        sum(times_used[word] <= 2 for word in set(re.findall(r"[a-zāēīōū]{4,}", line)))
-        / len(line.split()) ** 0.5
-    )
+
+    def unusual(line):
+        return sum(times_used[word] <= 2 for word in words_in(line)) / len(line.split()) ** 0.5
+
     return sorted(address_of.items(), key=lambda item: (-unusual(item[0]), item[0]))[:limit]
 
 
@@ -115,59 +119,46 @@ def choose_line(name, lines):
     )
 
 
-def main():
-    if not writer.KEY and not os.environ.get("XD_VOICE_LOCAL"):
-        print("voice: no key, yesterday's lines stay")
-        return  # the small local model never says "no line"
-    file = DATA / "voice.json"
-    before = json.loads(file.read_text()) if file.exists() else {}
-    lines_by_employer, text_by_url = gather_lines()
-    after = {}
-    todo = []
-    openings = json.loads((DATA / "openings.json").read_text())
-    live = set(openings) | {
-        ad["employer"] for ad in json.loads((DATA / "scout.json").read_text()).values()
-    }
+def still_true(entry, lines, text_by_url):
+    """yesterday's line, while an open ad still says it; None when it is gone"""
+    if entry.get("rules") != RULES_VERSION:
+        return None
+    if not entry.get("line"):
+        return entry
+    text = text_by_url.get(entry["url"])
+    if text is not None:
+        return entry if entry["line"] in re.sub(r"[ \t\u200b\xa0]+", " ", text) else None
+    if lines is None:  # no ad of theirs was read today
+        return entry
+    # that ad is gone, others are open
+    url = next((url for line, url in lines if line == entry["line"]), None)
+    return {**entry, "url": url} if url else None
+
+
+def waiting(lines_by_employer, known):
+    """[(employer, lines, signature)] still without a line, and with something new to look at"""
     times_used = Counter(
         word
         for lines in lines_by_employer.values()
-        for word in {word for line, _ in lines for word in re.findall(r"[a-zāēīōū]{4,}", line)}
+        for word in {word for line, _ in lines for word in words_in(line)}
     )
-    for employer, entry in before.items():
-        if employer not in live or entry.get("rules") != RULES_VERSION:
-            continue
-        if (
-            entry.get("line")
-            and entry["url"] in text_by_url
-            and entry["line"] not in re.sub(r"[ \t\u200b\xa0]+", " ", text_by_url[entry["url"]])
-        ):
-            continue  # the ad changed its words
-        if (
-            entry.get("line") and employer in lines_by_employer and entry["url"] not in text_by_url
-        ):  # that ad is gone, others are open
-            same_line = next(
-                (url for line, url in lines_by_employer[employer] if line == entry["line"]), None
-            )
-            if not same_line:
-                continue
-            entry = {**entry, "url": same_line}
-        after[employer] = entry
+    todo = []
     for employer, lines in lines_by_employer.items():
         lines = most_unusual(lines, times_used)
-        signature = hashlib.sha1(
-            (RULES_VERSION + "\n".join(line for line, _ in lines)).encode()
-        ).hexdigest()[:12]
-        if (
-            lines
-            and not after.get(employer, {}).get("line")
-            and after.get(employer, {}).get("none") != signature
-        ):
+        text = RULES_VERSION + "\n".join(line for line, _ in lines)
+        signature = hashlib.sha1(text.encode()).hexdigest()[:12]
+        entry = known.get(employer, {})
+        if lines and not entry.get("line") and entry.get("none") != signature:
             todo.append((employer, lines, signature))
+    return todo
+
+
+def ask_for_lines(todo, openings, known):
+    """a few a day: the free allowance belongs to the job lines first. Writes into `known`, gives back how many were found"""
     started = time.time()
     found = errors = 0
-    for employer, lines, signature in sorted(
-        todo, key=lambda item: (item[0] not in openings, -len(item[1]))
-    )[:12]:  # a few a day: the free allowance belongs to the job lines first
+    first = sorted(todo, key=lambda item: (item[0] not in openings, -len(item[1])))
+    for employer, lines, signature in first[:12]:
         if time.time() - started > SECONDS_ALLOWED or errors >= 3:
             break
         asked_at = time.time()
@@ -180,20 +171,36 @@ def main():
             if isinstance(error, writer.QuotaUsedUp):
                 break  # the smaller models choose badly: the rest wait for tomorrow
             continue
-        after[employer] = (
-            dict(none=signature, rules=RULES_VERSION)
-            if index is None
-            else dict(
-                line=lines[index][0], url=lines[index][1], by=writer.MODEL, rules=RULES_VERSION
-            )
-        )
-        found += index is not None
+        if index is None:
+            known[employer] = dict(none=signature, rules=RULES_VERSION)
+        else:
+            line, url = lines[index]
+            known[employer] = dict(line=line, url=url, by=writer.MODEL, rules=RULES_VERSION)
+            found += 1
         if writer.KEY:
             time.sleep(max(0, 8 - (time.time() - asked_at)))
-    file.write_text(json.dumps(after, ensure_ascii=False, indent=1, sort_keys=True))
-    print(
-        f"voice: {found} new, {sum('line' in entry for entry in after.values())} of {len(after)} have a line, {len(todo)} were waiting"
-    )
+    return found
+
+
+def main():
+    if not writer.KEY and not os.environ.get("XD_VOICE_LOCAL"):
+        print("voice: no key, yesterday's lines stay")
+        return  # the small local model never says "no line"
+    file = DATA / "voice.json"
+    openings = json.loads((DATA / "openings.json").read_text())
+    scouted = json.loads((DATA / "scout.json").read_text())
+    live = set(openings) | {ad["employer"] for ad in scouted.values()}
+    lines_by_employer, text_by_url = gather_lines()
+    known = {}
+    for employer, entry in read_json(file).items():
+        kept = still_true(entry, lines_by_employer.get(employer), text_by_url)
+        if employer in live and kept:
+            known[employer] = kept
+    todo = waiting(lines_by_employer, known)
+    found = ask_for_lines(todo, openings, known)
+    write_json(file, known)
+    have = sum("line" in entry for entry in known.values())
+    print(f"voice: {found} new, {have} of {len(known)} have a line, {len(todo)} were waiting")
 
 
 if __name__ == "__main__":

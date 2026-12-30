@@ -50,9 +50,13 @@ UNK = "Which INZ occupation this job matches has not been checked. For the Skill
 # INZ accredited employer list, looked up by hand (the site refuses automated reading)
 INZ_CHECKED = "2026-12-29"
 BARE = {"pushpay": ("Pushpay", "https://pushpay.com/")}
-R = lambda match, want, kind, route=UNK, up=(), note="": dict(
-    match=match, want=want.split(), kind=kind, route=route, up=list(up), note=note
-)
+
+
+def R(match, want, kind, route=UNK, up=(), note=""):
+    """one job with a hand-written introduction, found by the start of its title"""
+    return dict(match=match, want=want.split(), kind=kind, route=route, up=list(up), note=note)
+
+
 COMPANIES = [
     dict(
         id="halter",

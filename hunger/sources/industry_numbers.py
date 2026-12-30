@@ -63,9 +63,11 @@ def read_figures(zipped, url):
             or months[last - 36][5:] != newest_month[5:]
         ):
             raise ValueError("months do not line up")
-        change_since = lambda name: round(
-            (by_month[months[last]] / by_month[months[last - name]] - 1) * 100, 1
-        )
+
+        def change_since(months_ago):
+            now, then = by_month[months[last]], by_month[months[last - months_ago]]
+            return round((now / then - 1) * 100, 1)
+
         return dict(
             jobs=int(by_month[months[last]]),
             y1=change_since(12),
@@ -100,10 +102,6 @@ def main():
             SITE + "/large-datasets/csv-files-for-download/", headers=HEADERS, timeout=60
         )
         page.raise_for_status()
-        links = re.findall(
-            r"/assets/[^\"\s<>&]+/employment-indicators-([a-z]+)-(20\d\d)\.zip",
-            html.unescape(page.text).replace("\\/", "/"),
-        )
         files = {
             (int(year), MONTHS.index(month)): path
             for path, month, year in re.findall(
