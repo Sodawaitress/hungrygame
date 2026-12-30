@@ -16,6 +16,7 @@
 - `casual.py` Chips：摘果、包装、餐饮、酒店、建筑。要技能的也放，只做标记。读 PickNZ、seasonaljobs 的网站地图和 Accor 的公开接口，只读新的页面。
 - `odd.py` Champignon：艺术驻地、委托创作、护林小屋志愿者。每天读 patronage.nz 的公开接口，手写的几条每天去官网看是否还开着。
 - `local/` 本地版：同一个网页，喜欢、原因、投递都存进你电脑上的 PostgreSQL。`pip install -r local/requirements.txt`，`python local/app.py`，打开 http://localhost:8090 。测试：`python local/test_app.py`，`python local/test_forage.py`（找词、开场原话）。
+- 让本地版一直开着（Mac）：`local/always_on.sh install`，开机自己启动，停了自己重开。`restart` 重开并更新，`off` 关掉，`log` 看记录。
 - `ai/` AI 任务的接口设计，还没接上。
 - `menu.py` 先猜每个岗位是 Chips / Chicken / Cake / Champignon，网页上自己贴的标签优先。
 - `project.py` 项目指南（手写）。广告里有对应技能的岗位会显示。页面上的代码从 `projects/` 里跑过测试的程序直接截取。

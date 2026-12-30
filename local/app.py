@@ -1,6 +1,7 @@
 """Hunger Game on your own computer. The same page, but your likes, reasons and saved jobs go into PostgreSQL.
   python local/app.py            open http://localhost:8090   (today's page from the internet, or the last one kept)
   python local/app.py --site     use site/index.html built here instead
+  local/always_on.sh install     on a Mac: open by itself when the computer starts, and again if it stops
 Only this computer can reach it."""
 import json, os, pathlib, sys
 from contextlib import asynccontextmanager
@@ -110,7 +111,10 @@ def write(s):
 SHAPE = {"have": list, "heart": list, "pass": list, "why": dict, "track": dict, "eat": dict, "built": dict}
 def page(site=False):
     if site: return (ROOT / "site" / "index.html").read_text()
-    try: t = urlopen(PAGE, timeout=20).read().decode(); facts(t); KEPT.parent.mkdir(exist_ok=True); KEPT.write_text(t); return t
+    try:
+        t = urlopen(PAGE, timeout=20).read().decode(); n = sum(len(c["roles"]) for c in facts(t)["companies"])
+        if n < 50: raise ValueError(f"only {n} jobs")                   # a broken page never replaces a good one
+        KEPT.parent.mkdir(exist_ok=True); new = KEPT.with_suffix(".new"); new.write_text(t); new.replace(KEPT); return t
     except (OSError, ValueError) as e:
         if not KEPT.exists(): raise
         print("no fresh page, using the last one:", type(e).__name__); return KEPT.read_text()
