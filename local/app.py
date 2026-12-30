@@ -43,6 +43,8 @@ def load(page):
         q.execute("UPDATE job SET open = false WHERE open AND id <> ALL(%s)", (ids,)); q.execute("UPDATE company SET open = false WHERE open AND id <> ALL(%s)", ([c["id"] for c in C],))
         q.execute("DELETE FROM job_tag WHERE job_id = ANY(%s)", (ids,))
         q.executemany("INSERT INTO job_tag VALUES (%s, %s, %s) ON CONFLICT DO NOTHING", [(r["id"], k, t) for _, r in J for k, f in (("plate", "eat"), ("mark", "flags"), ("skill", "want")) for t in r[f]])
+        q.execute("UPDATE job SET ad_read = (id = ANY(%s)) WHERE id = ANY(%s)", ([r["id"] for _, r in J if "needs" in r], ids)); q.execute("DELETE FROM job_need WHERE job_id = ANY(%s)", (ids,))
+        q.executemany("INSERT INTO job_need VALUES (%s, %s, %s, %s, %s, %s, %s) ON CONFLICT DO NOTHING", [(n["id"], r["id"], n["what"], n.get("quote") or n["what"], n["must"], k == "licence", n.get("group") or "") for _, r in J for k in ("needs", "licence") for n in r.get(k) or []])
     return len(C), len(J)
 def read():
     """tables -> the shape the page uses; None when nothing was ever saved here"""

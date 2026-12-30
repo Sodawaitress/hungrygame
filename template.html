@@ -55,8 +55,8 @@ symbol{overflow:visible}.menu,.art{--deep:url(#deep)}.bit{display:inline-grid;wi
 .xp{height:14px;border-radius:99px;background:var(--well);overflow:hidden}.xp i{display:block;height:100%;min-width:14px;border-radius:99px;background:#f8c64b}
 .foe{overflow:hidden}.foe svg{overflow:visible}.foe .beast{transform-box:view-box;transform-origin:200px 212px;transform:translateY(var(--y)) rotate(var(--t)) scale(var(--k))}.tag.lv{background:#1b1c19;color:#fff}.art .tag.lv{left:auto;right:16px;background:#1b1c19}.drop{margin:4px 0 0;font-weight:600}
 .panel>.foe{margin:-22px -20px 16px}.panel>.foe svg{display:block;width:100%;height:clamp(170px,24svh,250px)}
-.health{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin:0 0 14px}.health i{display:block;width:20px;height:20px}.health .plate{border-radius:5px 5px 10px 10px;background:light-dark(#5f7fae,#8fb0dd)}.health .heart{color:light-dark(#d2434f,#ef7c84)}.health svg{display:block;width:20px;height:20px}.health .off{opacity:.2}.health .plate+.heart{margin-left:6px}
-.ring{display:flex;gap:14px;align-items:center;margin-bottom:12px}.ring .foe{flex:none;width:124px;border-radius:18px;overflow:hidden}.ring .foe svg{display:block;width:124px;height:92px}.ring .health{margin:8px 0 0}.purse{font-weight:600;margin:10px 0 0!important}
+.health{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin:0 0 14px}.health i{display:block;width:20px;height:20px}.health .plate{border-radius:5px 5px 10px 10px;background:light-dark(#5f7fae,#8fb0dd)}.health .heart{color:light-dark(#d2434f,#ef7c84)}.health svg{display:block;width:20px;height:20px}.health .off{opacity:.2}.health .hearts{display:flex;gap:inherit;flex:none}.health .plate+.hearts{margin-left:6px}
+.ring{display:flex;gap:14px;align-items:center;margin-bottom:12px}.ring .foe{flex:none;width:124px;border-radius:18px;overflow:hidden}.ring .foe svg{display:block;width:124px;height:92px}.ring .health{margin:8px 0 0;gap:4px}.ring .health i,.ring .health svg{width:15px;height:15px}.purse{font-weight:600;margin:10px 0 0!important}
 .rain{position:absolute;inset:0;overflow:hidden;pointer-events:none}.rain i{position:absolute;top:-24px;width:20px;height:20px;border-radius:99px;background:#f8c64b;box-shadow:inset -3px -3px 0 #d9a033;opacity:0}
 @media(min-width:700px){.panel>.foe{margin:-28px -30px 20px}}
 @media(prefers-reduced-motion:no-preference){.foe .beast{animation:breathe 3.2s ease-in-out infinite}.foe.ouch .beast{animation:ouch .42s var(--ease)}.rain i{animation:fall 1s ease-in var(--d) both}
@@ -148,9 +148,9 @@ const scene=(k,...on)=>{const e=el('div',{className:'art'});e.innerHTML=`<svg vi
 /* on your own computer every company is a monster. Its level is what the ad asks for, its coins are the pay in the ad, and only real steps hurt it */
 const FOE=DB||/^(localhost|127\.0\.0\.1)$/.test(location.hostname),say=(foe,plain)=>FOE?foe:plain;
 const seed=s=>[...s].reduce((h,x)=>Math.imul(h^x.charCodeAt(0),16777619)>>>0,2166136261);
-const lvl=r=>{const n=Math.max(r.want.length,(r.needs||[]).filter(n=>n.must).length,(r.need||[]).length),f=r.flags;
- if(!n&&!r.level&&!f.includes('skill')&&!f.includes('noexp'))return 0;
- return Math.max(1,Math.min(5,1+(f.includes('skill')?1:0)+(n>=3)+(n>=6)+(r.level==='senior'?2:0)-(f.includes('noexp')||r.level==='entry'?1:0)))};
+const lvl=r=>{const must=[...(r.needs||[]),...(r.licence||[])].filter(n=>n.must),n=Math.max(must.length,r.want.length,(r.need||[]).length),f=r.flags;
+ if(!r.needs&&!n&&!r.level&&!f.includes('skill')&&!f.includes('noexp'))return 0;
+ return Math.max(1,Math.min(5,1+(f.includes('skill')||must.some(n=>n.group==='years')?1:0)+(n>=4)+(n>=8)+(r.level==='senior'?2:0)-(f.includes('noexp')||r.level==='entry'?1:0)))};
 /* the low end of the pay, as a day of work: 8 hours, 5 days, 260 days a year. A lump sum is not a day rate */
 const wage=p=>{const m=/(A?)\$\s?([\d.,]+)\s*(k?)(?:\s*–\s*(?:NZ|A)?\$?[\d.,]+\s*(k?))?/i.exec(p||'');if(!m)return null;const v=parseFloat(m[2].replace(/,/g,''))*(m[3]||m[4]?1000:1),by=/an hour|\/h/.test(p)?8:/per week/.test(p)?.2:/month/.test(p)||v<30000?0:1/260;return by?{day:v*by,cur:m[1].toUpperCase()+'$'}:null};
 const heap=r=>{if(!r.pay)return 0;const w=wage(r.pay);if(!w)return 2;const y=w.day*260;return y<52e3?2:y<60e3?3:y<75e3?4:y<100e3?6:8};
@@ -173,8 +173,8 @@ const foe=(c,r,...on)=>{const st=r?S.track[r.id]?.stage||0:0,a=scene(c.scene,...
  if(r&&bang.slice(1)===r.id){a.classList.add('ouch');if(bang[0]==='$'&&heap(r))a.append(el('div',{className:'rain','aria-hidden':'true'},Array.from({length:14},(_,i)=>el('i',{style:`left:${6+i*6.6}%;--d:${(i*37%50)/100}s`}))))}
  return a};
 const lv=r=>el('span',{className:'tag lv'},lvl(r)?`Lv ${lvl(r)}`:'Lv ?');
-/* what is left of it: a plate for each thing it wants that you do not carry, then five hearts, one for each real step */
-const health=r=>{const st=S.track[r.id]?.stage||0,left=st===6?5:5-st,miss=r.want.length-hit(r);return el('p',{className:'health',role:'img','aria-label':`${miss} of ${r.want.length} plates left, ${left} of 5 hearts left`},r.want.map((x,i)=>el('i',{className:'plate'+(i<miss?'':' off')})),[0,1,2,3,4].map(i=>el('i',{className:'heart'+(i<left?'':' off')},icon('heart'))))};
+/* what is left of it: a plate for each thing it wants that you do not carry or have no scar for, then five hearts, one for each real step */
+const health=r=>{const st=S.track[r.id]?.stage||0,left=st===6?5:5-st,N=(r.needs||[]).filter(n=>n.must&&n.group!=='paper'&&n.group!=='years'),all=[...r.want,...N],miss=r.want.length-hit(r)+N.filter(n=>!cardFor(n.id)).length;return el('p',{className:'health',role:'img','aria-label':`${miss} of ${all.length} plates left, ${left} of 5 hearts left`},all.map((x,i)=>el('i',{className:'plate'+(i<miss?'':' off')})),el('span',{className:'hearts'},[0,1,2,3,4].map(i=>el('i',{className:'heart'+(i<left?'':' off')},icon('heart')))))};
 const worked=(id,r)=>{const H=S.hits[id]||[],w=r&&wage(r.pay),on=H.includes(now);return[el('button',{id:'h-'+id,className:on?'':'main','aria-pressed':String(on),onclick:()=>again('h-'+id,()=>{S.hits[id]=on?H.filter(d=>d!==now):[...H,now];if(!S.hits[id].length)delete S.hits[id];else if(!on)bang='$'+id;keep()})},on?'I went to work today':'Go to work'),H.length>0&&el('p',{className:'purse',role:'status'},w?`${many(H.length,'day')} of work. ${w.cur}${Math.round(w.day*H.length).toLocaleString('en-NZ')} dropped, before tax.`:`${many(H.length,'day')} of work.`)]};
 
 /* Empty profile: every company, mixed. With a profile: closest first, every third one deliberately not close. Nothing is ever hidden. */
@@ -230,7 +230,7 @@ const role=()=>{const r=ROLES.find(r=>r.id===view.r);if(!r)return week();const o
   el('dl',{className:'facts'},fact.map(([k,v])=>[el('dt',{},k),el('dd',{},v)])),el('p',{className:'meta'},sure(r.eye!==undefined?r:r.c)),r.c.warn&&el('p',{className:'warn'},r.c.warn),
   el('p',{className:'links'},ext('Original ad',r.url),r.c.site&&ext('Company website',r.c.site)),
   el('h3',{},'Who can apply'),r.who?el('p',{},`“${r.who}”`):el('p',{},r.who===''?'The ad does not say. I ask before I apply.':r.flags.filter(f=>['residents','nzbased','ask'].includes(f)).map(f=>FLAG[f][0]+'.')[0]||'Not read here. The original ad has it.'),
-  !r.do&&el('p',{},'The days, the people they want: it’s all in the original ad.'),
+  !r.do&&el('p',{},r.needs?'What the days are like: the original ad has it.':'The days, the people they want: it’s all in the original ad.'),
   r.do&&[el('h3',{},'What I do there'),el('ul',{},r.do.map(t=>el('li',{},t))),r.note&&el('p',{className:'meta',style:'margin-top:8px'},r.note)],
   asks(r)),
   el('div',{className:'stack'},el('article',{className:'panel in'},r.want.length>0&&[el('h3',{},say('What it wants from me','What do I carry?')),el('p',{className:'meta'},say('I tap what I carry. A plate breaks.','I take what is mine.')),
@@ -312,7 +312,7 @@ const question=()=>{const q=upNext(),L=onList(),h=el('h2',{},'Your mentor asks')
  if(q){const all=q.cos.every(c=>S.heart.includes(c));return box(el('h3',{},q.need.quote||q.need.what),el('p',{className:'meta'},q.companies===1?`${q.need.firm} wants this`:`${q.companies} companies ${all?'you stepped forward for':'on your list'} want this`),el('button',{id:'answer',className:'big',onclick:()=>go({p:'ask',n:q.need.id,from:{p:'me'}})},'Answer'))}
  if(!S.heart.length&&!Object.keys(S.track).length)return box(el('p',{},'You have picked nothing. Pick something. Then we talk.'),menu);
  if(pool().length)return box(el('p',{},'Nothing new to ask. Go.'));
- const T=L.filter(r=>S.track[r.id]);return box(!L.some(r=>r.need?.length)&&el('p',{},'None of your ads has been read here yet. Bring me what one asks for.'),T.length?el('ul',{className:'rows'},T.map(r=>el('li',{},el('button',{className:'row',onclick:()=>go({p:'role',r:r.id,from:{p:'me'},paste:1})},r.en,el('small',{},r.c.name))))):menu)};
+ const T=L.filter(r=>S.track[r.id]);return box(el('p',{},L.some(r=>r.needs||r.need?.length)?'Nothing to ask from these. Bring me another.':'None of your ads has been read here yet. Bring me what one asks for.'),T.length?el('ul',{className:'rows'},T.map(r=>el('li',{},el('button',{className:'row',onclick:()=>go({p:'role',r:r.id,from:{p:'me'},paste:1})},r.en,el('small',{},r.c.name))))):menu)};
 const deckOf=()=>{const L=cardsBy();return L.length>0&&el('article',{className:'panel in'},el('h2',{},'My scars'),el('ul',{className:'rows'},L.map(([k,c])=>el('li',{},el('button',{className:'row',onclick:()=>go({p:'card',k,from:{p:'me'}})},brief(c.did),c.result&&el('small',{},c.result))))))};
 /* words typed but not yet handed in stay while the page is open */
 const typed={},area=(id,label,max,start='')=>el('textarea',{id,'aria-label':label,maxLength:max,lang:'en-NZ',spellcheck:true,value:typed[id]??start,oninput:e=>{typed[id]=e.target.value}}),gate=(t,b)=>{const f=()=>{b.disabled=!t.value.trim()};t.addEventListener('input',f);f();return b};
@@ -340,15 +340,16 @@ const noFit=new Set,asks=r=>{const N=needsOf(r),own=S.mine[r.id]||[],mineIds=new
  const row=n=>{const c=cardFor(n.id),same=n.group!=='other'&&cardsBy().find(([k,c])=>c.group===n.group&&!noFit.has(k+n.id)),plain=n.group==='paper'||n.group==='years',answer=el('button',{id:'q-'+n.id,onclick:()=>go({p:'ask',n:n.id,from:here()})},'Answer'),
   out=mineIds.has(n.id)&&el('button',{'aria-label':'Remove '+n.what,onclick:()=>again('paste',()=>{S.mine[r.id]=own.filter(x=>x.id!==n.id);if(!S.mine[r.id].length)delete S.mine[r.id];keep()})},'Remove');
   const open=c&&c[1].raw.length<3;
-  return el('li',{className:'need'},el('p',{className:'name'},n.what),
+  return el('li',{className:'need'},el('p',{className:'name'},n.quote||n.what),
    plain?out&&el('div',{className:'do'},out):c?[el('button',{className:'did',onclick:()=>go(open?{p:'ask',n:n.id,from:here()}:{p:'card',k:c[0],from:here()})},brief(c[1].did)),el('div',{className:'do'},el('button',{id:'q-'+n.id,onclick:()=>go({p:'write',r:r.id,n:n.id,from:here()})},S.drafts[r.id+'|'+n.id]?.v?.[1]?'My two versions':'Sharpen it'),out)]
    :same?[el('p',{className:'meta'},'Does this one count?'),el('p',{},brief(same[1].did)),el('div',{className:'do'},el('button',{id:'q-'+n.id,onclick:()=>again('q-'+n.id,()=>setCard(same[0],{needs:[...same[1].needs,n.id]}))},'Yes'),el('button',{onclick:()=>again('q-'+n.id,()=>noFit.add(same[0]+n.id))},'No'),out)]
    :[S.asks[keyOf(n)]?.s==='none'&&el('p',{className:'meta'},'Not yet'),el('div',{className:'do'},answer,out)])};
  const must=N.filter(n=>n.must),nice=N.filter(n=>!n.must),old=!r.needs&&r.need?.length>0,read=r.needs||old,t=view.paste&&area('p-'+r.id,'Paste the part that says what they want',12000);
  const use=t&&gate(t,el('button',{id:'use',className:'main',onclick:()=>{const L=t.value.split(/\n+/).map(s=>s.replace(/^\s*(?:[-•*·–]|\d+[.)])\s*/,'').trim()).filter(s=>s.length>=3&&s.length<=300),old=own.map(n=>n.what);
   const add=[...new Set(L)].filter(s=>!old.includes(s)).slice(0,Math.max(0,20-own.length)).map((what,i)=>({id:`m-${Date.now()}-${i}`,what,quote:what,must:true,group:'other'}));delete typed['p-'+r.id];view={...view,paste:0};again('paste',()=>{if(add.length){S.mine[r.id]=[...own,...add];keep()}})}},'Use this'));
- return[el('h3',{},old?'What the ad asks for or mentions':'What the ad asks for'),old&&el('ul',{},r.need.map(t=>el('li',{},t))),!read&&!own.length&&el('p',{},'Not read here.'),r.needs&&!N.length&&el('p',{},'The ad does not say.'),
+ return[el('h3',{},old?'What the ad asks for or mentions':'What the ad asks for'),old&&el('ul',{},r.need.map(t=>el('li',{},t))),!read&&!own.length&&el('p',{},'Not read here.'),r.needs&&!N.length&&!r.licence?.length&&el('p',{},'The ad does not say.'),
   must.length>0&&el('ul',{style:'padding:0;margin-top:8px'},must.map(row)),nice.length>0&&[el('h3',{},'Nice to have'),el('ul',{style:'padding:0'},nice.map(row))],
+  r.licence?.length>0&&[el('h3',{},'Licences and certificates'),el('ul',{},r.licence.map(n=>el('li',{},n.quote||n.what,!n.must&&' (nice to have)')))],
   !r.needs&&(t?[t,el('div',{className:'go'},use)]:el('div',{className:'go'},!read&&!own.length&&el('a',{className:'btn',href:r.url,target:'_blank',rel:'noopener'},'Original ad'),el('button',{id:'paste',onclick:()=>{view={...view,paste:1};again('p-'+r.id,()=>{})}},'Paste what it asks for')))]};
 /* see one, write one, improve one */
 const firm=s=>s.replace(/\b(?:Limited|Ltd|NZ)\b\.?/gi,'').replace(/\s+/g,' ').trim();

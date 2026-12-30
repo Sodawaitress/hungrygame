@@ -33,6 +33,18 @@ CREATE TABLE IF NOT EXISTS job_tag (
 );
 CREATE INDEX IF NOT EXISTS job_tag_lookup ON job_tag (kind, tag);
 
+CREATE TABLE IF NOT EXISTS job_need (                  -- what each ad asks for, in its own words
+  id        text PRIMARY KEY,                          -- same line in the same job, same id
+  job_id    text NOT NULL REFERENCES job ON DELETE CASCADE,
+  what      text NOT NULL,
+  quote     text NOT NULL,                             -- the whole line, when "what" is a part of it
+  must      boolean NOT NULL,                          -- false: good to have
+  licence   boolean NOT NULL,
+  topic     text NOT NULL DEFAULT ''
+);
+CREATE INDEX IF NOT EXISTS job_need_by_job ON job_need (job_id);
+ALTER TABLE job ADD COLUMN IF NOT EXISTS ad_read boolean NOT NULL DEFAULT false;     -- false: nobody read the ad, which is not "asks for nothing"
+
 CREATE TABLE IF NOT EXISTS choice (                    -- one current answer for each company
   company_id  text PRIMARY KEY REFERENCES company,
   verdict     text NOT NULL CHECK (verdict IN ('like', 'pass')),
