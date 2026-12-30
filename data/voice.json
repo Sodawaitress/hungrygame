@@ -11,14 +11,30 @@
   "rules": "3",
   "url": "https://www.worldofwearableart.com/careers/marketing-coordinator"
  },
+ "auror": {
+  "none": "d3b1e77b5541",
+  "rules": "3"
+ },
+ "cin7": {
+  "none": "792b80f82fba",
+  "rules": "3"
+ },
  "halter": {
   "by": "qwen2.5:7b-instruct",
   "line": "Imagine watching 500 cattle stand up and walk calmly towards their next break?",
   "rules": "3",
   "url": "https://jobs.ashbyhq.com/halter/d11fad0e-ec21-4896-8dde-36a2e14e5cd0"
  },
+ "pushpay": {
+  "none": "5734ffd7f04a",
+  "rules": "3"
+ },
  "rocketlab": {
   "none": "67c3594b279d",
+  "rules": "3"
+ },
+ "tracksuit": {
+  "none": "c233de70a084",
   "rules": "3"
  },
  "xero": {
