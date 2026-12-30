@@ -84,6 +84,37 @@ CREATE TABLE IF NOT EXISTS my_plate (job_id text NOT NULL, plate text NOT NULL, 
 CREATE TABLE IF NOT EXISTS my_plate_none (job_id text PRIMARY KEY);   -- "none of these" is an answer too
 CREATE TABLE IF NOT EXISTS project_step (project text NOT NULL, step smallint NOT NULL, PRIMARY KEY (project, step));
 
+-- What you have done, in your own words, and what you wrote with it. Only on this computer.
+CREATE TABLE IF NOT EXISTS experience (
+  id      text PRIMARY KEY,
+  topic   text NOT NULL,
+  did     text NOT NULL,
+  how     text NOT NULL DEFAULT '',
+  result  text,                                        -- null: you said you do not know
+  at      date NOT NULL
+);
+CREATE TABLE IF NOT EXISTS experience_answer (experience_id text NOT NULL REFERENCES experience ON DELETE CASCADE, step smallint NOT NULL, question text NOT NULL, answer text NOT NULL, PRIMARY KEY (experience_id, step));
+CREATE TABLE IF NOT EXISTS experience_need (experience_id text NOT NULL REFERENCES experience ON DELETE CASCADE, need_id text NOT NULL, pos smallint NOT NULL, PRIMARY KEY (experience_id, need_id));   -- which demand it answers; ads go, answers stay
+CREATE TABLE IF NOT EXISTS no_answer (topic text PRIMARY KEY, state text NOT NULL CHECK (state IN ('none', 'later')), at date NOT NULL, companies integer NOT NULL);
+CREATE TABLE IF NOT EXISTS my_need (                   -- demands you pasted from an ad nobody may read automatically
+  id      text PRIMARY KEY,
+  job_id  text NOT NULL,
+  pos     smallint NOT NULL,
+  what    text NOT NULL,
+  quote   text NOT NULL,
+  must    boolean NOT NULL,
+  topic   text NOT NULL
+);
+CREATE TABLE IF NOT EXISTS draft (
+  job_id   text NOT NULL,
+  need_id  text NOT NULL,
+  body     jsonb NOT NULL,                             -- first and second version, and the one question between them
+  at       date NOT NULL,
+  PRIMARY KEY (job_id, need_id)
+);
+CREATE TABLE IF NOT EXISTS work_day (job_id text NOT NULL, day date NOT NULL, PRIMARY KEY (job_id, day));
+CREATE TABLE IF NOT EXISTS training (one boolean PRIMARY KEY DEFAULT true CHECK (one), started date NOT NULL);
+
 CREATE OR REPLACE FUNCTION note_choice() RETURNS trigger LANGUAGE plpgsql AS $$
 BEGIN
   IF TG_OP = 'UPDATE' AND NEW.verdict = OLD.verdict THEN RETURN NULL; END IF;

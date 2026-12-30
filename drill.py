@@ -72,5 +72,6 @@ from needs import needs, named
 A = needs("About us\nWe are looking for growth.\nWhat you'll do\nWrite Python every day.\nWhat you'll bring\n3+ years of SQL\nFull driver licence\nClear writing\nNice to have\nGo or Rust\nBenefits\nExcellent communication skills training")
 assert [(n["what"], n["must"]) for n in A["needs"]] == [("3+ years of SQL", True), ("Clear writing", True), ("Go or Rust", False)] and [n["what"] for n in A["licence"]] == ["Full driver licence"]
 assert needs("Pick apples in the sun. No experience needed.") == dict(needs=[], licence=[]) and needs("Pick apples. Experience and skills matter here.") is None and needs("Must be reliable.", strict=True) is None
+assert [n["what"] for n in needs("What you'll bring\nExperience working with data\nKnowledge of forests\nExperience required:\nClear writing")["needs"]] == ["Experience working with data", "Knowledge of forests", "Clear writing"]
 B = needs("Come and pick cherries. You must be physically fit and reliable. Previous orchard experience is an advantage. Must have the right to work in New Zealand."); assert [n["must"] for n in B["needs"]] == [True, False]
 assert named("a", A)["needs"][0]["id"] == named("a", A)["needs"][0]["id"] != named("b", A)["needs"][0]["id"]; print("PASS what the ad asks for: must, nice and licences apart, not read is never 'asks nothing'")

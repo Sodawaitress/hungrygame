@@ -2,7 +2,7 @@
 Ads mostly keep this under a heading ("What you'll bring"): those lines are taken as they stand. An ad without such a heading is read sentence by sentence, and only plain demands count.
 needs(body) -> dict(needs, licence); a line with no "quote" is the ad's own line whole. Both may be empty when the ad really says nothing; None when it says something this file cannot read safely."""
 import hashlib, re
-RULES = 1                 # raise it to have every kept ad read again
+RULES = 2                 # raise it to have every kept ad read again
 Q = "['’`]"
 MUST = re.compile(rf"""^\W*(what (you{Q}?ll|you will|you) (need|bring|have)|what you bring|you{Q}?ll (bring|need|have)|you (will )?(bring|need|have)\b.{{0,30}}:?$|(what|who) (we{Q}?re|we are|are we) (looking|after|seeking)|here are some of the things we({Q}re| are)? looking|what helps you|who thrives|(that{Q}s the role, )?so who are you|who are you\b|pre.?requisites?|you will be:?$|you are:?$|you{Q}re:?$|(skills?|experience|qualifications?|requirements?|key (skills|requirements|attributes|competenc)|required|essential|minimum|core requirements|must.haves?|must have experience|knowledge)\b.{{0,60}}$|(additional|other|job|role|position|candidate|basic|physical|work|desired skills and|preferred skills and|personal|person) (requirements?|qualifications?|specifications?|attributes)|our ideal (candidate|person)|the ideal (candidate|person)|ideal (candidate|person|applicant)|about you\b(?! role)|who you are|is this you|sounds? like you|to be successful|to succeed|you{Q}?(ll| will) be (great|successful|a great fit|a good fit)|you might be|you{Q}?re (a great fit|someone|likely)|this (role )?is for (you|someone)|what your background|what makes you|who (will|would) (thrive|suit|love)|we(\s|{Q}(re|d) |\s?are |\s?would )?.{{0,14}}(looking for|love to hear from you if|need someone)\b.{{0,40}}:?$|additional discipline.specific|applicants? (must|should|need)|successful (candidate|applicant)s?\b.{{0,40}}:?$|the skills you|skills and experience)""", re.I)
 NICE = re.compile(rf"^\W*((these|the following)\b.{{0,40}}nice to have|nice.to.haves?|nice if|it{Q}?s a bonus|bonus( points)?\b|(strongly )?(preferred|desirable|desired|advantageous)\b|(it would be|it{Q}s|would be) (great|nice|a plus|a bonus)|great if|extra (points|credit)|a plus|pluses|even better|not essential|beneficial|you may also|also (great|good|nice))", re.I)
@@ -45,6 +45,7 @@ def heading(l):
     if not shaped: return ""
     if NICE.search(s) and (s[-1] == ":" or n <= 9): return "nice"
     if STOP.search(s): return "stop" if n <= 9 or s[-1] in ":?" else ""
+    if s[-1] not in ":?" and not s.isupper() and re.match(r"(experienced?|knowledge|skill(s|ed)?|qualifi(ed|cations?)|minimum|required|essential) (and \w+ )?(of|in|with|as|across|at|on|within|to|a|an|\w+ing)\b", s, re.I): return ""      # "Experience with maps" is a demand, not a title
     if MUST.search(s) and (s[-1] in ":?" or s.isupper() or n <= 6) and not re.search(r"\b\d|\byears?\b", s): return "must"
     return "stop" if s.isupper() and n >= 2 else "label" if s[-1] == ":" and n <= 9 else ""
 def short(s):
@@ -83,7 +84,7 @@ def needs(body, strict=False):
     for s in (p for l in L for p in re.split(r"(?<=[.!?])\s+(?=[A-Z])", l)):        # a licence counts wherever the ad names it
         if LIC.search(s) and not AWAY.search(s) and not RIGHTS.search(s) and len(s.split()) < 40: add(lic, s, not SOFT.search(s), True)
     if not need and not lic and (titled or re.search(r"\b(experience|skills?|must|essential|require[sd]?|looking for|ability)\b", body, re.I)) and not re.search(r"no (previous |prior )?experience", body, re.I): return None
-    return dict(needs=need[:20], licence=lic[:6])
+    return dict(needs=need[:30], licence=lic[:6])
 def named(job, r):
     """the same line in the same job keeps the same id, so a person's answers stay attached. Lines kept from an earlier day pass today's filter too"""
     return {k: [dict(id="n-" + hashlib.sha1(f"{job}\n{n.get('quote') or n['what']}".encode()).hexdigest()[:10], **n) for n in r[k] if not AWAY.search(n.get("quote") or n["what"]) and n["what"][-1] != "?"] for k in ("needs", "licence")}

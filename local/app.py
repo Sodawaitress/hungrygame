@@ -10,7 +10,11 @@ from zoneinfo import ZoneInfo
 import psycopg, psycopg.sql
 from fastapi import FastAPI, HTTPException, Request
 from fastapi.responses import FileResponse, HTMLResponse
-HERE = pathlib.Path(__file__).parent; ROOT = HERE.parent; KEPT = ROOT / ".cache" / "page.html"
+from psycopg.types.json import Jsonb
+HERE = pathlib.Path(__file__).parent; ROOT = HERE.parent; sys.path.insert(0, str(ROOT))
+from needs import needs, heading, pieces
+from extract import rights
+KEPT = ROOT / ".cache" / "page.html"
 DB = os.environ.get("HUNGRY_DB", "postgresql://localhost/hungrygame"); PAGE = "https://sodawaitress.github.io/hungrygame/"; PORT = int(os.environ.get("HUNGRY_PORT", 8090))
 HOSTS = {f"localhost:{PORT}", f"127.0.0.1:{PORT}"}
 def today(): return datetime.now(ZoneInfo("Pacific/Auckland")).date()
@@ -57,6 +61,15 @@ def read():
         s = dict(have=[x for x, in g("SELECT skill FROM have_skill ORDER BY at, skill")], heart=[c for c, v in ch if v == "like"], **{"pass": [c for c, v in ch if v == "pass"]}, why=why, eat=eat, built=built,
                  track={j: dict(t=t, co=co, url=u, stage=st, at=a.isoformat(), since=si.isoformat(), then=th) for j, t, co, u, st, a, si, th in g("SELECT job_id, title, company, url, stage, saved, since, then_job FROM tracked_job ORDER BY saved, job_id")})
         s["plan"] = {w.isoformat(): dict(days=ds, place=pl, jobs=js) for w, ds, pl, js in g("SELECT week, days, place, array(SELECT job_id FROM week_job j WHERE j.week = p.week ORDER BY job_id) FROM week_plan p ORDER BY week")}
+        J = lambda t: g(f"SELECT {t}"); raw, ans = {}, {}
+        for i, q_, a in J("experience_id, question, answer FROM experience_answer ORDER BY experience_id, step"): raw.setdefault(i, []).append(dict(q=q_, a=a))
+        for i, n in J("experience_id, need_id FROM experience_need ORDER BY experience_id, pos"): ans.setdefault(i, []).append(n)
+        s["cards"] = {i: dict(group=t, did=d, how=h, result=r, needs=ans.get(i, []), raw=raw.get(i, []), at=a.isoformat()) for i, t, d, h, r, a in J("id, topic, did, how, result, at FROM experience ORDER BY id")}
+        s["asks"] = {t: dict(s=st, at=a.isoformat(), n=n) for t, st, a, n in J("topic, state, at, companies FROM no_answer ORDER BY topic")}; s["mine"] = {}; s["hits"] = {}
+        for i, j, w, q_, m, t in J("id, job_id, what, quote, must, topic FROM my_need ORDER BY job_id, pos"): s["mine"].setdefault(j, []).append(dict(id=i, what=w, quote=q_, must=m, group=t))
+        s["drafts"] = {f"{j}|{n}": dict(b, at=a.isoformat()) for j, n, b, a in J("job_id, need_id, body, at FROM draft ORDER BY job_id, need_id")}
+        for j, d in J("job_id, day FROM work_day ORDER BY job_id, day"): s["hits"].setdefault(j, []).append(d.isoformat())
+        s["train"] = next((d.isoformat() for d, in J("started FROM training")), "")
         used = any(s.values()) or con.execute("SELECT EXISTS (SELECT 1 FROM choice_event)").fetchone()[0]
     return s if used else None
 def write(s):
@@ -78,6 +91,16 @@ def write(s):
         if "plan" in s:                                                   # a page from before the weekly plan sends none; keep what is here
             q.execute("DELETE FROM week_plan"); q.executemany("INSERT INTO week_plan VALUES (%s, %s, %s)", [(day(w), p["days"], p["place"]) for w, p in s["plan"].items()])
             q.executemany("INSERT INTO week_job VALUES (%s, %s) ON CONFLICT DO NOTHING", [(day(w), j) for w, p in s["plan"].items() for j in p["jobs"]])
+        if all(isinstance(s.get(k), dict) for k in ("cards", "asks", "mine", "drafts", "hits")):      # an older page sends none of these; keep what is here
+            for t in ("experience", "no_answer", "my_need", "draft", "work_day", "training"): q.execute(f"DELETE FROM {t}")
+            C = s["cards"].items(); q.executemany("INSERT INTO experience VALUES (%s, %s, %s, %s, %s, %s)", [(i, c["group"], c["did"], c["how"], c["result"], day(c["at"])) for i, c in C])
+            q.executemany("INSERT INTO experience_answer VALUES (%s, %s, %s, %s)", [(i, n, r["q"], r["a"]) for i, c in C for n, r in enumerate(c["raw"])])
+            q.executemany("INSERT INTO experience_need VALUES (%s, %s, %s) ON CONFLICT DO NOTHING", [(i, x, n) for i, c in C for n, x in enumerate(c["needs"])])
+            q.executemany("INSERT INTO no_answer VALUES (%s, %s, %s, %s)", [(t, a["s"], day(a["at"]), a["n"]) for t, a in s["asks"].items()])
+            q.executemany("INSERT INTO my_need VALUES (%s, %s, %s, %s, %s, %s, %s)", [(n["id"], j, i, n["what"], n["quote"], n["must"], n["group"]) for j, ns in s["mine"].items() for i, n in enumerate(ns)])
+            q.executemany("INSERT INTO draft VALUES (%s, %s, %s, %s)", [(*k.rsplit("|", 1), Jsonb({a: b for a, b in d.items() if a != "at"}), day(d["at"])) for k, d in s["drafts"].items()])
+            q.executemany("INSERT INTO work_day VALUES (%s, %s) ON CONFLICT DO NOTHING", [(j, day(d)) for j, ds in s["hits"].items() for d in ds])
+            if s.get("train"): q.execute("INSERT INTO training (started) VALUES (%s)", (day(s["train"]),))
         q.execute("DELETE FROM my_plate"); q.execute("DELETE FROM my_plate_none"); q.execute("DELETE FROM project_step")
         q.executemany("INSERT INTO my_plate VALUES (%s, %s) ON CONFLICT DO NOTHING", [(j, p) for j, ps in s["eat"].items() for p in ps]); q.executemany("INSERT INTO my_plate_none VALUES (%s)", [(j,) for j, ps in s["eat"].items() if not ps])
         q.executemany("INSERT INTO project_step VALUES (%s, %s) ON CONFLICT DO NOTHING", [(p, n) for p, ns in s["built"].items() for n in ns])
@@ -114,6 +137,15 @@ def picture(pic: str):
 def save(s: dict):
     if any(not isinstance(s.get(k), t) for k, t in SHAPE.items()) or not isinstance(s.get("plan", {}), dict): raise HTTPException(400, "not the page's state")
     write(s); return {"ok": True}
+def sort_out(t):
+    """an ad you pasted -> what it asks for, by the same rules as the daily reading. Nothing leaves this computer"""
+    plain = not any(heading(l) == "must" for l in pieces(t)); r = needs("Requirements:\n" + t if plain and len(t) < 2500 else t) or dict(needs=[], licence=[]); who = rights(t)[1]
+    row = lambda n, g: dict(what=n["what"], quote=n.get("quote") or n["what"], must=n["must"], group=g)
+    return [row(n, n["group"]) for n in r["needs"]] + [row(n, "paper") for n in r["licence"]] + ([dict(what=who[:120], quote=who, must=True, group="paper")] if who else [])
+@app.post("/api/read")
+def read_ad(b: dict):
+    if not isinstance(b.get("text"), str) or len(b["text"]) > 20000: raise HTTPException(400, "send the ad's text")
+    return sort_out(b["text"])
 @app.get("/api/reasons")
 def reasons():
     with psycopg.connect(DB) as c: return [dict(about=a, what=w, liked=l, passed=p, companies=n) for a, w, l, p, n in c.execute("SELECT * FROM reasons_so_far ORDER BY liked + passed DESC, what")]
