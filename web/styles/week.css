@@ -1,0 +1,158 @@
+/* the week */
+.days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 5px;
+}
+.days button {
+  padding: 9px 0;
+  min-height: 64px;
+  border-radius: 16px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.25;
+  position: relative;
+}
+.days b {
+  display: block;
+  font: 400 20px/1.2 var(--head);
+}
+.days .now::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  bottom: 5px;
+  width: 5px;
+  height: 5px;
+  margin-left: -2.5px;
+  border-radius: 9px;
+  background: currentColor;
+}
+select {
+  appearance: none;
+  -webkit-appearance: none;
+  cursor: pointer;
+  text-overflow: ellipsis;
+  padding-right: 40px !important;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8' fill='none' stroke='%23917f68' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1.5 1.5 6 6l4.5-4.5'/%3E%3C/svg%3E") !important;
+  background-repeat: no-repeat !important;
+  background-position: right 16px center !important;
+  background-size: 12px 8px !important;
+}
+.field,
+select,
+textarea {
+  background: var(--bg);
+  border: 1.5px solid var(--edge);
+  border-radius: 14px;
+  padding: 10px 14px;
+  width: 100%;
+  min-height: 48px;
+}
+textarea {
+  display: block;
+  min-height: 150px;
+  line-height: 1.55;
+  resize: vertical;
+  field-sizing: content;
+  max-height: 60svh;
+}
+.panel textarea + * {
+  margin-top: 12px;
+}
+.send {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.send .pick {
+  flex: 1;
+  text-align: left;
+  background: transparent !important;
+  color: var(--ink) !important;
+  border-radius: 12px;
+  padding: 12px 0 12px 38px;
+  position: relative;
+  line-height: 1.35;
+}
+.send .pick::before {
+  content: '';
+  position: absolute;
+  left: 2px;
+  top: 50%;
+  width: 24px;
+  height: 24px;
+  margin-top: -12px;
+  border: 2px solid var(--edge);
+  border-radius: 8px;
+}
+.send .pick[aria-pressed='true']::before {
+  background: var(--pick);
+  border-color: var(--pick);
+}
+.send .pick[aria-pressed='true']::after {
+  content: '';
+  position: absolute;
+  left: 11px;
+  top: 50%;
+  width: 6px;
+  height: 12px;
+  margin-top: -8px;
+  border: solid var(--on);
+  border-width: 0 2.5px 2.5px 0;
+  rotate: 42deg;
+}
+.send > button + button {
+  flex: none;
+}
+.track {
+  border-top: 1px solid var(--line);
+  padding: 18px 0;
+}
+.track:first-of-type {
+  border-top: 0;
+  padding-top: 8px;
+}
+.track:last-child {
+  padding-bottom: 0;
+}
+.track p {
+  margin: 0 0 4px;
+}
+.track .foot {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  gap: 8px;
+  margin-top: 12px;
+  align-items: center;
+}
+.track .foot button {
+  padding: 8px 14px;
+}
+.track .foot select {
+  border-radius: 99px;
+  font-weight: 600;
+}
+.track .warn .more {
+  color: var(--ink);
+  display: block;
+}
+.track .then {
+  display: block;
+  margin-top: 14px;
+  font-size: 15px;
+}
+.track .then select {
+  margin-top: 6px;
+}
+@media (max-width: 699px) {
+  .track .foot {
+    grid-template-columns: 1fr 1fr;
+  }
+  .track .foot select {
+    grid-column: 1/-1;
+  }
+  .track .foot .links {
+    text-align: center;
+  }
+}

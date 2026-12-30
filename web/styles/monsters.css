@@ -1,0 +1,172 @@
+/* monsters */
+.xp {
+  height: 14px;
+  border-radius: 99px;
+  background: var(--well);
+  overflow: hidden;
+}
+.xp i {
+  display: block;
+  height: 100%;
+  min-width: 14px;
+  border-radius: 99px;
+  background: #f8c64b;
+}
+.foe {
+  overflow: hidden;
+}
+.foe svg {
+  overflow: visible;
+}
+.foe .beast {
+  transform-box: view-box;
+  transform-origin: 200px 212px;
+  transform: translateY(var(--y)) rotate(var(--t)) scale(var(--k));
+}
+.tag.lv {
+  background: light-dark(#4a423e, #fff3e0);
+  color: light-dark(#fff8ea, #3a3330);
+}
+.art .tag.lv {
+  left: auto;
+  right: 16px;
+  background: #4a423e;
+  color: #fff8ea;
+}
+.drop {
+  margin: 4px 0 0;
+  font-weight: 600;
+}
+.panel > .foe {
+  margin: -22px -20px 16px;
+}
+.panel > .foe svg {
+  display: block;
+  width: 100%;
+  height: clamp(170px, 24svh, 250px);
+}
+.health {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  align-items: center;
+  margin: 0 0 14px;
+}
+.health i {
+  display: block;
+  width: 20px;
+  height: 20px;
+}
+.health .plate {
+  border-radius: 5px 5px 10px 10px;
+  background: light-dark(#5f8be8, #9dbcf0);
+}
+.health .heart {
+  color: light-dark(#e2585f, #ec7b80);
+}
+.health svg {
+  display: block;
+  width: 20px;
+  height: 20px;
+}
+.health .off {
+  opacity: 0.2;
+}
+.health .hearts {
+  display: flex;
+  gap: inherit;
+  flex: none;
+}
+.health .plate + .hearts {
+  margin-left: 6px;
+}
+.ring {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  margin-bottom: 12px;
+}
+.ring .foe {
+  flex: none;
+  width: 124px;
+  border-radius: 18px;
+  overflow: hidden;
+}
+.ring .foe svg {
+  display: block;
+  width: 124px;
+  height: 92px;
+}
+.ring .health {
+  margin: 8px 0 0;
+  gap: 4px;
+}
+.ring .health i,
+.ring .health svg {
+  width: 15px;
+  height: 15px;
+}
+.purse {
+  font-weight: 600;
+  margin: 10px 0 0 !important;
+}
+.rain {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+.rain i {
+  position: absolute;
+  top: -24px;
+  width: 20px;
+  height: 20px;
+  border-radius: 99px;
+  background: #f8c64b;
+  box-shadow: inset -3px -3px 0 #d9a033;
+  opacity: 0;
+}
+@media (min-width: 700px) {
+  .panel > .foe {
+    margin: -28px -30px 20px;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .foe .beast {
+    animation: breathe 3.2s ease-in-out infinite;
+  }
+  .foe.ouch .beast {
+    animation: ouch 0.42s var(--ease);
+  }
+  .rain i {
+    animation: fall 1s ease-in var(--d) both;
+  }
+  @keyframes breathe {
+    50% {
+      transform: translateY(var(--y)) rotate(var(--t))
+        scale(calc(var(--k) * 1.015), calc(var(--k) * 0.975));
+    }
+  }
+  @keyframes ouch {
+    25% {
+      transform: translate(12px, var(--y)) rotate(7deg)
+        scale(calc(var(--k) * 1.06), calc(var(--k) * 0.88));
+    }
+    60% {
+      transform: translate(-8px, var(--y)) rotate(-4deg) scale(var(--k));
+    }
+  }
+  @keyframes fall {
+    0% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    85% {
+      opacity: 1;
+    }
+    100% {
+      opacity: 0;
+      transform: translateY(270px);
+    }
+  }
+}

@@ -19,6 +19,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(ROOT))
 from needs import needs, heading, pieces
 from extract import rights
+from webpage import read_data
 
 sys.path.insert(0, str(HERE))
 from papers import api
@@ -55,14 +56,9 @@ def ensure():
     con.close()
 
 
-def facts(page):
-    i = page.index("const D=") + 8
-    return json.JSONDecoder().raw_decode(page, i)[0]
-
-
 def load(page):
     """today's page -> company, job, job_tag. Run twice, nothing doubles. What left the page is marked, not deleted."""
-    d = facts(page)
+    d = read_data(page)
     now = today()
     C = d["companies"]
     J = [(c["id"], r) for c in C for r in c["roles"]]
@@ -369,7 +365,7 @@ def page(site=False):
         return (ROOT / "site" / "index.html").read_text()
     try:
         t = urlopen(PAGE, timeout=20).read().decode()
-        n = sum(len(c["roles"]) for c in facts(t)["companies"])
+        n = sum(len(c["roles"]) for c in read_data(t)["companies"])
         if n < 50:
             raise ValueError(f"only {n} jobs")  # a broken page never replaces a good one
         KEPT.parent.mkdir(exist_ok=True)

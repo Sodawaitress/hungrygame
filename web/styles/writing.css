@@ -1,0 +1,277 @@
+/* cards of what you have done, and the writing */
+.need {
+  border-top: 1px solid var(--line);
+  padding: 14px 0;
+  margin: 0;
+  list-style: none;
+}
+.need:first-child {
+  border-top: 0;
+}
+.need p {
+  margin: 0 0 8px;
+}
+.need .do {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.did {
+  display: block;
+  width: 100%;
+  text-align: left;
+  border-radius: 16px;
+  font-weight: 500;
+  padding: 12px 16px;
+  margin-bottom: 8px;
+  line-height: 1.4;
+}
+.said {
+  border-left: 4px solid var(--line);
+  padding-left: 14px;
+  color: var(--soft);
+  font-size: 15px;
+  margin: 0 0 16px;
+  overflow-wrap: anywhere;
+}
+.said b {
+  display: block;
+  color: var(--ink);
+  font-weight: 600;
+}
+.panel .ask {
+  font-size: 31px;
+  line-height: 1.1;
+  margin: 0 0 18px;
+}
+.go {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+.go .main {
+  flex: 1 1 100%;
+}
+.text {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+h2.text {
+  font-size: 22px;
+  line-height: 1.35;
+  letter-spacing: 0;
+  text-wrap: wrap;
+}
+blockquote {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.6;
+}
+mark {
+  background: light-dark(#fbe39d, #6a5320);
+  color: inherit;
+  border-radius: 4px;
+  padding: 1px 2px;
+}
+sup {
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 0;
+}
+.key {
+  list-style: none;
+  padding: 0;
+  margin: 14px 0 0;
+  font-size: 15px;
+}
+.key b {
+  display: inline-block;
+  width: 20px;
+}
+del {
+  color: var(--soft);
+  text-decoration-thickness: 1.5px;
+}
+ins {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-decoration-color: var(--link);
+  text-underline-offset: 4px;
+}
+.two {
+  display: grid;
+  gap: 14px;
+}
+.two .panel + .panel {
+  margin-top: 0;
+}
+@media (min-width: 700px) {
+  header {
+    max-width: 1072px;
+    padding-top: 22px;
+    padding-bottom: 18px;
+  }
+  h1 {
+    font-size: 26px;
+  }
+  main {
+    padding-bottom: 64px;
+  }
+  body[data-p='home'] main,
+  body[data-p='co'] main,
+  body[data-p='role'] main,
+  body[data-p='me'] main,
+  body[data-p='week'] main,
+  body[data-p='chase'] main,
+  body[data-p='market'] main,
+  body[data-p='write']:has(.two .panel + .panel) main {
+    max-width: 1072px;
+  }
+  body[data-p='build'] main,
+  body[data-p='ask'] main,
+  body[data-p='write'] main,
+  body[data-p='card'] main,
+  body[data-p='paper'] main {
+    max-width: 760px;
+  }
+  .in {
+    padding: 28px 30px 32px;
+  }
+  .ask {
+    font-size: clamp(48px, 6vw, 68px);
+    margin: 26px 0 30px;
+  }
+  .menu {
+    gap: 14px;
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .menu button {
+    font-size: clamp(22px, 2.6vw, 30px);
+    padding: 20px 22px;
+  }
+  .menu button:last-child {
+    aspect-ratio: auto;
+    height: 230px;
+  }
+  .menu button:last-child > svg {
+    display: none;
+  }
+  .menu .wide {
+    display: block;
+  }
+  .menu .wide svg {
+    overflow: visible;
+    left: auto;
+    right: 3%;
+    width: auto;
+    height: 96%;
+  }
+  .go .main {
+    flex: 0 1 auto;
+    min-width: 220px;
+  }
+  .bar {
+    max-width: 520px;
+    margin-inline: auto;
+  }
+  .why {
+    margin: 6px 0 24px;
+  }
+}
+@media (min-width: 900px) {
+  .split {
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+    gap: 18px;
+    align-items: start;
+  }
+  .split.read {
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  }
+  .split.stack > * + * {
+    margin-top: 0;
+  }
+  .mk.wide {
+    columns: 2;
+    column-gap: 48px;
+  }
+  .mk.wide li {
+    break-inside: avoid;
+    border-top: 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .two {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  #m.in-view > * {
+    animation: up 0.32s var(--ease) backwards;
+  }
+  @keyframes up {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+  }
+  .swipe.gone {
+    transition:
+      transform 0.2s ease-in,
+      opacity 0.2s;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+.star {
+  background: #f8c64b !important;
+  color: var(--on) !important;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+.star svg,
+.name svg {
+  width: 20px;
+  height: 20px;
+  flex: none;
+}
+.name svg {
+  color: #d99a1c;
+  vertical-align: -4px;
+  margin-right: 6px;
+}
+.acts .star {
+  grid-column: 1/-1;
+}
+.star + h2,
+.star + h3 {
+  margin-top: 18px;
+}
+.case .said span {
+  display: block;
+}
+.case .said span + span {
+  margin-top: 6px;
+}
+.case > p {
+  margin: 0 0 6px;
+}
+.case h3 {
+  margin-top: 4px;
+}
+textarea.gap {
+  display: block;
+  width: 100%;
+  min-height: 46px;
+  padding: 10px 14px;
+  margin: 0 0 10px;
+  resize: none;
+  overflow: hidden;
+  font: inherit;
+}

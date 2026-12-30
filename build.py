@@ -12,6 +12,7 @@ from moves import read, replay
 from casual import open_now
 from needs import needs, named
 from about import who
+from webpage import join_page
 
 HOSTED = re.compile(
     r"smartrecruiters|ashbyhq|applynow|qjumpers|staffcv|careercentre|icims|jobs\.govt\.nz|myworkday|lever\.co|greenhouse",
@@ -343,25 +344,22 @@ days = [
     if json.loads(l)["day"] != day
 ]
 (DATA / "menu.jsonl").write_text("\n".join(days + [json.dumps(dict(day=day, **count))]) + "\n")
-data = json.dumps(
-    dict(
-        day=day,
-        have=HAVE,
-        kind=KIND,
-        companies=out,
-        legacy=legacy,
-        closed=closed,
-        market=market,
-        inz=INZ_CHECKED,
-        projects=PROJECTS,
-        low=[k for k in count if k != "champignon" and count[k] < LOW],
-    ),
-    ensure_ascii=False,
-).replace("<", "\\u003c")
+data = dict(
+    day=day,
+    have=HAVE,
+    kind=KIND,
+    companies=out,
+    legacy=legacy,
+    closed=closed,
+    market=market,
+    inz=INZ_CHECKED,
+    projects=PROJECTS,
+    low=[k for k in count if k != "champignon" and count[k] < LOW],
+)
 (ROOT / "site").mkdir(exist_ok=True)
 [shutil.copy(ROOT / "projects" / p["pic"], ROOT / "site" / p["pic"]) for p in PROJECTS]
 tmp = ROOT / "site/index.tmp"
-tmp.write_text((ROOT / "template.html").read_text().replace("/*DATA*/null", data))
+tmp.write_text(join_page(data))
 tmp.replace(ROOT / "site/index.html")
 (DATA / "asks.json").write_text(json.dumps(asks, ensure_ascii=False, indent=1, sort_keys=True))
 (DATA / "written.json").write_text(

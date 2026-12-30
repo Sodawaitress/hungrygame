@@ -1,0 +1,52 @@
+/* project guide */
+.shot {
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+  border: 1px solid var(--line);
+  margin: 14px 0 8px;
+  display: block;
+}
+.pair,
+.todo {
+  list-style: none;
+  padding: 0;
+}
+.pair li,
+.todo li {
+  border-top: 1px solid var(--line);
+  padding: 12px 0;
+  margin: 0;
+}
+.pair li:first-child,
+.todo li:first-child {
+  border-top: 0;
+}
+.pair b,
+.pair small,
+.todo b {
+  display: block;
+  font-weight: 600;
+}
+.pair small {
+  font-size: 15px;
+  color: var(--soft);
+  font-weight: 400;
+}
+.todo li {
+  padding: 18px 0;
+}
+.todo button {
+  margin-top: 2px;
+}
+pre {
+  overflow-x: auto;
+  background: var(--bg);
+  border-radius: 16px;
+  padding: 16px;
+  font:
+    13px/1.6 ui-monospace,
+    Menlo,
+    monospace;
+  margin: 8px 0;
+}

@@ -1,0 +1,133 @@
+/* the deck: the paper under the card is the colour of the next one */
+.pile {
+  position: relative;
+  margin: 2px 0 18px;
+}
+.pile > i {
+  position: absolute;
+  inset: 14px 6px -9px;
+  border-radius: 26px;
+  rotate: 1.6deg;
+}
+.swipe {
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+  cursor: grab;
+  position: relative;
+  box-shadow: 0 1px 0 var(--line);
+}
+.swipe .art svg {
+  height: clamp(180px, 28svh, 290px);
+}
+.art {
+  position: relative;
+}
+.art .tag {
+  position: absolute;
+  left: 16px;
+  bottom: 14px;
+  margin: 0;
+  background: var(--card);
+}
+.art .tag.hot {
+  background: var(--card);
+}
+.swipe h2 {
+  font-size: 29px;
+}
+.swipe .in {
+  min-height: 190px;
+}
+.swipe .in p:last-child {
+  margin-bottom: 0;
+}
+.stamp {
+  position: absolute;
+  z-index: 1;
+  top: 22px;
+  font: 400 30px/1.2 var(--head);
+  padding: 6px 20px;
+  border-radius: 99px;
+  opacity: 0;
+  pointer-events: none;
+}
+.yes {
+  left: 18px;
+  background: var(--go);
+  color: var(--on);
+  rotate: -7deg;
+}
+.no {
+  right: 18px;
+  background: #f4b09a;
+  color: var(--on);
+  rotate: 7deg;
+}
+.acts {
+  display: grid;
+  grid-template-columns: 1fr 1.7fr;
+  gap: 10px;
+}
+.acts button {
+  min-height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: var(--card);
+}
+.acts .main {
+  background: var(--go);
+}
+.acts svg {
+  width: 20px;
+  height: 20px;
+  flex: none;
+}
+.why {
+  margin: 22px 0;
+}
+.why .name {
+  margin: 0 0 10px;
+}
+.why .chips button {
+  background: var(--card);
+}
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.chips button {
+  text-align: left;
+  padding: 6px 15px 8px;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+}
+[aria-pressed='true'] {
+  background: var(--pick) !important;
+  color: var(--on) !important;
+}
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 10px;
+}
+.tags:empty {
+  display: none;
+}
+.tag {
+  display: inline-block;
+  background: var(--well);
+  border-radius: 99px;
+  padding: 2px 11px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.tag.hot {
+  background: var(--hotwell);
+  color: var(--hot);
+}

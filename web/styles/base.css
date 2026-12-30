@@ -1,0 +1,190 @@
+/* colour: every colour here is one the pictures use. Cream is the mushroom, brown is a monster's mouth, sage a monster, yellow the chips, blue the chicken, lilac the combo. Buttons are cut paper too: flat, with a darker lower edge. No black, no grey. Raspberry only ever means time or a limit. */
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#f8f0e0, #231f1d);
+  --card: light-dark(#fffcf5, #302a27);
+  --well: light-dark(#f2e6d0, #453d38);
+  --line: light-dark(#e8dcc6, #4a423e);
+  --edge: light-dark(#917f68, #a39486);
+  --ink: light-dark(#3a3330, #fff3e0);
+  --soft: light-dark(#675b52, #cbbeb0);
+  --on: #3a3330;
+  --go: #82b396;
+  --pick: #b4cdeb;
+  --sun: #f9d978;
+  --lilac: #d0c3ea;
+  --link: light-dark(#5f9a78, #82b396);
+  --hot: light-dark(#ab2f4b, #f7a3b4);
+  --hotwell: light-dark(#fbdfe2, #55292f);
+  --rim: light-dark(rgb(74 48 30/0.13), rgb(30 18 10/0.24));
+  --cut: inset 0 -4px 0 var(--rim);
+  --lift: 0 8px 22px light-dark(rgb(74 48 30/0.2), rgb(0 0 0/0.45));
+  --head: 'Young Serif', Georgia, serif;
+  --bar: 0px;
+  --ease: cubic-bezier(0.2, 0.8, 0.3, 1);
+}
+:root[data-theme='light'] {
+  color-scheme: light;
+}
+:root[data-theme='dark'] {
+  color-scheme: dark;
+}
+* {
+  box-sizing: border-box;
+  min-width: 0;
+}
+html {
+  scroll-padding: 20px 0 calc(var(--bar) + 84px);
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font:
+    16px/1.55 Figtree,
+    system-ui,
+    sans-serif;
+  overflow-x: clip;
+  -webkit-tap-highlight-color: transparent;
+}
+header,
+main {
+  max-width: 560px;
+  margin: auto;
+  padding: 0 16px;
+}
+main {
+  padding-bottom: 40px;
+}
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-top: 16px;
+  padding-bottom: 12px;
+}
+h1,
+h2,
+h3 {
+  font-family: var(--head);
+  font-weight: 400;
+  text-wrap: balance;
+  overflow-wrap: break-word;
+}
+h1 {
+  font-size: 22px;
+  margin: 0;
+  line-height: 1.1;
+}
+h2 {
+  font-size: 27px;
+  line-height: 1.16;
+  letter-spacing: -0.01em;
+  margin: 0 0 10px;
+}
+h2:focus {
+  outline: 0;
+}
+h3 {
+  font-size: 19px;
+  line-height: 1.3;
+  margin: 28px 0 8px;
+}
+p {
+  margin: 0 0 10px;
+}
+ul {
+  margin: 0;
+  padding-left: 1.15em;
+}
+li {
+  margin: 5px 0;
+}
+svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+small {
+  font-size: 14px;
+}
+button,
+select,
+input,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+button,
+a.btn {
+  font-weight: 600;
+  min-height: 44px;
+  border: 0;
+  border-radius: 99px;
+  padding: 8px 18px;
+  background: var(--well);
+  color: inherit;
+  cursor: pointer;
+  text-align: center;
+  text-decoration: none;
+  box-shadow: var(--cut);
+  transition:
+    transform 0.15s var(--ease),
+    box-shadow 0.15s;
+}
+::selection {
+  background: var(--sun);
+  color: var(--on);
+}
+button:active {
+  transform: translateY(2px);
+  --cut: inset 0 -2px 0 var(--rim);
+}
+button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 2px;
+}
+.big,
+button.main {
+  background: var(--go);
+  color: var(--on);
+  min-height: 52px;
+}
+.big {
+  display: block;
+  width: 100%;
+  margin-top: 18px;
+}
+a.big {
+  padding-top: 14px;
+}
+@media (hover: hover) {
+  button:not(:disabled):hover,
+  a.btn:hover {
+    --cut: inset 0 -6px 0 var(--rim);
+  }
+  nav button:hover,
+  .back:hover {
+    background: var(--well);
+  }
+}
+nav button,
+.back,
+.rows .row,
+.send .pick,
+.menu button,
+.kept .shape + button,
+.hunt [aria-label='I stop looking'],
+.jar .do button,
+.say button,
+.heard button,
+.did,
+.shape,
+.fact {
+  box-shadow: none !important;
+}

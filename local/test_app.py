@@ -21,7 +21,7 @@ def one(s, *a):
 
 def page(n, gone=()):
     return (
-        "const D="
+        '<script type="application/json" id="data">'
         + json.dumps(
             dict(
                 companies=[
@@ -50,7 +50,7 @@ def page(n, gone=()):
                 ]
             )
         )
-        + ",x"
+        + "</script>"
     )
 
 

@@ -1,0 +1,135 @@
+/* lists */
+.rows {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.rows > li {
+  border-top: 1px solid var(--line);
+  margin: 0;
+}
+.rows > li:first-child {
+  border-top: 0;
+}
+.rows small {
+  display: block;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 1.4;
+  color: var(--soft);
+}
+.rows .row {
+  display: block;
+  width: 100%;
+  text-align: left;
+  background: transparent !important;
+  border-radius: 12px;
+  padding: 13px 26px 13px 0;
+  position: relative;
+  line-height: 1.35;
+}
+.rows .row::after {
+  content: '';
+  position: absolute;
+  right: 4px;
+  top: 50%;
+  width: 8px;
+  height: 8px;
+  border: solid var(--edge);
+  border-width: 2px 2px 0 0;
+  transform: translateY(-50%) rotate(45deg);
+  transition: right 0.2s var(--ease);
+}
+.rows .row:active {
+  transform: none;
+}
+.rows .tags {
+  margin-top: 7px;
+}
+@media (hover: hover) {
+  .rows .row:hover::after {
+    right: 0;
+  }
+}
+.more {
+  width: 100%;
+  margin-top: 10px;
+}
+.facts {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 7px 18px;
+  margin: 16px 0;
+}
+.facts dt {
+  color: var(--soft);
+}
+.facts dd {
+  margin: 0;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+.eat {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 16px 0;
+}
+.eat button {
+  padding: 6px 14px 8px 8px;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+.bar {
+  position: sticky;
+  z-index: 2;
+  bottom: calc(var(--bar) + 12px);
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+  margin-top: 16px;
+}
+.bar.two-up {
+  grid-template-columns: 1.5fr 1fr;
+}
+.bar button {
+  min-height: 54px;
+  box-shadow: var(--cut), var(--lift);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.bar #like[aria-pressed='true'] {
+  background: var(--card) !important;
+  color: var(--ink) !important;
+  border: 3px solid var(--go);
+}
+.next {
+  background: var(--lilac) !important;
+  color: var(--on);
+}
+.next small {
+  font-weight: 400;
+  font-size: 15px;
+}
+.today {
+  display: block;
+  width: 100%;
+  text-align: left;
+  border-radius: 20px;
+  padding: 14px 20px;
+  margin-bottom: 14px;
+  background: var(--sun) !important;
+  color: var(--on);
+}
+.today small {
+  display: block;
+  font-weight: 400;
+  font-size: 15px;
+}
+.gain {
+  margin: 12px 0 0;
+  font-size: 15px;
+}

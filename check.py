@@ -3,6 +3,7 @@ check.py --health  is anything quietly going stale? non-zero makes GitHub email 
 
 import datetime as dt, json, re, shutil, subprocess, sys, tempfile
 from fetch import DATA, ROOT, today
+from webpage import read_data
 
 D = dt.date.fromisoformat
 day = today()
@@ -74,7 +75,7 @@ if "--health" in sys.argv:
 else:
     page = (ROOT / "site/index.html").read_text()
     js = re.search(r"<script>(.*)</script>", page, re.S)[1]
-    d = json.JSONDecoder().raw_decode(js, js.index("const D=") + 8)[0]
+    d = read_data(page)
     roles = [r for c in d["companies"] for r in c["roles"]]
     ids = [r["id"] for r in roles]
     need(d["day"] == day, f"page is dated {d['day']}, today is {day}")

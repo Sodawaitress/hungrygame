@@ -1,0 +1,606 @@
+/* my papers */
+.part {
+  padding: 26px 0 30px;
+}
+.part ol {
+  margin: 0 0 14px;
+  padding-left: 1.3em;
+}
+.part textarea {
+  min-height: 220px;
+  max-height: none;
+}
+.part .said span {
+  display: block;
+}
+.say {
+  margin: 0 0 22px;
+}
+.say blockquote {
+  font: 500 clamp(24px, 3.4vw, 34px)/1.28 var(--head);
+  text-wrap: balance;
+}
+.say blockquote button {
+  all: unset;
+  cursor: pointer;
+  border-radius: 6px;
+}
+.say blockquote button[aria-pressed='true'] {
+  background: #c3d9a8;
+  color: #3a3330;
+}
+.say blockquote button:focus-visible {
+  outline: 2px solid var(--ink);
+}
+.say figcaption {
+  margin-top: 8px;
+  font-size: 15px;
+}
+.say .do {
+  align-items: center;
+}
+.forage .do {
+  flex-wrap: wrap;
+  align-items: center;
+}
+.hunt {
+  background: var(--bg);
+  border-radius: 20px;
+  padding: 16px 18px 18px;
+  margin-top: 12px;
+}
+.hunt h4 {
+  font: 600 24px/1.2 var(--head);
+  margin: 0;
+  flex: 1;
+}
+.hunt .true {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 8px 0 12px;
+}
+.hunt [aria-label='I stop looking'],
+.jar .do button {
+  background: transparent;
+  width: 44px;
+  padding: 0;
+  display: grid;
+  place-items: center;
+}
+.hunt svg,
+.jar svg {
+  width: 18px;
+  height: 18px;
+}
+.fact[aria-pressed='true'],
+.heard button[aria-pressed='true'] {
+  background: #c3d9a8 !important;
+  color: #3a3330 !important;
+}
+.pair {
+  margin: 0 0 6px;
+  font-size: 16px;
+}
+.hunt > .field {
+  margin: 8px 0 0;
+}
+.mouths + .field {
+  margin-bottom: 12px;
+}
+.mine {
+  font: 400 20px/1.6 var(--head);
+  margin: 14px 0 10px;
+  overflow-wrap: anywhere;
+}
+.try {
+  font: inherit;
+  color: inherit;
+  background: var(--card);
+  border: 0;
+  border-bottom: 3px solid #c3d9a8;
+  border-radius: 6px 6px 0 0;
+  padding: 0 6px;
+  margin: 0 6px;
+  max-width: 100%;
+}
+.mouths {
+  margin: 14px 0;
+}
+.mouths .voice {
+  background: var(--card);
+}
+.heard button {
+  display: block;
+  width: 100%;
+  text-align: left;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  border-radius: 12px;
+  padding: 10px 12px;
+  background: var(--bg);
+  overflow-wrap: anywhere;
+  height: auto;
+}
+.heard .meta {
+  margin: 4px 12px 12px;
+  font-size: 14px;
+}
+.food .fact {
+  background: #c3d9a8;
+  color: #3a3330;
+}
+.jar .do {
+  align-items: center;
+}
+.jar h3 {
+  margin: 0;
+  flex: 1;
+}
+.drill {
+  border-left: 3px solid var(--edge);
+  padding: 2px 0 2px 16px;
+  margin: 0 0 16px;
+}
+.drill p {
+  margin: 0 0 4px;
+}
+.drill .do,
+.part textarea + .do {
+  align-items: center;
+}
+.voices {
+  margin-top: 18px;
+}
+.voices summary {
+  cursor: pointer;
+  padding: 10px 0;
+  font-weight: 600;
+  color: var(--soft);
+}
+.voices .true {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 4px 0 14px;
+}
+.fact {
+  font-weight: 500;
+  font-size: 15px;
+  border-radius: 12px;
+  padding: 6px 12px;
+  text-align: left;
+  cursor: grab;
+}
+.kept {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  margin-bottom: 8px;
+}
+.shape {
+  flex: 1;
+  font: 400 17px/1.4 var(--head);
+  text-align: left;
+  border-radius: 14px;
+  padding: 12px 16px;
+  cursor: grab;
+  overflow-wrap: anywhere;
+}
+.kept .shape + button {
+  flex: none;
+  background: transparent;
+  padding: 0;
+  width: 44px;
+  display: grid;
+  place-items: center;
+}
+.kept svg {
+  width: 18px;
+  height: 18px;
+}
+.voices .field {
+  margin-bottom: 14px;
+}
+.voice {
+  background: var(--bg);
+  border-radius: 16px;
+  padding: 16px 18px;
+}
+.voice + .voice {
+  margin-top: 10px;
+}
+.voice .meta {
+  margin-bottom: 8px;
+}
+.voice .btn {
+  background: var(--card);
+  display: inline-flex;
+  align-items: center;
+}
+.voice.own {
+  background: #c3d9a8;
+  color: #3a3330;
+  margin-bottom: 10px;
+}
+.note {
+  border: 1.5px solid var(--edge);
+  border-radius: 16px;
+  padding: 14px 16px;
+  margin-top: 10px;
+}
+textarea.long {
+  min-height: 60svh;
+  max-height: none;
+  font-size: 15px;
+}
+.doc {
+  overflow-wrap: anywhere;
+}
+.doc h1 {
+  font-size: 27px;
+  margin-bottom: 8px;
+}
+.doc h2 {
+  font-size: 21px;
+  margin: 24px 0 8px;
+}
+.doc .muted {
+  color: var(--soft);
+}
+.doc table {
+  border-collapse: collapse;
+  width: 100%;
+}
+.doc td,
+.doc th {
+  border-top: 1px solid var(--line);
+  padding: 8px 10px 8px 0;
+  text-align: left;
+  vertical-align: top;
+}
+.doc a {
+  color: var(--ink);
+  text-decoration-thickness: 2.5px;
+  text-decoration-color: var(--link);
+}
+.panel#land > .foe {
+  margin: 0;
+}
+#land .foe svg {
+  display: block;
+  width: 100%;
+  height: clamp(110px, 16svh, 230px);
+}
+.places {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 16px;
+}
+.places button {
+  border-radius: 22px;
+  padding: 12px 14px 16px;
+  color: #3a3330;
+  text-align: left;
+  font: 400 clamp(16px, 4.6vw, 20px)/1.2 var(--head);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.places button:nth-child(4n + 2),
+.places button:nth-child(4n + 3) {
+  border-radius: 22px 22px 60px 22px;
+}
+.places small {
+  font:
+    600 14px/1.3 Figtree,
+    sans-serif;
+}
+.spot {
+  display: block;
+  width: 80px;
+  flex: none;
+}
+@media (min-width: 900px) {
+  .places .spot {
+    width: 120px;
+  }
+}
+.places .spot {
+  filter: grayscale(1);
+  opacity: 0.5;
+  transition:
+    filter 0.5s,
+    opacity 0.5s;
+}
+.places .been .spot {
+  filter: none;
+  opacity: 1;
+}
+.layers button {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  border-radius: 0;
+  padding: 16px 20px;
+  min-height: 76px;
+  color: #3a3330;
+  text-align: left;
+  font: 400 20px/1.2 var(--head);
+}
+.layers button:active {
+  transform: none;
+}
+.layers small {
+  display: block;
+  font:
+    500 15px/1.4 Figtree,
+    sans-serif;
+}
+.got {
+  display: flex;
+  flex: none;
+  gap: 2px;
+}
+.got > span {
+  width: 30px;
+}
+.here .got {
+  gap: 6px;
+  margin-top: 14px;
+}
+.here .got button {
+  background: transparent !important;
+  width: 48px;
+  height: 48px;
+  padding: 4px;
+  border-radius: 14px;
+}
+.here .got button[aria-current='true'] {
+  background: rgb(255 255 255/0.5) !important;
+}
+.here .clue {
+  font: 400 22px/1.3 var(--head);
+  margin-top: 14px;
+}
+.profile {
+  display: grid;
+  gap: 10px;
+  margin-top: 14px;
+}
+.profile button {
+  border-radius: 22px;
+  padding: 16px 18px;
+  text-align: left;
+}
+.profile .been {
+  color: #3a3330;
+}
+.profile small {
+  font-size: 16px;
+}
+.profile .been span {
+  display: block;
+  font: 400 24px/1.3 var(--head);
+  margin-top: 6px;
+  overflow-wrap: anywhere;
+}
+.mine2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+.mine2 button {
+  border-radius: 24px;
+  padding: 16px;
+  color: #3a3330;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 18px;
+  text-align: left;
+  font: 400 21px/1.15 var(--head);
+  min-height: 140px;
+}
+.mine2 .digs {
+  background: #f9d978 !important;
+}
+.mine2 .meets {
+  background: #f7cbdb !important;
+}
+.mine2 button > span + span {
+  width: 64px;
+  align-self: flex-end;
+}
+.thing,
+.here .got button,
+.layers button,
+.found [aria-label='I close it'],
+.hunt [aria-label='I stop looking'],
+.jar .do button,
+.kept .shape + button {
+  box-shadow: none;
+}
+.letter p {
+  font: 400 18px/1.65 var(--head);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.here {
+  color: #3a3330;
+}
+.here .top {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+.here .spot {
+  width: 84px;
+  margin-top: -6px;
+}
+.ground {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(54px, 1fr));
+  gap: 4px;
+  margin: 14px 0 6px;
+}
+.thing {
+  background: transparent !important;
+  padding: 0;
+  width: 48px;
+  height: 48px;
+  justify-self: center;
+  border-radius: 16px;
+}
+.thing svg {
+  width: 44px;
+  height: 44px;
+  margin: auto;
+}
+.thing.gone {
+  visibility: hidden;
+}
+.thing:focus-visible {
+  outline-color: #3a3330;
+}
+.every {
+  background: rgb(255 255 255/0.5) !important;
+  color: #3a3330;
+  margin-top: 8px;
+  font-size: 15px;
+}
+.away {
+  display: none !important;
+}
+.desk ol {
+  margin: 0 0 14px;
+  padding-left: 1.3em;
+}
+.desk textarea {
+  min-height: 200px;
+  max-height: none;
+}
+.desk .drill {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  flex: 1;
+}
+.desk textarea + .do {
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+.found:focus {
+  outline: 0;
+}
+.found:not(:empty) {
+  background: var(--bg);
+  border-radius: 18px;
+  padding: 14px 16px 16px;
+  margin-bottom: 18px;
+}
+.place .do {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.found .do .name {
+  flex: 1;
+}
+.found .do > span {
+  width: 34px;
+  flex: none;
+}
+.found [aria-label='I close it'] {
+  background: transparent;
+  width: 44px;
+  padding: 0;
+  display: grid;
+  place-items: center;
+}
+.found [aria-label='I close it'] svg {
+  width: 18px;
+}
+.found .text {
+  font: 400 19px/1.45 var(--head);
+  margin: 8px 0 12px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.found .field {
+  margin: 8px 0 12px;
+}
+.pocket:not(:empty) {
+  margin-top: 18px;
+}
+.pocket .true {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 8px 0 12px;
+}
+.pocket .fact {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.pocket .fact > span {
+  width: 22px;
+  flex: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .thing {
+    transition: transform 0.2s var(--ease);
+  }
+  @media (hover: hover) {
+    .thing:hover {
+      transform: translateY(-5px);
+    }
+  }
+  .found:not(:empty) {
+    animation: pick 0.28s var(--ease);
+  }
+  @keyframes pick {
+    from {
+      transform: translateY(10px) scale(0.97);
+      opacity: 0;
+    }
+  }
+}
+@media (min-width: 900px) {
+  .place {
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    gap: 14px;
+    align-items: start;
+  }
+  .place .panel + .panel {
+    margin-top: 0;
+  }
+  .here {
+    min-height: 420px;
+  }
+  .here .spot {
+    width: 130px;
+  }
+  .ground {
+    grid-template-columns: repeat(auto-fill, minmax(72px, 1fr));
+    gap: 18px 4px;
+    margin-top: 40px;
+  }
+  .thing {
+    width: 60px;
+    height: 60px;
+  }
+  .thing svg {
+    width: 56px;
+    height: 56px;
+  }
+}
