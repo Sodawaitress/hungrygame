@@ -7,6 +7,7 @@ from concurrent.futures import ThreadPoolExecutor
 import requests
 from fetch import DATA, today
 from extract import rights, text
+from needs import needs, RULES
 H = {"User-Agent": "Mozilla/5.0 (compatible; daily job page)"}
 SKILLED = re.compile(r"\b(manager|management|supervisor|senior|lead(er|ing)?|2ic|chef|engineer|electrician|mechanic|technician|director|head|nurse|foreman|auditor|accountant|experienced|qualified|certified|specialist|marketing|developer|teacher|operator|driver|winemaker|viticulturist|agronomist|partner|administrator|carpenter|hammerhand|builder|scaffold(er|ing)?|skilled|electrical|commis|legal|accounts?|finance|caregiver|healthcare)s?\b|\btrades?(people|person)", re.I)
 NOJOB = re.compile(r"for accommodation|accommodation for work|volunteer|expressions? of interest|\bEOI\b|\bRSE\b", re.I)     # no wage, no opening yet, or closed to the public
@@ -20,12 +21,15 @@ def posting(t):
         except ValueError: continue
         for x in d if isinstance(d, list) else d.get("@graph", [d]):
             if isinstance(x, dict) and x.get("@type") == "JobPosting": return x
+def lined(t):
+    """the ad itself with its lines kept, without the site's menus and the cut-off summary"""
+    b = text(re.sub(r"<!--.*?-->|<(script|style|select).*?</\1>", "", t, flags=re.S)); b = re.sub(r"\n[ \t]+", "\n", b); m = re.search(r"\nJob Description\n(.*?)(?=\nKeyskills\n|\n ?Similar Jobs|$)", b, re.S); return m[1].strip() if m else ""
 def shown(t, m):
     """seasonaljobs pages without JobPosting data: title, employer, place, experience and pay lines -> the same shape"""
     s = re.sub(r"\s+", " ", html.unescape(re.sub(r"<(script|style|select).*?</\1>|<[^>]+>", " ", t, flags=re.S))); h = re.search(r"<title>\s*(.*?)\s*/\s*Seasonal Jobs", t, re.S)
     g = h and re.search(r"Job Details (?:--> )?" + re.escape(re.sub(r"\s+", " ", html.unescape(h[1]))) + r"\s+(.{2,90}?) • (.{2,120}?) Experience (?:--> )?(.{0,60}?) Salary (?:--> )?(.{0,160}?) Posted:(.*)", s)
     if not g: return None
-    return {"@type": "JobPosting", "title": html.unescape(h[1]), "hiringOrganization": g[1], "jobLocation": {"address": {"addressLocality": next((p.strip() for p in g[2].split(",")[:-1] if not re.search(r"\d|^\s*mobile", p, re.I)), ""), "addressCountry": g[2].split(",")[-1].strip()}}, "datePosted": m[:10], "experienceRequirements": g[3], "description": g[5], "pay": g[4]}
+    return {"@type": "JobPosting", "title": html.unescape(h[1]), "hiringOrganization": g[1], "jobLocation": {"address": {"addressLocality": next((p.strip() for p in g[2].split(",")[:-1] if not re.search(r"\d|^\s*mobile", p, re.I)), ""), "addressCountry": g[2].split(",")[-1].strip()}}, "datePosted": m[:10], "experienceRequirements": g[3], "description": g[5], "lined": lined(t), "pay": g[4]}
 def hourly(s):
     n = [float(x) for x in re.findall(r"\$? ?(\d\d(?:\.\d{1,2})?)(?![\d%,])", str(s or "")) if 23 <= float(x) <= 60]; return f"${min(n):.2f} an hour".replace(".00", "") if n else ""
 def clean(s): return re.sub(r"\s+", " ", re.sub(r"[|!$*]{1,}", " ", html.unescape(html.unescape(str(s or ""))))).strip(" -–,")
@@ -40,7 +44,7 @@ def row(x, url):
     asks = re.search(r"\d\+? ?(years?|yrs?)", str(x.get("experienceRequirements") or ""), re.I)
     marks, q = rights(text(x.get("description")) + "\n" + str(x.get("experienceRequirements") or ""))
     if not t or NOJOB.search(t) or (land and not re.search(r"NZ|New Zealand", land, re.I)): return None
-    return dict(title=t, employer=clean(org.get("name") if isinstance(org, dict) else org) or "Employer named in the ad", city=c, url=url, posted=str(x.get("datePosted") or "")[:10], until=str(x.get("validThrough") or "")[:10], pay=hourly(x.get("pay")), flags=(["skill"] if SKILLED.search(t) or (asks and not free) else ["noexp"] if free else []) + marks, who=q)
+    return dict(title=t, employer=clean(org.get("name") if isinstance(org, dict) else org) or "Employer named in the ad", city=c, url=url, posted=str(x.get("datePosted") or "")[:10], until=str(x.get("validThrough") or "")[:10], pay=hourly(x.get("pay")), flags=(["skill"] if SKILLED.search(t) or (asks and not free) else ["noexp"] if free else []) + marks, who=q, asks=needs(x.get("lined") or text(x.get("description"))), rules=RULES)
 def board(sitemap, page, old, day):
     """read the sitemap, then only pages not read before or changed since"""
     L = re.findall(r"<loc>\s*(.*?)\s*</loc>(?:\s*<lastmod>(.*?)</lastmod>)?", get(sitemap).text, re.S); since = (dt.date.fromisoformat(day) - dt.timedelta(days=MAX_AGE)).isoformat()
@@ -49,7 +53,7 @@ def board(sitemap, page, old, day):
     out, read = {}, 0
     for u, m in L:
         k = hashlib.sha1(u.encode()).hexdigest()[:10]; w = old.get(k)
-        if w and w["mod"] == m and (not w["row"] or "who" in w["row"]): out[k] = w; continue
+        if w and w["mod"] == m and (not w["row"] or w["row"].get("rules") == RULES): out[k] = w; continue
         if read >= MAX_PAGES:                       # over the daily limit: keep what we know, read it another day
             if w and w["mod"] == m: out[k] = w
             continue
@@ -65,8 +69,15 @@ def hotels(old, day):
     for x in d:
         t = clean(x["name"]); level = (x.get("experienceLevel") or {}).get("label")
         if NOJOB.search(t): continue
+        was = (old.get("a" + x["id"]) or {}).get("row") or {}; got = {k: was[k] for k in ("asks", "who", "rules") if k in was}; marks = [f for f in was.get("flags", []) if f != "skill"]
+        if was.get("rules") != RULES:                # the list has no ad text: open each new ad once
+            time.sleep(.3)
+            try:
+                s = get("https://api.smartrecruiters.com/v1/companies/AccorHotel/postings/" + x["id"]).json()["jobAd"]["sections"]; b = {k: text((s.get(k) or {}).get("text")) for k in ("jobDescription", "qualifications", "additionalInformation")}
+                marks, q = rights("\n".join(b.values())); got = dict(asks=needs(b["jobDescription"] + "\nRequirements:\n" + b["qualifications"] + "\nAbout us:\n" + b["additionalInformation"]), who=q, rules=RULES)
+            except (requests.RequestException, KeyError, ValueError): pass
         part = (x.get("typeOfEmployment") or {}).get("label") == "Part-time"
-        out["a" + x["id"]] = dict(mod="", row=dict(title=t + (" (part time)" if part and "part" not in t.lower() else ""), employer="Accor hotels", city=x["location"]["city"] if not re.search(r"\d", x["location"]["city"]) else "Auckland", url=f"https://jobs.smartrecruiters.com/AccorHotel/{x['id']}", posted=x["releasedDate"][:10], until="", pay="", flags=["skill"] if SKILLED.search(t) or level in ("Executive", "Director", "Mid-Senior Level") else []))
+        out["a" + x["id"]] = dict(mod="", row=dict(title=t + (" (part time)" if part and "part" not in t.lower() else ""), employer="Accor hotels", city=x["location"]["city"] if not re.search(r"\d", x["location"]["city"]) else "Auckland", url=f"https://jobs.smartrecruiters.com/AccorHotel/{x['id']}", posted=x["releasedDate"][:10], until="", pay="", flags=(["skill"] if SKILLED.search(t) or level in ("Executive", "Director", "Mid-Senior Level") else []) + marks, **got))
     if not out: raise ValueError("no hotel jobs")
     return out
 SOURCES = {"picknz": lambda o, d: board("https://jobs.picknz.co.nz/job-sitemap.xml", r"/job/[^/]+", o, d), "seasonaljobs": lambda o, d: board("https://seasonaljobs.co.nz/sitemap.xml", r"co\.nz/\d+/", o, d), "accor": hotels}

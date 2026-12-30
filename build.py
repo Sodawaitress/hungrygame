@@ -9,19 +9,29 @@ from project import PROJECTS
 from menu import guess, LOW
 from moves import read, replay
 from casual import open_now
+from needs import needs, named
 HOSTED = re.compile(r"smartrecruiters|ashbyhq|applynow|qjumpers|staffcv|careercentre|icims|jobs\.govt\.nz|myworkday|lever\.co|greenhouse", re.I)
 ROOT = pathlib.Path(__file__).parent
 assert set(TAGS) <= set(HAVE)
 state = json.loads((DATA / "openings.json").read_text()); market = json.loads((DATA / "market.json").read_text()); day = today()
 def saved(n, p=DATA): return json.loads((p / n).read_text()) if (p / n).exists() else {}
-ads, words = saved(ADS.name, ADS.parent), saved("copy.json"); was = saved("written.json"); written = {}
+ads, words = saved(ADS.name, ADS.parent), saved("copy.json"); was = saved("written.json"); written = {}; read_before = saved("asks.json"); asks = {}
 def lines(i):
     a = ads.get(i); w = words.get(sig(a["title"], a["body"])) if a else was.get(i)   # a feed that failed today keeps yesterday's lines
     if not w or "do" not in w: return {}
     written[i] = {k: w[k] for k in ("hook", "do", "need")}; return written[i]
+def wants(i, got, skilled=False):
+    """what this ad asks for; nothing when it was not read, empty lists when it was read and says nothing"""
+    if got is None: return {}
+    w = named(i, got); empty = not w["needs"] and not w["licence"]
+    return {} if empty and (skilled or got["needs"] or got["licence"]) else w      # never "asks nothing" when something says otherwise
+def from_feed(i):
+    a = ads.get(i); got = needs(a["body"]) if a else read_before.get(i)          # a feed that failed today keeps what was read
+    if got is not None: asks[i] = got
+    return wants(i, got)
 def site_role(c, k, j, extra):
     return {**dict(id=f"{c}:{k}", en=j["title"], url=j["url"], posted=j["posted"], seen=j["seen"], pay=j["pay"], deadline=j["deadline"], flags=j["flags"], who=j.get("who"), level=j["level"], cat=j["kind"],
-                   where=j["places"], want=j["tags"], auto=True), **lines(f"{c}:{k}"), **extra}
+                   where=j["places"], want=j["tags"], auto=True), **lines(f"{c}:{k}"), **from_feed(f"{c}:{k}"), **extra}
 out, legacy, closed = [], {}, {}
 copy = {c["id"]: c for c in COMPANIES} | {k: dict(id=k, name=n, site=s, src=s, scene="chart", about=[], people=[], roles=[]) for k, (n, s) in BARE.items()}
 for cid, c in copy.items():
@@ -59,9 +69,9 @@ for k, r in scout.items():
     f = facts(r["title"], ""); own = not (SKIP.search(r["url"]) or REPOST.search(r["url"]) or HOSTED.search(r["url"]))
     pay = re.search(r"\s*\(([^()]*\$[^()]*)\)", r["title"]); t = r["title"].replace(pay[0], "") if pay else r["title"]
     group.setdefault(r["employer"], []).append(dict(id=kid, en=t, url=r["url"], posted="", seen=r["first"], pay=pay and pay[1], deadline=r["closes"], closes=r["closes"], flags=[], level=f["level"], cat="",
-        where=[r["city"]] if r["city"] else [], want=[], auto=True, eye="" if l.get("ok") else r["seen"], own=own, last=max(r["seen"], l.get("ok", ""))))
+        where=[r["city"]] if r["city"] else [], want=[], auto=True, eye="" if l.get("ok") else r["seen"], own=own, last=max(r["seen"], l.get("ok", "")), **wants(kid, l.get("asks"))))
 for k, r in open_now(day).items():
-    group.setdefault(r["employer"], []).append(dict(id=k, en=r["title"], url=r["url"], posted=r["posted"], seen="", pay=r["pay"], deadline="", closes="", flags=r["flags"], who=r.get("who"), level="", cat="", where=[r["city"]] if r["city"] else [], want=[], auto=True, eye="", own=False, last=r["ok"], easy=True))
+    group.setdefault(r["employer"], []).append(dict(id=k, en=r["title"], url=r["url"], posted=r["posted"], seen="", pay=r["pay"], deadline="", closes="", flags=r["flags"], who=r.get("who"), level="", cat="", where=[r["city"]] if r["city"] else [], want=[], auto=True, eye="", own=False, last=r["ok"], easy=True, **wants(k, r.get("asks"), "skill" in r["flags"])))
 for k, r in saved("odd.json").get("rows", {}).items():
     if r["closes"] and r["closes"] < day: continue
     group.setdefault(r["employer"], []).append(dict(id="o:" + k, en=r["title"], url=r["url"], posted="", seen=r["first"], pay=r["pay"], deadline=r["closes"], closes=r["closes"], flags=r["flags"], level="", cat="", where=[r["city"]] if r["city"] else [],
@@ -80,5 +90,6 @@ days = [l for l in ((DATA / "menu.jsonl").read_text().splitlines() if (DATA / "m
 data = json.dumps(dict(day=day, have=HAVE, kind=KIND, companies=out, legacy=legacy, closed=closed, market=market, inz=INZ_CHECKED, projects=PROJECTS, low=[k for k in count if k != "champignon" and count[k] < LOW]), ensure_ascii=False).replace("<", "\\u003c")
 (ROOT / "site").mkdir(exist_ok=True); [shutil.copy(ROOT / "projects" / p["pic"], ROOT / "site" / p["pic"]) for p in PROJECTS]; tmp = ROOT / "site/index.tmp"
 tmp.write_text((ROOT / "template.html").read_text().replace("/*DATA*/null", data)); tmp.replace(ROOT / "site/index.html")
+(DATA / "asks.json").write_text(json.dumps(asks, ensure_ascii=False, indent=1, sort_keys=True))
 (DATA / "written.json").write_text(json.dumps(written, ensure_ascii=False, indent=1, sort_keys=True))
-print(len(out), "companies,", sum(len(c["roles"]) for c in out), "roles,", len(written), "written")
+print(len(out), "companies,", sum(len(c["roles"]) for c in out), "roles,", len(written), "written,", sum("needs" in r for c in out for r in c["roles"]), "with what they ask for")
