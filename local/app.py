@@ -133,10 +133,30 @@ def picture(pic: str):
     f = ROOT / "projects" / (pathlib.Path(pic).name + ".png")
     if not f.exists(): raise HTTPException(404)
     return FileResponse(f)
+def change(cur, p):
+    """apply only what one page changed, so a page that has been open for hours cannot undo newer work"""
+    for k, c in p.items():
+        if k not in EMPTY or not isinstance(c, dict): raise HTTPException(400, "not a change")
+        if isinstance(EMPTY[k], list):
+            cur[k] = list(dict.fromkeys([x for x in cur[k] if x not in c["del"]] + c["add"])); o = {"heart": "pass", "pass": "heart"}.get(k)
+            if o: cur[o] = [x for x in cur[o] if x not in c["add"]]
+        elif isinstance(EMPTY[k], dict): cur[k] = {a: b for a, b in cur[k].items() if a not in c["del"]} | c["set"]
+        else: cur[k] = c["val"]
+    return cur
+EMPTY = {"have": [], "heart": [], "pass": [], "why": {}, "track": {}, "eat": {}, "built": {}, "plan": {}, "cards": {}, "asks": {}, "mine": {}, "drafts": {}, "hits": {}, "train": ""}
+def merge(p):
+    with psycopg.connect(DB) as con:
+        con.execute("SELECT pg_advisory_xact_lock(8091)"); write(change({**EMPTY, **(read() or {})}, p))      # read, change, write: one page at a time
+@app.patch("/api/state")
+def save_change(p: dict):
+    try: merge(p)
+    except (KeyError, TypeError, AttributeError) as e: raise HTTPException(400, "not a change") from e
+    return {"ok": True}
 @app.put("/api/state")
 def save(s: dict):
+    """a page from before changes were sent alone: take in what it has, remove nothing"""
     if any(not isinstance(s.get(k), t) for k, t in SHAPE.items()) or not isinstance(s.get("plan", {}), dict): raise HTTPException(400, "not the page's state")
-    write(s); return {"ok": True}
+    merge({k: {"add": s[k], "del": []} if isinstance(EMPTY[k], list) else {"set": s[k], "del": []} if isinstance(EMPTY[k], dict) else {"val": s[k]} for k in EMPTY if s.get(k)}); return {"ok": True}
 def sort_out(t):
     """an ad you pasted -> what it asks for, by the same rules as the daily reading. Nothing leaves this computer"""
     plain = not any(heading(l) == "must" for l in pieces(t)); r = needs("Requirements:\n" + t if plain and len(t) < 2500 else t) or dict(needs=[], licence=[]); who = rights(t)[1]

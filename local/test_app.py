@@ -28,6 +28,11 @@ try:
     try: app.write({**s, "track": {"j1": {**s["track"]["j1"], "stage": 99}}, "have": []}); assert False
     except psycopg.errors.CheckViolation: assert app.read()["have"] == ["sql"]
     print("PASS a bad save is refused whole")
+    was = app.read(); app.merge({"have": {"add": ["new"], "del": []}}); app.merge({"cards": {"set": {"k-9": {**was["cards"]["k-1"], "needs": []}}, "del": []}}); r = app.read()      # two pages, neither knows of the other
+    assert set(r["have"]) == set(was["have"]) | {"new"} and set(r["cards"]) == set(was["cards"]) | {"k-9"} and r["drafts"] == was["drafts"] and r["track"] == was["track"]
+    app.save({k: was[k] for k in ("have", "heart", "pass", "why", "track", "eat", "built")}); assert app.read()["cards"] == r["cards"] and "new" in app.read()["have"]
+    h = was["heart"][0]; app.merge({"pass": {"add": [h], "del": []}}); assert h in app.read()["pass"] and h not in app.read()["heart"]; app.merge({"cards": {"set": {}, "del": ["k-9"]}}); assert "k-9" not in app.read()["cards"]
+    app.write(was); assert app.read() == was or {k for k in was if app.read()[k] != was[k]} <= {"have", "heart", "pass"}; print("PASS a page sends only what it changed: two open pages do not undo each other, an old page removes nothing")
     with ThreadPoolExecutor(8) as ex: list(ex.map(lambda i: app.write({**s, "have": [f"k{i}"]}), range(24)))
     assert one("SELECT count(*) FROM have_skill") == 1; print("PASS many tabs at once: one clean result")
     r = app.sort_out("About you\n3+ years with spreadsheets\nFull driver licence\nNice to have\nGIS mapping\nYou must have the right to work in New Zealand."); assert [(x["what"], x["must"], x["group"]) for x in r[:3]] == [("3+ years with spreadsheets", True, "data"), ("GIS mapping", False, r[1]["group"]), ("Full driver licence", True, "paper")] and "right to work" in r[-1]["quote"], r
