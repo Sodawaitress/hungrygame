@@ -1,6 +1,6 @@
 {
  "accor": {
-  "checked": "2026-12-30",
+  "checked": "2026-12-31",
   "error": null,
   "pages": {
    "a744000152284239": {
@@ -4076,7 +4076,7 @@
   }
  },
  "picknz": {
-  "checked": "2026-12-30",
+  "checked": "2026-12-31",
   "error": null,
   "pages": {
    "03c6b43b37": {
@@ -5384,39 +5384,6 @@
     "mod": "2026-11-29T18:33:47+00:00",
     "row": null
    },
-   "e0eb5e43b0": {
-    "mod": "2026-11-15T22:59:35+00:00",
-    "row": {
-     "asks": {
-      "licence": [],
-      "needs": [
-       {
-        "group": "own",
-        "must": true,
-        "what": "Able to work in a fast-paced work environment"
-       },
-       {
-        "group": "care",
-        "must": true,
-        "what": "Committed to work Monday to Friday, 7-5 pm, with the ability to work overtime"
-       }
-      ]
-     },
-     "city": "Richmond",
-     "employer": "Heartland Fruit",
-     "flags": [
-      "rights"
-     ],
-     "pay": "",
-     "posted": "2026-11-15",
-     "rules": 3,
-     "title": "Packhouse positions are available for the 2027 season, starting in the middle of February",
-     "until": "2027-02-13",
-     "url": "https://jobs.picknz.co.nz/job/packhouse-positions-are-available-for-the-2027-season-starting-in-the-middle-of-february/",
-     "us": "",
-     "who": "Applicants for this position must have the current right to work in New Zealand."
-    }
-   },
    "e3efa21665": {
     "mod": "2026-11-17T08:13:01+00:00",
     "row": {
@@ -5705,7 +5672,7 @@
   }
  },
  "seasonaljobs": {
-  "checked": "2026-12-30",
+  "checked": "2026-12-31",
   "error": null,
   "pages": {
    "01494a1a70": {

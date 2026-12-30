@@ -1379,8 +1379,19 @@
   ]
  },
  "659e694cf6b8": {
-  "bad": 2,
-  "on": "2026-12-30"
+  "by": "openai/gpt-oss-120b",
+  "do": [
+   "Action edits to digital farm maps accurately",
+   "Keep support team updated on progress",
+   "Jump on a call with farmer to edit"
+  ],
+  "hook": "Update farm maps using drone imagery",
+  "need": [
+   "Good attitude",
+   "Tech-savvy",
+   "Organised and self-sufficient",
+   "Critical thinker"
+  ]
  },
  "65c56087514e": {
   "by": "qwen2.5:7b-instruct",

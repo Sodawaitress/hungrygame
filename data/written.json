@@ -1064,6 +1064,20 @@
    "Backend systems experience"
   ]
  },
+ "halter:e6fd6e6f-238a-4154-aad7-dba818c4ba79": {
+  "do": [
+   "Action edits to digital farm maps accurately",
+   "Keep support team updated on progress",
+   "Jump on a call with farmer to edit"
+  ],
+  "hook": "Update farm maps using drone imagery",
+  "need": [
+   "Good attitude",
+   "Tech-savvy",
+   "Organised and self-sufficient",
+   "Critical thinker"
+  ]
+ },
  "halter:f06737d8-3257-47c6-824d-8b3bc659c793": {
   "do": [
    "Source and screen candidates",

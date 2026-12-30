@@ -1,15 +1,63 @@
 {
+ "Amnesty International Aotearoa NZ": {
+  "none": "550e57560a05",
+  "rules": "3"
+ },
+ "Auckland Council": {
+  "none": "03d0775a251f",
+  "rules": "3"
+ },
+ "Hawke's Bay Regional Council": {
+  "none": "076ccc69e014",
+  "rules": "3"
+ },
+ "Invercargill City Council": {
+  "none": "ef71e6652981",
+  "rules": "3"
+ },
+ "Napier Port": {
+  "none": "b857ade052af",
+  "rules": "3"
+ },
+ "New Zealand Institute for Earth Science": {
+  "none": "b7829ee2206d",
+  "rules": "3"
+ },
  "OceanaGold": {
   "by": "openai/gpt-oss-120b",
   "line": "Undertake nocturnal field trips in inclement weather as it is suitable for frog emergence.",
   "rules": "3",
   "url": "https://oceanagold.com/career/environmental-field-monitoring-technician-waihi-north-project-casual"
  },
+ "Realisticus Art Academy": {
+  "none": "91baf4f51005",
+  "rules": "3"
+ },
+ "Taranaki Regional Council": {
+  "none": "5ffc6b6ca21d",
+  "rules": "3"
+ },
+ "Tasman District Council": {
+  "none": "d41d76fb93d5",
+  "rules": "3"
+ },
+ "Tātaki Auckland Unlimited": {
+  "none": "0c2baaa066f8",
+  "rules": "3"
+ },
+ "Whale Watch Kaikōura": {
+  "none": "a33c9dafcb3f",
+  "rules": "3"
+ },
  "World of WearableArt": {
   "by": "openai/gpt-oss-120b",
   "line": "We’re looking for a creative and curious Marketing Coordinator to join our glorious rebellion against the mundane.",
   "rules": "3",
   "url": "https://www.worldofwearableart.com/careers/marketing-coordinator"
+ },
+ "adidas": {
+  "none": "836e29d9f58a",
+  "rules": "3"
  },
  "auror": {
   "none": "d3b1e77b5541",
