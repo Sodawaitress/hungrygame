@@ -6,10 +6,10 @@ Only new or changed pages are read, one at a time to each site. A source that fa
 import datetime as dt, hashlib, html, json, re, time
 from concurrent.futures import ThreadPoolExecutor
 import requests
-from fetch import DATA, today
-from extract import rights, text
-from needs import needs, RULES
-from about import who
+from hunger.paths import DATA, today
+from hunger.reading.ad_facts import rights, text
+from hunger.reading.demands import needs, RULES
+from hunger.reading.employer import who
 
 H = {"User-Agent": "Mozilla/5.0 (compatible; daily job page)"}
 SKILLED = re.compile(

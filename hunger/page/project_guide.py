@@ -1,8 +1,9 @@
 """Hand-written project guides. A guide shows on jobs whose ad mentions `tag`. The code shown is cut from the tested project, never typed here."""
 
-import pathlib, re
+import re
+from hunger.paths import ROOT
 
-HERE = pathlib.Path(__file__).parent / "projects/stock"
+HERE = ROOT / "projects/stock"
 
 
 def cut(path, name):

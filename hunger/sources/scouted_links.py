@@ -4,12 +4,12 @@ import json, re, time
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
 import requests
-from fetch import DATA, today
-from extract import text
-from casual import posting
-from needs import needs, RULES
-from about import who
-from voice import PAGES
+from hunger.paths import DATA, today
+from hunger.reading.ad_facts import text
+from hunger.sources.casual_work import posting
+from hunger.reading.demands import needs, RULES
+from hunger.reading.employer import who
+from hunger.writing.employer_line import PAGES
 
 SKIP = re.compile(r"//([^/]*\.)?(seek|linkedin|trademe|indeed)\.", re.I)
 # reposting sites keep pages up after the job is gone, so a live page there proves nothing

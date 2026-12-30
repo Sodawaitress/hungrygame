@@ -6,17 +6,12 @@ Rules that keep it honest without anyone watching:
  - a job missing from a good list is closed the same day and remembered for 120 days, for people tracking it.
 Only extracted facts are stored, not the ad text."""
 
-import datetime as dt, json, os, pathlib, re, sys, time
+import datetime as dt, json, re, time
 from concurrent.futures import ThreadPoolExecutor
-from zoneinfo import ZoneInfo
 import requests
-from extract import NZ, text, facts, rights
+from hunger.paths import ADS, DATA, ROOT, today
+from hunger.reading.ad_facts import NZ, text, facts, rights
 
-ROOT = pathlib.Path(__file__).parent
-DATA = pathlib.Path(os.environ.get("XD_DATA", ROOT / "data"))
-ADS = pathlib.Path(
-    os.environ.get("XD_ADS", ROOT / ".cache/ads.json")
-)  # full text for the writer; never committed
 URL = {
     "ashby": "https://api.ashbyhq.com/posting-api/job-board/{}?includeCompensation=true",
     "greenhouse": "https://boards-api.greenhouse.io/v1/boards/{}/jobs?content=true",
@@ -24,13 +19,6 @@ URL = {
 }
 
 TEXT = {}
-
-
-def today():
-    return (
-        os.environ.get("XD_TODAY")
-        or dt.datetime.now(ZoneInfo("Pacific/Auckland")).date().isoformat()
-    )
 
 
 def download(name, kind):

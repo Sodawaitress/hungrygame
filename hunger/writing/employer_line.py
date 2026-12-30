@@ -4,9 +4,9 @@ No good line, no opening: most employers will have none. A line stays until its 
 import hashlib, json, os, re, time
 from collections import Counter
 import requests
-import writer
-from fetch import DATA, ADS
-from content import COMPANIES, BARE
+from hunger.writing import job_lines as writer
+from hunger.paths import DATA, ADS
+from hunger.page.companies import COMPANIES, BARE
 
 SAME = {
     **{c["name"].lower(): c["id"] for c in COMPANIES},

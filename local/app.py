@@ -17,9 +17,9 @@ from psycopg.types.json import Jsonb
 HERE = pathlib.Path(__file__).parent
 ROOT = HERE.parent
 sys.path.insert(0, str(ROOT))
-from needs import needs, heading, pieces
-from extract import rights
-from webpage import read_data
+from hunger.reading.demands import needs, heading, pieces
+from hunger.reading.ad_facts import rights
+from hunger.page.webpage import read_data
 
 sys.path.insert(0, str(HERE))
 from papers import api

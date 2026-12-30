@@ -2,8 +2,8 @@
 Replaying the lines must give exactly the jobs that are open now, so a mistake shows up the same day."""
 
 import json
-from casual import open_now
-from fetch import DATA, today
+from hunger.sources.casual_work import open_now
+from hunger.paths import DATA, today
 
 
 def load(n):

@@ -1,8 +1,8 @@
 """Newest Stats NZ employment indicators -> data/market.json. Any doubt: keep the last good file and record why."""
 
-import collections, csv, html, io, json, os, pathlib, re, time, zipfile
+import collections, csv, html, io, json, re, time, zipfile
 import requests
-from fetch import DATA, today
+from hunger.paths import DATA, today
 
 S = "https://www.stats.govt.nz"
 H = {"User-Agent": "Mozilla/5.0 (compatible; open-data reader)"}

@@ -2,8 +2,8 @@
 check.py --health  is anything quietly going stale? non-zero makes GitHub email the owner"""
 
 import datetime as dt, json, re, shutil, subprocess, sys, tempfile
-from fetch import DATA, ROOT, today
-from webpage import read_data
+from hunger.paths import DATA, ROOT, today
+from hunger.page.webpage import read_data
 
 D = dt.date.fromisoformat
 day = today()
@@ -51,7 +51,7 @@ if "--health" in sys.argv:
         need(age(s["checked"]) < 4, f"chips: {n} not read since {s['checked']} ({s['error']})")
         for n, s in (json.loads(cf.read_text()) if cf.exists() else {}).items()
     ]
-    from menu import LOW
+    from hunger.page.plates import LOW
 
     m = [json.loads(l) for l in (DATA / "menu.jsonl").read_text().splitlines()][
         -2:

@@ -2,9 +2,9 @@
 
 import json, os, pathlib, sys, tempfile
 
-sys.path.insert(0, str(pathlib.Path(__file__).parent))
-sys.path.insert(0, str(pathlib.Path(__file__).parent.parent))
-import forage, voice, requests
+sys.path[:0] = [str(pathlib.Path(__file__).parent.parent / d) for d in ("local", "")]
+import forage, requests
+from hunger.writing import employer_line as voice
 from fastapi import HTTPException
 
 
@@ -87,7 +87,7 @@ def main():
         "No quad bikes, no dogs, no fences.",
         "Imagine 500 cattle walking to grass.",
     ] and all(l in ad for l in L)
-    import writer
+    from hunger.writing import job_lines as writer
 
     keep = writer.ask
     for said, want in (

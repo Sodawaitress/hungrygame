@@ -1,8 +1,9 @@
 """web/ (small files) + the day's data -> one page. And back: the data out of a finished page."""
 
-import json, pathlib, re
+import json, re
+from hunger.paths import ROOT
 
-WEB = pathlib.Path(__file__).parent / "web"
+WEB = ROOT / "web"
 DATA_TAG = re.compile(r'<script type="application/json" id="data">(.*?)</script>', re.S)
 
 

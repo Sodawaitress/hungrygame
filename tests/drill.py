@@ -1,11 +1,13 @@
 """Break things on purpose, in a temporary folder, with fake feeds. No network."""
 
-import copy, json, os, pathlib, tempfile
+import copy, json, os, pathlib, sys, tempfile
+
+sys.path.insert(0, str(pathlib.Path(__file__).parent.parent))
 
 os.environ["XD_DATA"] = tempfile.mkdtemp()
 os.environ["XD_TODAY"] = "2027-02-01"
 os.environ["XD_ADS"] = os.environ["XD_DATA"] + "/ads.json"
-import fetch
+from hunger.sources import company_feeds as fetch
 
 F = fetch.DATA / "openings.json"
 ad = lambda i, **k: {
@@ -81,7 +83,7 @@ h = [json.loads(l) for l in (fetch.DATA / "history.jsonl").read_text().splitline
 assert len({(x["day"], x["company"]) for x in h}) == len(h)
 print("PASS history has one line per company per day")
 
-import writer
+from hunger.writing import job_lines as writer
 
 ad_text = "Repair solar collars in our Auckland lab. Record 200 test results each week. You have soldering experience. We cannot offer visa sponsorship."
 got = writer.keep(
@@ -205,7 +207,7 @@ writer.requests.post = staticmethod(
 )
 assert writer.ask("T", "b") == {}
 print("PASS an answer that was cut off is not used")
-import casual
+from hunger.sources import casual_work as casual
 
 P = {
     "@type": "JobPosting",
@@ -277,7 +279,7 @@ assert (r["employer"], r["city"], r["pay"], r["posted"], r["flags"]) == (
 assert sorted(len(x["flags"]) for x in casual.open_now("2030-01-06").values()) == [0, 1]
 (fetch.DATA / "casual.json").unlink()
 print("PASS chips: reads a page that only shows its facts as text")
-import odd
+from hunger.sources import unusual_work as odd
 
 one = dict(
     id="abcdefabcdef99",
@@ -317,7 +319,7 @@ odd.requests.get = lambda *a, **k: type(
 )()
 assert odd.standing(dict(url="https://x", see="hut wardens"), {}, "2030-01-01") is None
 print("PASS odd ones: residents-only is marked, grants stay out, a closed page comes off")
-import moves
+from hunger.sources import job_moves as moves
 
 
 def book(j, day):
@@ -345,7 +347,7 @@ print("PASS stock book: arrivals, exits and a reposted job, and a second run add
 for n, t in kept.items():
     (fetch.DATA / n).unlink() if t is None else (fetch.DATA / n).write_text(t)
 os.environ.pop("XD_TODAY") if was_day is None else os.environ.__setitem__("XD_TODAY", was_day)
-from menu import guess
+from hunger.page.plates import guess
 
 assert all(
     "cake" not in guess(t)
@@ -360,7 +362,7 @@ assert (
     and guess("Engineer", flags=["nationality"], accredited=True) == []
 )
 print("PASS menu: low pay or citizenship rules are never chicken")
-import links
+from hunger.sources import scouted_links as links
 
 links.SKIP = __import__("re").compile("never")
 links.time = writer.time
@@ -382,7 +384,7 @@ assert (
     and visit("2027-02-11", "gone")["gone"] == "2027-02-11"
 )
 print("PASS a site that does not answer never reopens a closed ad")
-from extract import rights
+from hunger.reading.ad_facts import rights
 
 for body, marks in [
     ("Must hold NZ citizenship, residency, or a valid NZ work visa.", ["rights"]),
@@ -406,7 +408,7 @@ assert rights("Pick apples.") == ([], "") and rights(
     "x " * 40 + "must have the right to work in NZ " + "y " * 40
 )[1].startswith("… x")
 print("PASS who can apply: only what the ad says, in its own words")
-from needs import needs, named
+from hunger.reading.demands import needs, named
 
 A = needs(
     "About us\nWe are looking for growth.\nWhat you'll do\nWrite Python every day.\nWhat you'll bring\n3+ years of SQL\nFull driver licence\nClear writing\nNice to have\nGo or Rust\nBenefits\nExcellent communication skills training"
@@ -427,7 +429,7 @@ assert [
         "What you'll bring\nExperience working with data\nKnowledge of forests\nExperience required:\nClear writing"
     )["needs"]
 ] == ["Experience working with data", "Knowledge of forests", "Clear writing"]
-from about import who
+from hunger.reading.employer import who
 
 assert (
     who(

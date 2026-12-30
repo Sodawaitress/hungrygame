@@ -5,7 +5,8 @@ A source that fails keeps its last good list; anything past its date goes."""
 
 import calendar, datetime as dt, hashlib, json, re
 import requests
-from fetch import DATA, text, today
+from hunger.paths import DATA, today
+from hunger.reading.ad_facts import text
 
 FEED = "https://patronage.nz/api/public/opportunities?page={}"
 SHUT = re.compile(r"applications? (are|is|have) (now )?closed|no longer accepting", re.I)

@@ -1,24 +1,23 @@
 """data/*.json + content.py -> site/index.html. Ads Llama has not written yet still appear, built from facts alone."""
 
-import hashlib, json, pathlib, re, shutil, datetime as dt
-from content import HAVE, KIND, COMPANIES, BARE, INZ_CHECKED
-from fetch import DATA, ADS, today
-from writer import sig
-from extract import TAGS, facts
-from links import SKIP, REPOST
-from project import PROJECTS
-from menu import guess, LOW
-from moves import read, replay
-from casual import open_now
-from needs import needs, named
-from about import who
-from webpage import join_page
+import hashlib, json, re, shutil, datetime as dt
+from hunger.page.companies import HAVE, KIND, COMPANIES, BARE, INZ_CHECKED
+from hunger.paths import DATA, ADS, ROOT, today
+from hunger.writing.job_lines import sig
+from hunger.reading.ad_facts import TAGS, facts
+from hunger.sources.scouted_links import SKIP, REPOST
+from hunger.page.project_guide import PROJECTS
+from hunger.page.plates import guess, LOW
+from hunger.sources.job_moves import read, replay
+from hunger.sources.casual_work import open_now
+from hunger.reading.demands import needs, named
+from hunger.reading.employer import who
+from hunger.page.webpage import join_page
 
 HOSTED = re.compile(
     r"smartrecruiters|ashbyhq|applynow|qjumpers|staffcv|careercentre|icims|jobs\.govt\.nz|myworkday|lever\.co|greenhouse",
     re.I,
 )
-ROOT = pathlib.Path(__file__).parent
 assert set(TAGS) <= set(HAVE)
 state = json.loads((DATA / "openings.json").read_text())
 market = json.loads((DATA / "market.json").read_text())
