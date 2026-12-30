@@ -1947,6 +1947,26 @@
   "ok": "2026-12-31",
   "rules": 3
  },
+ "f7bb2a5f15": {
+  "asks": {
+   "licence": [],
+   "needs": [
+    {
+     "group": "lead",
+     "must": true,
+     "quote": "Our ideal candidate will be someone with a passion for tourism, proven retail management experience and who enjoys and excels at leading people (especially people at the start of their careers).",
+     "what": "Proven retail management experience and who enjoys and excels at leading people"
+    },
+    {
+     "group": "people",
+     "must": true,
+     "what": "Collaboration is key in this role \u2013 with the ability to communicate effectively at all levels"
+    }
+   ]
+  },
+  "ok": "2026-12-31",
+  "rules": 3
+ },
  "f869432d10": {
   "asks": {
    "licence": [],
@@ -2070,6 +2090,80 @@
      "group": "other",
      "must": false,
      "what": "Experience operating vegetation management equipment such as brush cutters and sprayers"
+    }
+   ]
+  },
+  "ok": "2026-12-31",
+  "rules": 3
+ },
+ "fff2d2ac89": {
+  "asks": {
+   "licence": [],
+   "needs": [
+    {
+     "group": "fix",
+     "must": true,
+     "what": "You're curious, quick to pick up new technologies, and happiest solving problems with other people"
+    },
+    {
+     "group": "care",
+     "must": true,
+     "what": "You'll have 2 to 5 years' professional software experience (or equivalent), along with"
+    },
+    {
+     "group": "code",
+     "must": true,
+     "what": "Solid experience in at least one of Rust, C/C++ or Python, and a willingness to work across the others"
+    },
+    {
+     "group": "run",
+     "must": true,
+     "what": "Confidence with Linux CLI and Git"
+    },
+    {
+     "group": "run",
+     "must": true,
+     "what": "Exposure to CI/CD practices"
+    },
+    {
+     "group": "code",
+     "must": true,
+     "what": "An interest in working across both high level and embedded environments"
+    },
+    {
+     "group": "own",
+     "must": true,
+     "what": "The ability to work in a fast-paced, agile environment"
+    },
+    {
+     "group": "other",
+     "must": true,
+     "what": "It'd be great if you also have experience with any of these"
+    },
+    {
+     "group": "people",
+     "must": true,
+     "what": "Communication protocols such as CAN/CAN FD, RS485 and EtherCAT"
+    },
+    {
+     "group": "other",
+     "must": true,
+     "what": "Actuators, servos and related control systems"
+    },
+    {
+     "group": "other",
+     "must": true,
+     "what": "Gaming or animation software, such as Maya, Unreal Engine, Unity or Blender"
+    },
+    {
+     "group": "own",
+     "must": true,
+     "what": "AI, machine learning and behavioural agents"
+    },
+    {
+     "group": "code",
+     "must": true,
+     "what": "Front-end systems"
     }
    ]
   },

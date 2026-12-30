@@ -3,12 +3,20 @@
   "none": "550e57560a05",
   "rules": "3"
  },
+ "Ara Poutama Aotearoa": {
+  "none": "e38bb1f1115d",
+  "rules": "3"
+ },
  "Auckland Council": {
   "none": "03d0775a251f",
   "rules": "3"
  },
  "Hawke's Bay Regional Council": {
   "none": "076ccc69e014",
+  "rules": "3"
+ },
+ "Horizons Regional Council": {
+  "none": "d3a5964ccc90",
   "rules": "3"
  },
  "Invercargill City Council": {
@@ -29,8 +37,16 @@
   "rules": "3",
   "url": "https://oceanagold.com/career/environmental-field-monitoring-technician-waihi-north-project-casual"
  },
+ "Rangitikei District Council": {
+  "none": "06b96552143c",
+  "rules": "3"
+ },
  "Realisticus Art Academy": {
   "none": "91baf4f51005",
+  "rules": "3"
+ },
+ "Tairāwhiti Museum": {
+  "none": "b171972674bc",
   "rules": "3"
  },
  "Taranaki Regional Council": {
@@ -39,6 +55,14 @@
  },
  "Tasman District Council": {
   "none": "d41d76fb93d5",
+  "rules": "3"
+ },
+ "Te Papa": {
+  "none": "58c02ef27cd2",
+  "rules": "3"
+ },
+ "The Plant People Ltd": {
+  "none": "1403fde2caea",
   "rules": "3"
  },
  "Tātaki Auckland Unlimited": {
@@ -55,6 +79,10 @@
   "rules": "3",
   "url": "https://www.worldofwearableart.com/careers/marketing-coordinator"
  },
+ "Wētā Workshop": {
+  "none": "c3376eae98cf",
+  "rules": "3"
+ },
  "adidas": {
   "none": "836e29d9f58a",
   "rules": "3"
@@ -64,7 +92,7 @@
   "rules": "3"
  },
  "cin7": {
-  "none": "792b80f82fba",
+  "none": "d157fc396378",
   "rules": "3"
  },
  "halter": {

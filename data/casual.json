@@ -4072,6 +4072,61 @@
      "url": "https://jobs.smartrecruiters.com/AccorHotel/744000169342247",
      "who": ""
     }
+   },
+   "a744000169444749": {
+    "mod": "",
+    "row": {
+     "asks": {
+      "licence": [],
+      "needs": [
+       {
+        "group": "hands",
+        "must": false,
+        "what": "Previous hotel or commercial cleaning experience will be advantageous"
+       },
+       {
+        "group": "hands",
+        "must": true,
+        "what": "Excellent attention to detail and commitment to high cleanliness standards"
+       },
+       {
+        "group": "people",
+        "must": true,
+        "what": "Good communication and teamwork skills"
+       },
+       {
+        "group": "people",
+        "must": true,
+        "what": "A positive attitude with a strong work ethic and reliability"
+       },
+       {
+        "group": "lead",
+        "must": true,
+        "what": "Ability to work independently with minimal supervision"
+       },
+       {
+        "group": "hands",
+        "must": true,
+        "what": "Physical ability to perform cleaning duties, including standing, bending, lifting, and repetitive tasks"
+       },
+       {
+        "group": "own",
+        "must": true,
+        "what": "Flexibility to work rotating shifts, weekends and public holidays"
+       }
+      ]
+     },
+     "city": "Queenstown",
+     "employer": "Accor hotels",
+     "flags": [],
+     "pay": "",
+     "posted": "2026-12-30",
+     "rules": 3,
+     "title": "Room Attendant - Self Checker",
+     "until": "",
+     "url": "https://jobs.smartrecruiters.com/AccorHotel/744000169444749",
+     "who": ""
+    }
    }
   }
  },
@@ -4986,7 +5041,7 @@
     }
    },
    "ada584b55d": {
-    "mod": "2026-12-28T21:47:59+00:00",
+    "mod": "2026-12-30T18:34:52+00:00",
     "row": {
      "asks": {
       "licence": [],
