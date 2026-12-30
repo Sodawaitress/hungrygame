@@ -24,10 +24,10 @@ def main():
         (t / "applications/A/mine.json").write_text(json.dumps({"why": {"text": "It was dark. I crouched. We crouch here.", "at": "1"}})); P = forage.keep(dict(word="Crouch", met=dict(who="X", text="y", url="https://x.example")))
         assert len(P) == 1 and P[0]["hole"] == "蹲" and P[0]["why"] == "low" and P[0]["met"]["who"] == "X" and P[0]["used"] == ["I crouched.", "We crouch here."] and forage.keep(dict(word="crouch", drop=1)) == []
         print("PASS the pantry keeps why and where, and sees the word in my own sentences")
-    ad = "No quad bikes, no dogs, no fences. Roll up your sleeves and join us today. Apply with your CV by Friday please. Imagine 500 cattle walking to grass."
+    ad = "No quad bikes, no dogs, no fences. Roll up your sleeves and join us today. Apply with your CV by Friday please. This link opens in a new tab. Imagine 500 cattle walking to grass."
     L = voice.lines(ad); assert L == ["No quad bikes, no dogs, no fences.", "Imagine 500 cattle walking to grass."] and all(l in ad for l in L)
     import writer; keep = writer.ask
-    for said, want in (({"line": 2}, 1), ({"line": 0}, None), ({"line": 9}, None), ({"line": "My own nice line"}, None), ({}, None)):
+    for said, want in (({"line": 2, "see": "500 cattle", "score": 9}, 1), ({"line": 2, "see": "500 cattle", "score": 4}, None), ({"line": 2, "see": "wild horses", "score": 9}, None), ({"line": 2}, None), ({"line": 0}, None), ({"line": 9, "see": "500 cattle", "score": 9}, None), ({"line": "My own nice line"}, None), ({}, None)):
         writer.ask = lambda *a, said=said: said; assert voice.choose("X", [(l, "u") for l in L]) == want
     writer.ask = keep; print("PASS the opening line is copied from the ad; the model can only point at a number")
 if __name__ == "__main__": main()
