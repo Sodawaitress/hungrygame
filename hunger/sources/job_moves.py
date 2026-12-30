@@ -6,88 +6,91 @@ from hunger.sources.casual_work import open_now
 from hunger.paths import DATA, today
 
 
-def load(n):
-    f = DATA / n
-    return json.loads(f.read_text()) if f.exists() else {}
+def load(name):
+    file = DATA / name
+    return json.loads(file.read_text()) if file.exists() else {}
 
 
-def shelf(day):
+def open_jobs(day):
     """What is really open now: id -> (employer, title, day it was first seen or posted)"""
-    links, out = load("links.json"), {}
-    for c, s in load("openings.json").items():
-        for k, j in s.get("jobs", {}).items():
-            out[f"{c}:{k}"] = (c, j["title"], j["posted"] or j["seen"] or day)
-    for k, r in load("scout.json").items():
-        if not links.get(k, {}).get("gone") and not (r["closes"] and r["closes"] < day):
-            out["s:" + k] = (r["employer"], r["title"], r["first"])
-    for k, r in open_now(day).items():
-        out[k] = (r["employer"], r["title"], r["posted"] or day)
-    for k, r in load("odd.json").get("rows", {}).items():
-        if not r["closes"] or r["closes"] >= day:
-            out["o:" + k] = (r["employer"], r["title"], r["first"])
-    return out
+    links, jobs = load("links.json"), {}
+    for company, state in load("openings.json").items():
+        for key, job in state.get("jobs", {}).items():
+            jobs[f"{company}:{key}"] = (company, job["title"], job["posted"] or job["seen"] or day)
+    for key, row in load("scout.json").items():
+        if not links.get(key, {}).get("gone") and not (row["closes"] and row["closes"] < day):
+            jobs["s:" + key] = (row["employer"], row["title"], row["first"])
+    for key, row in open_now(day).items():
+        jobs[key] = (row["employer"], row["title"], row["posted"] or day)
+    for key, row in load("odd.json").get("rows", {}).items():
+        if not row["closes"] or row["closes"] >= day:
+            jobs["o:" + key] = (row["employer"], row["title"], row["first"])
+    return jobs
 
 
-def read():
-    f = DATA / "moves.jsonl"
-    return [json.loads(l) for l in f.read_text().splitlines()] if f.exists() else []
+def read_moves():
+    file = DATA / "moves.jsonl"
+    return [json.loads(line) for line in file.read_text().splitlines()] if file.exists() else []
 
 
 def replay(lines):
-    on = {}
-    for m in lines:
-        if m["what"] == "out":
-            on.pop(m["id"], None)
+    still_open = {}
+    for move in lines:
+        if move["what"] == "out":
+            still_open.pop(move["id"], None)
         else:
-            on[m["id"]] = m
-    return on
+            still_open[move["id"]] = move
+    return still_open
 
 
 def main():
     day = today()
-    lines = read()
-    on, now = replay(lines), shelf(day)
-    gone = {m["id"] for m in lines if m["what"] == "out"}
-    left = {(m["co"], m["title"]) for m in lines if m["what"] == "out"}
-    new = []
-    for i in sorted(on.keys() - now.keys()):
-        new.append(
+    lines = read_moves()
+    on_the_books, open_now = replay(lines), open_jobs(day)
+    gone = {move["id"] for move in lines if move["what"] == "out"}
+    left_before = {(move["co"], move["title"]) for move in lines if move["what"] == "out"}
+    moves = []
+    for job_id in sorted(on_the_books.keys() - open_now.keys()):
+        moves.append(
             dict(
                 day=day,
                 what="out",
-                id=i,
-                co=on[i]["co"],
-                title=on[i]["title"],
-                since=on[i]["since"],
+                id=job_id,
+                co=on_the_books[job_id]["co"],
+                title=on_the_books[job_id]["title"],
+                since=on_the_books[job_id]["since"],
             )
         )
-        left.add((on[i]["co"], on[i]["title"]))
-    for i in sorted(now.keys() - on.keys()):
-        c, t, since = now[i]
-        new.append(
+        left_before.add((on_the_books[job_id]["co"], on_the_books[job_id]["title"]))
+    for job_id in sorted(open_now.keys() - on_the_books.keys()):
+        company, title, since = open_now[job_id]
+        moves.append(
             dict(
                 day=day,
                 what="back"
-                if i in gone
+                if job_id in gone
                 else "again"
-                if (c, t) in left
+                if (company, title) in left_before
                 else "in"
                 if lines
                 else "count",
-                id=i,
-                co=c,
-                title=t,
+                id=job_id,
+                co=company,
+                title=title,
                 since=since,
             )
         )
-    if new:
-        with (DATA / "moves.jsonl").open("a") as f:
-            f.writelines(json.dumps(m, ensure_ascii=False) + "\n" for m in new)
-    assert replay(read()).keys() == now.keys(), "the book does not match the shelf"
+    if moves:
+        with (DATA / "moves.jsonl").open("a") as file:
+            file.writelines(json.dumps(move, ensure_ascii=False) + "\n" for move in moves)
+    assert replay(read_moves()).keys() == open_now.keys(), "the book does not match the shelf"
     print(
-        {w: sum(m["what"] == w for m in new) for w in ("count", "in", "again", "back", "out")},
+        {
+            what: sum(move["what"] == what for move in moves)
+            for what in ("count", "in", "again", "back", "out")
+        },
         "open now",
-        len(now),
+        len(open_now),
     )
 
 

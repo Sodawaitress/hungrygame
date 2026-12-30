@@ -51,7 +51,7 @@ if "--health" in sys.argv:
         need(age(s["checked"]) < 4, f"chips: {n} not read since {s['checked']} ({s['error']})")
         for n, s in (json.loads(cf.read_text()) if cf.exists() else {}).items()
     ]
-    from hunger.page.plates import LOW
+    from hunger.page.plates import RUNNING_LOW
 
     m = [json.loads(l) for l in (DATA / "menu.jsonl").read_text().splitlines()][
         -2:
@@ -59,7 +59,7 @@ if "--health" in sys.argv:
     if len(m) == 2:
         [
             need(
-                m[1][k] >= LOW or m[0][k] < LOW,
+                m[1][k] >= RUNNING_LOW or m[0][k] < RUNNING_LOW,
                 f"menu: only {m[1][k]} {k} left, find another source",
             )
             for k in ("chips", "chicken", "cake")

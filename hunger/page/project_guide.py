@@ -3,15 +3,15 @@
 import re
 from hunger.paths import ROOT
 
-HERE = ROOT / "projects/stock"
+STOCK_PROJECT = ROOT / "projects/stock"
 
 
-def cut(path, name):
-    t = re.search(rf"[ \t]*// <{name}>\n(.*?)[ \t]*// </{name}>", (HERE / path).read_text(), re.S)[
-        1
-    ].rstrip("\n")
-    pad = min(len(l) - len(l.lstrip()) for l in t.splitlines() if l.strip())
-    return "\n".join(l[pad:] for l in t.splitlines())
+def cut_from_code(path, name):
+    code = re.search(
+        rf"[ \t]*// <{name}>\n(.*?)[ \t]*// </{name}>", (STOCK_PROJECT / path).read_text(), re.S
+    )[1].rstrip("\n")
+    pad = min(len(line) - len(line.lstrip()) for line in code.splitlines() if line.strip())
+    return "\n".join(line[pad:] for line in code.splitlines())
 
 
 STOCK = dict(
@@ -95,4 +95,4 @@ STOCK = dict(
     ],
     note="The ad also mentions .NET Framework, the older Windows-only version. Controllers, views and models work in much the same way there. Start-up and configuration are different. This project uses the current .NET, which also runs on a Mac.",
 )
-PROJECTS = [{**STOCK, "sample": cut("Stock.Web/StockService.cs", "rule")}]
+PROJECTS = [{**STOCK, "sample": cut_from_code("Stock.Web/StockService.cs", "rule")}]

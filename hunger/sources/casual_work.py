@@ -7,328 +7,372 @@ import datetime as dt, hashlib, html, json, re, time
 from concurrent.futures import ThreadPoolExecutor
 import requests
 from hunger.paths import DATA, today
-from hunger.reading.ad_facts import rights, text
-from hunger.reading.demands import needs, RULES
-from hunger.reading.employer import who
+from hunger.reading.ad_facts import who_can_apply, plain_text
+from hunger.reading.demands import read_demands, RULES_VERSION
+from hunger.reading.employer import employer_sentence
 
-H = {"User-Agent": "Mozilla/5.0 (compatible; daily job page)"}
+HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; daily job page)"}
 SKILLED = re.compile(
     r"\b(manager|management|supervisor|senior|lead(er|ing)?|2ic|chef|engineer|electrician|mechanic|technician|director|head|nurse|foreman|auditor|accountant|experienced|qualified|certified|specialist|marketing|developer|teacher|operator|driver|winemaker|viticulturist|agronomist|partner|administrator|carpenter|hammerhand|builder|scaffold(er|ing)?|skilled|electrical|commis|legal|accounts?|finance|caregiver|healthcare)s?\b|\btrades?(people|person)",
     re.I,
 )
-NOJOB = re.compile(
+NOT_A_JOB = re.compile(
     r"for accommodation|accommodation for work|volunteer|expressions? of interest|\bEOI\b|\bRSE\b",
     re.I,
 )  # no wage, no opening yet, or closed to the public
 MAX_AGE, MAX_PAGES = 45, 130
-MINIMUM = 23.95  # adult minimum wage since 1 April 2026; changes every April
+MINIMUM_WAGE = 23.95  # adult minimum wage since 1 April 2026; changes every April
 
 
-def get(u):
-    r = requests.get(u, headers=H, timeout=20)
-    r.raise_for_status()
-    return r
+def fetch(url):
+    reply = requests.get(url, headers=HEADERS, timeout=20)
+    reply.raise_for_status()
+    return reply
 
 
-def posting(t):
-    for m in re.findall(r"<script[^>]*application/ld\+json[^>]*>(.*?)</script>", t, re.S):
+def job_posting(page_html):
+    for block in re.findall(
+        r"<script[^>]*application/ld\+json[^>]*>(.*?)</script>", page_html, re.S
+    ):
         try:
-            d = json.loads(m, strict=False)
+            data = json.loads(block, strict=False)
         except ValueError:
             continue
-        for x in d if isinstance(d, list) else d.get("@graph", [d]):
-            if isinstance(x, dict) and x.get("@type") == "JobPosting":
-                return x
+        for item in data if isinstance(data, list) else data.get("@graph", [data]):
+            if isinstance(item, dict) and item.get("@type") == "JobPosting":
+                return item
 
 
-def lined(t):
+def ad_lines(page_html):
     """the ad itself with its lines kept, without the site's menus and the cut-off summary"""
-    b = text(re.sub(r"<!--.*?-->|<(script|style|select).*?</\1>", "", t, flags=re.S))
-    b = re.sub(r"\n[ \t]+", "\n", b)
-    m = re.search(r"\nJob Description\n(.*?)(?=\nKeyskills\n|\n ?Similar Jobs|$)", b, re.S)
-    return m[1].strip() if m else ""
+    body = plain_text(
+        re.sub(r"<!--.*?-->|<(script|style|select).*?</\1>", "", page_html, flags=re.S)
+    )
+    body = re.sub(r"\n[ \t]+", "\n", body)
+    found = re.search(r"\nJob Description\n(.*?)(?=\nKeyskills\n|\n ?Similar Jobs|$)", body, re.S)
+    return found[1].strip() if found else ""
 
 
-def shown(t, m):
+def posting_from_text(page_html, changed):
     """seasonaljobs pages without JobPosting data: title, employer, place, experience and pay lines -> the same shape"""
-    s = re.sub(
+    words = re.sub(
         r"\s+",
         " ",
-        html.unescape(re.sub(r"<(script|style|select).*?</\1>|<[^>]+>", " ", t, flags=re.S)),
+        html.unescape(
+            re.sub(r"<(script|style|select).*?</\1>|<[^>]+>", " ", page_html, flags=re.S)
+        ),
     )
-    h = re.search(r"<title>\s*(.*?)\s*/\s*Seasonal Jobs", t, re.S)
-    g = h and re.search(
+    heading = re.search(r"<title>\s*(.*?)\s*/\s*Seasonal Jobs", page_html, re.S)
+    found = heading and re.search(
         r"Job Details (?:--> )?"
-        + re.escape(re.sub(r"\s+", " ", html.unescape(h[1])))
+        + re.escape(re.sub(r"\s+", " ", html.unescape(heading[1])))
         + r"\s+(.{2,90}?) • (.{2,120}?) Experience (?:--> )?(.{0,60}?) Salary (?:--> )?(.{0,160}?) Posted:(.*)",
-        s,
+        words,
     )
-    if not g:
+    if not found:
         return None
     return {
         "@type": "JobPosting",
-        "title": html.unescape(h[1]),
-        "hiringOrganization": g[1],
+        "title": html.unescape(heading[1]),
+        "hiringOrganization": found[1],
         "jobLocation": {
             "address": {
                 "addressLocality": next(
                     (
-                        p.strip()
-                        for p in g[2].split(",")[:-1]
-                        if not re.search(r"\d|^\s*mobile", p, re.I)
+                        part.strip()
+                        for part in found[2].split(",")[:-1]
+                        if not re.search(r"\d|^\s*mobile", part, re.I)
                     ),
                     "",
                 ),
-                "addressCountry": g[2].split(",")[-1].strip(),
+                "addressCountry": found[2].split(",")[-1].strip(),
             }
         },
-        "datePosted": m[:10],
-        "experienceRequirements": g[3],
-        "description": g[5],
-        "lined": lined(t),
-        "pay": g[4],
+        "datePosted": changed[:10],
+        "experienceRequirements": found[3],
+        "description": found[5],
+        "lined": ad_lines(page_html),
+        "pay": found[4],
     }
 
 
-def hourly(s):
-    n = [
-        float(x)
-        for x in re.findall(r"\$? ?(\d\d(?:\.\d{1,2})?)(?![\d%,])", str(s or ""))
-        if 23 <= float(x) <= 60
+def pay_by_hour(pay):
+    amounts = [
+        float(amount)
+        for amount in re.findall(r"\$? ?(\d\d(?:\.\d{1,2})?)(?![\d%,])", str(pay or ""))
+        if 23 <= float(amount) <= 60
     ]
-    return f"${min(n):.2f} an hour".replace(".00", "") if n else ""
+    return f"${min(amounts):.2f} an hour".replace(".00", "") if amounts else ""
 
 
-def clean(s):
+def clean(words):
     return re.sub(
-        r"\s+", " ", re.sub(r"[|!$*]{1,}", " ", html.unescape(html.unescape(str(s or ""))))
+        r"\s+", " ", re.sub(r"[|!$*]{1,}", " ", html.unescape(html.unescape(str(words or ""))))
     ).strip(" -–,")
 
 
-def place(x):
-    l = x.get("jobLocation") or {}
-    l = l[0] if isinstance(l, list) and l else l
-    a = l.get("address") if isinstance(l, dict) else l
-    if isinstance(a, str):
-        p = [
-            q.strip()
-            for q in a.split(",")
-            if q.strip() and not re.search(r"\d|new zealand", q, re.I)
+def town_and_country(posting):
+    location = posting.get("jobLocation") or {}
+    location = location[0] if isinstance(location, list) and location else location
+    address = location.get("address") if isinstance(location, dict) else location
+    if isinstance(address, str):
+        parts = [
+            part.strip()
+            for part in address.split(",")
+            if part.strip() and not re.search(r"\d|new zealand", part, re.I)
         ]
-        return p[-1] if p else "", "NZ" if re.search("new zealand", a, re.I) else ""
-    a = a or {}
-    return clean(a.get("addressLocality") or a.get("addressRegion")), str(
-        a.get("addressCountry") or ""
+        return parts[-1] if parts else "", "NZ" if re.search("new zealand", address, re.I) else ""
+    address = address or {}
+    return clean(address.get("addressLocality") or address.get("addressRegion")), str(
+        address.get("addressCountry") or ""
     )
 
 
-def row(x, url):
+def job_row(posting, url):
     """JobPosting -> our row, or None when it is not a paid job in New Zealand"""
-    t = clean(x.get("title"))
-    c, land = place(x)
-    body = f"{x.get('experienceRequirements') or ''} {re.sub(r'<[^>]+>', ' ', html.unescape(x.get('description') or ''))}"
-    free = bool(
+    title = clean(posting.get("title"))
+    town, country = town_and_country(posting)
+    body = f"{posting.get('experienceRequirements') or ''} {re.sub(r'<[^>]+>', ' ', html.unescape(posting.get('description') or ''))}"
+    no_experience = bool(
         re.search(
             r"no (previous |prior )?experience (is )?(required|needed|necessary|reqd)|(full )?training (is |will be )?(provided|given)",
             body,
             re.I,
         )
     )
-    org = x.get("hiringOrganization") or {}
-    asks = re.search(r"\d\+? ?(years?|yrs?)", str(x.get("experienceRequirements") or ""), re.I)
-    marks, q = rights(
-        text(x.get("description")) + "\n" + str(x.get("experienceRequirements") or "")
+    employer = posting.get("hiringOrganization") or {}
+    years_asked = re.search(
+        r"\d\+? ?(years?|yrs?)", str(posting.get("experienceRequirements") or ""), re.I
     )
-    if not t or NOJOB.search(t) or (land and not re.search(r"NZ|New Zealand", land, re.I)):
+    marks, quote = who_can_apply(
+        plain_text(posting.get("description"))
+        + "\n"
+        + str(posting.get("experienceRequirements") or "")
+    )
+    if (
+        not title
+        or NOT_A_JOB.search(title)
+        or (country and not re.search(r"NZ|New Zealand", country, re.I))
+    ):
         return None
     return dict(
-        title=t,
-        employer=clean(org.get("name") if isinstance(org, dict) else org)
+        title=title,
+        employer=clean(employer.get("name") if isinstance(employer, dict) else employer)
         or "Employer named in the ad",
-        city=c,
+        city=town,
         url=url,
-        posted=str(x.get("datePosted") or "")[:10],
-        until=str(x.get("validThrough") or "")[:10],
-        pay=hourly(x.get("pay")),
-        flags=(["skill"] if SKILLED.search(t) or (asks and not free) else ["noexp"] if free else [])
+        posted=str(posting.get("datePosted") or "")[:10],
+        until=str(posting.get("validThrough") or "")[:10],
+        pay=pay_by_hour(posting.get("pay")),
+        flags=(
+            ["skill"]
+            if SKILLED.search(title) or (years_asked and not no_experience)
+            else ["noexp"]
+            if no_experience
+            else []
+        )
         + marks,
-        who=q,
-        asks=needs(x.get("lined") or text(x.get("description"))),
-        us=who(
-            text(x.get("description")),
-            clean(org.get("name") if isinstance(org, dict) else org) or "?",
+        who=quote,
+        asks=read_demands(posting.get("lined") or plain_text(posting.get("description"))),
+        us=employer_sentence(
+            plain_text(posting.get("description")),
+            clean(employer.get("name") if isinstance(employer, dict) else employer) or "?",
         ),
-        rules=RULES,
+        rules=RULES_VERSION,
     )
 
 
-def board(sitemap, page, old, day):
+def read_board(sitemap, page, before, day):
     """read the sitemap, then only pages not read before or changed since"""
-    L = re.findall(
-        r"<loc>\s*(.*?)\s*</loc>(?:\s*<lastmod>(.*?)</lastmod>)?", get(sitemap).text, re.S
+    pages = re.findall(
+        r"<loc>\s*(.*?)\s*</loc>(?:\s*<lastmod>(.*?)</lastmod>)?", fetch(sitemap).text, re.S
     )
     since = (dt.date.fromisoformat(day) - dt.timedelta(days=MAX_AGE)).isoformat()
-    L = sorted(
-        ((u, m) for u, m in L if re.search(page, u) and m[:10] >= since),
-        key=lambda l: l[1],
+    pages = sorted(
+        (
+            (url, changed)
+            for url, changed in pages
+            if re.search(page, url) and changed[:10] >= since
+        ),
+        key=lambda page: page[1],
         reverse=True,
     )
-    if not L:
+    if not pages:
         raise ValueError("sitemap has no jobs")
-    out, read = {}, 0
-    for u, m in L:
-        k = hashlib.sha1(u.encode()).hexdigest()[:10]
-        w = old.get(k)
-        if w and w["mod"] == m and (not w["row"] or w["row"].get("rules") == RULES):
-            out[k] = w
+    rows, pages_read = {}, 0
+    for url, changed in pages:
+        key = hashlib.sha1(url.encode()).hexdigest()[:10]
+        known = before.get(key)
+        if (
+            known
+            and known["mod"] == changed
+            and (not known["row"] or known["row"].get("rules") == RULES_VERSION)
+        ):
+            rows[key] = known
             continue
-        if read >= MAX_PAGES:  # over the daily limit: keep what we know, read it another day
-            if w and w["mod"] == m:
-                out[k] = w
+        if pages_read >= MAX_PAGES:  # over the daily limit: keep what we know, read it another day
+            if known and known["mod"] == changed:
+                rows[key] = known
             continue
-        read += 1
+        pages_read += 1
         time.sleep(0.3)
         try:
-            t = get(u).text
-            x = posting(t) or shown(t, m)
+            page_html = fetch(url).text
+            posting = job_posting(page_html) or posting_from_text(page_html, changed)
         except requests.RequestException:
-            if w:
-                out[k] = w
+            if known:
+                rows[key] = known
             continue
-        out[k] = dict(mod=m, row=x and row(x, u))
-    return out
+        rows[key] = dict(mod=changed, row=posting and job_row(posting, url))
+    return rows
 
 
-def hotels(old, day):
-    d = get(
+def read_hotels(before, day):
+    postings = fetch(
         "https://api.smartrecruiters.com/v1/companies/AccorHotel/postings?country=nz&limit=100"
     ).json()["content"]
-    out = {}
-    for x in d:
-        t = clean(x["name"])
-        level = (x.get("experienceLevel") or {}).get("label")
-        if NOJOB.search(t):
+    rows = {}
+    for hotel_job in postings:
+        title = clean(hotel_job["name"])
+        level = (hotel_job.get("experienceLevel") or {}).get("label")
+        if NOT_A_JOB.search(title):
             continue
-        was = (old.get("a" + x["id"]) or {}).get("row") or {}
-        got = {k: was[k] for k in ("asks", "who", "us", "rules") if k in was}
-        marks = [f for f in was.get("flags", []) if f != "skill"]
-        if was.get("rules") != RULES:  # the list has no ad text: open each new ad once
+        before_row = (before.get("a" + hotel_job["id"]) or {}).get("row") or {}
+        kept = {key: before_row[key] for key in ("asks", "who", "us", "rules") if key in before_row}
+        marks = [mark for mark in before_row.get("flags", []) if mark != "skill"]
+        if (
+            before_row.get("rules") != RULES_VERSION
+        ):  # the list has no ad text: open each new ad once
             time.sleep(0.3)
             try:
-                s = get(
-                    "https://api.smartrecruiters.com/v1/companies/AccorHotel/postings/" + x["id"]
+                sections = fetch(
+                    "https://api.smartrecruiters.com/v1/companies/AccorHotel/postings/"
+                    + hotel_job["id"]
                 ).json()["jobAd"]["sections"]
-                b = {
-                    k: text((s.get(k) or {}).get("text"))
-                    for k in ("jobDescription", "qualifications", "additionalInformation")
+                texts = {
+                    key: plain_text((sections.get(key) or {}).get("text"))
+                    for key in ("jobDescription", "qualifications", "additionalInformation")
                 }
-                marks, q = rights("\n".join(b.values()))
-                got = dict(
-                    asks=needs(
-                        b["jobDescription"]
+                marks, quote = who_can_apply("\n".join(texts.values()))
+                kept = dict(
+                    asks=read_demands(
+                        texts["jobDescription"]
                         + "\nRequirements:\n"
-                        + b["qualifications"]
+                        + texts["qualifications"]
                         + "\nAbout us:\n"
-                        + b["additionalInformation"]
+                        + texts["additionalInformation"]
                     ),
-                    who=q,
-                    rules=RULES,
+                    who=quote,
+                    rules=RULES_VERSION,
                 )
             except (requests.RequestException, KeyError, ValueError):
                 pass
-        part = (x.get("typeOfEmployment") or {}).get("label") == "Part-time"
-        out["a" + x["id"]] = dict(
+        part_time = (hotel_job.get("typeOfEmployment") or {}).get("label") == "Part-time"
+        rows["a" + hotel_job["id"]] = dict(
             mod="",
             row=dict(
-                title=t + (" (part time)" if part and "part" not in t.lower() else ""),
+                title=title + (" (part time)" if part_time and "part" not in title.lower() else ""),
                 employer="Accor hotels",
-                city=x["location"]["city"]
-                if not re.search(r"\d", x["location"]["city"])
+                city=hotel_job["location"]["city"]
+                if not re.search(r"\d", hotel_job["location"]["city"])
                 else "Auckland",
-                url=f"https://jobs.smartrecruiters.com/AccorHotel/{x['id']}",
-                posted=x["releasedDate"][:10],
+                url=f"https://jobs.smartrecruiters.com/AccorHotel/{hotel_job['id']}",
+                posted=hotel_job["releasedDate"][:10],
                 until="",
                 pay="",
                 flags=(
                     ["skill"]
-                    if SKILLED.search(t) or level in ("Executive", "Director", "Mid-Senior Level")
+                    if SKILLED.search(title)
+                    or level in ("Executive", "Director", "Mid-Senior Level")
                     else []
                 )
                 + marks,
-                **got,
+                **kept,
             ),
         )
-    if not out:
+    if not rows:
         raise ValueError("no hotel jobs")
-    return out
+    return rows
 
 
 SOURCES = {
-    "picknz": lambda o, d: board("https://jobs.picknz.co.nz/job-sitemap.xml", r"/job/[^/]+", o, d),
-    "seasonaljobs": lambda o, d: board(
+    "picknz": lambda o, d: read_board(
+        "https://jobs.picknz.co.nz/job-sitemap.xml", r"/job/[^/]+", o, d
+    ),
+    "seasonaljobs": lambda o, d: read_board(
         "https://seasonaljobs.co.nz/sitemap.xml", r"co\.nz/\d+/", o, d
     ),
-    "accor": hotels,
+    "accor": read_hotels,
 }
 
 
 def main():
-    f = DATA / "casual.json"
-    old = json.loads(f.read_text()) if f.exists() else {}
+    file = DATA / "casual.json"
+    before = json.loads(file.read_text()) if file.exists() else {}
     day = today()
 
-    def one(n):
-        was = old.get(n, {})
+    def read_source(name):
+        before_source = before.get(name, {})
         try:
-            return n, dict(checked=day, error=None, pages=SOURCES[n](was.get("pages", {}), day))
-        except Exception as e:
-            return n, dict(
-                checked=was.get("checked", ""), error=type(e).__name__, pages=was.get("pages", {})
+            return name, dict(
+                checked=day, error=None, pages=SOURCES[name](before_source.get("pages", {}), day)
+            )
+        except Exception as error:
+            return name, dict(
+                checked=before_source.get("checked", ""),
+                error=type(error).__name__,
+                pages=before_source.get("pages", {}),
             )
 
-    with ThreadPoolExecutor(3) as ex:
-        new = dict(ex.map(one, SOURCES))
-    f.write_text(json.dumps(new, ensure_ascii=False, indent=1, sort_keys=True))
-    for n, s in new.items():
+    with ThreadPoolExecutor(3) as pool:
+        after = dict(pool.map(read_source, SOURCES))
+    file.write_text(json.dumps(after, ensure_ascii=False, indent=1, sort_keys=True))
+    for name, source in after.items():
         print(
-            n,
-            len(s["pages"]),
+            name,
+            len(source["pages"]),
             "read,",
-            sum(bool(p["row"]) for p in s["pages"].values()),
+            sum(bool(page["row"]) for page in source["pages"].values()),
             "jobs",
-            s["error"] or "",
+            source["error"] or "",
         )
 
 
 def open_now(day):
-    f = DATA / "casual.json"
-    seen, out = set(), {}
+    file = DATA / "casual.json"
+    seen, jobs = set(), {}
     since = (dt.date.fromisoformat(day) - dt.timedelta(days=MAX_AGE)).isoformat()
-    for n, s in (json.loads(f.read_text()) if f.exists() else {}).items():
+    for name, source in (json.loads(file.read_text()) if file.exists() else {}).items():
         if (
-            not s["checked"]
-            or (dt.date.fromisoformat(day) - dt.date.fromisoformat(s["checked"])).days > 7
+            not source["checked"]
+            or (dt.date.fromisoformat(day) - dt.date.fromisoformat(source["checked"])).days > 7
         ):
             continue
-        for k, p in sorted(
-            s["pages"].items(), key=lambda p: (p[1]["row"] or {}).get("posted", ""), reverse=True
+        for key, page in sorted(
+            source["pages"].items(),
+            key=lambda page: (page[1]["row"] or {}).get("posted", ""),
+            reverse=True,
         ):
-            r = p["row"]
-            same = r and (r["employer"].lower(), r["title"].lower(), r["city"])
+            job = page["row"]
+            same_job = job and (job["employer"].lower(), job["title"].lower(), job["city"])
             if (
-                r
-                and r["posted"] >= since
-                and (not r["until"] or r["until"] >= day)
-                and same not in seen
+                job
+                and job["posted"] >= since
+                and (not job["until"] or job["until"] >= day)
+                and same_job not in seen
             ):
-                seen.add(same)
-                out["c:" + k] = {
-                    **r,
-                    "ok": s["checked"],
-                    "flags": r["flags"]
-                    + (["lowpay"] if r["pay"] and float(r["pay"][1:].split()[0]) < MINIMUM else []),
+                seen.add(same_job)
+                jobs["c:" + key] = {
+                    **job,
+                    "ok": source["checked"],
+                    "flags": job["flags"]
+                    + (
+                        ["lowpay"]
+                        if job["pay"] and float(job["pay"][1:].split()[0]) < MINIMUM_WAGE
+                        else []
+                    ),
                 }
-    return out
+    return jobs
 
 
 if __name__ == "__main__":

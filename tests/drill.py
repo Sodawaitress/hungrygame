@@ -86,7 +86,7 @@ print("PASS history has one line per company per day")
 from hunger.writing import job_lines as writer
 
 ad_text = "Repair solar collars in our Auckland lab. Record 200 test results each week. You have soldering experience. We cannot offer visa sponsorship."
-got = writer.keep(
+got = writer.keep_sound_lines(
     dict(
         hook="Repair solar collars in Auckland",
         do=[
@@ -107,8 +107,8 @@ assert got == dict(
 )
 print("PASS Llama lines with invented words, numbers or visa claims are dropped")
 assert (
-    writer.keep(dict(do=["Fly to the moon"]), "Technician", ad_text) is None
-    and writer.keep(dict(do="oops", hook=5), "Technician", ad_text) is None
+    writer.keep_sound_lines(dict(do=["Fly to the moon"]), "Technician", ad_text) is None
+    and writer.keep_sound_lines(dict(do="oops", hook=5), "Technician", ad_text) is None
 )
 print("PASS an answer that is mostly invented or broken is refused whole")
 fetch.ADS.write_text(json.dumps({"a:1": dict(title="T", body="b", level="", day="2027-02-09")}))
@@ -128,12 +128,12 @@ E = fetch.requests.HTTPError()
 E.response = type(
     "X", (), dict(status_code=401, json=lambda s: {"error": {"code": "invalid_api_key"}})
 )()
-assert writer.why(E) == "401 invalid_api_key"
+assert writer.error_reason(E) == "401 invalid_api_key"
 print("PASS says why Llama did not answer")
 
 
 def gone(*a, json=None, **k):
-    if json["model"] == writer.ONLINE[0]:
+    if json["model"] == writer.ONLINE_MODELS[0]:
         raise E
     return type(
         "R",
@@ -157,32 +157,32 @@ def gone(*a, json=None, **k):
 E.response = type(
     "X", (), dict(status_code=404, json=lambda s: {"error": {"code": "model_not_found"}})
 )()
-writer.KEY, writer.MODEL = "x", writer.ONLINE[0]
+writer.KEY, writer.MODEL = "x", writer.ONLINE_MODELS[0]
 writer.requests.post = staticmethod(gone)
 writer.time = type("T", (), dict(time=staticmethod(lambda: 0), sleep=staticmethod(lambda s: None)))
 fetch.ADS.write_text(json.dumps({"a:1": dict(title="T", body=ad_text, level="", day="2027-02-09")}))
 writer.main()
 assert [c["by"] for c in json.loads((fetch.DATA / "copy.json").read_text()).values()] == [
-    writer.ONLINE[1]
+    writer.ONLINE_MODELS[1]
 ]
 print("PASS a retired model is replaced by the next one")
 
 
 def spent(*a, json=None, **k):
-    if json["model"] == writer.ONLINE[0]:
+    if json["model"] == writer.ONLINE_MODELS[0]:
         return type(
             "R", (), dict(status_code=429, text="Rate limit reached on tokens per day", headers={})
         )()
     return gone(json=json)
 
 
-writer.Spent = type("Spent", (fetch.requests.RequestException,), {})
-writer.MODEL = writer.ONLINE[0]
+writer.QuotaUsedUp = type("Spent", (fetch.requests.RequestException,), {})
+writer.MODEL = writer.ONLINE_MODELS[0]
 writer.requests.post = staticmethod(spent)
 (fetch.DATA / "copy.json").unlink()
 writer.main()
 assert [c["by"] for c in json.loads((fetch.DATA / "copy.json").read_text()).values()] == [
-    writer.ONLINE[1]
+    writer.ONLINE_MODELS[1]
 ]
 print("PASS the daily quota used up: the next model takes over")
 writer.requests.post = staticmethod(
@@ -205,7 +205,7 @@ writer.requests.post = staticmethod(
         ),
     )()
 )
-assert writer.ask("T", "b") == {}
+assert writer.ask_model("T", "b") == {}
 print("PASS an answer that was cut off is not used")
 from hunger.sources import casual_work as casual
 
@@ -218,14 +218,14 @@ P = {
     "hiringOrganization": {"name": "Orchard"},
     "jobLocation": {"address": "22 Hill Road, Alexandra, New Zealand"},
 }
-r = casual.row(P, "https://x")
+r = casual.job_row(P, "https://x")
 assert (
     (r["title"], r["city"], r["flags"]) == ("Cherry Pickers 5th January", "Alexandra", ["noexp"])
-    and casual.row({**P, "title": "Orchard Manager"}, "u")["flags"] == ["skill"]
-    and casual.row({**P, "experienceRequirements": "3 years", "description": ""}, "u")["flags"]
+    and casual.job_row({**P, "title": "Orchard Manager"}, "u")["flags"] == ["skill"]
+    and casual.job_row({**P, "experienceRequirements": "3 years", "description": ""}, "u")["flags"]
     == ["skill"]
-    and casual.row({**P, "title": "Accommodation For Work"}, "u") is None
-    and casual.row(
+    and casual.job_row({**P, "title": "Accommodation For Work"}, "u") is None
+    and casual.job_row(
         {**P, "jobLocation": {"address": {"addressLocality": "Perth", "addressCountry": "AU"}}}, "u"
     )
     is None
@@ -250,11 +250,11 @@ assert len(casual.open_now("2030-01-06")) == 1 and not casual.open_now("2030-02-
 print(
     "PASS chips: skilled work is shown and marked, overseas and unpaid work stays out, doubles are merged, a dead source fades"
 )
-S = casual.shown(
+S = casual.posting_from_text(
     "<title>Planting/Seasonal Jobs in NZ</title><p>Job Details</p><h1>Planting</h1><b>Hop Farm</b> • Ngatimoti, Nelson, New Zealand <i>Experience</i> Any experience <i>Salary</i> NZ$ Paid ($25.50) Posted: 3 days ago Category",
     "2030-01-02T00",
 )
-r = casual.row(S, "u")
+r = casual.job_row(S, "u")
 assert (r["employer"], r["city"], r["pay"], r["posted"], r["flags"]) == (
     "Hop Farm",
     "Ngatimoti",
@@ -295,7 +295,7 @@ one = dict(
     description="Open to NZ citizens or permanent residents.",
     full_description="",
 )
-got = odd.rows(
+got = odd.rows_from(
     [
         one,
         {**one, "id": "zzzzzzzzzzzz", "type": "Grant"},
@@ -305,8 +305,8 @@ got = odd.rows(
 assert (
     [(r["employer"], r["url"], r["flags"]) for r in got.values()]
     == [("Trust", "https://p.example/x", ["residents"])]
-    and odd.who("for New Zealand-based artists only") == "nzbased"
-    and odd.who("anyone") == "ask"
+    and odd.who_may_apply("for New Zealand-based artists only") == "nzbased"
+    and odd.who_may_apply("anyone") == "ask"
     and odd.quarter_end("2026-12-30") == "2026-12-31"
 )
 odd.requests.get = lambda *a, **k: type(
@@ -317,7 +317,7 @@ odd.requests.get = lambda *a, **k: type(
         raise_for_status=lambda s: None,
     ),
 )()
-assert odd.standing(dict(url="https://x", see="hut wardens"), {}, "2030-01-01") is None
+assert odd.check_standing(dict(url="https://x", see="hut wardens"), {}, "2030-01-01") is None
 print("PASS odd ones: residents-only is marked, grants stay out, a closed page comes off")
 from hunger.sources import job_moves as moves
 
@@ -342,29 +342,29 @@ book({"1": "Cook", "2": "Baker"}, "2030-01-01")
 book({"2": "Baker", "3": "Waiter"}, "2030-01-02")
 book({"2": "Baker", "3": "Waiter", "9": "Cook"}, "2030-01-20")
 book({"2": "Baker", "3": "Waiter", "9": "Cook"}, "2030-01-20")
-assert [m["what"] for m in moves.read()] == ["count", "count", "out", "in", "again"]
+assert [m["what"] for m in moves.read_moves()] == ["count", "count", "out", "in", "again"]
 print("PASS stock book: arrivals, exits and a reposted job, and a second run adds nothing")
 for n, t in kept.items():
     (fetch.DATA / n).unlink() if t is None else (fetch.DATA / n).write_text(t)
 os.environ.pop("XD_TODAY") if was_day is None else os.environ.__setitem__("XD_TODAY", was_day)
-from hunger.page.plates import guess
+from hunger.page.plates import guess_plates
 
 assert all(
-    "cake" not in guess(t)
+    "cake" not in guess_plates(t)
     for t in ("Housekeeper", "House Keeper", "Host / Housekeepers", "Bookkeeper", "Storekeeper")
-) and guess("Bee Keeper") == guess("Keeper") == ["cake"]
-assert guess("Assistant Penguin Keeper (Casual)") == ["chips", "cake"] and guess(
+) and guess_plates("Bee Keeper") == guess_plates("Keeper") == ["cake"]
+assert guess_plates("Assistant Penguin Keeper (Casual)") == ["chips", "cake"] and guess_plates(
     "Drama Tutor", "contractor, $60/h"
 ) == ["cake"]
 assert (
-    guess("Analyst", "$95-105k") == ["chicken"]
-    and guess("Analyst", "$60-70k", accredited=True) == []
-    and guess("Engineer", flags=["nationality"], accredited=True) == []
+    guess_plates("Analyst", "$95-105k") == ["chicken"]
+    and guess_plates("Analyst", "$60-70k", accredited=True) == []
+    and guess_plates("Engineer", flags=["nationality"], accredited=True) == []
 )
 print("PASS menu: low pay or citizenship rules are never chicken")
 from hunger.sources import scouted_links as links
 
-links.SKIP = __import__("re").compile("never")
+links.NEVER_VISIT = __import__("re").compile("never")
 links.time = writer.time
 (fetch.DATA / "scout.json").write_text(
     json.dumps({"k": dict(title="T", url="https://x.nz/job/1", closes="")})
@@ -373,7 +373,7 @@ links.time = writer.time
 
 def visit(day, answer):
     os.environ["XD_TODAY"] = day
-    links.look = lambda r: answer
+    links.visit = lambda r: answer
     links.main()
     return json.loads((fetch.DATA / "links.json").read_text())["k"]
 
@@ -384,7 +384,7 @@ assert (
     and visit("2027-02-11", "gone")["gone"] == "2027-02-11"
 )
 print("PASS a site that does not answer never reopens a closed ad")
-from hunger.reading.ad_facts import rights
+from hunger.reading.ad_facts import who_can_apply
 
 for body, marks in [
     ("Must hold NZ citizenship, residency, or a valid NZ work visa.", ["rights"]),
@@ -403,14 +403,14 @@ for body, marks in [
         [],
     ),
 ]:
-    assert rights(body)[0] == marks, (body, rights(body))
-assert rights("Pick apples.") == ([], "") and rights(
+    assert who_can_apply(body)[0] == marks, (body, who_can_apply(body))
+assert who_can_apply("Pick apples.") == ([], "") and who_can_apply(
     "x " * 40 + "must have the right to work in NZ " + "y " * 40
 )[1].startswith("… x")
 print("PASS who can apply: only what the ad says, in its own words")
-from hunger.reading.demands import needs, named
+from hunger.reading.demands import read_demands, with_ids
 
-A = needs(
+A = read_demands(
     "About us\nWe are looking for growth.\nWhat you'll do\nWrite Python every day.\nWhat you'll bring\n3+ years of SQL\nFull driver licence\nClear writing\nNice to have\nGo or Rust\nBenefits\nExcellent communication skills training"
 )
 assert [(n["what"], n["must"]) for n in A["needs"]] == [
@@ -419,38 +419,38 @@ assert [(n["what"], n["must"]) for n in A["needs"]] == [
     ("Go or Rust", False),
 ] and [n["what"] for n in A["licence"]] == ["Full driver licence"]
 assert (
-    needs("Pick apples in the sun. No experience needed.") == dict(needs=[], licence=[])
-    and needs("Pick apples. Experience and skills matter here.") is None
-    and needs("Must be reliable.", strict=True) is None
+    read_demands("Pick apples in the sun. No experience needed.") == dict(needs=[], licence=[])
+    and read_demands("Pick apples. Experience and skills matter here.") is None
+    and read_demands("Must be reliable.", strict=True) is None
 )
 assert [
     n["what"]
-    for n in needs(
+    for n in read_demands(
         "What you'll bring\nExperience working with data\nKnowledge of forests\nExperience required:\nClear writing"
     )["needs"]
 ] == ["Experience working with data", "Knowledge of forests", "Clear writing"]
-from hunger.reading.employer import who
+from hunger.reading.employer import employer_sentence
 
 assert (
-    who(
+    employer_sentence(
         "Join us!\nKanes Strawberries is a small, family-owned strawberry farm in Cambridge.",
         "Kanes Strawberries Ltd",
     )
     == "Kanes Strawberries is a small, family-owned strawberry farm in Cambridge."
 )
-assert not who(
+assert not employer_sentence(
     "Kanes Strawberries is a fantastic place to work for you and your friends.\nWe are a leading job board with thousands of listings today.",
     "Kanes Strawberries",
     False,
 )
 print("PASS who they are: their own sentence, or nothing")
-B = needs(
+B = read_demands(
     "Come and pick cherries. You must be physically fit and reliable. Previous orchard experience is an advantage. Must have the right to work in New Zealand."
 )
 assert [n["must"] for n in B["needs"]] == [True, False]
 assert (
-    named("a", A)["needs"][0]["id"]
-    == named("a", A)["needs"][0]["id"]
-    != named("b", A)["needs"][0]["id"]
+    with_ids("a", A)["needs"][0]["id"]
+    == with_ids("a", A)["needs"][0]["id"]
+    != with_ids("b", A)["needs"][0]["id"]
 )
 print("PASS what the ad asks for: must, nice and licences apart, not read is never 'asks nothing'")

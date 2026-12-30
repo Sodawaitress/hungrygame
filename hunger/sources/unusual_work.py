@@ -6,12 +6,12 @@ A source that fails keeps its last good list; anything past its date goes."""
 import calendar, datetime as dt, hashlib, json, re
 import requests
 from hunger.paths import DATA, today
-from hunger.reading.ad_facts import text
+from hunger.reading.ad_facts import plain_text
 
 FEED = "https://patronage.nz/api/public/opportunities?page={}"
-SHUT = re.compile(r"applications? (are|is|have) (now )?closed|no longer accepting", re.I)
-DOC = "https://www.doc.govt.nz/get-involved/volunteer/in-your-region/"
-HAND = [
+SAYS_CLOSED = re.compile(r"applications? (are|is|have) (now )?closed|no longer accepting", re.I)
+DOC_SITE = "https://www.doc.govt.nz/get-involved/volunteer/in-your-region/"
+KEPT_BY_HAND = [
     dict(
         title="Artist residency, 2 to 6 weeks",
         employer="Driving Creek",
@@ -51,7 +51,7 @@ HAND = [
         title="Hut warden at the hot springs, two weeks to a month",
         employer="Department of Conservation",
         city="Welcome Flat, West Coast",
-        url=DOC + "west-coast/welcome-flat-hut-volunteer-warden/",
+        url=DOC_SITE + "west-coast/welcome-flat-hut-volunteer-warden/",
         see="Volunteers must be able",
         pay="",
         flags=["unpaid", "ask"],
@@ -72,7 +72,7 @@ HAND = [
         title="Hut warden on the mountain, holidays and summer weekends",
         employer="Department of Conservation",
         city="Taranaki",
-        url=DOC + "taranaki/te-papa-kura-o-taranaki-hut-wardens/",
+        url=DOC_SITE + "taranaki/te-papa-kura-o-taranaki-hut-wardens/",
         see="hut wardens are required",
         pay="",
         flags=["unpaid", "ask"],
@@ -87,118 +87,124 @@ HAND = [
 
 
 def quarter_end(day):
-    d = dt.date.fromisoformat(day)
-    m = (d.month - 1) // 3 * 3 + 3
-    return dt.date(d.year, m, calendar.monthrange(d.year, m)[1]).isoformat()
+    date = dt.date.fromisoformat(day)
+    last_month = (date.month - 1) // 3 * 3 + 3
+    return dt.date(date.year, last_month, calendar.monthrange(date.year, last_month)[1]).isoformat()
 
 
-def who(t):
-    if re.search(r"(citizens?|permanent residents?)\b", t, re.I) or re.search(
-        r"hold New Zealand residency", t, re.I
+def who_may_apply(words):
+    if re.search(r"(citizens?|permanent residents?)\b", words, re.I) or re.search(
+        r"hold New Zealand residency", words, re.I
     ):
         return "residents"
     if re.search(
         r"(New Zealand|NZ|Aotearoa|Auckland)[- ]based|based in (Aotearoa|New Zealand)|Aotearoa writers|local Auckland artists",
-        t,
+        words,
         re.I,
     ):
         return "nzbased"
     return "ask"
 
 
-def rows(items):
-    out = {}
-    for x in items:
-        if x["country"] != "NZ" or x["type"] not in ("Residency", "Commission"):
+def rows_from(items):
+    found = {}
+    for item in items:
+        if item["country"] != "NZ" or item["type"] not in ("Residency", "Commission"):
             continue
-        u = x.get("external_url") or ""
-        u = u if u.startswith("https://") else x["url"]
-        pay = (x.get("funding") or {}).get("range") or ""
-        out[x["id"][:12]] = dict(
-            title=x["title"],
-            employer=re.split(r" [–—/] ", x["organiser"])[0].strip(),
-            city=x["city"] or "",
-            url=u,
-            closes=x["deadline"] or "",
+        url = item.get("external_url") or ""
+        url = url if url.startswith("https://") else item["url"]
+        pay = (item.get("funding") or {}).get("range") or ""
+        found[item["id"][:12]] = dict(
+            title=item["title"],
+            employer=re.split(r" [–—/] ", item["organiser"])[0].strip(),
+            city=item["city"] or "",
+            url=url,
+            closes=item["deadline"] or "",
             pay=pay,
-            flags=[who(f"{x['description']} {x['full_description']}")],
+            flags=[who_may_apply(f"{item['description']} {item['full_description']}")],
         )
-    return out
+    return found
 
 
-def feed():
+def read_feed():
     items = []
-    for p in range(1, 11):
-        r = requests.get(
-            FEED.format(p),
+    for page in range(1, 11):
+        reply = requests.get(
+            FEED.format(page),
             headers={"User-Agent": "Mozilla/5.0 (compatible; daily job page)"},
             timeout=25,
         )
-        r.raise_for_status()
-        d = r.json()
-        items += d["data"]
-        if not d["meta"]["has_more"]:
+        reply.raise_for_status()
+        answer = reply.json()
+        items += answer["data"]
+        if not answer["meta"]["has_more"]:
             break
     if not items:
         raise ValueError("feed is empty")
-    return rows(items)
+    return rows_from(items)
 
 
-def standing(h, was, day):
+def check_standing(job, before, day):
     """still open on its own page today? None = the page says closed"""
     try:
-        r = requests.get(
-            h["url"],
+        reply = requests.get(
+            job["url"],
             headers={"User-Agent": "Mozilla/5.0 (compatible; daily link check)"},
             timeout=25,
         )
-        r.raise_for_status()
-        t = text(r.text)
+        reply.raise_for_status()
+        page_text = plain_text(reply.text)
     except requests.RequestException:
-        ok = was.get("ok", "")
+        last_seen_open = before.get("ok", "")
     else:
-        if SHUT.search(t) or h["see"].lower() not in re.sub(r"\s+", " ", t).lower():
+        if (
+            SAYS_CLOSED.search(page_text)
+            or job["see"].lower() not in re.sub(r"\s+", " ", page_text).lower()
+        ):
             return None
-        ok = day
+        last_seen_open = day
     return (
         dict(
-            {k: v for k, v in h.items() if k not in ("see", "quarterly")},
-            closes=quarter_end(day) if h.get("quarterly") else "",
-            ok=ok,
+            {key: value for key, value in job.items() if key not in ("see", "quarterly")},
+            closes=quarter_end(day) if job.get("quarterly") else "",
+            ok=last_seen_open,
         )
-        if ok
+        if last_seen_open
         else None
     )
 
 
 def main():
-    f = DATA / "odd.json"
-    old = json.loads(f.read_text()) if f.exists() else {}
+    file = DATA / "odd.json"
+    before = json.loads(file.read_text()) if file.exists() else {}
     day = today()
-    was = old.get("rows", {})
-    err = None
-    out = {}
+    rows_before = before.get("rows", {})
+    problem = None
+    rows = {}
     try:
-        got = {k: {**r, "ok": day} for k, r in feed().items()}
+        found = {key: {**job, "ok": day} for key, job in read_feed().items()}
         checked = day
-    except Exception as e:
-        err = f"{type(e).__name__}"
-        checked = old.get("checked", "")
-        got = {k: r for k, r in was.items() if not k.startswith("h-")}
-    for h in HAND:
-        k = "h-" + hashlib.sha1(h["url"].encode()).hexdigest()[:8]
-        r = standing(h, was.get(k, {}), day)
-        if r:
-            got[k] = r
-    for k, r in got.items():
-        if not r["closes"] or r["closes"] >= day:
-            out[k] = {**r, "first": was.get(k, {}).get("first", day)}
-    f.write_text(
+    except Exception as error:
+        problem = f"{type(error).__name__}"
+        checked = before.get("checked", "")
+        found = {key: job for key, job in rows_before.items() if not key.startswith("h-")}
+    for kept_job in KEPT_BY_HAND:
+        key = "h-" + hashlib.sha1(kept_job["url"].encode()).hexdigest()[:8]
+        job = check_standing(kept_job, rows_before.get(key, {}), day)
+        if job:
+            found[key] = job
+    for key, job in found.items():
+        if not job["closes"] or job["closes"] >= day:
+            rows[key] = {**job, "first": rows_before.get(key, {}).get("first", day)}
+    file.write_text(
         json.dumps(
-            dict(checked=checked, error=err, rows=out), ensure_ascii=False, indent=1, sort_keys=True
+            dict(checked=checked, error=problem, rows=rows),
+            ensure_ascii=False,
+            indent=1,
+            sort_keys=True,
         )
     )
-    print(len(out), "odd ones", err or "")
+    print(len(rows), "odd ones", problem or "")
 
 
 if __name__ == "__main__":

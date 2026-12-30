@@ -5,141 +5,163 @@ from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
 import requests
 from hunger.paths import DATA, today
-from hunger.reading.ad_facts import text
-from hunger.sources.casual_work import posting
-from hunger.reading.demands import needs, RULES
-from hunger.reading.employer import who
+from hunger.reading.ad_facts import plain_text
+from hunger.sources.casual_work import job_posting
+from hunger.reading.demands import read_demands, RULES_VERSION
+from hunger.reading.employer import employer_sentence
 from hunger.writing.employer_line import PAGES
 
-SKIP = re.compile(r"//([^/]*\.)?(seek|linkedin|trademe|indeed)\.", re.I)
+NEVER_VISIT = re.compile(r"//([^/]*\.)?(seek|linkedin|trademe|indeed)\.", re.I)
 # reposting sites keep pages up after the job is gone, so a live page there proves nothing
-REPOST = re.compile(
+REPOSTING_SITES = re.compile(
     r"dreamworkhq|employmenthero|ziprecruiter|applywave|freehire|kumaravine|bebee|y-axis|climatechangejobs|zeil|prosple|blackbird|camd\.org|patronage|conservationjobboard|wildlabs|museumsaotearoa|thebigidea|etnz",
     re.I,
 )
-GONE = re.compile(
+SAYS_CLOSED = re.compile(
     r"(no longer (available|accepting|open|exists)|has been filled|(vacancy|job|position|listing|role) (has |is )?(now )?(closed|expired)(?! or )|applications (are |have )?(now )?closed)",
     re.I,
 )
 
 
-def ad(h):
+def demands_on_page(page_html):
     """what the employer's own page asks for: the job data it carries for search engines, else only lines under a clear heading"""
-    x = posting(h)
-    b = text((x or {}).get("description"))
-    a = needs(b) if len(b) > 200 else None
-    if not a and re.search(r"required cookies|cookies are required", b or h, re.I):
-        h = re.sub(r"(?is)<div[^>]*(cookie|consent).*", "", h)
-    a = a or needs(
-        text(
+    posting = job_posting(page_html)
+    body = plain_text((posting or {}).get("description"))
+    found = read_demands(body) if len(body) > 200 else None
+    if not found and re.search(r"required cookies|cookies are required", body or page_html, re.I):
+        page_html = re.sub(r"(?is)<div[^>]*(cookie|consent).*", "", page_html)
+    found = found or read_demands(
+        plain_text(
             re.sub(
-                r"<!--.*?-->|<(script|style|nav|header|footer|select).*?</\1>", "", h, flags=re.S
+                r"<!--.*?-->|<(script|style|nav|header|footer|select).*?</\1>",
+                "",
+                page_html,
+                flags=re.S,
             )
         ),
         strict=True,
     )
     return (
-        a if a and (a["needs"] or a["licence"]) and "cookie" not in json.dumps(a).lower() else None
+        found
+        if found
+        and (found["needs"] or found["licence"])
+        and "cookie" not in json.dumps(found).lower()
+        else None
     )
 
 
-READ, US, BODY = {}, {}, {}
+demands_read, employer_says, page_texts = {}, {}, {}
 
 
-def page(h):
-    b = text((posting(h) or {}).get("description"))
+def main_text(page_html):
+    body = plain_text((job_posting(page_html) or {}).get("description"))
     return (
-        b
-        if len(b) > 200
-        else text(
+        body
+        if len(body) > 200
+        else plain_text(
             re.sub(
-                r"<!--.*?-->|<(script|style|nav|header|footer|select).*?</\1>", "", h, flags=re.S
+                r"<!--.*?-->|<(script|style|nav|header|footer|select).*?</\1>",
+                "",
+                page_html,
+                flags=re.S,
             )
         )
     )
 
 
-def look(r):
+def visit(ad):
     try:
-        x = requests.get(
-            r["url"],
+        reply = requests.get(
+            ad["url"],
             headers={"User-Agent": "Mozilla/5.0 (compatible; daily link check)"},
             timeout=15,
         )
     except requests.RequestException:
         return "?"
-    if "charset" not in x.headers.get("content-type", ""):
-        x.encoding = "utf-8"
-    if x.status_code in (404, 410):
+    if "charset" not in reply.headers.get("content-type", ""):
+        reply.encoding = "utf-8"
+    if reply.status_code in (404, 410):
         return "gone"
-    if x.status_code != 200:
+    if reply.status_code != 200:
         return "?"
-    t = re.sub(r"<(script|style).*?</\1>|<[^>]+>", " ", x.text, flags=re.S)
-    has = all(w in t.lower() for w in re.findall(r"[a-zāēīōū]{4,}", r["title"].lower())[:3])
-    if GONE.search(t):
-        return "gone" if has or len(t) < 6000 else "?"
-    if has:
-        READ[r["url"]] = ad(x.text)
-        own = not REPOST.search(r["url"])
-        b = page(x.text)
-        US[r["url"]] = who(b, r["employer"], own)
-        BODY.update({r["url"]: dict(who=r["employer"], body=b)} if own else {})
-    return "ok" if has and not REPOST.search(r["url"]) else "?"
+    page_words = re.sub(r"<(script|style).*?</\1>|<[^>]+>", " ", reply.text, flags=re.S)
+    names_the_job = all(
+        word in page_words.lower()
+        for word in re.findall(r"[a-zāēīōū]{4,}", ad["title"].lower())[:3]
+    )
+    if SAYS_CLOSED.search(page_words):
+        return "gone" if names_the_job or len(page_words) < 6000 else "?"
+    if names_the_job:
+        demands_read[ad["url"]] = demands_on_page(reply.text)
+        is_employers_site = not REPOSTING_SITES.search(ad["url"])
+        body = main_text(reply.text)
+        employer_says[ad["url"]] = employer_sentence(body, ad["employer"], is_employers_site)
+        page_texts.update(
+            {ad["url"]: dict(who=ad["employer"], body=body)} if is_employers_site else {}
+        )
+    return "ok" if names_the_job and not REPOSTING_SITES.search(ad["url"]) else "?"
 
 
 def main():
-    rows = json.loads((DATA / "scout.json").read_text())
-    f = DATA / "links.json"
-    old = json.loads(f.read_text()) if f.exists() else {}
+    ads = json.loads((DATA / "scout.json").read_text())
+    file = DATA / "links.json"
+    before = json.loads(file.read_text()) if file.exists() else {}
     day = today()
     hosts = defaultdict(list)
-    for k, r in rows.items():
+    for key, ad in ads.items():
         if (
-            not SKIP.search(r["url"])
-            and not old.get(k, {}).get("gone")
-            and (not r["closes"] or r["closes"] >= day)
+            not NEVER_VISIT.search(ad["url"])
+            and not before.get(key, {}).get("gone")
+            and (not ad["closes"] or ad["closes"] >= day)
         ):
-            hosts[r["url"].split("/")[2]].append(k)
+            hosts[ad["url"].split("/")[2]].append(key)
 
-    def one(h):  # one request at a time to any one site
-        o = []
-        for k in hosts[h][:25]:
-            o.append((k, look(rows[k])))
+    def visit_site(site):  # one request at a time to any one site
+        answers = []
+        for key in hosts[site][:25]:
+            answers.append((key, visit(ads[key])))
             time.sleep(1)
-        return o
+        return answers
 
-    with ThreadPoolExecutor(12) as ex:
-        seen = [x for h in ex.map(one, hosts) for x in h]
-    new = {k: v for k, v in old.items() if k in rows}
-    urls = [r["url"] for r in rows.values()]
-    for u in list(READ):  # one page for several jobs: whose demands are they? leave it
-        if urls.count(u) > 1 or sum(READ[u] == a for a in READ.values()) > 1:
-            READ[u] = None
-    for k, s in seen:
-        v = dict(new.get(k, {}))
-        if s == "ok":
-            v = {"ok": day}
-        elif s == "gone":  # believed when a second day agrees
-            if v.get("miss") and v["miss"] != day:
-                v["gone"] = day
+    with ThreadPoolExecutor(12) as pool:
+        answers = [answer for site in pool.map(visit_site, hosts) for answer in site]
+    after = {key: entry for key, entry in before.items() if key in ads}
+    urls = [ad["url"] for ad in ads.values()]
+    for url in list(demands_read):  # one page for several jobs: whose demands are they? leave it
+        if (
+            urls.count(url) > 1
+            or sum(demands_read[url] == found for found in demands_read.values()) > 1
+        ):
+            demands_read[url] = None
+    for key, status in answers:
+        entry = dict(after.get(key, {}))
+        if status == "ok":
+            entry = {"ok": day}
+        elif status == "gone":  # believed when a second day agrees
+            if entry.get("miss") and entry["miss"] != day:
+                entry["gone"] = day
             else:
-                v["miss"] = v.get("miss", day)
+                entry["miss"] = entry.get("miss", day)
         # no answer proves nothing: an earlier "looks closed" stays until the ad is really seen again
-        us = US.get(rows[k]["url"]) if s != "gone" else ""
-        us = us or old.get(k, {}).get("us")
-        if us:
-            v["us"] = us
-        new[k] = v
-        if s != "gone" and READ.get(rows[k]["url"]):
-            v["asks"], v["rules"] = READ[rows[k]["url"]], RULES
-        elif old.get(k, {}).get("rules") == RULES:
-            v["asks"], v["rules"] = old[k]["asks"], RULES
+        sentence = employer_says.get(ads[key]["url"]) if status != "gone" else ""
+        sentence = sentence or before.get(key, {}).get("us")
+        if sentence:
+            entry["us"] = sentence
+        after[key] = entry
+        if status != "gone" and demands_read.get(ads[key]["url"]):
+            entry["asks"], entry["rules"] = demands_read[ads[key]["url"]], RULES_VERSION
+        elif before.get(key, {}).get("rules") == RULES_VERSION:
+            entry["asks"], entry["rules"] = before[key]["asks"], RULES_VERSION
     PAGES.parent.mkdir(exist_ok=True)
     PAGES.write_text(
-        json.dumps(BODY, ensure_ascii=False)
+        json.dumps(page_texts, ensure_ascii=False)
     )  # read by voice.py in the same run, never committed
-    f.write_text(json.dumps(new, indent=1, sort_keys=True))
-    print({s: sum(x[1] == s for x in seen) for s in ("ok", "gone", "?")}, "of", len(rows))
+    file.write_text(json.dumps(after, indent=1, sort_keys=True))
+    print(
+        {status: sum(answer[1] == status for answer in answers) for status in ("ok", "gone", "?")},
+        "of",
+        len(ads),
+    )
 
 
 if __name__ == "__main__":

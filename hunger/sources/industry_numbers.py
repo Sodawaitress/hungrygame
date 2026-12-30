@@ -4,12 +4,12 @@ import collections, csv, html, io, json, re, time, zipfile
 import requests
 from hunger.paths import DATA, today
 
-S = "https://www.stats.govt.nz"
-H = {"User-Agent": "Mozilla/5.0 (compatible; open-data reader)"}
+SITE = "https://www.stats.govt.nz"
+HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; open-data reader)"}
 MONTHS = (
     "january february march april may june july august september october november december".split()
 )
-NAMES = [
+INDUSTRIES = [
     "Accommodation and Food Services",
     "Administrative and Support Services",
     "Agriculture, Forestry and Fishing",
@@ -32,90 +32,104 @@ NAMES = [
 ]
 
 
-def build(blob, url):
-    z = zipfile.ZipFile(io.BytesIO(blob))
-    ind = collections.defaultdict(dict)
-    tot = {}
-    for r in csv.DictReader(io.StringIO(z.read(z.namelist()[0]).decode("utf-8-sig"))):
-        if not r["Data_value"]:
+def read_figures(zipped, url):
+    archive = zipfile.ZipFile(io.BytesIO(zipped))
+    by_industry = collections.defaultdict(dict)
+    total_by_month = {}
+    for line in csv.DictReader(
+        io.StringIO(archive.read(archive.namelist()[0]).decode("utf-8-sig"))
+    ):
+        if not line["Data_value"]:
             continue
-        if r["Group"] == "Industry by variable":
-            ind[r["Series_title_2"]][r["Period"]] = float(r["Data_value"])
-        if r["Group"] == "High level industry by variable" and (
-            r["Series_title_1"],
-            r["Series_title_2"],
-            r["Series_title_3"],
+        if line["Group"] == "Industry by variable":
+            by_industry[line["Series_title_2"]][line["Period"]] = float(line["Data_value"])
+        if line["Group"] == "High level industry by variable" and (
+            line["Series_title_1"],
+            line["Series_title_2"],
+            line["Series_title_3"],
         ) == ("Filled jobs", "All industries", "Actual"):
-            tot[r["Period"]] = float(r["Data_value"])
-    if set(ind) != set(NAMES):
+            total_by_month[line["Period"]] = float(line["Data_value"])
+    if set(by_industry) != set(INDUSTRIES):
         raise ValueError("industry list changed")
-    end = max(tot)
+    newest_month = max(total_by_month)
 
-    def row(d):
-        p = sorted(d)
-        n = len(p) - 1
+    def figures_for(by_month):
+        months = sorted(by_month)
+        last = len(months) - 1
         if (
-            p[n] != end
-            or n < 36
-            or p[n - 36][:4] != str(int(end[:4]) - 3)
-            or p[n - 36][5:] != end[5:]
+            months[last] != newest_month
+            or last < 36
+            or months[last - 36][:4] != str(int(newest_month[:4]) - 3)
+            or months[last - 36][5:] != newest_month[5:]
         ):
             raise ValueError("months do not line up")
-        pc = lambda k: round((d[p[n]] / d[p[n - k]] - 1) * 100, 1)
+        change_since = lambda name: round(
+            (by_month[months[last]] / by_month[months[last - name]] - 1) * 100, 1
+        )
         return dict(
-            jobs=int(d[p[n]]),
-            y1=pc(12),
-            y3=pc(36),
-            line=[round(d[p[i]] / d[p[n - 36]] * 100, 1) for i in range(n - 36, n + 1, 12)],
+            jobs=int(by_month[months[last]]),
+            y1=change_since(12),
+            y3=change_since(36),
+            line=[
+                round(by_month[months[index]] / by_month[months[last - 36]] * 100, 1)
+                for index in range(last - 36, last + 1, 12)
+            ],
         )
 
-    rows = [dict(name=k, **row(d)) for k, d in ind.items()]
-    total = row(tot)
-    if not 1.5e6 < total["jobs"] < 5e6 or any(abs(r["y3"]) > 60 for r in rows):
+    rows = [
+        dict(name=months_back, **figures_for(by_month))
+        for months_back, by_month in by_industry.items()
+    ]
+    total = figures_for(total_by_month)
+    if not 1.5e6 < total["jobs"] < 5e6 or any(abs(row["y3"]) > 60 for row in rows):
         raise ValueError("numbers out of any plausible range")
-    if end == "2026.10":
-        for r in rows:
-            if r["name"] == "Public Administration and Safety":
-                r["note"] = "Includes temporary election staff in October"
-    return dict(month=end, url=url, all=total, rows=sorted(rows, key=lambda r: -r["y3"]))
+    if newest_month == "2026.10":
+        for line in rows:
+            if line["name"] == "Public Administration and Safety":
+                line["note"] = "Includes temporary election staff in October"
+    return dict(
+        month=newest_month, url=url, all=total, rows=sorted(rows, key=lambda row: -row["y3"])
+    )
 
 
 def main():
-    f = DATA / "market.json"
-    old = json.loads(f.read_text()) if f.exists() else {}
+    file = DATA / "market.json"
+    figures = json.loads(file.read_text()) if file.exists() else {}
     try:
-        page = requests.get(S + "/large-datasets/csv-files-for-download/", headers=H, timeout=60)
+        page = requests.get(
+            SITE + "/large-datasets/csv-files-for-download/", headers=HEADERS, timeout=60
+        )
         page.raise_for_status()
         links = re.findall(
             r"/assets/[^\"\s<>&]+/employment-indicators-([a-z]+)-(20\d\d)\.zip",
             html.unescape(page.text).replace("\\/", "/"),
         )
-        full = {
-            (int(y), MONTHS.index(m)): l
-            for l, m, y in re.findall(
+        files = {
+            (int(year), MONTHS.index(month)): path
+            for path, month, year in re.findall(
                 r"(/assets/[^\"\s<>&]+/employment-indicators-([a-z]+)-(20\d\d)\.zip)",
                 html.unescape(page.text).replace("\\/", "/"),
             )
-            if m in MONTHS
+            if month in MONTHS
         }
-        if not full:
+        if not files:
             raise LookupError("no file on the Stats NZ page")
-        url = S + full[max(full)]
-        if url != old.get("url"):
+        url = SITE + files[max(files)]
+        if url != figures.get("url"):
             time.sleep(10)
-            r = requests.get(url, headers=H, timeout=60)
-            r.raise_for_status()
-            new = build(r.content, url)
-            if new["month"] < old.get("month", ""):
+            reply = requests.get(url, headers=HEADERS, timeout=60)
+            reply.raise_for_status()
+            newest = read_figures(reply.content, url)
+            if newest["month"] < figures.get("month", ""):
                 raise ValueError("older than what we have")
-            old = new
-        old["checked"] = today()
-        old.pop("error", None)
-        print("ok   market", old["month"])
-    except Exception as e:
-        old["error"] = f"{type(e).__name__}: {e}"[:200]
-        print("KEEP market", old["error"])
-    f.write_text(json.dumps(old, ensure_ascii=False, indent=1))
+            figures = newest
+        figures["checked"] = today()
+        figures.pop("error", None)
+        print("ok   market", figures["month"])
+    except Exception as error:
+        figures["error"] = f"{type(error).__name__}: {error}"[:200]
+        print("KEEP market", figures["error"])
+    file.write_text(json.dumps(figures, ensure_ascii=False, indent=1))
 
 
 if __name__ == "__main__":

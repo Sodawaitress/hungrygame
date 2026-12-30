@@ -20,22 +20,22 @@ def main():
     with tempfile.TemporaryDirectory() as t:
         t = pathlib.Path(t)
         os.environ["HUNGRY_LIBRARY"] = str(t)
-        forage.CACHE = t / "c.json"
+        forage.KEPT_ANSWERS = t / "c.json"
         (t / "applications/A").mkdir(parents=True)
         assert (
-            no(forage.clean, "I sat beside the lamp all night")
-            and no(forage.clean, "a@b.nz")
-            and no(forage.clean, "021 555")
-            and no(forage.clean, "")
-            and forage.clean(" out  of place ") == "out of place"
+            no(forage.one_word, "I sat beside the lamp all night")
+            and no(forage.one_word, "a@b.nz")
+            and no(forage.one_word, "021 555")
+            and no(forage.one_word, "")
+            and forage.one_word(" out  of place ") == "out of place"
         )
-        rx = forage.forms("crouch")
+        rx = forage.word_forms("crouch")
         assert (
             rx.search("he crouched")
             and not rx.search("Mr Crouch")
-            and forage.forms("squat").search("squatting")
-            and forage.forms("carry").search("carried")
-            and not forage.forms("glow").search("glowerings")
+            and forage.word_forms("squat").search("squatting")
+            and forage.word_forms("carry").search("carried")
+            and not forage.word_forms("glow").search("glowerings")
         )
         print("PASS only a word or a short phrase goes out, and a name is not the word")
 
@@ -45,7 +45,7 @@ def main():
                 raise requests.ConnectionError()
             return {"data": [{"id": 1, "text": "She crouched low in the long wet grass."}]}
 
-        forage.get = fake
+        forage.ask_politely = fake
         a = forage.taste("crouch", "talk")
         b = forage.taste("crouch", "science")
         forage.taste("crouch", "talk")
@@ -82,14 +82,14 @@ def main():
         )
         print("PASS the pantry keeps why and where, and sees the word in my own sentences")
     ad = "No quad bikes, no dogs, no fences. Roll up your sleeves and join us today. Apply with your CV by Friday please. This link opens in a new tab. Imagine 500 cattle walking to grass."
-    L = voice.lines(ad)
+    L = voice.whole_sentences(ad)
     assert L == [
         "No quad bikes, no dogs, no fences.",
         "Imagine 500 cattle walking to grass.",
     ] and all(l in ad for l in L)
     from hunger.writing import job_lines as writer
 
-    keep = writer.ask
+    keep = writer.ask_model
     for said, want in (
         ({"line": 2, "see": "500 cattle", "score": 9}, 1),
         ({"line": 2, "see": "500 cattle", "score": 4}, None),
@@ -100,9 +100,9 @@ def main():
         ({"line": "My own nice line"}, None),
         ({}, None),
     ):
-        writer.ask = lambda *a, said=said: said
-        assert voice.choose("X", [(l, "u") for l in L]) == want
-    writer.ask = keep
+        writer.ask_model = lambda *a, said=said: said
+        assert voice.choose_line("X", [(l, "u") for l in L]) == want
+    writer.ask_model = keep
     print("PASS the opening line is copied from the ad; the model can only point at a number")
 
 
