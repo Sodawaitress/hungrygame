@@ -41,15 +41,16 @@ try:
     with tempfile.TemporaryDirectory() as T:
         os.environ["HUNGRY_LIBRARY"] = T; d = pathlib.Path(T, "applications", "Co"); e = d.with_name("Old"); d.mkdir(parents=True); e.mkdir()
         (d / "ad.md").write_text("https://nz.seek.com/job/12345678"); (d / "me-cover-letter-Co.md").write_text("x"); (d / "me-CV-Co.md").write_text("**A** <script>1</script> [b **c**]{.muted} [x](javascript:1)")
-        F = dict(head="Me", tail="Bye", tips=[], parts=[dict(id=i, ask=i, base=f"base {i}", blank=False, need=[], steps=[], facts=[], voices=[]) for i in ("why", "me")])
+        F = dict(head="Me", tail="Bye", tips=[], parts=[dict(id=i, ask=i, need=[], steps=[], facts=[], voices=[]) for i in ("why", "me")])
         for x in (d, e): (x / "frame.json").write_text(json.dumps(F))
-        (e / "mine.json").write_text(json.dumps({"why": dict(text="My old words", at="2020-01-01 10:00"), "me": dict(text="base me", at="2020-01-01 10:00")}))
+        (e / "mine.json").write_text(json.dumps({"why": dict(text="My old words", at="2020-01-01 10:00"), "me": dict(text=" ", at="2020-01-01 10:00")}))
         def no(code, f, *a):
             try: f(*a); return False
             except papers.HTTPException as x: return x.status_code == code
         P = papers.papers("https://nz.seek.com/job/12345678/apply"); assert P["dir"] == "Co" and [p["title"] for p in P["papers"]] == ["My letter", "My CV", "The ad"] and papers.papers("https://nz.seek.com/job/1234567") is None and papers.papers("https://nz.seek.com/job/123456789") is None
-        assert P["parts"][0]["before"] == ["My old words"] and P["parts"][1]["before"] == []; papers.part(dict(dir="Co", id="me", text="Mine now")); assert (d / "me-cover-letter-Co.md").read_text() == "Me\n\nbase why\n\nMine now\n\nBye\n" and papers.words()[0]["text"] == "Mine now" and len(papers.words()) == 2
+        assert P["parts"][0]["before"] == ["My old words"] and P["parts"][1]["before"] == []; papers.part(dict(dir="Co", id="me", text="Mine now")); assert (d / "me-cover-letter-Co.md").read_text() == "Me\n\nMine now\n\nBye\n" and papers.words()[0]["text"] == "Mine now" and len(papers.words()) == 2
         r = papers.read("Co", "me-CV-Co.md"); assert "<script" not in r["html"] and "javascript" not in r["html"] and '<span class="muted">b <strong>c</strong></span>' in r["html"], r
         papers.write(dict(dir="Co", name="me-CV-Co.md", text="new", mark=r["mark"])); assert no(409, papers.write, dict(dir="Co", name="me-CV-Co.md", text="late", mark=r["mark"])) and (d / "me-CV-Co.md").read_text() == "new" and "**A**" in next((d / ".history").glob("*-me-CV-Co.md")).read_text()
-        assert no(404, papers.read, "..", "a.md") and no(404, papers.read, "Co", "../x.md") and no(404, papers.read, "Co", "frame.json") and no(400, papers.part, dict(dir="Co", id="nope", text="x")); print("PASS my papers: the right folder, my words go into the letter, older versions stay, nothing outside opens")
+        assert no(404, papers.read, "..", "a.md") and no(404, papers.read, "Co", "../x.md") and no(404, papers.read, "Co", "frame.json") and no(400, papers.part, dict(dir="Co", id="nope", text="x"))
+        (d / "polish.json").write_text(json.dumps({"me": [{"from": "now", "to": "today", "why": "w"}]})); papers.line(dict(id="me", text="Their line")); P = papers.papers("https://nz.seek.com/job/12345678"); assert P["parts"][1]["notes"][0]["to"] == "today" and P["parts"][1]["kept"] == ["Their line"] and P["parts"][1]["mine"] == "Mine now" and papers.line(dict(id="me", text="Their line", drop=1)) == [] and no(400, papers.line, dict(id="../x", text="a")); print("PASS my papers: the right folder, only my words go into the letter, polish never touches them, older versions stay, nothing outside opens")
 finally: drop()

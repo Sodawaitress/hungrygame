@@ -1,5 +1,6 @@
 """My papers for one job: the letter, the CV, the ad, my notes. They live in a private folder beside this one, never in this repository.
-A folder belongs to a job when its ad.md holds the ad's address. frame.json says what each paragraph of the letter has to do; my own words go to mine.json."""
+A folder belongs to a job when its ad.md holds the ad's address. frame.json asks what each paragraph has to answer and never writes a sentence for me; my own words go to mine.json, lines I keep from others to
+lines.json. polish.json holds small suggestions on what I wrote: one phrase, its change and why. Nothing in it touches my text until I take it."""
 import hashlib, html, json, os, pathlib, re, shutil, subprocess, tempfile, threading, time
 from datetime import datetime
 from fastapi import APIRouter, HTTPException
@@ -37,13 +38,13 @@ def show(text):
     return re.sub(r'(href|src)="\s*(?!https?:|mailto:)[^"]*"', "", markdown.markdown(t, extensions=["tables", "sane_lists"]))
 def letter(d): return next((f for f in d.glob("*.md") if "cover-letter" in f.stem), None)
 def whole(d):
-    F, M = load(d, "frame.json"), load(d, "mine.json"); return "\n\n".join([F["head"], *[(M.get(p["id"]) or {}).get("text", "").strip() or p["base"] for p in F["parts"]], F["tail"]]) + "\n"
+    F, M = load(d, "frame.json"), load(d, "mine.json"); return "\n\n".join([F["head"], *[t for p in F["parts"] if (t := (M.get(p["id"]) or {}).get("text", "").strip())], F["tail"]]) + "\n"
 def words():
     """everything I wrote myself, in every letter, newest first: my own way of saying things"""
     W = []
     for f in (lib() / "applications").glob("*/mine.json"):
         F = {p["id"]: p for p in load(f.parent, "frame.json").get("parts", [])}
-        W += [dict(dir=f.parent.name, id=i, text=m["text"], at=m["at"], ask=F.get(i, {}).get("ask", i)) for i, m in load(f.parent, "mine.json").items() if m["text"].strip() and m["text"].strip() != F.get(i, {}).get("base", "").strip()]
+        W += [dict(dir=f.parent.name, id=i, text=m["text"], at=m["at"], ask=F.get(i, {}).get("ask", i)) for i, m in load(f.parent, "mine.json").items() if m["text"].strip()]
     return sorted(W, key=lambda w: w["at"], reverse=True)
 @api.get("/api/words")
 def my_words(): return words()
@@ -51,8 +52,8 @@ def my_words(): return words()
 def papers(url: str):
     d = pack(url)
     if not d: return None
-    F, M, W = load(d, "frame.json"), load(d, "mine.json"), words()
-    return dict(dir=d.name, papers=[dict(name=f.name, title=title(f)[1]) for f in sorted(d.glob("*.md"), key=title)], parts=[dict(p, mine=(M.get(p["id"]) or {}).get("text"), before=[w["text"] for w in W if w["id"] == p["id"] and w["dir"] != d.name][:3]) for p in F.get("parts", [])], tips=F.get("tips", []))
+    F, M, W, N, L = load(d, "frame.json"), load(d, "mine.json"), words(), load(d, "polish.json"), load(lib(), "lines.json")
+    return dict(dir=d.name, papers=[dict(name=f.name, title=title(f)[1]) for f in sorted(d.glob("*.md"), key=title)], parts=[dict(p, mine=(M.get(p["id"]) or {}).get("text"), before=[w["text"] for w in W if w["id"] == p["id"] and w["dir"] != d.name][:3], notes=N.get(p["id"], []), kept=L.get(p["id"], [])) for p in F.get("parts", [])], tips=F.get("tips", []))
 @api.get("/api/paper")
 def read(dir: str, name: str): t = paper(folder(dir), name).read_text(); return dict(text=t, html=show(t), mark=mark(t))
 @api.put("/api/paper")
@@ -70,6 +71,14 @@ def part(b: dict):
     with one_at_a_time:
         M = load(d, "mine.json"); M[b["id"]] = dict(text=b["text"], at=f"{datetime.now():%F %H:%M}"); put(d / "mine.json", json.dumps(M, ensure_ascii=False, indent=1)); put(letter(d), whole(d))
     return dict(words=len(whole(d).split()))
+@api.put("/api/line")
+def line(b: dict):
+    """a line I like from somebody else, kept for every letter with the same question"""
+    i, t = b.get("id"), b.get("text")
+    if not isinstance(i, str) or not re.fullmatch(r"[a-z]{1,20}", i) or not isinstance(t, str) or not 0 < len(t.strip()) <= 600: raise HTTPException(400, "send one line")
+    with one_at_a_time:
+        L = load(lib(), "lines.json"); K = [x for x in L.get(i, []) if x != t.strip()]; L[i] = K if b.get("drop") else [*K, t.strip()]; put(lib() / "lines.json", json.dumps(L, ensure_ascii=False, indent=1))
+    return L[i]
 @api.post("/api/pdf")
 def pdf(b: dict):
     import pypdf
