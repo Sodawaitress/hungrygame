@@ -3144,24 +3144,6 @@
      "who": ""
     }
    },
-   "a744000167530989": {
-    "mod": "",
-    "row": {
-     "asks": null,
-     "city": "Wellington",
-     "employer": "Accor hotels",
-     "flags": [
-      "rights"
-     ],
-     "pay": "",
-     "posted": "2026-12-16",
-     "rules": 3,
-     "title": "Kitchen Hand (part time)",
-     "until": "",
-     "url": "https://jobs.smartrecruiters.com/AccorHotel/744000167530989",
-     "who": "This role is Permanent Part-Time (minimum 8 hours per week) Must have full NZ working rights"
-    }
-   },
    "a744000167584479": {
     "mod": "",
     "row": {
@@ -4012,12 +3994,90 @@
      "url": "https://jobs.smartrecruiters.com/AccorHotel/744000169284679",
      "who": "Must hold valid working rights in New Zealand."
     }
+   },
+   "a744000169342247": {
+    "mod": "",
+    "row": {
+     "asks": {
+      "licence": [
+       {
+        "must": true,
+        "what": "A current LCQ and Manager's Certificate, or a willingness to obtain these"
+       },
+       {
+        "must": true,
+        "what": "A current First Aid Certificate, or a willingness to obtain one"
+       },
+       {
+        "must": true,
+        "what": "A full, current driver's licence will be highly regarded"
+       }
+      ],
+      "needs": [
+       {
+        "group": "people",
+        "must": true,
+        "quote": "You will bring a genuine passion for luxury hospitality, combining humble excellence, a distinguished presence and elevated emotional intelligence with a commitment to delivering exceptional guest experiences.",
+        "what": "You will bring a genuine passion for luxury hospitality"
+       },
+       {
+        "group": "other",
+        "must": true,
+        "quote": "A minimum of two years' experience in a similar role within a luxury or premium hotel, preferably in a property with more than 80 rooms.",
+        "what": "A minimum of two years' experience in a similar role within a luxury or premium hotel"
+       },
+       {
+        "group": "run",
+        "must": true,
+        "what": "Proficiency in Opera Cloud or another Property Management System (PMS) will be highly regarded"
+       },
+       {
+        "group": "people",
+        "must": true,
+        "what": "Immaculate grooming and personal presentation, reflecting the standards of a luxury hotel"
+       },
+       {
+        "group": "people",
+        "must": true,
+        "what": "Excellent verbal and written communication skills, with the ability to engage confidently with guests and colleagues"
+       },
+       {
+        "group": "people",
+        "must": true,
+        "what": "A strong understanding of luxury guest expectations and a natural ability to anticipate and respond to guest needs"
+       },
+       {
+        "group": "people",
+        "must": true,
+        "quote": "Demonstrated ability to confidently manage guest complaints, resolve service issues and turn challenging situations into positive guest experiences.",
+        "what": "Demonstrated ability to confidently manage guest complaints"
+       },
+       {
+        "group": "own",
+        "must": true,
+        "what": "Flexibility to work a seven-day rotating roster, including weekends and public holidays"
+       }
+      ]
+     },
+     "city": "Queenstown",
+     "employer": "Accor hotels",
+     "flags": [
+      "skill"
+     ],
+     "pay": "",
+     "posted": "2026-12-30",
+     "rules": 3,
+     "title": "Front Office Duty Manager",
+     "until": "",
+     "url": "https://jobs.smartrecruiters.com/AccorHotel/744000169342247",
+     "who": ""
+    }
    }
   }
  },
  "picknz": {
   "checked": "2026-12-30",
-  "error": null,
+  "error": "ValueError",
   "pages": {
    "03c6b43b37": {
     "mod": "2026-11-24T00:41:10+00:00",
@@ -5783,10 +5843,11 @@
      ],
      "pay": "$25 an hour",
      "posted": "2026-12-13",
-     "rules": 2,
+     "rules": 3,
      "title": "Breakfast Chef",
      "until": "",
      "url": "https://seasonaljobs.co.nz/744/Breakfast-Chef",
+     "us": "",
      "who": ""
     }
    },
@@ -5904,10 +5965,11 @@
      ],
      "pay": "",
      "posted": "2026-12-09",
-     "rules": 2,
+     "rules": 3,
      "title": "Store Manager - Superdry Queenstown",
      "until": "",
      "url": "https://seasonaljobs.co.nz/666/Store-Manager-Superdry-Queenstown",
+     "us": "Our mission is to serve our diverse community through a premium brand that’s focused on the future, leads with craft and celebrates culture.",
      "who": ""
     }
    },
@@ -6132,10 +6194,11 @@
      "flags": [],
      "pay": "$25 an hour",
      "posted": "2026-12-10",
-     "rules": 2,
+     "rules": 3,
      "title": "Waitstaff",
      "until": "",
      "url": "https://seasonaljobs.co.nz/722/Waitstaff",
+     "us": "",
      "who": ""
     }
    },
@@ -6397,10 +6460,11 @@
      ],
      "pay": "$32 an hour",
      "posted": "2026-12-10",
-     "rules": 2,
+     "rules": 3,
      "title": "Machine Operator",
      "until": "",
      "url": "https://seasonaljobs.co.nz/704/Machine-Operator",
+     "us": "",
      "who": ""
     }
    },
@@ -6481,10 +6545,11 @@
      ],
      "pay": "$26 an hour",
      "posted": "2026-12-02",
-     "rules": 2,
+     "rules": 3,
      "title": "Duty Manager Foh",
      "until": "",
      "url": "https://seasonaljobs.co.nz/503/Duty-Manager-Foh",
+     "us": "",
      "who": "… the form below Plese, when applying specify position and location Must have nz work valid visa or nz residency"
     }
    },
@@ -6633,10 +6698,11 @@
      ],
      "pay": "$26 an hour",
      "posted": "2026-12-13",
-     "rules": 2,
+     "rules": 3,
      "title": "Cook / Chef",
      "until": "",
      "url": "https://seasonaljobs.co.nz/735/Cook-Chef",
+     "us": "",
      "who": "Potential for employer sponsorship for the right candidate, subject to eligibility and immigration requirements."
     }
    },
@@ -6681,10 +6747,11 @@
      ],
      "pay": "",
      "posted": "2026-12-09",
-     "rules": 2,
+     "rules": 3,
      "title": "Kitchenhand/front Of House",
      "until": "",
      "url": "https://seasonaljobs.co.nz/665/Kitchenhand-front-Of-House",
+     "us": "",
      "who": ""
     }
    },
@@ -6743,10 +6810,11 @@
      "flags": [],
      "pay": "",
      "posted": "2026-11-18",
-     "rules": 2,
+     "rules": 3,
      "title": "Maintenance",
      "until": "",
      "url": "https://seasonaljobs.co.nz/430/Maintenance",
+     "us": "",
      "who": ""
     }
    },
@@ -6900,10 +6968,11 @@
      ],
      "pay": "",
      "posted": "2026-11-22",
-     "rules": 2,
+     "rules": 3,
      "title": "Groomer/ All Rounder",
      "until": "",
      "url": "https://seasonaljobs.co.nz/446/Groomer-All-Rounder",
+     "us": "",
      "who": "A full driver's licence (manual or automatic) The right to work in NZ (working holiday visas welcome) A positive attitude and willingness to work h"
     }
    },
@@ -6945,10 +7014,11 @@
      ],
      "pay": "",
      "posted": "2026-12-07",
-     "rules": 2,
+     "rules": 3,
      "title": "Truck Driver",
      "until": "",
      "url": "https://seasonaljobs.co.nz/622/Truck-Driver",
+     "us": "",
      "who": ""
     }
    },
@@ -7048,10 +7118,11 @@
      ],
      "pay": "",
      "posted": "2026-12-07",
-     "rules": 2,
+     "rules": 3,
      "title": "Baker",
      "until": "",
      "url": "https://seasonaljobs.co.nz/623/Baker",
+     "us": "",
      "who": "We are seeking NZ residents/valid NZ work visas or working holiday visas for this role."
     }
    },
@@ -7080,10 +7151,11 @@
      ],
      "pay": "",
      "posted": "2026-11-27",
-     "rules": 2,
+     "rules": 3,
      "title": "Stage/marquee Installers",
      "until": "",
      "url": "https://seasonaljobs.co.nz/466/Stage-marquee-Installers",
+     "us": "",
      "who": ""
     }
    },
@@ -7208,10 +7280,11 @@
      "flags": [],
      "pay": "",
      "posted": "2026-11-26",
-     "rules": 2,
+     "rules": 3,
      "title": "Relief Milker Needed In Fairlie, Canterbury (rec-bp-sc)",
      "until": "",
      "url": "https://seasonaljobs.co.nz/460/Relief-Milker-Needed-In-Fairlie-Canterbury-rec-bp-sc-",
+     "us": "",
      "who": ""
     }
    },
@@ -7255,10 +7328,11 @@
      ],
      "pay": "$28 an hour",
      "posted": "2026-12-15",
-     "rules": 2,
+     "rules": 3,
      "title": "Tradespeople Wanted Taupo",
      "until": "",
      "url": "https://seasonaljobs.co.nz/832/Tradespeople-Wanted-Taupo",
+     "us": "",
      "who": ""
     }
    },
@@ -7349,10 +7423,11 @@
      ],
      "pay": "",
      "posted": "2026-12-01",
-     "rules": 2,
+     "rules": 3,
      "title": "Experienced Front Of House / Section Waiter – The Esplanade",
      "until": "",
      "url": "https://seasonaljobs.co.nz/476/Experienced-Front-Of-House-Section-Waiter-The-Esplanade",
+     "us": "",
      "who": ""
     }
    },
@@ -7386,10 +7461,11 @@
      ],
      "pay": "",
      "posted": "2026-12-07",
-     "rules": 2,
+     "rules": 3,
      "title": "Packing Oysters",
      "until": "",
      "url": "https://seasonaljobs.co.nz/620/Packing-Oysters",
+     "us": "",
      "who": ""
     }
    },
@@ -7578,10 +7654,11 @@
      ],
      "pay": "",
      "posted": "2026-12-05",
-     "rules": 2,
+     "rules": 3,
      "title": "Chef",
      "until": "",
      "url": "https://seasonaljobs.co.nz/480/Chef",
+     "us": "",
      "who": "NZ work rights required."
     }
    },
@@ -7613,10 +7690,11 @@
      "flags": [],
      "pay": "",
      "posted": "2026-12-12",
-     "rules": 2,
+     "rules": 3,
      "title": "Grounds Person / Gardener",
      "until": "",
      "url": "https://seasonaljobs.co.nz/725/Grounds-Person-Gardener",
+     "us": "",
      "who": ""
     }
    },
@@ -7660,10 +7738,11 @@
      ],
      "pay": "$30 an hour",
      "posted": "2026-12-15",
-     "rules": 2,
+     "rules": 3,
      "title": "Tradespeople Wanted Wellington",
      "until": "",
      "url": "https://seasonaljobs.co.nz/828/Tradespeople-Wanted-Wellington",
+     "us": "",
      "who": ""
     }
    },
@@ -7880,10 +7959,11 @@
      ],
      "pay": "",
      "posted": "2026-11-25",
-     "rules": 2,
+     "rules": 3,
      "title": "Customer Support/ Barista Coffee",
      "until": "",
      "url": "https://seasonaljobs.co.nz/458/Customer-Support-Barista-Coffee",
+     "us": "",
      "who": ""
     }
    },
@@ -7920,10 +8000,11 @@
      "flags": [],
      "pay": "$30 an hour",
      "posted": "2026-12-02",
-     "rules": 2,
+     "rules": 3,
      "title": "Trade Assistant Queenstown",
      "until": "",
      "url": "https://seasonaljobs.co.nz/497/Trade-Assistant-Queenstown",
+     "us": "",
      "who": ""
     }
    },
@@ -7936,10 +8017,11 @@
      "flags": [],
      "pay": "$24 an hour",
      "posted": "2026-12-11",
-     "rules": 2,
+     "rules": 3,
      "title": "Dishwasher Position",
      "until": "",
      "url": "https://seasonaljobs.co.nz/720/Dishwasher-Position",
+     "us": "",
      "who": ""
     }
    },
@@ -7986,10 +8068,11 @@
      "flags": [],
      "pay": "",
      "posted": "2026-12-07",
-     "rules": 2,
+     "rules": 3,
      "title": "Exterior House Painter",
      "until": "",
      "url": "https://seasonaljobs.co.nz/621/Exterior-House-Painter",
+     "us": "",
      "who": ""
     }
    },
@@ -8017,10 +8100,11 @@
      "flags": [],
      "pay": "$25 an hour",
      "posted": "2026-12-14",
-     "rules": 2,
+     "rules": 3,
      "title": "Ordertaker Money Handler",
      "until": "",
      "url": "https://seasonaljobs.co.nz/798/Ordertaker-Money-Handler",
+     "us": "",
      "who": ""
     }
    },
@@ -8165,10 +8249,11 @@
      "flags": [],
      "pay": "",
      "posted": "2026-12-02",
-     "rules": 2,
+     "rules": 3,
      "title": "Watermelon Packing",
      "until": "",
      "url": "https://seasonaljobs.co.nz/474/Watermelon-Packing",
+     "us": "",
      "who": ""
     }
    },
@@ -8229,10 +8314,11 @@
      "flags": [],
      "pay": "$28 an hour",
      "posted": "2026-12-15",
-     "rules": 2,
+     "rules": 3,
      "title": "Front Desk Fox Glacier Guides",
      "until": "",
      "url": "https://seasonaljobs.co.nz/833/Front-Desk-Fox-Glacier-Guides",
+     "us": "",
      "who": ""
     }
    },
@@ -8245,10 +8331,11 @@
      "flags": [],
      "pay": "",
      "posted": "2026-12-06",
-     "rules": 2,
+     "rules": 3,
      "title": "Reception",
      "until": "",
      "url": "https://seasonaljobs.co.nz/626/Reception",
+     "us": "",
      "who": ""
     }
    },
@@ -8271,10 +8358,11 @@
      ],
      "pay": "$25 an hour",
      "posted": "2026-12-15",
-     "rules": 2,
+     "rules": 3,
      "title": "Pizza Chef/ Prep Chef",
      "until": "",
      "url": "https://seasonaljobs.co.nz/837/Pizza-Chef-Prep-Chef",
+     "us": "We are a cafe and restaurant with a stellar reputation and a long history in our unique and beautiful region.",
      "who": ""
     }
    },
@@ -8339,10 +8427,11 @@
      ],
      "pay": "",
      "posted": "2026-11-16",
-     "rules": 2,
+     "rules": 3,
      "title": "Campervan Builder & Maintenance Tech – Auckland",
      "until": "",
      "url": "https://seasonaljobs.co.nz/426/Campervan-Builder-Maintenance-Tech-Auckland",
+     "us": "ABOUT US EPIC Campers designs and builds our own 2-person campervans, then rents them to travellers exploring New Zealand.",
      "who": "A working holiday visa with at least 11 months remaining, or other valid NZ work rights Bonus points"
     }
    },
@@ -8385,10 +8474,11 @@
      "flags": [],
      "pay": "",
      "posted": "2026-12-04",
-     "rules": 2,
+     "rules": 3,
      "title": "Building Labourer On Family Farm",
      "until": "",
      "url": "https://seasonaljobs.co.nz/481/Building-Labourer-On-Family-Farm",
+     "us": "",
      "who": ""
     }
    },
@@ -8719,10 +8809,11 @@
      "flags": [],
      "pay": "$30 an hour",
      "posted": "2026-12-09",
-     "rules": 2,
+     "rules": 3,
      "title": "Wine Ambassador",
      "until": "",
      "url": "https://seasonaljobs.co.nz/688/Wine-Ambassador",
+     "us": "We operate a small, welcoming cellar door and lunch spot where great wine, genuine hospitality and memorable experiences come together.",
      "who": ""
     }
    },
@@ -8822,10 +8913,11 @@
      ],
      "pay": "$23.95 an hour",
      "posted": "2026-12-14",
-     "rules": 2,
+     "rules": 3,
      "title": "Labouring Jobs In Dunedin",
      "until": "",
      "url": "https://seasonaljobs.co.nz/755/Labouring-Jobs-In-Dunedin",
+     "us": "",
      "who": "… and willingness to work Reliability and a strong work ethic Valid NZ working rights / Working Holiday Visa Ideally, your own reliable transport to get to …"
     }
    },
@@ -8921,10 +9013,11 @@
      ],
      "pay": "$28 an hour",
      "posted": "2026-12-07",
-     "rules": 2,
+     "rules": 3,
      "title": "Carpenters",
      "until": "",
      "url": "https://seasonaljobs.co.nz/636/Carpenters",
+     "us": "",
      "who": ""
     }
    },
@@ -8976,10 +9069,11 @@
      "flags": [],
      "pay": "",
      "posted": "2026-12-03",
-     "rules": 2,
+     "rules": 3,
      "title": "Surf Instructor",
      "until": "",
      "url": "https://seasonaljobs.co.nz/479/Surf-Instructor",
+     "us": "",
      "who": ""
     }
    },
@@ -9035,10 +9129,11 @@
      ],
      "pay": "$25 an hour",
      "posted": "2026-12-10",
-     "rules": 2,
+     "rules": 3,
      "title": "Event Road Crew New Zealand Tour",
      "until": "",
      "url": "https://seasonaljobs.co.nz/700/Event-Road-Crew-New-Zealand-Tour",
+     "us": "XRACE is a national series of parent-and-child adventure races.",
      "who": "Has the legal right to work in New Zealand."
     }
    },
@@ -9226,10 +9321,11 @@
      ],
      "pay": "$30 an hour",
      "posted": "2026-12-13",
-     "rules": 2,
+     "rules": 3,
      "title": "Chef",
      "until": "",
      "url": "https://seasonaljobs.co.nz/742/Chef",
+     "us": "",
      "who": "… own transport (we're 20 minutes from Motueka and 30 from Richmond) The right to work in NZ"
     }
    },
@@ -9271,10 +9367,11 @@
      "flags": [],
      "pay": "",
      "posted": "2026-12-07",
-     "rules": 2,
+     "rules": 3,
      "title": "Holiday Park All-rounder Coupler",
      "until": "",
      "url": "https://seasonaljobs.co.nz/619/Holiday-Park-All-rounder-Coupler",
+     "us": "",
      "who": ""
     }
    },
@@ -9406,10 +9503,11 @@
      ],
      "pay": "",
      "posted": "2026-11-27",
-     "rules": 2,
+     "rules": 3,
      "title": "Experienced Chef Needed For One Month, Accommodation And Travel Expenses Covered.",
      "until": "",
      "url": "https://seasonaljobs.co.nz/463/Experienced-Chef-Needed-For-One-Month-Accommodation-And-Travel-Expenses-Covered-",
+     "us": "",
      "who": ""
     }
    },
@@ -9562,10 +9660,11 @@
      ],
      "pay": "$28 an hour",
      "posted": "2026-12-13",
-     "rules": 2,
+     "rules": 3,
      "title": "Chef De Partie/cook",
      "until": "",
      "url": "https://seasonaljobs.co.nz/740/Chef-De-Partie-cook",
+     "us": "We're a busy, relaxed neighbourhood café and bar serving breakfast, lunch, dinner and pizzas.",
      "who": "… independently and under pressure Reliable, energetic and a team player Valid NZ working visa or work rights Available to start immediately!"
     }
    },
@@ -9619,10 +9718,11 @@
      "flags": [],
      "pay": "$24 an hour",
      "posted": "2026-12-14",
-     "rules": 2,
+     "rules": 3,
      "title": "Jobs In Tauranga",
      "until": "",
      "url": "https://seasonaljobs.co.nz/792/Jobs-In-Tauranga",
+     "us": "",
      "who": ""
     }
    },
@@ -9658,10 +9758,11 @@
      ],
      "pay": "$26 an hour",
      "posted": "2026-12-08",
-     "rules": 2,
+     "rules": 3,
      "title": "Wine Bar Chef De Partie",
      "until": "",
      "url": "https://seasonaljobs.co.nz/679/Wine-Bar-Chef-De-Partie",
+     "us": "",
      "who": ""
     }
    },
@@ -9754,10 +9855,11 @@
      ],
      "pay": "$25 an hour",
      "posted": "2026-12-02",
-     "rules": 2,
+     "rules": 3,
      "title": "Cafe Chef",
      "until": "",
      "url": "https://seasonaljobs.co.nz/505/Cafe-Chef",
+     "us": "",
      "who": "We’re also happy to consider someone on a Working Holiday Visa (WHV) who would like to spend the summer in Nelson."
     }
    },
@@ -9840,10 +9942,11 @@
      ],
      "pay": "",
      "posted": "2026-12-07",
-     "rules": 2,
+     "rules": 3,
      "title": "Fergburger Kitchen Roles",
      "until": "",
      "url": "https://seasonaljobs.co.nz/627/Fergburger-Kitchen-Roles",
+     "us": "",
      "who": "Visa: Working Holiday Visa holders are encouraged to apply, provided you have the appropriate right to work in New Zealand."
     }
    },
@@ -9953,10 +10056,11 @@
      "flags": [],
      "pay": "",
      "posted": "2026-12-12",
-     "rules": 2,
+     "rules": 3,
      "title": "Housekeeper",
      "until": "",
      "url": "https://seasonaljobs.co.nz/713/Housekeeper",
+     "us": "",
      "who": ""
     }
    },
@@ -10106,10 +10210,11 @@
      ],
      "pay": "",
      "posted": "2026-11-22",
-     "rules": 2,
+     "rules": 3,
      "title": "Experienced Cook / Kitchen Assistant",
      "until": "",
      "url": "https://seasonaljobs.co.nz/440/Experienced-Cook-Kitchen-Assistant",
+     "us": "",
      "who": "… and team player attitude A passion for Mexican street food Valid NZ working rights About Burrito Craft: Since 2015, we’ve been serving flavour-packed burritos in Wanaka."
     }
    },
@@ -10320,10 +10425,11 @@
      ],
      "pay": "$28 an hour",
      "posted": "2026-12-07",
-     "rules": 2,
+     "rules": 3,
      "title": "Gardeners Landscapers Wanted",
      "until": "",
      "url": "https://seasonaljobs.co.nz/659/Gardeners-Landscapers-Wanted",
+     "us": "",
      "who": "The right to work in New Zealand."
     }
    },
@@ -10373,10 +10479,11 @@
      ],
      "pay": "",
      "posted": "2026-11-30",
-     "rules": 2,
+     "rules": 3,
      "title": "Chef/cook",
      "until": "",
      "url": "https://seasonaljobs.co.nz/469/Chef-cook",
+     "us": "",
      "who": "Must have NZ residency or a valid NZ work visa Pay based on experience 27-32/hour + 8% holiday pay Location: 50 West end Kaikōura"
     }
    },
@@ -10461,10 +10568,11 @@
      ],
      "pay": "$30 an hour",
      "posted": "2026-12-15",
-     "rules": 2,
+     "rules": 3,
      "title": "Tradespeople Wanted Christchurch",
      "until": "",
      "url": "https://seasonaljobs.co.nz/830/Tradespeople-Wanted-Christchurch",
+     "us": "",
      "who": ""
     }
    },
@@ -10480,10 +10588,11 @@
      "flags": [],
      "pay": "$23.95 an hour",
      "posted": "2026-12-08",
-     "rules": 2,
+     "rules": 3,
      "title": "Apple Thinning Central Otago",
      "until": "",
      "url": "https://seasonaljobs.co.nz/668/Apple-Thinning-Central-Otago",
+     "us": "",
      "who": ""
     }
    },
@@ -10531,10 +10640,11 @@
      ],
      "pay": "",
      "posted": "2026-12-09",
-     "rules": 2,
+     "rules": 3,
      "title": "Pizza Chef",
      "until": "",
      "url": "https://seasonaljobs.co.nz/663/Pizza-Chef",
+     "us": "",
      "who": ""
     }
    },
@@ -10613,10 +10723,11 @@
      ],
      "pay": "",
      "posted": "2026-12-09",
-     "rules": 2,
+     "rules": 3,
      "title": "Experienced Cook / Kitchen Assistant",
      "until": "",
      "url": "https://seasonaljobs.co.nz/664/Experienced-Cook-Kitchen-Assistant",
+     "us": "",
      "who": "… and team player attitude A passion for Mexican street food Valid NZ working rights About Burrito Craft: Since 2015, we’ve been serving flavour-packed burritos in Wanaka."
     }
    },
@@ -10648,10 +10759,11 @@
      "flags": [],
      "pay": "",
      "posted": "2026-12-04",
-     "rules": 2,
+     "rules": 3,
      "title": "Vehicle Groomer / Cleaner",
      "until": "",
      "url": "https://seasonaljobs.co.nz/483/Vehicle-Groomer-Cleaner",
+     "us": "",
      "who": ""
     }
    },
@@ -10745,10 +10857,11 @@
      "flags": [],
      "pay": "",
      "posted": "2026-12-01",
-     "rules": 2,
+     "rules": 3,
      "title": "House Assistant",
      "until": "",
      "url": "https://seasonaljobs.co.nz/579/House-Assistant",
+     "us": "",
      "who": ""
     }
    },
@@ -10770,10 +10883,11 @@
      "flags": [],
      "pay": "$24 an hour",
      "posted": "2026-12-01",
-     "rules": 2,
+     "rules": 3,
      "title": "General Labourer",
      "until": "",
      "url": "https://seasonaljobs.co.nz/519/General-Labourer",
+     "us": "",
      "who": ""
     }
    },
@@ -10981,10 +11095,11 @@
      ],
      "pay": "",
      "posted": "2026-11-19",
-     "rules": 2,
+     "rules": 3,
      "title": "Bar & Restaurant Staff",
      "until": "",
      "url": "https://seasonaljobs.co.nz/435/Bar-Restaurant-Staff",
+     "us": "",
      "who": "A valid New Zealand Working Holiday Visa (or current work rights)."
     }
    },
@@ -11087,10 +11202,11 @@
      "flags": [],
      "pay": "$28.08 an hour",
      "posted": "2026-12-15",
-     "rules": 2,
+     "rules": 3,
      "title": "Kitchen Hand Dishwasher",
      "until": "",
      "url": "https://seasonaljobs.co.nz/838/Kitchen-Hand-Dishwasher",
+     "us": "",
      "who": ""
     }
    },
@@ -11118,10 +11234,11 @@
      "flags": [],
      "pay": "",
      "posted": "2026-11-30",
-     "rules": 2,
+     "rules": 3,
      "title": "Kitchen Handc - Food Truck",
      "until": "",
      "url": "https://seasonaljobs.co.nz/470/Kitchen-Handc-Food-Truck",
+     "us": "",
      "who": ""
     }
    },
@@ -11256,10 +11373,11 @@
      "flags": [],
      "pay": "$25 an hour",
      "posted": "2026-12-12",
-     "rules": 2,
+     "rules": 3,
      "title": "Cafe Attendant",
      "until": "",
      "url": "https://seasonaljobs.co.nz/746/Cafe-Attendant",
+     "us": "",
      "who": ""
     }
    },
@@ -11459,10 +11577,11 @@
      ],
      "pay": "$26 an hour",
      "posted": "2026-12-14",
-     "rules": 2,
+     "rules": 3,
      "title": "Fruit/confectionery Shop Market",
      "until": "",
      "url": "https://seasonaljobs.co.nz/799/Fruit-confectionery-Shop-Market",
+     "us": "",
      "who": ""
     }
    },
@@ -11506,10 +11625,11 @@
      ],
      "pay": "$28 an hour",
      "posted": "2026-12-15",
-     "rules": 2,
+     "rules": 3,
      "title": "Hammerhands/carpenters Christchurch",
      "until": "",
      "url": "https://seasonaljobs.co.nz/829/Hammerhands-carpenters-Christchurch",
+     "us": "",
      "who": "Perfect for backpackers, travellers and working holiday workers."
     }
    },
@@ -11547,10 +11667,11 @@
      ],
      "pay": "$32 an hour",
      "posted": "2026-12-10",
-     "rules": 2,
+     "rules": 3,
      "title": "Electrician",
      "until": "",
      "url": "https://seasonaljobs.co.nz/707/Electrician",
+     "us": "",
      "who": ""
     }
    },
@@ -11611,10 +11732,11 @@
      "flags": [],
      "pay": "$25 an hour",
      "posted": "2026-12-10",
-     "rules": 2,
+     "rules": 3,
      "title": "Foh/ Bartender",
      "until": "",
      "url": "https://seasonaljobs.co.nz/699/Foh-Bartender",
+     "us": "",
      "who": ""
     }
    },
@@ -11676,10 +11798,11 @@
      ],
      "pay": "",
      "posted": "2026-11-29",
-     "rules": 2,
+     "rules": 3,
      "title": "Tractor Driver/farm & Packhouse Worker",
      "until": "",
      "url": "https://seasonaljobs.co.nz/473/Tractor-Driver-farm-Packhouse-Worker",
+     "us": "",
      "who": ""
     }
    },
@@ -11757,10 +11880,11 @@
      "flags": [],
      "pay": "",
      "posted": "2026-11-17",
-     "rules": 2,
+     "rules": 3,
      "title": "Room Attendant/housekeeper - 24.00 Per Hour + 8% Holiday Pay",
      "until": "",
      "url": "https://seasonaljobs.co.nz/425/Room-Attendant-housekeeper-24-00-Per-Hour-8-Holiday-Pay",
+     "us": "",
      "who": ""
     }
    },
@@ -11820,10 +11944,11 @@
      "flags": [],
      "pay": "$24 an hour",
      "posted": "2026-12-14",
-     "rules": 2,
+     "rules": 3,
      "title": "Hostel Assistant",
      "until": "",
      "url": "https://seasonaljobs.co.nz/762/Hostel-Assistant",
+     "us": "",
      "who": ""
     }
    },
@@ -11939,10 +12064,11 @@
      "flags": [],
      "pay": "",
      "posted": "2026-12-13",
-     "rules": 2,
+     "rules": 3,
      "title": "Cafe Job On Salmon Fishing Farm",
      "until": "",
      "url": "https://seasonaljobs.co.nz/724/Cafe-Job-On-Salmon-Fishing-Farm",
+     "us": "",
      "who": ""
     }
    },
@@ -12022,10 +12148,11 @@
      ],
      "pay": "",
      "posted": "2026-11-18",
-     "rules": 2,
+     "rules": 3,
      "title": "Admin/PA/Booking Agent",
      "until": "2027-04-30",
      "url": "https://seasonaljobs.co.nz/428/Admin-PA-Booking-Agent",
+     "us": "",
      "who": "Applicants must hold a valid NZ work visa or be a NZ resident/citizen"
     }
    },
@@ -12214,10 +12341,11 @@
      "flags": [],
      "pay": "",
      "posted": "2026-11-24",
-     "rules": 2,
+     "rules": 3,
      "title": "Holiday Park All Rounds",
      "until": "",
      "url": "https://seasonaljobs.co.nz/450/Holiday-Park-All-Rounds",
+     "us": "",
      "who": ""
     }
    },
@@ -12258,10 +12386,11 @@
      ],
      "pay": "",
      "posted": "2026-12-11",
-     "rules": 2,
+     "rules": 3,
      "title": "Chef De Partie",
      "until": "",
      "url": "https://seasonaljobs.co.nz/714/Chef-De-Partie",
+     "us": "",
      "who": "Important: Applicants must already have the legal right to work in New Zealand. Unfortunately, we cannot offer visa sponsorship."
     }
    },
@@ -12330,10 +12459,11 @@
      ],
      "pay": "",
      "posted": "2026-11-24",
-     "rules": 2,
+     "rules": 3,
      "title": "Cafe Chef",
      "until": "",
      "url": "https://seasonaljobs.co.nz/451/Cafe-Chef",
+     "us": "We are a busy, ingredient conscious café making just about everything in-house.",
      "who": ""
     }
    },
@@ -12420,10 +12550,11 @@
      "flags": [],
      "pay": "",
      "posted": "2026-11-23",
-     "rules": 2,
+     "rules": 3,
      "title": "Kitchen Hand",
      "until": "",
      "url": "https://seasonaljobs.co.nz/454/Kitchen-Hand",
+     "us": "We are a popular destination for both locals and tourists.",
      "who": ""
     }
    },
@@ -12487,10 +12618,11 @@
      "flags": [],
      "pay": "",
      "posted": "2026-11-22",
-     "rules": 2,
+     "rules": 3,
      "title": "Front Office Porter",
      "until": "",
      "url": "https://seasonaljobs.co.nz/448/Front-Office-Porter",
+     "us": "",
      "who": ""
     }
    },
@@ -12554,10 +12686,11 @@
      ],
      "pay": "",
      "posted": "2026-12-10",
-     "rules": 2,
+     "rules": 3,
      "title": "Engineer For Hop Harvest",
      "until": "",
      "url": "https://seasonaljobs.co.nz/685/Engineer-For-Hop-Harvest",
+     "us": "",
      "who": ""
     }
    },
@@ -12639,10 +12772,11 @@
      "flags": [],
      "pay": "$28.50 an hour",
      "posted": "2026-12-12",
-     "rules": 2,
+     "rules": 3,
      "title": "Waitstaff Summer Job Luxury Lodge",
      "until": "",
      "url": "https://seasonaljobs.co.nz/743/Waitstaff-Summer-Job-Luxury-Lodge",
+     "us": "",
      "who": ""
     }
    },
@@ -12677,10 +12811,11 @@
      ],
      "pay": "",
      "posted": "2026-12-04",
-     "rules": 2,
+     "rules": 3,
      "title": "Baker/pastry Chef",
      "until": "",
      "url": "https://seasonaljobs.co.nz/482/Baker-pastry-Chef",
+     "us": "",
      "who": "Sponsorship for AEW Visa available for the right candidate."
     }
    },
@@ -12720,10 +12855,11 @@
      ],
      "pay": "",
      "posted": "2026-12-06",
-     "rules": 2,
+     "rules": 3,
      "title": "Farm Assistant - General Farmand",
      "until": "",
      "url": "https://seasonaljobs.co.nz/625/Farm-Assistant-General-Farmand",
+     "us": "",
      "who": "You need to be in NZ and have a legal right to work here."
     }
    },
@@ -12811,10 +12947,11 @@
      ],
      "pay": "",
      "posted": "2026-12-10",
-     "rules": 2,
+     "rules": 3,
      "title": "Laundry Worker",
      "until": "",
      "url": "https://seasonaljobs.co.nz/684/Laundry-Worker",
+     "us": "",
      "who": ""
     }
    },
@@ -12989,10 +13126,11 @@
      ],
      "pay": "",
      "posted": "2026-12-01",
-     "rules": 2,
+     "rules": 3,
      "title": "Customer Service/food Runner Kaikōura Seafood Bbq",
      "until": "",
      "url": "https://seasonaljobs.co.nz/475/Customer-Service-food-Runner-Kaik-ura-Seafood-Bbq",
+     "us": "",
      "who": "Applicants must have valid New Zealand working rights."
     }
    },
@@ -13048,10 +13186,11 @@
      ],
      "pay": "",
      "posted": "2026-12-14",
-     "rules": 2,
+     "rules": 3,
      "title": "Kitchen Crew – Busy, Award-winning Fish & Chips Shop In Kaikōura (immediate Start)",
      "until": "",
      "url": "https://seasonaljobs.co.nz/730/Kitchen-Crew-Busy-Award-winning-Fish-Chips-Shop-In-Kaik-ura-immediate-Start-",
+     "us": "Coopers Catch is a busy, award-winning fish and chips shop right in the heart of Kaikōura.",
      "who": "Valid NZ working holiday visa (or NZ residency) and an IRD number."
     }
    },
@@ -13074,10 +13213,11 @@
      "flags": [],
      "pay": "",
      "posted": "2026-12-08",
-     "rules": 2,
+     "rules": 3,
      "title": "Swimming",
      "until": "",
      "url": "https://seasonaljobs.co.nz/667/Swimming",
+     "us": "",
      "who": ""
     }
    },
@@ -13224,10 +13364,11 @@
      "flags": [],
      "pay": "",
      "posted": "2026-11-16",
-     "rules": 2,
+     "rules": 3,
      "title": "Shop Fit Out Labourer New Plymouth",
      "until": "",
      "url": "https://seasonaljobs.co.nz/422/Shop-Fit-Out-Labourer-New-Plymouth",
+     "us": "",
      "who": ""
     }
    },
@@ -13320,10 +13461,11 @@
      ],
      "pay": "$28 an hour",
      "posted": "2026-12-14",
-     "rules": 2,
+     "rules": 3,
      "title": "Room Attendant/guest Service Agent",
      "until": "",
      "url": "https://seasonaljobs.co.nz/764/Room-Attendant-guest-Service-Agent",
+     "us": "",
      "who": ""
     }
    },
@@ -13372,10 +13514,11 @@
      ],
      "pay": "",
      "posted": "2026-11-28",
-     "rules": 2,
+     "rules": 3,
      "title": "Hospitality Worker",
      "until": "",
      "url": "https://seasonaljobs.co.nz/468/Hospitality-Worker",
+     "us": "",
      "who": "Have the legal right to work in New Zealand"
     }
    },
@@ -13443,10 +13586,11 @@
      ],
      "pay": "",
      "posted": "2026-11-21",
-     "rules": 2,
+     "rules": 3,
      "title": "Kiwifruit Work",
      "until": "",
      "url": "https://seasonaljobs.co.nz/441/Kiwifruit-Work",
+     "us": "",
      "who": ""
     }
    },
@@ -13498,10 +13642,11 @@
      "flags": [],
      "pay": "$24 an hour",
      "posted": "2026-12-11",
-     "rules": 2,
+     "rules": 3,
      "title": "Front Of House Pub",
      "until": "",
      "url": "https://seasonaljobs.co.nz/718/Front-Of-House-Pub",
+     "us": "",
      "who": ""
     }
    },
@@ -13533,10 +13678,11 @@
      ],
      "pay": "",
      "posted": "2026-12-09",
-     "rules": 2,
+     "rules": 3,
      "title": "Chef & Restaurant Manager – Couple Or Individual Welcome",
      "until": "",
      "url": "https://seasonaljobs.co.nz/662/Chef-Restaurant-Manager-Couple-Or-Individual-Welcome-",
+     "us": "",
      "who": "Applicants must already have the right to work in New Zealand. No visa sponsorship available."
     }
    },
@@ -13588,10 +13734,11 @@
      "flags": [],
      "pay": "",
      "posted": "2026-12-10",
-     "rules": 2,
+     "rules": 3,
      "title": "Food & Beverage Attendant",
      "until": "",
      "url": "https://seasonaljobs.co.nz/683/Food-Beverage-Attendant",
+     "us": "",
      "who": ""
     }
    },
@@ -13719,10 +13866,11 @@
      ],
      "pay": "",
      "posted": "2026-11-26",
-     "rules": 2,
+     "rules": 3,
      "title": "Piccolo Wine Bar - Skilled Floor Servers - January 2027",
      "until": "",
      "url": "https://seasonaljobs.co.nz/461/Piccolo-Wine-Bar-Skilled-Floor-Servers-January-2027",
+     "us": "",
      "who": ""
     }
    },
@@ -13786,10 +13934,11 @@
      ],
      "pay": "",
      "posted": "2026-11-20",
-     "rules": 2,
+     "rules": 3,
      "title": "Pasta & Pizza Chef",
      "until": "",
      "url": "https://seasonaljobs.co.nz/437/Pasta-Pizza-Chef",
+     "us": "",
      "who": "Applicants must have NZ residency or a valid NZ work visa."
     }
    },
@@ -13967,10 +14116,11 @@
      "flags": [],
      "pay": "$29 an hour",
      "posted": "2026-12-12",
-     "rules": 2,
+     "rules": 3,
      "title": "Maintenance Generalist Permanent",
      "until": "",
      "url": "https://seasonaljobs.co.nz/745/Maintenance-Generalist-Permanent",
+     "us": "",
      "who": ""
     }
    },
@@ -14084,10 +14234,11 @@
      "flags": [],
      "pay": "",
      "posted": "2026-12-01",
-     "rules": 2,
+     "rules": 3,
      "title": "Workshop Laborer",
      "until": "",
      "url": "https://seasonaljobs.co.nz/477/Workshop-Laborer",
+     "us": "",
      "who": ""
     }
    },
@@ -14375,10 +14526,11 @@
      ],
      "pay": "",
      "posted": "2026-11-26",
-     "rules": 2,
+     "rules": 3,
      "title": "Experienced Wait Staff - No.7 Balmac - January 2027 Start",
      "until": "",
      "url": "https://seasonaljobs.co.nz/462/Experienced-Wait-Staff-No-7-Balmac-January-2027-Start",
+     "us": "We are an award winning neighbourhood restaurant with a strong sustainable focus in a kitchen-garden setting.",
      "who": ""
     }
    },
