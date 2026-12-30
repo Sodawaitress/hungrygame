@@ -32,6 +32,9 @@ jobs:
       - run: python writer.py    # Llama on Groq, same key name as the stock site
         continue-on-error: true
         env: {GROQ_API_KEY: '${{ secrets.GROQ_API_KEY }}'}
+      - run: python voice.py     # one real line from each employer's ad
+        continue-on-error: true
+        env: {GROQ_API_KEY: '${{ secrets.GROQ_API_KEY }}'}
       - run: python build.py
       - run: python check.py
       - name: keep today's data

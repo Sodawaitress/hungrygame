@@ -45,8 +45,8 @@ def keep(raw, title, body):
         return o[:n]
     h = tidy(raw.get("hook")); out = dict(hook=h[0].upper() + h[1:] if sound(h, ad, 4, 14) else "", do=pick("do", 2, 15, 3), need=pick("need", 1, 13, 5))
     return out if len(out["do"]) >= 2 else None
-def ask(title, body):
-    msg = [dict(role="system", content=SYSTEM), dict(role="user", content=f"<ad>\n{title}\n{body[:5500]}\n</ad>")]
+def ask(title, body, system=None):
+    msg = [dict(role="system", content=system or SYSTEM), dict(role="user", content=f"<ad>\n{title}\n{body[:5500]}\n</ad>")]
     if KEY:
         r = requests.post("https://api.groq.com/openai/v1/chat/completions", headers={"Authorization": "Bearer " + KEY}, timeout=45,
                           json=dict(model=MODEL, messages=msg, max_tokens=1200, temperature=.2, response_format={"type": "json_object"}, **({"reasoning_effort": "low"} if "gpt-oss" in MODEL else {})))

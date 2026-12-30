@@ -55,6 +55,7 @@ for cid, c in copy.items():
     out.append({**c, "roles": roles, "open": n, "place": c.get("place") or ", ".join(towns) or "New Zealand",
                 "hook": c.get("hook") or f"{n} kinds of jobs open in New Zealand", "line": c.get("line") or "", "us": next(filter(None, (who(ads[i]["body"], c["name"]) for i in (r["id"] for r in roles) if i in ads)), ""), "checked": s["checked"], "failed": bool(s.get("error"))})
 # employers seen by the daily scout; ads that look closed are held back at once and called closed when a second day agrees
+SAY = {k: dict(line=v["line"], url=v["url"]) for k, v in saved("voice.json").items() if v.get("line")}      # one line in the employer's own words
 scout, links = saved("scout.json"), saved("links.json"); have = {c["name"].lower() for c in out}; group = {}
 SCENE = [("drone", r"gis|geospatial|spatial|drone|uav|survey|sensor"), ("bird", r"ranger|biodivers|conserv|ecolog|(?<!house)(?<!house[ -])(?<!book)(?<!book[ -])(?<!shop)(?<!store)(?<!time)keeper|animal|penguin|game officer|whale|captain"), ("museum", r"residen|mural|museum|curator|collection|exhibition|gallery|heritage|preparator"),
          ("stage", r"theatre|event|\bav\b|production|film|drama|venue"), ("kids", r"educat|tutor|teacher|learning|lecturer|kaiako|school"), ("plant", r"\bpick|orchard|cherr|berr|fruit|packhouse|harvest|vineyard|garden|horticult|nursery|environment|plant|forest|arborist|vegetation|farm"),
@@ -84,7 +85,9 @@ for e, rs in sorted(group.items(), key=lambda g: max(r["last"] for r in g[1]), r
     out.append(dict(id="e-" + hashlib.sha1(e.lower().encode()).hexdigest()[:8], name=e, place=", ".join(dict.fromkeys(w for r in rs for w in r["where"])), scene=next((s for s, p in SCENE if re.search(p, words + " " + e.lower())), "town"),
         hook=rs[0]["en"], line="", us=us, about=[], people=[], site=site, scout=True, open=len(rs), checked=max(ok or [rs[0]["last"]]), failed=False, roles=rs))
 again = {m["id"] for m in replay(read()).values() if m["what"] == "again"}
+SAY |= {ALIAS[k]: v for k, v in SAY.items() if k in ALIAS}
 for c in out:
+    c["say"] = SAY.get(c["id"]) or SAY.get(c["name"])
     for r in c["roles"]: r["again"] = r["id"] in again; r["eat"] = ["champignon"] if r.pop("odd", 0) else list(dict.fromkeys((["chips"] if r.pop("easy", 0) else []) + guess(r["en"], r.get("pay") or "", r["flags"], bool(c.get("inz")), not r["auto"])))
 count = {k: sum(k in r["eat"] for c in out for r in c["roles"]) for k in ("chips", "chicken", "cake", "champignon")}
 days = [l for l in ((DATA / "menu.jsonl").read_text().splitlines() if (DATA / "menu.jsonl").exists() else []) if json.loads(l)["day"] != day]

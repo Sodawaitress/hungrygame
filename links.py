@@ -8,6 +8,7 @@ from extract import text
 from casual import posting
 from needs import needs, RULES
 from about import who
+from voice import PAGES
 SKIP = re.compile(r"//([^/]*\.)?(seek|linkedin|trademe|indeed)\.", re.I)
 # reposting sites keep pages up after the job is gone, so a live page there proves nothing
 REPOST = re.compile(r"dreamworkhq|employmenthero|ziprecruiter|applywave|freehire|kumaravine|bebee|y-axis|climatechangejobs|zeil|prosple|blackbird|camd\.org|patronage|conservationjobboard|wildlabs|museumsaotearoa|thebigidea|etnz", re.I)
@@ -17,7 +18,7 @@ def ad(h):
     x = posting(h); b = text((x or {}).get("description")); a = needs(b) if len(b) > 200 else None
     if not a and re.search(r"required cookies|cookies are required", b or h, re.I): h = re.sub(r"(?is)<div[^>]*(cookie|consent).*", "", h)
     a = a or needs(text(re.sub(r"<!--.*?-->|<(script|style|nav|header|footer|select).*?</\1>", "", h, flags=re.S)), strict=True); return a if a and (a["needs"] or a["licence"]) and "cookie" not in json.dumps(a).lower() else None
-READ, US = {}, {}
+READ, US, BODY = {}, {}, {}
 def page(h):
     b = text((posting(h) or {}).get("description")); return b if len(b) > 200 else text(re.sub(r"<!--.*?-->|<(script|style|nav|header|footer|select).*?</\1>", "", h, flags=re.S))
 def look(r):
@@ -29,7 +30,7 @@ def look(r):
     t = re.sub(r"<(script|style).*?</\1>|<[^>]+>", " ", x.text, flags=re.S)
     has = all(w in t.lower() for w in re.findall(r"[a-zāēīōū]{4,}", r["title"].lower())[:3])
     if GONE.search(t): return "gone" if has or len(t) < 6000 else "?"
-    if has: READ[r["url"]] = ad(x.text); US[r["url"]] = who(page(x.text), r["employer"], not REPOST.search(r["url"]))
+    if has: READ[r["url"]] = ad(x.text); own = not REPOST.search(r["url"]); b = page(x.text); US[r["url"]] = who(b, r["employer"], own); BODY.update({r["url"]: dict(who=r["employer"], body=b)} if own else {})
     return "ok" if has and not REPOST.search(r["url"]) else "?"
 def main():
     rows = json.loads((DATA / "scout.json").read_text()); f = DATA / "links.json"; old = json.loads(f.read_text()) if f.exists() else {}; day = today()
@@ -56,5 +57,6 @@ def main():
         new[k] = v
         if s != "gone" and READ.get(rows[k]["url"]): v["asks"], v["rules"] = READ[rows[k]["url"]], RULES
         elif old.get(k, {}).get("rules") == RULES: v["asks"], v["rules"] = old[k]["asks"], RULES
+    PAGES.parent.mkdir(exist_ok=True); PAGES.write_text(json.dumps(BODY, ensure_ascii=False))      # read by voice.py in the same run, never committed
     f.write_text(json.dumps(new, indent=1, sort_keys=True)); print({s: sum(x[1] == s for x in seen) for s in ("ok", "gone", "?")}, "of", len(rows))
 if __name__ == "__main__": main()

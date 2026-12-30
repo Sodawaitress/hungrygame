@@ -50,10 +50,11 @@ def words():
 def my_words(): return words()
 @api.get("/api/papers")
 def papers(url: str):
+    from forage import pantry
     d = pack(url)
     if not d: return None
     F, M, W, N, L = load(d, "frame.json"), load(d, "mine.json"), words(), load(d, "polish.json"), load(lib(), "lines.json"); T = load(lib(), "lessons.json"); D = T.get("drills", {})
-    return dict(dir=d.name, papers=[dict(name=f.name, title=title(f)[1]) for f in sorted(d.glob("*.md"), key=title)], parts=[dict(p, mine=(M.get(p["id"]) or {}).get("text"), before=[w["text"] for w in W if w["id"] == p["id"] and w["dir"] != d.name][:3], notes=N.get(p["id"], []), kept=L.get(p["id"], []), drill=D.get(p["id"])) for p in F.get("parts", [])], tips=F.get("tips", []), lessons=T.get("shelf", []))
+    return dict(dir=d.name, papers=[dict(name=f.name, title=title(f)[1]) for f in sorted(d.glob("*.md"), key=title)], parts=[dict(p, mine=(M.get(p["id"]) or {}).get("text"), before=[w["text"] for w in W if w["id"] == p["id"] and w["dir"] != d.name][:3], notes=N.get(p["id"], []), kept=L.get(p["id"], []), drill=D.get(p["id"])) for p in F.get("parts", [])], tips=F.get("tips", []), lessons=T.get("shelf", []), pantry=pantry(), say=F.get("say"))
 @api.get("/api/paper")
 def read(dir: str, name: str): t = paper(folder(dir), name).read_text(); return dict(text=t, html=show(t), mark=mark(t))
 @api.put("/api/paper")

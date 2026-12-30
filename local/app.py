@@ -14,7 +14,7 @@ from psycopg.types.json import Jsonb
 HERE = pathlib.Path(__file__).parent; ROOT = HERE.parent; sys.path.insert(0, str(ROOT))
 from needs import needs, heading, pieces
 from extract import rights
-sys.path.insert(0, str(HERE)); from papers import api
+sys.path.insert(0, str(HERE)); from papers import api; from forage import api as words_api
 KEPT = ROOT / ".cache" / "page.html"
 DB = os.environ.get("HUNGRY_DB", "postgresql://localhost/hungrygame"); PAGE = "https://sodawaitress.github.io/hungrygame/"; PORT = int(os.environ.get("HUNGRY_PORT", 8090))
 HOSTS = {f"localhost:{PORT}", f"127.0.0.1:{PORT}"}
@@ -121,7 +121,7 @@ def current():
     return now_showing["html"]
 @asynccontextmanager
 async def start(_): ensure(); current(); yield
-app = FastAPI(lifespan=start, docs_url=None, redoc_url=None); app.include_router(api)
+app = FastAPI(lifespan=start, docs_url=None, redoc_url=None); app.include_router(api); app.include_router(words_api)
 @app.middleware("http")
 async def only_here(r: Request, go):
     o = r.headers.get("origin")
