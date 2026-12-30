@@ -1,14 +1,18 @@
 """Look once a day at each scouted ad on the employer's own site: still there, gone, or cannot tell. Never SEEK or LinkedIn."""
 
-import json, re, time
+import json
+import re
+import time
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
+
 import requests
+
 from hunger.paths import DATA, read_json, today
 from hunger.reading.ad_facts import plain_text
-from hunger.sources.casual_work import job_posting
-from hunger.reading.demands import read_demands, RULES_VERSION
+from hunger.reading.demands import RULES_VERSION, read_demands
 from hunger.reading.employer import employer_sentence
+from hunger.sources.casual_work import job_posting
 from hunger.writing.employer_line import PAGES
 
 NEVER_VISIT = re.compile(r"//([^/]*\.)?(seek|linkedin|trademe|indeed)\.", re.I)

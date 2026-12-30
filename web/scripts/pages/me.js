@@ -209,10 +209,7 @@ const jobsWithinReach = () => {
       (!job.auto || job.want.length > 2) &&
       !job.flags.includes('us'),
   )
-    .sort(
-      (one, other) =>
-        share(other) - share(one) || skillsMatched(other) - skillsMatched(one),
-    )
+    .sort((one, other) => share(other) - share(one) || skillsMatched(other) - skillsMatched(one))
     .slice(0, 5);
 };
 
@@ -257,9 +254,10 @@ const reachPanel = () => {
   );
 };
 
+/* what the jobs I chose have in common; `kind` is letters, such as 'CS', and each letter is one kind */
 const patternPanel = () => {
   const tracked = JOBS.filter((job) => state.track[job.id] && job.kind),
-    kinds = countedFrequentFirst(tracked.map((job) => job.kind)),
+    kinds = countedFrequentFirst(tracked.map((job) => [...job.kind])),
     common = kinds
       .filter(([, count]) => count > 1 && count === kinds[0][1])
       .map(([kind]) => DATA.kind[kind]);
@@ -290,11 +288,7 @@ const likedPanel = () => {
         'ul',
         { className: 'rows' },
         liked.map((company) =>
-          row(
-            () => goTo({ p: 'co', c: company.id }),
-            company.name,
-            el('small', {}, company.hook),
-          ),
+          row(() => goTo({ p: 'co', c: company.id }), company.name, el('small', {}, company.hook)),
         ),
       ),
     )

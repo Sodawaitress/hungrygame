@@ -1,7 +1,16 @@
 """Newest Stats NZ employment indicators -> data/market.json. Any doubt: keep the last good file and record why."""
 
-import collections, csv, html, io, json, re, time, zipfile
+import collections
+import csv
+import html
+import io
+import json
+import re
+import time
+import zipfile
+
 import requests
+
 from hunger.paths import DATA, today
 
 SITE = "https://www.stats.govt.nz"
@@ -32,57 +41,60 @@ INDUSTRIES = [
 ]
 
 
-def read_figures(zipped, url):
+def read_months(zipped):
+    """the zipped table -> industry -> month -> jobs, and the same for all industries together"""
     archive = zipfile.ZipFile(io.BytesIO(zipped))
-    by_industry = collections.defaultdict(dict)
-    total_by_month = {}
-    for line in csv.DictReader(
-        io.StringIO(archive.read(archive.namelist()[0]).decode("utf-8-sig"))
-    ):
+    table = io.StringIO(archive.read(archive.namelist()[0]).decode("utf-8-sig"))
+    by_industry, total = collections.defaultdict(dict), {}
+    for line in csv.DictReader(table):
         if not line["Data_value"]:
             continue
+        titles = (line["Series_title_1"], line["Series_title_2"], line["Series_title_3"])
         if line["Group"] == "Industry by variable":
             by_industry[line["Series_title_2"]][line["Period"]] = float(line["Data_value"])
-        if line["Group"] == "High level industry by variable" and (
-            line["Series_title_1"],
-            line["Series_title_2"],
-            line["Series_title_3"],
-        ) == ("Filled jobs", "All industries", "Actual"):
-            total_by_month[line["Period"]] = float(line["Data_value"])
+        if line["Group"] == "High level industry by variable" and titles == (
+            "Filled jobs",
+            "All industries",
+            "Actual",
+        ):
+            total[line["Period"]] = float(line["Data_value"])
+    return by_industry, total
+
+
+def figures_for(by_month, newest):
+    """jobs now, the change in one and three years, and four points for the little line"""
+    months = sorted(by_month)
+    last = len(months) - 1
+    three_years_ago = f"{int(newest[:4]) - 3}{newest[4:]}"
+    if months[last] != newest or last < 36 or months[last - 36] != three_years_ago:
+        raise ValueError("months do not line up")
+
+    def change_since(months_ago):
+        now, then = by_month[months[last]], by_month[months[last - months_ago]]
+        return round((now / then - 1) * 100, 1)
+
+    start = by_month[months[last - 36]]
+    return dict(
+        jobs=int(by_month[months[last]]),
+        y1=change_since(12),
+        y3=change_since(36),
+        line=[
+            round(by_month[months[index]] / start * 100, 1)
+            for index in range(last - 36, last + 1, 12)
+        ],
+    )
+
+
+def read_figures(zipped, url):
+    by_industry, total_by_month = read_months(zipped)
     if set(by_industry) != set(INDUSTRIES):
         raise ValueError("industry list changed")
     newest_month = max(total_by_month)
-
-    def figures_for(by_month):
-        months = sorted(by_month)
-        last = len(months) - 1
-        if (
-            months[last] != newest_month
-            or last < 36
-            or months[last - 36][:4] != str(int(newest_month[:4]) - 3)
-            or months[last - 36][5:] != newest_month[5:]
-        ):
-            raise ValueError("months do not line up")
-
-        def change_since(months_ago):
-            now, then = by_month[months[last]], by_month[months[last - months_ago]]
-            return round((now / then - 1) * 100, 1)
-
-        return dict(
-            jobs=int(by_month[months[last]]),
-            y1=change_since(12),
-            y3=change_since(36),
-            line=[
-                round(by_month[months[index]] / by_month[months[last - 36]] * 100, 1)
-                for index in range(last - 36, last + 1, 12)
-            ],
-        )
-
     rows = [
-        dict(name=months_back, **figures_for(by_month))
-        for months_back, by_month in by_industry.items()
+        dict(name=name, **figures_for(by_month, newest_month))
+        for name, by_month in by_industry.items()
     ]
-    total = figures_for(total_by_month)
+    total = figures_for(total_by_month, newest_month)
     if not 1.5e6 < total["jobs"] < 5e6 or any(abs(row["y3"]) > 60 for row in rows):
         raise ValueError("numbers out of any plausible range")
     if newest_month == "2026.10":

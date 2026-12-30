@@ -6,9 +6,14 @@ Rules that keep it honest without anyone watching:
  - a job missing from a good list is closed the same day and remembered for 120 days, for people tracking it.
 Only extracted facts are stored, not the ad text."""
 
-import datetime as dt, json, re, time
+import datetime as dt
+import json
+import re
+import time
 from concurrent.futures import ThreadPoolExecutor
+
 import requests
+
 from hunger.paths import ADS, DATA, ROOT, read_json, today, write_json
 from hunger.reading.ad_facts import IN_NEW_ZEALAND, plain_text, read_facts, who_can_apply
 

@@ -1,7 +1,11 @@
 """Private scores.csv -> data/scout.json, public fields only. Runs beside the private file, so nothing else leaves it.
 usage: scout_export.py scores.csv out.json"""
 
-import csv, hashlib, json, re, sys
+import csv
+import hashlib
+import json
+import re
+import sys
 
 KEEP = re.compile(
     r"fixed.term|part.time|casual|contract|maternity|volunteer|graduate|seasonal|FTE|^\(?[~\d.,–/ ]+ ?h\b|\$|full.time",

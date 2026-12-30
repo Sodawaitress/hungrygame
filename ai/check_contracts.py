@@ -1,6 +1,9 @@
 """Are the contracts sound? pip install jsonschema openapi-spec-validator pyyaml"""
 
-import json, pathlib, yaml
+import json
+import pathlib
+
+import yaml
 from jsonschema import Draft202012Validator as V
 from openapi_spec_validator import validate
 

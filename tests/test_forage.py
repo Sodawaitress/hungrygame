@@ -1,11 +1,17 @@
 """python local/test_forage.py   no network: every outside answer is made up here"""
 
-import json, os, pathlib, sys, tempfile
+import json
+import os
+import pathlib
+import sys
+import tempfile
 
 sys.path[:0] = [str(pathlib.Path(__file__).parent.parent / d) for d in ("local", "")]
-import forage, requests
-from hunger.writing import employer_line as voice
+import forage
+import requests
 from fastapi import HTTPException
+
+from hunger.writing import employer_line as voice
 
 
 def no(f, *a):

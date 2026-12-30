@@ -3,8 +3,14 @@
  - A few standing ones are kept by hand below; each day their own page is looked at, and "applications are closed" takes them off.
 A source that fails keeps its last good list; anything past its date goes."""
 
-import calendar, datetime as dt, hashlib, json, re
+import calendar
+import datetime as dt
+import hashlib
+import json
+import re
+
 import requests
+
 from hunger.paths import DATA, today
 from hunger.reading.ad_facts import plain_text
 

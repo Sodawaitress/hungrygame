@@ -3,7 +3,12 @@
 Employers come in two kinds: a few whose whole job feed is read (feed_employers), and everyone else,
 gathered from single ads (scouted, casual and unusual work)."""
 
-import hashlib, json, re, shutil, datetime as dt
+import datetime as dt
+import hashlib
+import json
+import re
+import shutil
+
 from hunger.page.companies import BARE, COMPANIES, HAVE, INZ_CHECKED, KIND
 from hunger.page.plates import RUNNING_LOW, guess_plates
 from hunger.page.project_guide import PROJECTS

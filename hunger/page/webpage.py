@@ -1,6 +1,8 @@
 """web/ (small files) + the day's data -> one page. And back: the data out of a finished page."""
 
-import json, re
+import json
+import re
+
 from hunger.paths import ROOT
 
 WEB = ROOT / "web"

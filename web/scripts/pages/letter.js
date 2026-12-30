@@ -324,9 +324,7 @@ const groundAndPocket = (papers, part, insert) => {
       close();
       carry({ drop: thing.id });
     };
-    found.replaceChildren(
-      ...thingInHand(part, thing, { insert, close, leave, whenKept: arrange }),
-    );
+    found.replaceChildren(...thingInHand(part, thing, { insert, close, leave, whenKept: arrange }));
     found.focus({ preventScroll: true });
     found.scrollIntoView({ block: 'nearest' });
   };

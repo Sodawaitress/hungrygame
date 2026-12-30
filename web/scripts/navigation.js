@@ -89,3 +89,22 @@ const backLabel = (from) =>
   from?.p === 'role'
     ? JOBS.find((job) => job.id === from.r)?.en || 'Job'
     : PAGE_NAMES[from?.p] || 'Tribute';
+
+/* copies the text; where the browser does not allow it, the text is selected and I press copy myself */
+const copyTextButton = (props, label, text, findOnPage) => {
+  const copy = async () => {
+    try {
+      await navigator.clipboard.writeText(text);
+      button.textContent = 'Copied';
+    } catch {
+      const selection = getSelection(),
+        range = document.createRange();
+      range.selectNodeContents(findOnPage());
+      selection.removeAllRanges();
+      selection.addRange(range);
+      button.textContent = 'Press copy';
+    }
+  };
+  const button = el('button', { ...props, onclick: copy }, label);
+  return button;
+};

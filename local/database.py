@@ -1,11 +1,15 @@
 """My own copy's memory: the jobs of the day and everything I did with them, in PostgreSQL.
 The page holds one object (`state`); here each part of it has its own tables, one function to read and one to write."""
 
-import os, pathlib
+import os
+import pathlib
 from datetime import date, datetime
 from zoneinfo import ZoneInfo
-import psycopg, psycopg.sql
+
+import psycopg
+import psycopg.sql
 from psycopg.types.json import Jsonb
+
 from hunger.page.webpage import read_data
 
 DATABASE = os.environ.get("HUNGRY_DB", "postgresql://localhost/hungrygame")

@@ -1,6 +1,7 @@
 """Hand-written project guides. A guide shows on jobs whose ad mentions `tag`. The code shown is cut from the tested project, never typed here."""
 
 import re
+
 from hunger.paths import ROOT
 
 STOCK_PROJECT = ROOT / "projects/stock"

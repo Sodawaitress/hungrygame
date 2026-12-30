@@ -82,199 +82,188 @@ const papersPanel = (job, papers) => [
   ),
 ];
 
-/* one paper: I read it, or I change it */
+const CHANGED_ELSEWHERE = 'It changed somewhere else. I copy my text, then open it again.';
+
+const showInside = (body, children) => body.replaceChildren(...children);
+
+const showError = (body, error) =>
+  showInside(body, [
+    el(
+      'p',
+      { className: 'warn' },
+      error.code === 409 ? CHANGED_ELSEWHERE : 'It did not work. I try again.',
+    ),
+  ]);
+
+const showLessons = (body, papers) =>
+  showInside(
+    body,
+    papers.lessons.map((lesson) =>
+      el(
+        'div',
+        { className: 'need' },
+        el('h3', {}, externalLink(lesson.who, lesson.url)),
+        el('p', {}, lesson.how),
+        el('p', { className: 'meta' }, lesson.cost),
+      ),
+    ),
+  );
+
+/* a word I took home: where I met it, why I took it, where I used it */
+const pantryJar = (entry, throwAway) =>
+  el(
+    'div',
+    { className: 'need jar' },
+    el(
+      'div',
+      { className: 'do' },
+      el('h3', {}, entry.word),
+      entry.used.length > 1 && el('span', { className: 'tag' }, 'Eaten'),
+      el(
+        'button',
+        { 'aria-label': `I throw “${entry.word}” away`, onclick: throwAway },
+        icon('cross'),
+      ),
+    ),
+    entry.hole && entry.hole !== entry.word && el('p', { className: 'meta' }, entry.hole),
+    entry.why && el('p', {}, entry.why),
+    entry.met &&
+      el(
+        'p',
+        { className: 'said' },
+        entry.met.text,
+        ' ',
+        externalLink(entry.met.who, entry.met.url),
+      ),
+    entry.used.map((sentence) => el('p', { className: 'mine' }, sentence)),
+  );
+
+const showPantry = (body, papers) => {
+  const load = (change) =>
+    callApi('/api/pantry', change)
+      .then(show)
+      .catch((error) => showError(body, error));
+  const show = (entries) => {
+    papers.pantry = entries;
+    showInside(
+      body,
+      entries.length
+        ? entries.map((entry) => pantryJar(entry, () => load({ word: entry.word, drop: 1 })))
+        : [el('p', {}, 'Empty. The words I take home come here.')],
+    );
+  };
+  load();
+};
+
+const showMyWords = (body) =>
+  callApi('/api/words')
+    .then((parts) =>
+      showInside(
+        body,
+        parts.length
+          ? parts.map((part) =>
+              el(
+                'div',
+                { className: 'need' },
+                el('p', { className: 'meta' }, `${part.ask} ${part.at.slice(0, 10)}`),
+                el('p', { className: 'text' }, part.text),
+              ),
+            )
+          : [el('p', {}, 'Nothing yet. What I write in a letter comes here.')],
+      ),
+    )
+    .catch((error) => showError(body, error));
+
+/* the paper as it will look; `content.mark` says which version I am holding */
+const readPaper = (body, papers, file, content) => {
+  const document = el('div', { className: 'doc' });
+  document.innerHTML = content.html;
+  showInside(body, [
+    el(
+      'div',
+      { className: 'go', style: 'margin:0 0 18px' },
+      el(
+        'button',
+        { id: 'edit', onclick: () => editPaper(body, papers, file, content) },
+        'I change it',
+      ),
+      pdfButton(papers, file.name, 'pdf'),
+    ),
+    document,
+  ]);
+};
+
+const editPaper = (body, papers, file, content) => {
+  const key = draftKey(papers.dir, file.name),
+    status = el('p', { className: 'warn', role: 'status' }),
+    field = el('textarea', {
+      className: 'long',
+      lang: 'en-NZ',
+      spellcheck: true,
+      'aria-label': file.title,
+      value: readDraft(key) ?? content.text,
+      oninput: () => storeDraft(key, field.value),
+    });
+  const save = async () => {
+    const text = field.value;
+    try {
+      const saved = await callApi('/api/paper', {
+        dir: papers.dir,
+        name: file.name,
+        text,
+        mark: content.mark,
+      });
+      storeDraft(key, null);
+      readPaper(body, papers, file, { text, ...saved });
+    } catch (error) {
+      status.textContent = error.code === 409 ? CHANGED_ELSEWHERE : 'Not saved. I try again.';
+    }
+  };
+  const leave = () => {
+    storeDraft(key, null);
+    readPaper(body, papers, file, content);
+  };
+  showInside(body, [
+    field,
+    status,
+    el(
+      'div',
+      { className: 'go' },
+      el('button', { id: 'save', className: 'main', onclick: save }, 'Save'),
+      el('button', { onclick: leave }, 'Leave it as it was'),
+    ),
+  ]);
+  field.focus({ preventScroll: true });
+};
+
+/* opens to read, or to edit when I left something unsaved */
+const showPaper = (body, papers, file) =>
+  callApi(`/api/paper?dir=${encodeURIComponent(papers.dir)}&name=${encodeURIComponent(file.name)}`)
+    .then((content) => {
+      const draft = readDraft(draftKey(papers.dir, file.name)),
+        open = draft !== null && draft !== content.text ? editPaper : readPaper;
+      open(body, papers, file, content);
+    })
+    .catch((error) => showError(body, error));
+
 const paperPage = () => {
   const job = JOBS.find((job) => job.id === view.r),
     papers = job && papersFor(job);
   if (!papers) return job ? casePage() : weekPage();
   const file = papers.papers.find((file) => file.name === view.n),
     body = el('div'),
-    showError = (error) =>
-      body.replaceChildren(
-        el(
-          'p',
-          { className: 'warn' },
-          error.code === 409
-            ? 'It changed somewhere else. I copy my text, then open it again.'
-            : 'It did not work. I try again.',
-        ),
-      );
-  const page = [
+    [title, show] = file
+      ? [file.title, showPaper]
+      : { lessons: ['How writers practise', showLessons], pantry: ['My pantry', showPantry] }[
+          view.n
+        ] || ['My words', showMyWords];
+  show(body, papers, file);
+  return [
     backButton(view.from?.p === 'chase' ? job.en : 'My case', {
       p: 'chase',
       r: job.id,
       from: view.from?.from,
     }),
-    el(
-      'article',
-      { className: 'panel in' },
-      el(
-        'h2',
-        {},
-        file
-          ? file.title
-          : view.n === 'lessons'
-            ? 'How writers practise'
-            : view.n === 'pantry'
-              ? 'My pantry'
-              : 'My words',
-      ),
-      body,
-    ),
+    el('article', { className: 'panel in' }, el('h2', {}, title), body),
   ];
-  if (view.n === 'lessons') {
-    body.append(
-      ...papers.lessons.map((lesson) =>
-        el(
-          'div',
-          { className: 'need' },
-          el('h3', {}, externalLink(lesson.who, lesson.url)),
-          el('p', {}, lesson.how),
-          el('p', { className: 'meta' }, lesson.cost),
-        ),
-      ),
-    );
-    return page;
-  }
-  if (view.n === 'pantry') {
-    const showPantry = (words) => {
-      papers.pantry = words;
-      body.replaceChildren(
-        ...(words.length
-          ? words.map((word) =>
-              el(
-                'div',
-                { className: 'need jar' },
-                el(
-                  'div',
-                  { className: 'do' },
-                  el('h3', {}, word.word),
-                  word.used.length > 1 && el('span', { className: 'tag' }, 'Eaten'),
-                  el(
-                    'button',
-                    {
-                      'aria-label': `I throw “${word.word}” away`,
-                      onclick: () =>
-                        callApi('/api/pantry', { word: word.word, drop: 1 })
-                          .then(showPantry)
-                          .catch(showError),
-                    },
-                    icon('cross'),
-                  ),
-                ),
-                word.hole && word.hole !== word.word && el('p', { className: 'meta' }, word.hole),
-                word.why && el('p', {}, word.why),
-                word.met &&
-                  el(
-                    'p',
-                    { className: 'said' },
-                    word.met.text,
-                    ' ',
-                    externalLink(word.met.who, word.met.url),
-                  ),
-                word.used.map((sentence) => el('p', { className: 'mine' }, sentence)),
-              ),
-            )
-          : [el('p', {}, 'Empty. The words I take home come here.')]),
-      );
-    };
-    callApi('/api/pantry').then(showPantry).catch(showError);
-    return page;
-  }
-  if (!file) {
-    callApi('/api/words')
-      .then((parts) =>
-        body.replaceChildren(
-          ...(parts.length
-            ? parts.map((part) =>
-                el(
-                  'div',
-                  { className: 'need' },
-                  el('p', { className: 'meta' }, `${part.ask} ${part.at.slice(0, 10)}`),
-                  el('p', { className: 'text' }, part.text),
-                ),
-              )
-            : [el('p', {}, 'Nothing yet. What I write in a letter comes here.')]),
-        ),
-      )
-      .catch(showError);
-    return page;
-  }
-  const key = draftKey(papers.dir, file.name),
-    showPaper = (content) => {
-      const document = el('div', { className: 'doc' });
-      document.innerHTML = content.html;
-      body.replaceChildren(
-        el(
-          'div',
-          { className: 'go', style: 'margin:0 0 18px' },
-          el('button', { id: 'edit', onclick: () => editPaper(content) }, 'I change it'),
-          pdfButton(papers, file.name, 'pdf'),
-        ),
-        document,
-      );
-    };
-  const editPaper = (content) => {
-    const status = el('p', { className: 'warn', role: 'status' }),
-      field = el('textarea', {
-        className: 'long',
-        lang: 'en-NZ',
-        spellcheck: true,
-        'aria-label': file.title,
-        value: readDraft(key) ?? content.text,
-      });
-    field.oninput = () => storeDraft(key, field.value);
-    body.replaceChildren(
-      field,
-      status,
-      el(
-        'div',
-        { className: 'go' },
-        el(
-          'button',
-          {
-            id: 'save',
-            className: 'main',
-            onclick: async () => {
-              try {
-                const saved = await callApi('/api/paper', {
-                  dir: papers.dir,
-                  name: file.name,
-                  text: field.value,
-                  mark: content.mark,
-                });
-                storeDraft(key, null);
-                showPaper({ text: field.value, ...saved });
-              } catch (error) {
-                status.textContent =
-                  error.code === 409
-                    ? 'It changed somewhere else. I copy my text, then open it again.'
-                    : 'Not saved. I try again.';
-              }
-            },
-          },
-          'Save',
-        ),
-        el(
-          'button',
-          {
-            onclick: () => {
-              storeDraft(key, null);
-              showPaper(content);
-            },
-          },
-          'Leave it as it was',
-        ),
-      ),
-    );
-    field.focus({ preventScroll: true });
-  };
-  callApi(`/api/paper?dir=${encodeURIComponent(papers.dir)}&name=${encodeURIComponent(file.name)}`)
-    .then((content) =>
-      readDraft(key) !== null && readDraft(key) !== content.text
-        ? editPaper(content)
-        : showPaper(content),
-    )
-    .catch(showError);
-  return page;
 };

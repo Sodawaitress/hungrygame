@@ -15,142 +15,137 @@ const withProfile = (show) => {
   ];
 };
 
-const digPage = () =>
-  withProfile(() => {
-    const site = myProfile.sites.find((other) => other.id === view.s),
-      siteIndex = myProfile.sites.indexOf(site),
-      colourOf = (site) => PLACES[myProfile.sites.indexOf(site) % 4][0];
-    if (!site)
-      return [
-        backButton('Tribute', { p: 'me' }),
-        el(
-          'article',
-          { className: 'panel' },
-          el('div', { className: 'in' }, el('h2', {}, 'What I am made of')),
+const siteColour = (site) => PLACES[myProfile.sites.indexOf(site) % 4][0];
+
+const acornsFound = (site) => site.qs.filter((question) => question.text);
+
+/* the places in my life, one layer each */
+const groundLayers = () => {
+  const open = (site) => {
+    const unanswered = site.qs.findIndex((question) => !question.text);
+    goTo({ p: 'dig', s: site.id, q: Math.max(0, unanswered) });
+  };
+  return [
+    backButton('Tribute', { p: 'me' }),
+    el(
+      'article',
+      { className: 'panel' },
+      el('div', { className: 'in' }, el('h2', {}, 'What I am made of')),
+      el(
+        'div',
+        { className: 'layers' },
+        myProfile.sites.map((site) =>
           el(
-            'div',
-            { className: 'layers' },
-            myProfile.sites.map((site) =>
-              el(
-                'button',
-                {
-                  style: `background:${colourOf(site)}`,
-                  onclick: () => {
-                    const question = site.qs.findIndex((question) => !question.text);
-                    goTo({ p: 'dig', s: site.id, q: Math.max(0, question) });
-                  },
-                },
-                el('span', {}, site.name, el('small', {}, site.when)),
-                el(
-                  'span',
-                  { className: 'got' },
-                  site.qs.filter((question) => question.text).map(() => thingPicture('nut')),
-                ),
-              ),
+            'button',
+            { style: `background:${siteColour(site)}`, onclick: () => open(site) },
+            el('span', {}, site.name, el('small', {}, site.when)),
+            el(
+              'span',
+              { className: 'got' },
+              acornsFound(site).map(() => thingPicture('nut')),
             ),
           ),
         ),
-      ];
-    const questionIndex = (view.q || 0) % site.qs.length,
-      question = site.qs[questionIndex],
-      key = draftKey('me', 'dig-' + question.id),
-      field = el('textarea', {
-        id: 'dig',
-        maxLength: 5000,
-        'aria-label': question.ask,
-        placeholder: 'Any language. It can be messy.',
-        value: readDraft(key) ?? question.text ?? '',
-        oninput: () => storeDraft(key, field.value),
-      }),
-      status = el('span', { role: 'status' }),
-      nextUnanswered = (from) => {
-        for (let step = 1; step < site.qs.length; step++) {
-          const index = (from + step) % site.qs.length;
-          if (!site.qs[index].text) return index;
-        }
-        return -1;
-      };
-    const keepIt = el(
-      'button',
-      {
-        className: 'main',
-        onclick: async () => {
-          const text = field.value.trim();
-          keepIt.disabled = true;
-          try {
-            myProfile.acorns = await callApi('/api/dig', { id: question.id, text: text });
-          } catch {
-            keepIt.disabled = false;
-            status.textContent = 'Not saved yet. I keep it here.';
-            return;
-          }
-          storeDraft(key, null);
-          question.text = text || null;
-          for (const index in PAPERS) delete PAPERS[index];
-          const index = nextUnanswered(questionIndex);
-          goTo(text && index >= 0 ? { p: 'dig', s: site.id, q: index } : { p: 'dig' });
-        },
-      },
-      'I keep it',
-    );
-    if (!question.text) {
-      field.addEventListener('input', () => {
-        keepIt.disabled = !field.value.trim();
-      });
-      keepIt.disabled = !field.value.trim();
+      ),
+    ),
+  ];
+};
+
+const nextUnanswered = (site, from) => {
+  for (let step = 1; step < site.qs.length; step++) {
+    const index = (from + step) % site.qs.length;
+    if (!site.qs[index].text) return index;
+  }
+  return -1;
+};
+
+const aboutSite = (site, questionIndex) =>
+  el(
+    'article',
+    { className: 'panel in here', style: `background:${siteColour(site)}` },
+    el('p', { className: 'name' }, site.name),
+    el('p', {}, site.when),
+    site.clue && el('p', { className: 'clue' }, site.clue),
+    el(
+      'div',
+      { className: 'got' },
+      site.qs.map(
+        (question, index) =>
+          question.text &&
+          el(
+            'button',
+            {
+              'aria-label': question.ask,
+              'aria-current': index === questionIndex,
+              onclick: () => goTo({ p: 'dig', s: site.id, q: index }),
+            },
+            thingPicture('nut'),
+          ),
+      ),
+    ),
+  );
+
+const questionDesk = (site, questionIndex) => {
+  const question = site.qs[questionIndex],
+    key = draftKey('me', 'dig-' + question.id),
+    status = el('span', { role: 'status' }),
+    field = el('textarea', {
+      id: 'dig',
+      maxLength: 5000,
+      'aria-label': question.ask,
+      placeholder: 'Any language. It can be messy.',
+      value: readDraft(key) ?? question.text ?? '',
+      oninput: () => storeDraft(key, field.value),
+    });
+  const keep = async () => {
+    const text = field.value.trim();
+    keepButton.disabled = true;
+    try {
+      myProfile.acorns = await callApi('/api/dig', { id: question.id, text });
+    } catch {
+      keepButton.disabled = false;
+      status.textContent = 'Not saved yet. I keep it here.';
+      return;
     }
+    storeDraft(key, null);
+    question.text = text || null;
+    for (const jobId in PAPERS) delete PAPERS[jobId]; // letters read the new acorn next time
+    const next = nextUnanswered(site, questionIndex);
+    goTo(text && next >= 0 ? { p: 'dig', s: site.id, q: next } : { p: 'dig' });
+  };
+  const askAnother = () => {
+    const next = nextUnanswered(site, questionIndex);
+    goTo({ p: 'dig', s: site.id, q: next >= 0 ? next : questionIndex + 1 });
+  };
+  const keepButton = el('button', { className: 'main', onclick: keep }, 'I keep it');
+  if (!question.text) enableWhenFilled(field, keepButton);
+  return el(
+    'article',
+    { className: 'panel in desk' },
+    el('h2', {}, question.ask),
+    field,
+    el(
+      'div',
+      { className: 'do' },
+      keepButton,
+      site.qs.length > 1 && el('button', { onclick: askAnother }, 'Ask me another'),
+      status,
+    ),
+  );
+};
+
+const digPage = () =>
+  withProfile(() => {
+    const site = myProfile.sites.find((other) => other.id === view.s);
+    if (!site) return groundLayers();
+    const questionIndex = (view.q || 0) % site.qs.length;
     return [
       backButton('What I am made of', { p: 'dig' }),
       el(
         'div',
         { className: 'place' },
-        el(
-          'article',
-          { className: 'panel in here', style: `background:${colourOf(site)}` },
-          el('p', { className: 'name' }, site.name),
-          el('p', {}, site.when),
-          site.clue && el('p', { className: 'clue' }, site.clue),
-          el(
-            'div',
-            { className: 'got' },
-            site.qs.map(
-              (other, from) =>
-                other.text &&
-                el(
-                  'button',
-                  {
-                    'aria-label': other.ask,
-                    'aria-current': from === questionIndex,
-                    onclick: () => goTo({ p: 'dig', s: site.id, q: from }),
-                  },
-                  thingPicture('nut'),
-                ),
-            ),
-          ),
-        ),
-        el(
-          'article',
-          { className: 'panel in desk' },
-          el('h2', {}, question.ask),
-          field,
-          el(
-            'div',
-            { className: 'do' },
-            keepIt,
-            site.qs.length > 1 &&
-              el(
-                'button',
-                {
-                  onclick: () => {
-                    const index = nextUnanswered(questionIndex);
-                    goTo({ p: 'dig', s: site.id, q: index >= 0 ? index : questionIndex + 1 });
-                  },
-                },
-                'Ask me another',
-              ),
-            status,
-          ),
-        ),
+        aboutSite(site, questionIndex),
+        questionDesk(site, questionIndex),
       ),
     ];
   });

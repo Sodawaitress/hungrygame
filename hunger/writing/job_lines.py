@@ -2,8 +2,14 @@
 Online: Groq (GROQ_API_KEY). On a Mac: local Ollama. Neither there: the page simply shows facts, nothing breaks.
 Every line is checked by rule before it is kept: all its words and numbers must be in the ad."""
 
-import hashlib, json, os, re, time
+import hashlib
+import json
+import os
+import re
+import time
+
 import requests
+
 from hunger.page.companies import COMPANIES
 from hunger.paths import ADS, DATA, read_json
 

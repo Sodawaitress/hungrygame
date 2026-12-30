@@ -2,7 +2,8 @@
 Ads mostly keep this under a heading ("What you'll bring"): those lines are taken as they stand. An ad without such a heading is read sentence by sentence, and only plain demands count.
 needs(body) -> dict(needs, licence); a line with no "quote" is the ad's own line whole. Both may be empty when the ad really says nothing; None when it says something this file cannot read safely."""
 
-import hashlib, re
+import hashlib
+import re
 
 RULES_VERSION = 3  # raise it to have every kept ad read again
 QUOTE = "['’`]"

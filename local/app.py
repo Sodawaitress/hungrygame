@@ -4,10 +4,14 @@
   local/always_on.sh install     on a Mac: open by itself when the computer starts, and again if it stops
 Only this computer can reach it."""
 
-import json, os, pathlib, sys
+import json
+import os
+import pathlib
+import sys
 from contextlib import asynccontextmanager
 from datetime import datetime
 from urllib.request import urlopen
+
 import psycopg
 from fastapi import FastAPI, HTTPException, Request
 from fastapi.responses import FileResponse, HTMLResponse
@@ -15,13 +19,11 @@ from fastapi.responses import FileResponse, HTMLResponse
 HERE = pathlib.Path(__file__).parent
 ROOT = HERE.parent
 sys.path.insert(0, str(ROOT))
-from hunger.reading.demands import read_demands, heading_kind, split_lines
-from hunger.reading.ad_facts import who_can_apply
 from hunger.page.webpage import read_data
+from hunger.reading.ad_facts import who_can_apply
+from hunger.reading.demands import heading_kind, read_demands, split_lines
 
 sys.path.insert(0, str(HERE))
-from papers import api
-from forage import api as forage_api
 from database import (
     DATABASE,
     FEWEST_JOBS,
@@ -30,6 +32,8 @@ from database import (
     save_jobs,
     write_state,
 )
+from forage import api as forage_api
+from papers import api
 
 KEPT_PAGE = ROOT / ".cache" / "page.html"
 PUBLIC_PAGE = "https://sodawaitress.github.io/hungrygame/"

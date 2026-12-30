@@ -2,13 +2,18 @@
 Only that word leaves this computer, never my sentence. What comes back is real people's sentences with a link, in alphabetical or source order: nothing here ranks, recommends or writes.
 A word I take home goes to pantry.json in my private folder, with where I met it and what I did with it."""
 
-import html, json, re, threading, time
+import html
+import json
+import re
+import threading
+import time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
 from urllib.parse import quote
+
 import requests
 from fastapi import APIRouter, HTTPException
-from papers import library, read_json_in, save_with_history, one_at_a_time, ROOT
+from papers import ROOT, library, one_at_a_time, read_json_in, save_with_history
 
 api = APIRouter()
 CHINESE = re.compile(r"[\u3400-\u9fff]")

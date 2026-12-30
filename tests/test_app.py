@@ -1,12 +1,17 @@
 """Runs against a throwaway database that is dropped at the end. Needs PostgreSQL running. python local/test_app.py"""
 
-import os, sys, pathlib
+import os
+import pathlib
+import sys
 
 os.environ["HUNGRY_DB"] = "postgresql://localhost/hungrygame_test"
 sys.path[:0] = [str(pathlib.Path(__file__).parent.parent / d) for d in ("local", "")]
 sys.argv.append("--site")
-import json, psycopg, app
+import json
 from concurrent.futures import ThreadPoolExecutor
+
+import app
+import psycopg
 
 
 def drop():
@@ -233,7 +238,9 @@ try:
         for x in app.read_pasted_ad("Strong Excel skills\nClear writing\nKnowledge of forests")
     ] == ["Strong Excel skills", "Clear writing", "Knowledge of forests"]
     print("PASS a pasted ad is sorted: must, nice, papers, who may apply")
-    import papers, tempfile
+    import tempfile
+
+    import papers
 
     with tempfile.TemporaryDirectory() as T:
         os.environ["HUNGRY_LIBRARY"] = T

@@ -1,28 +1,6 @@
 const sendPanel = (job) => {
   const paragraphs = letterParagraphs(job);
   if (!paragraphs.length) return null;
-  const letter = paragraphs.join('\n\n'),
-    copyButton = el(
-      'button',
-      {
-        id: 'all',
-        className: 'main',
-        onclick: async () => {
-          try {
-            await navigator.clipboard.writeText(letter);
-            copyButton.textContent = 'Copied';
-          } catch {
-            const selection = getSelection(),
-              range = document.createRange();
-            range.selectNodeContents($('letter'));
-            selection.removeAllRanges();
-            selection.addRange(range);
-            copyButton.textContent = 'Press copy';
-          }
-        },
-      },
-      'Copy all',
-    );
   return [
     el('h3', { style: 'margin-top:0' }, 'What I send'),
     el(
@@ -33,7 +11,9 @@ const sendPanel = (job) => {
     el(
       'div',
       { className: 'go' },
-      copyButton,
+      copyTextButton({ id: 'all', className: 'main' }, 'Copy all', paragraphs.join('\n\n'), () =>
+        $('letter'),
+      ),
       el(
         'a',
         { className: 'btn', href: job.url, target: '_blank', rel: 'noopener' },
@@ -334,10 +314,7 @@ const blankSentence = (job, item, refresh) => {
     const workRight = isWorkRight(item.list[0].what);
     return [
       line(workRight ? 'I can work in New Zealand:' : claim),
-      blank(
-        'paper',
-        workRight ? 'the exact visa, and until when' : 'the exact name on the paper',
-      ),
+      blank('paper', workRight ? 'the exact visa, and until when' : 'the exact name on the paper'),
       leaveOut(),
     ];
   }
@@ -420,9 +397,7 @@ const caseTitle = (count, wasRead) => {
     return count === 1
       ? 'They want one thing. I am it.'
       : `They want ${count} things. I am all ${count}.`;
-  return count
-    ? `Jobs like this want ${count} things most. I am all ${count}.`
-    : 'I make my case';
+  return count ? `Jobs like this want ${count} things most. I am all ${count}.` : 'I make my case';
 };
 
 const backToArena = () =>

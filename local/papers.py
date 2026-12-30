@@ -2,8 +2,19 @@
 A folder belongs to a job when its ad.md holds the ad's address. frame.json asks what each paragraph has to answer and never writes a sentence for me; my own words go to mine.json, lines I keep from others to
 lines.json. polish.json holds small suggestions on what I wrote: one phrase, its change and why. Nothing in it touches my text until I take it."""
 
-import hashlib, html, json, os, pathlib, re, shutil, subprocess, tempfile, threading, time
+import hashlib
+import html
+import json
+import os
+import pathlib
+import re
+import shutil
+import subprocess
+import tempfile
+import threading
+import time
 from datetime import datetime
+
 from fastapi import APIRouter, HTTPException
 from fastapi.responses import FileResponse
 

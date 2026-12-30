@@ -1,6 +1,7 @@
 """Facts a machine can read safely from an ad. Conservative on purpose: a miss is fine, a false claim is not."""
 
-import html, re
+import html
+import re
 
 IN_NEW_ZEALAND = re.compile(
     r"New Zealand|\bNZ\b|Auckland|Wellington|Christchurch|Tauranga|Hamilton|Dunedin|Hawkes Bay|Warkworth|Mahia"

@@ -1,6 +1,11 @@
 """Break things on purpose, in a temporary folder, with fake feeds. No network."""
 
-import copy, json, os, pathlib, sys, tempfile
+import copy
+import json
+import os
+import pathlib
+import sys
+import tempfile
 
 sys.path.insert(0, str(pathlib.Path(__file__).parent.parent))
 

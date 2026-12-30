@@ -1,0 +1,19 @@
+name: tidy
+# Is the code still laid out and small? Separate from daily on purpose: untidy code sends an email, it never holds back today's jobs.
+on:
+  push: {branches: [main], paths-ignore: ['data/**']}
+  workflow_dispatch:
+permissions: {contents: read}
+jobs:
+  tidy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install ruff==0.17.8 'requests>=2.32' tzdata
+      - run: ruff format --check . && ruff check .
+      - run: npx --yes prettier@3.10.3 --check web
+      - run: python tests/tidy.py
+      - run: python tests/drill.py

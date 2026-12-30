@@ -1,12 +1,18 @@
 """One line an employer really wrote, to open their page. Rules throw out the slogans, the model may only point at a line by number, and the line is copied from the ad as it stands.
 No good line, no opening: most employers will have none. A line stays until its ad is gone."""
 
-import hashlib, json, os, re, time
+import hashlib
+import json
+import os
+import re
+import time
 from collections import Counter
+
 import requests
-from hunger.writing import job_lines as writer
+
+from hunger.page.companies import BARE, COMPANIES
 from hunger.paths import ADS, DATA, read_json, write_json
-from hunger.page.companies import COMPANIES, BARE
+from hunger.writing import job_lines as writer
 
 SAME_EMPLOYER = {
     **{company["name"].lower(): company["id"] for company in COMPANIES},

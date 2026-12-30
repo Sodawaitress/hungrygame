@@ -3,12 +3,19 @@
  - Accor hotels: the public SmartRecruiters feed.
 Only new or changed pages are read, one at a time to each site. A source that fails keeps its last good list."""
 
-import datetime as dt, hashlib, html, json, re, time
+import datetime as dt
+import hashlib
+import html
+import json
+import re
+import time
 from concurrent.futures import ThreadPoolExecutor
+
 import requests
+
 from hunger.paths import DATA, today
-from hunger.reading.ad_facts import who_can_apply, plain_text
-from hunger.reading.demands import read_demands, RULES_VERSION
+from hunger.reading.ad_facts import plain_text, who_can_apply
+from hunger.reading.demands import RULES_VERSION, read_demands
 from hunger.reading.employer import employer_sentence
 
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; daily job page)"}

@@ -1,7 +1,14 @@
 """python -m hunger.page.check           page must be sound, or it is not put online
 python -m hunger.page.check --health  is anything quietly going stale? non-zero makes GitHub email the owner"""
 
-import datetime as dt, json, re, shutil, subprocess, sys, tempfile
+import datetime as dt
+import json
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+
 from hunger.page.plates import RUNNING_LOW
 from hunger.page.webpage import read_data
 from hunger.paths import DATA, ROOT, read_json, today
