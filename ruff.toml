@@ -1,0 +1,13 @@
+# How the Python here looks. `ruff format` does it, `ruff check` complains.
+line-length = 100
+target-version = "py312"
+extend-exclude = ["drafts", "projects"]
+
+[lint]
+select = ["E4", "E7", "E9", "F", "I", "C901", "PLR0915"]
+
+[lint.mccabe]
+max-complexity = 12
+
+[lint.pylint]
+max-statements = 40
