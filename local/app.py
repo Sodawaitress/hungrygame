@@ -69,6 +69,7 @@ def read():
         for i, j, w, q_, m, t in J("id, job_id, what, quote, must, topic FROM my_need ORDER BY job_id, pos"): s["mine"].setdefault(j, []).append(dict(id=i, what=w, quote=q_, must=m, group=t))
         s["drafts"] = {f"{j}|{n}": dict(b, at=a.isoformat()) for j, n, b, a in J("job_id, need_id, body, at FROM draft ORDER BY job_id, need_id")}
         for j, d in J("job_id, day FROM work_day ORDER BY job_id, day"): s["hits"].setdefault(j, []).append(d.isoformat())
+        s["later"] = {c: a.isoformat() for c, a in J("company_id, at FROM put_aside ORDER BY company_id")}
         s["train"] = next((d.isoformat() for d, in J("started FROM training")), "")
         used = any(s.values()) or con.execute("SELECT EXISTS (SELECT 1 FROM choice_event)").fetchone()[0]
     return s if used else None
@@ -100,6 +101,7 @@ def write(s):
             q.executemany("INSERT INTO my_need VALUES (%s, %s, %s, %s, %s, %s, %s)", [(n["id"], j, i, n["what"], n["quote"], n["must"], n["group"]) for j, ns in s["mine"].items() for i, n in enumerate(ns)])
             q.executemany("INSERT INTO draft VALUES (%s, %s, %s, %s)", [(*k.rsplit("|", 1), Jsonb({a: b for a, b in d.items() if a != "at"}), day(d["at"])) for k, d in s["drafts"].items()])
             q.executemany("INSERT INTO work_day VALUES (%s, %s) ON CONFLICT DO NOTHING", [(j, day(d)) for j, ds in s["hits"].items() for d in ds])
+            if isinstance(s.get("later"), dict): q.execute("DELETE FROM put_aside"); q.executemany("INSERT INTO put_aside VALUES (%s, %s)", [(c, day(a)) for c, a in s["later"].items()])
             if s.get("train"): q.execute("INSERT INTO training (started) VALUES (%s)", (day(s["train"]),))
         q.execute("DELETE FROM my_plate"); q.execute("DELETE FROM my_plate_none"); q.execute("DELETE FROM project_step")
         q.executemany("INSERT INTO my_plate VALUES (%s, %s) ON CONFLICT DO NOTHING", [(j, p) for j, ps in s["eat"].items() for p in ps]); q.executemany("INSERT INTO my_plate_none VALUES (%s)", [(j,) for j, ps in s["eat"].items() if not ps])
@@ -143,7 +145,7 @@ def change(cur, p):
         elif isinstance(EMPTY[k], dict): cur[k] = {a: b for a, b in cur[k].items() if a not in c["del"]} | c["set"]
         else: cur[k] = c["val"]
     return cur
-EMPTY = {"have": [], "heart": [], "pass": [], "why": {}, "track": {}, "eat": {}, "built": {}, "plan": {}, "cards": {}, "asks": {}, "mine": {}, "drafts": {}, "hits": {}, "train": ""}
+EMPTY = {"have": [], "heart": [], "pass": [], "why": {}, "track": {}, "eat": {}, "built": {}, "plan": {}, "cards": {}, "asks": {}, "mine": {}, "drafts": {}, "hits": {}, "later": {}, "train": ""}
 def merge(p):
     with psycopg.connect(DB) as con:
         con.execute("SELECT pg_advisory_xact_lock(8091)"); write(change({**EMPTY, **(read() or {})}, p))      # read, change, write: one page at a time

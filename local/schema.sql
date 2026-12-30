@@ -114,6 +114,7 @@ CREATE TABLE IF NOT EXISTS draft (
   PRIMARY KEY (job_id, need_id)
 );
 CREATE TABLE IF NOT EXISTS work_day (job_id text NOT NULL, day date NOT NULL, PRIMARY KEY (job_id, day));
+CREATE TABLE IF NOT EXISTS put_aside (company_id text PRIMARY KEY, at date NOT NULL);          -- liked, but not now; comes back later
 CREATE TABLE IF NOT EXISTS training (one boolean PRIMARY KEY DEFAULT true CHECK (one), started date NOT NULL);
 
 CREATE OR REPLACE FUNCTION note_choice() RETURNS trigger LANGUAGE plpgsql AS $$
