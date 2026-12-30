@@ -57,6 +57,7 @@ assert [m["what"] for m in moves.read()] == ["count", "count", "out", "in", "aga
 for n, t in kept.items(): (fetch.DATA / n).unlink() if t is None else (fetch.DATA / n).write_text(t)
 os.environ.pop("XD_TODAY") if was_day is None else os.environ.__setitem__("XD_TODAY", was_day)
 from menu import guess
+assert all("cake" not in guess(t) for t in ("Housekeeper", "House Keeper", "Host / Housekeepers", "Bookkeeper", "Storekeeper")) and guess("Bee Keeper") == guess("Keeper") == ["cake"]
 assert guess("Assistant Penguin Keeper (Casual)") == ["chips", "cake"] and guess("Drama Tutor", "contractor, $60/h") == ["cake"]
 assert guess("Analyst", "$95-105k") == ["chicken"] and guess("Analyst", "$60-70k", accredited=True) == [] and guess("Engineer", flags=["nationality"], accredited=True) == []; print("PASS menu: low pay or citizenship rules are never chicken")
 import links
