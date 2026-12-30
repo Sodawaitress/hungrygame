@@ -59,7 +59,7 @@ def read():
         for j, p in g("SELECT job_id, plate FROM my_plate ORDER BY job_id, plate"): eat.setdefault(j, []).append(p)
         for p, n in g("SELECT project, step FROM project_step ORDER BY project, step"): built.setdefault(p, []).append(n)
         s = dict(have=[x for x, in g("SELECT skill FROM have_skill ORDER BY at, skill")], heart=[c for c, v in ch if v == "like"], **{"pass": [c for c, v in ch if v == "pass"]}, why=why, eat=eat, built=built,
-                 track={j: dict(t=t, co=co, url=u, stage=st, at=a.isoformat(), since=si.isoformat(), then=th) for j, t, co, u, st, a, si, th in g("SELECT job_id, title, company, url, stage, saved, since, then_job FROM tracked_job ORDER BY saved, job_id")})
+                 track={j: dict(t=t, co=co, url=u, stage=st, at=a.isoformat(), since=si.isoformat(), then=th, **({"super": True} if su else {})) for j, t, co, u, st, a, si, th, su in g("SELECT job_id, title, company, url, stage, saved, since, then_job, super FROM tracked_job ORDER BY saved, job_id")})
         s["plan"] = {w.isoformat(): dict(days=ds, place=pl, jobs=js) for w, ds, pl, js in g("SELECT week, days, place, array(SELECT job_id FROM week_job j WHERE j.week = p.week ORDER BY job_id) FROM week_plan p ORDER BY week")}
         J = lambda t: g(f"SELECT {t}"); raw, ans = {}, {}
         for i, q_, a in J("experience_id, question, answer FROM experience_answer ORDER BY experience_id, step"): raw.setdefault(i, []).append(dict(q=q_, a=a))
@@ -69,6 +69,7 @@ def read():
         for i, j, w, q_, m, t in J("id, job_id, what, quote, must, topic FROM my_need ORDER BY job_id, pos"): s["mine"].setdefault(j, []).append(dict(id=i, what=w, quote=q_, must=m, group=t))
         s["drafts"] = {f"{j}|{n}": dict(b, at=a.isoformat()) for j, n, b, a in J("job_id, need_id, body, at FROM draft ORDER BY job_id, need_id")}
         for j, d in J("job_id, day FROM work_day ORDER BY job_id, day"): s["hits"].setdefault(j, []).append(d.isoformat())
+        s["later"] = {c: a.isoformat() for c, a in J("company_id, at FROM put_aside ORDER BY company_id")}
         s["train"] = next((d.isoformat() for d, in J("started FROM training")), "")
         used = any(s.values()) or con.execute("SELECT EXISTS (SELECT 1 FROM choice_event)").fetchone()[0]
     return s if used else None
@@ -86,8 +87,8 @@ def write(s):
         q.executemany("INSERT INTO choice_reason (company_id, reason) VALUES (%s, %s) ON CONFLICT DO NOTHING", why)
         q.execute("DELETE FROM have_skill WHERE skill <> ALL(%s)", (s["have"],)); q.executemany("INSERT INTO have_skill (skill) VALUES (%s) ON CONFLICT DO NOTHING", [(x,) for x in s["have"]])
         q.execute("DELETE FROM tracked_job WHERE job_id <> ALL(%s)", (list(s["track"]),))
-        q.executemany("""INSERT INTO tracked_job (job_id, title, company, url, stage, saved, since, then_job) VALUES (%s, %s, %s, %s, %s, %s, %s, %s)
-            ON CONFLICT (job_id) DO UPDATE SET stage = excluded.stage, since = excluded.since, then_job = excluded.then_job""", [(j, t["t"], t["co"], t["url"], t["stage"], day(t["at"]), day(t["since"]), t.get("then") or "") for j, t in s["track"].items()])
+        q.executemany("""INSERT INTO tracked_job (job_id, title, company, url, stage, saved, since, then_job, super) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s)
+            ON CONFLICT (job_id) DO UPDATE SET stage = excluded.stage, since = excluded.since, then_job = excluded.then_job, super = excluded.super""", [(j, t["t"], t["co"], t["url"], t["stage"], day(t["at"]), day(t["since"]), t.get("then") or "", bool(t.get("super"))) for j, t in s["track"].items()])
         if "plan" in s:                                                   # a page from before the weekly plan sends none; keep what is here
             q.execute("DELETE FROM week_plan"); q.executemany("INSERT INTO week_plan VALUES (%s, %s, %s)", [(day(w), p["days"], p["place"]) for w, p in s["plan"].items()])
             q.executemany("INSERT INTO week_job VALUES (%s, %s) ON CONFLICT DO NOTHING", [(day(w), j) for w, p in s["plan"].items() for j in p["jobs"]])
@@ -100,6 +101,7 @@ def write(s):
             q.executemany("INSERT INTO my_need VALUES (%s, %s, %s, %s, %s, %s, %s)", [(n["id"], j, i, n["what"], n["quote"], n["must"], n["group"]) for j, ns in s["mine"].items() for i, n in enumerate(ns)])
             q.executemany("INSERT INTO draft VALUES (%s, %s, %s, %s)", [(*k.rsplit("|", 1), Jsonb({a: b for a, b in d.items() if a != "at"}), day(d["at"])) for k, d in s["drafts"].items()])
             q.executemany("INSERT INTO work_day VALUES (%s, %s) ON CONFLICT DO NOTHING", [(j, day(d)) for j, ds in s["hits"].items() for d in ds])
+            if isinstance(s.get("later"), dict): q.execute("DELETE FROM put_aside"); q.executemany("INSERT INTO put_aside VALUES (%s, %s)", [(c, day(a)) for c, a in s["later"].items()])
             if s.get("train"): q.execute("INSERT INTO training (started) VALUES (%s)", (day(s["train"]),))
         q.execute("DELETE FROM my_plate"); q.execute("DELETE FROM my_plate_none"); q.execute("DELETE FROM project_step")
         q.executemany("INSERT INTO my_plate VALUES (%s, %s) ON CONFLICT DO NOTHING", [(j, p) for j, ps in s["eat"].items() for p in ps]); q.executemany("INSERT INTO my_plate_none VALUES (%s)", [(j,) for j, ps in s["eat"].items() if not ps])
@@ -133,10 +135,30 @@ def picture(pic: str):
     f = ROOT / "projects" / (pathlib.Path(pic).name + ".png")
     if not f.exists(): raise HTTPException(404)
     return FileResponse(f)
+def change(cur, p):
+    """apply only what one page changed, so a page that has been open for hours cannot undo newer work"""
+    for k, c in p.items():
+        if k not in EMPTY or not isinstance(c, dict): raise HTTPException(400, "not a change")
+        if isinstance(EMPTY[k], list):
+            cur[k] = list(dict.fromkeys([x for x in cur[k] if x not in c["del"]] + c["add"])); o = {"heart": "pass", "pass": "heart"}.get(k)
+            if o: cur[o] = [x for x in cur[o] if x not in c["add"]]
+        elif isinstance(EMPTY[k], dict): cur[k] = {a: b for a, b in cur[k].items() if a not in c["del"]} | c["set"]
+        else: cur[k] = c["val"]
+    return cur
+EMPTY = {"have": [], "heart": [], "pass": [], "why": {}, "track": {}, "eat": {}, "built": {}, "plan": {}, "cards": {}, "asks": {}, "mine": {}, "drafts": {}, "hits": {}, "later": {}, "train": ""}
+def merge(p):
+    with psycopg.connect(DB) as con:
+        con.execute("SELECT pg_advisory_xact_lock(8091)"); write(change({**EMPTY, **(read() or {})}, p))      # read, change, write: one page at a time
+@app.patch("/api/state")
+def save_change(p: dict):
+    try: merge(p)
+    except (KeyError, TypeError, AttributeError) as e: raise HTTPException(400, "not a change") from e
+    return {"ok": True}
 @app.put("/api/state")
 def save(s: dict):
+    """a page from before changes were sent alone: take in what it has, remove nothing"""
     if any(not isinstance(s.get(k), t) for k, t in SHAPE.items()) or not isinstance(s.get("plan", {}), dict): raise HTTPException(400, "not the page's state")
-    write(s); return {"ok": True}
+    merge({k: {"add": s[k], "del": []} if isinstance(EMPTY[k], list) else {"set": s[k], "del": []} if isinstance(EMPTY[k], dict) else {"val": s[k]} for k in EMPTY if s.get(k)}); return {"ok": True}
 def sort_out(t):
     """an ad you pasted -> what it asks for, by the same rules as the daily reading. Nothing leaves this computer"""
     plain = not any(heading(l) == "must" for l in pieces(t)); r = needs("Requirements:\n" + t if plain and len(t) < 2500 else t) or dict(needs=[], licence=[]); who = rights(t)[1]

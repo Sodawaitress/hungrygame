@@ -40,7 +40,8 @@
     }
    ]
   },
-  "rules": 2
+  "rules": 3,
+  "us": "At PwC, our purpose is clear: to build trust in society and solve important problems."
  },
  "02a247db92": {
   "asks": {
@@ -86,10 +87,12 @@
    ]
   },
   "ok": "2026-12-30",
-  "rules": 2
+  "rules": 3,
+  "us": "At Halter, we\u2019re on a mission to enable farmers and graziers to run the most productive and sustainable operations."
  },
  "06b675145e": {
-  "ok": "2026-12-30"
+  "ok": "2026-12-30",
+  "us": "Realisticus Art Academy is a fast growing company specialising in teaching Drawing Programmes based on Realistic Drawing Skills for Kids in various areas of Auckland."
  },
  "0763c389cb": {
   "asks": {
@@ -149,10 +152,13 @@
    ]
   },
   "ok": "2026-12-30",
-  "rules": 2
+  "rules": 3,
+  "us": "OceanaGold is a global intermediate gold and copper producer with more than 35 years of exploration, development and operating experience."
  },
  "07e6c43132": {},
- "0b3bd0229f": {},
+ "0b3bd0229f": {
+  "us": "WORD Christchurch boldly delivers a high-quality annual festival and year-round events, bringing people together in \u014ctautahi Christchurch."
+ },
  "0b831c8e70": {
   "gone": "2026-12-30",
   "miss": "2026-12-29"
@@ -212,7 +218,7 @@
    ]
   },
   "ok": "2026-12-30",
-  "rules": 2
+  "rules": 3
  },
  "14f633404a": {
   "gone": "2026-12-30",
@@ -233,7 +239,8 @@
   "miss": "2026-12-29"
  },
  "1bdad70240": {
-  "ok": "2026-12-30"
+  "ok": "2026-12-30",
+  "us": "Auckland Council is the largest local government council across Oceania, serving over 1.7 million people and contributing towards making T\u0101maki Makaurau a world-class city."
  },
  "1cc5db15a0": {
   "gone": "2026-12-30",
@@ -296,7 +303,7 @@
     }
    ]
   },
-  "rules": 2
+  "rules": 3
  },
  "200d8189f3": {
   "asks": {
@@ -316,14 +323,15 @@
    ]
   },
   "ok": "2026-12-30",
-  "rules": 2
+  "rules": 3
  },
  "212291a644": {
   "gone": "2026-12-30",
   "miss": "2026-12-29"
  },
  "214d63faf8": {
-  "ok": "2026-12-30"
+  "ok": "2026-12-30",
+  "us": "Whale Watch currently operates 2 x 24m foil assisted catamarans, quad engines driving Hamilton Jet units."
  },
  "21a31c5395": {},
  "21c3212370": {
@@ -331,7 +339,8 @@
   "miss": "2026-12-29"
  },
  "2280e25a44": {
-  "ok": "2026-12-30"
+  "ok": "2026-12-30",
+  "us": "We are proud to be recognised for our commitment to diversity, equity and inclusion."
  },
  "235f280cc4": {
   "asks": {
@@ -396,7 +405,7 @@
     }
    ]
   },
-  "rules": 2
+  "rules": 3
  },
  "288d6aef05": {
   "gone": "2026-12-30",
@@ -454,7 +463,7 @@
    ]
   },
   "ok": "2026-12-30",
-  "rules": 2
+  "rules": 3
  },
  "2a68ba3c04": {},
  "2bd005618c": {
@@ -532,7 +541,7 @@
    ]
   },
   "ok": "2026-12-30",
-  "rules": 2
+  "rules": 3
  },
  "410daddf6d": {
   "gone": "2026-12-30",
@@ -554,7 +563,8 @@
     }
    ]
   },
-  "rules": 2
+  "rules": 3,
+  "us": "Streamliner Productions is a 100% New Zealand-owned and operated business."
  },
  "4a7458bd2e": {
   "gone": "2026-12-30",
@@ -608,7 +618,8 @@
    ]
   },
   "ok": "2026-12-30",
-  "rules": 2
+  "rules": 3,
+  "us": "Our vision is a healthy environment and a resilient and prosperous community."
  },
  "4d604cc504": {
   "ok": "2026-12-30"
@@ -673,10 +684,11 @@
    ]
   },
   "ok": "2026-12-30",
-  "rules": 2
+  "rules": 3
  },
  "55890d2176": {
-  "ok": "2026-12-30"
+  "ok": "2026-12-30",
+  "us": "Auckland Council is the largest local government council across Oceania, serving more than 1.7 million people and contributing towards making T\u0101maki Makaurau a world-class city."
  },
  "5634a61e7c": {
   "gone": "2026-12-30",
@@ -702,7 +714,9 @@
   "gone": "2026-12-30",
   "miss": "2026-12-29"
  },
- "63511a9484": {},
+ "63511a9484": {
+  "us": "Auckland Theatre Company (ATC) has been creating theatre in Auckland since 1993, with a purpose of powerful storytelling that connects communities and enriches lives."
+ },
  "65761b314a": {},
  "6583ce0db9": {},
  "68868cc41f": {
@@ -756,7 +770,7 @@
     }
    ]
   },
-  "rules": 2
+  "rules": 3
  },
  "6898719729": {
   "gone": "2026-12-30",
@@ -816,7 +830,8 @@
    ]
   },
   "ok": "2026-12-30",
-  "rules": 2
+  "rules": 3,
+  "us": "Tair\u0101whiti Museum is a much-loved community organisation, committed to sharing the art, culture and history of Tair\u0101whiti through exhibitions, collections, events and educational programmes."
  },
  "69ea0a55af": {
   "asks": {
@@ -866,7 +881,7 @@
     }
    ]
   },
-  "rules": 2
+  "rules": 3
  },
  "69fc2b2e6c": {
   "gone": "2026-12-30",
@@ -900,7 +915,7 @@
    ]
   },
   "ok": "2026-12-30",
-  "rules": 2
+  "rules": 3
  },
  "6e80d2a3a5": {
   "gone": "2026-12-30",
@@ -1068,7 +1083,8 @@
    ]
   },
   "ok": "2026-12-30",
-  "rules": 2
+  "rules": 3,
+  "us": "Te Papa is Aotearoa New Zealand's national museum and a proud symbol of our shared identity, history and aspirations."
  },
  "7ad47ddf13": {},
  "7f59b5a735": {
@@ -1083,7 +1099,7 @@
    ]
   },
   "ok": "2026-12-30",
-  "rules": 2
+  "rules": 3
  },
  "80968b328c": {},
  "8455e51bc5": {
@@ -1129,7 +1145,8 @@
     }
    ]
   },
-  "rules": 2
+  "rules": 3,
+  "us": "Creative Matters is an award-winning Auckland-based arts education business delivering children's visual art workshops across schools and holiday venues."
  },
  "8a62910fc2": {
   "gone": "2026-12-30",
@@ -1168,7 +1185,8 @@
   "miss": "2026-12-30"
  },
  "994349bd11": {
-  "ok": "2026-12-30"
+  "ok": "2026-12-30",
+  "us": "Our mission is to work for a thriving Taranaki by promoting the sustainable use, development and protection of our natural and physical resources, and advocating for the region\u2019s best interests."
  },
  "99868acaef": {
   "asks": {
@@ -1219,7 +1237,7 @@
     }
    ]
   },
-  "rules": 2
+  "rules": 3
  },
  "9a1daec47b": {
   "gone": "2026-12-30",
@@ -1230,7 +1248,8 @@
   "miss": "2026-12-29"
  },
  "9cbf9153a2": {
-  "ok": "2026-12-30"
+  "ok": "2026-12-30",
+  "us": "Whale Watch currently operates 2 x 24m foil assisted catamarans, quad engines driving Hamilton Jet units."
  },
  "9db4f0940d": {
   "gone": "2026-12-30",
@@ -1267,7 +1286,7 @@
     }
    ]
   },
-  "rules": 2
+  "rules": 3
  },
  "a07e4b2cef": {},
  "a19929acfc": {
@@ -1342,7 +1361,8 @@
     }
    ]
   },
-  "rules": 2
+  "rules": 3,
+  "us": "Aqua Analytics is a specialist water loss management and water network services company."
  },
  "ae9b88a91f": {},
  "af4d74221f": {
@@ -1472,7 +1492,8 @@
     }
    ]
   },
-  "rules": 2
+  "rules": 3,
+  "us": "RealNZ is dedicated to delivering innovative technology solutions that drive both business success and ensure our guest experiences are extraordinary."
  },
  "afa47bf484": {},
  "afc6cc32c3": {
@@ -1537,14 +1558,16 @@
     }
    ]
   },
-  "rules": 2
+  "rules": 3,
+  "us": "Te Papa is Aotearoa New Zealand's national museum and a world-leading, bicultural, cross-disciplinary institution."
  },
  "c4170d2fb6": {
   "gone": "2026-12-30",
   "miss": "2026-12-29"
  },
  "c7b76881c5": {
-  "ok": "2026-12-30"
+  "ok": "2026-12-30",
+  "us": "Amnesty International is a global movement of 10 million people that mobilises the humanity in everyone and campaigns for change so we can all enjoy our human rights."
  },
  "c8c9d9478f": {},
  "caa395c6ba": {},
@@ -1637,7 +1660,8 @@
     }
    ]
   },
-  "rules": 2
+  "rules": 3,
+  "us": "At Halter, we\u2019re on a mission to enable farmers and graziers to run the most productive and sustainable operations."
  },
  "da124c32d9": {
   "gone": "2026-12-30",
@@ -1680,7 +1704,7 @@
     }
    ]
   },
-  "rules": 2
+  "rules": 3
  },
  "dd73acee6d": {
   "gone": "2026-12-30",
@@ -1787,7 +1811,8 @@
    ]
   },
   "ok": "2026-12-30",
-  "rules": 2
+  "rules": 3,
+  "us": "Rocket Lab is the end-to-end space company building rockets, spacecraft, and critical subsystems that keep the world connected, protected, expand humanity\u2019s reach to the Moon, Mars, and beyond."
  },
  "f698a96902": {
   "asks": {
@@ -1853,10 +1878,11 @@
     }
    ]
   },
-  "rules": 2
+  "rules": 3
  },
  "f727ebee18": {
-  "ok": "2026-12-30"
+  "ok": "2026-12-30",
+  "us": "T\u0101taki Auckland Unlimited is the cultural, events and destination agency of T\u0101maki Makaurau Auckland."
  },
  "f7a2fc8899": {
   "asks": {
@@ -1916,7 +1942,7 @@
    ]
   },
   "ok": "2026-12-30",
-  "rules": 2
+  "rules": 3
  },
  "f869432d10": {
   "asks": {
@@ -1991,7 +2017,8 @@
     }
    ]
   },
-  "rules": 2
+  "rules": 3,
+  "us": "Te Whare Taonga o Waikato Museum & Gallery is dedicated to preserving the rich heritage of our region."
  },
  "ffe8db1b3a": {
   "asks": {
@@ -2044,6 +2071,6 @@
    ]
   },
   "ok": "2026-12-30",
-  "rules": 2
+  "rules": 3
  }
 }

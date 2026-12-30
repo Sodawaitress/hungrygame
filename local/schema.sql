@@ -73,6 +73,7 @@ CREATE TABLE IF NOT EXISTS tracked_job (
   saved    date NOT NULL,
   since    date NOT NULL
 );
+ALTER TABLE tracked_job ADD COLUMN IF NOT EXISTS super boolean NOT NULL DEFAULT false;         -- a super like
 ALTER TABLE tracked_job ADD COLUMN IF NOT EXISTS then_job text NOT NULL DEFAULT '';   -- where to go next if nobody answers
 CREATE TABLE IF NOT EXISTS week_plan (
   week   date PRIMARY KEY CHECK (extract(isodow FROM week) = 1),       -- always a Monday
@@ -113,6 +114,7 @@ CREATE TABLE IF NOT EXISTS draft (
   PRIMARY KEY (job_id, need_id)
 );
 CREATE TABLE IF NOT EXISTS work_day (job_id text NOT NULL, day date NOT NULL, PRIMARY KEY (job_id, day));
+CREATE TABLE IF NOT EXISTS put_aside (company_id text PRIMARY KEY, at date NOT NULL);          -- liked, but not now; comes back later
 CREATE TABLE IF NOT EXISTS training (one boolean PRIMARY KEY DEFAULT true CHECK (one), started date NOT NULL);
 
 CREATE OR REPLACE FUNCTION note_choice() RETURNS trigger LANGUAGE plpgsql AS $$
