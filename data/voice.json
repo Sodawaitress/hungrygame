@@ -1,1 +1,139 @@
-{"halter": {"by": "qwen2.5:7b-instruct", "line": "Imagine watching 500 cattle stand up and walk calmly towards their next break?", "url": "https://jobs.ashbyhq.com/halter/d11fad0e-ec21-4896-8dde-36a2e14e5cd0"}}
+{
+ "Amnesty International Aotearoa NZ": {
+  "none": "7e91cb4e059f"
+ },
+ "Ara Poutama Aotearoa": {
+  "none": "ad4e3e0b9f40"
+ },
+ "Auckland Council": {
+  "by": "openai/gpt-oss-120b",
+  "line": "Emotionally resilient and able to support euthanasia and other sensitive situations with empathy.",
+  "url": "https://careers.aucklandcouncil.govt.nz/job/West-Auckland-Animal-Shelter-Officer-%28Animal-Care%29-1010/1371722766/"
+ },
+ "Environmental Protection Authority": {
+  "none": "84b491a284ff"
+ },
+ "Halter": {
+  "by": "openai/gpt-oss-120b",
+  "line": "No quad bikes, no dogs, no fences.",
+  "url": "https://jobs.ashbyhq.com/halter/77224a72-822d-4728-8b2c-5c0050d0c1a4"
+ },
+ "Hawke's Bay Regional Council": {
+  "by": "openai/gpt-oss-120b",
+  "line": "Kia koi, kia toitū hoki te whakamahinga o te whenua | Climate-smart and sustainable land use.",
+  "url": "https://www.hbrc.govt.nz/our-council/careers/job-vacancies/article/2036/intermediate-gis-analyst"
+ },
+ "Horizons Regional Council": {
+  "none": "7d56fa79d9b8"
+ },
+ "Invercargill City Council": {
+  "by": "openai/gpt-oss-120b",
+  "line": "Waihōpai Invercargill is New Zealand's southernmost city and the heart and hub of Southland.",
+  "url": "https://lgjobs.careercentre.net.nz/job/governance-requests-analyst/invercargill-city/53017"
+ },
+ "Napier Port": {
+  "none": "86a71e4ba61d"
+ },
+ "New Zealand Institute for Earth Science": {
+  "by": "openai/gpt-oss-120b",
+  "line": "Your browser either doesn't support Javascript or it is disabled.",
+  "url": "https://careers.sciencenewzealand.org/agresearch-jobdetails?ajid=TP05a"
+ },
+ "OceanaGold": {
+  "by": "openai/gpt-oss-120b",
+  "line": "Undertake nocturnal field trips in inclement weather as it is suitable for frog emergence.",
+  "url": "https://oceanagold.com/career/environmental-field-monitoring-technician-waihi-north-project-casual"
+ },
+ "Rangitikei District Council": {
+  "by": "openai/gpt-oss-120b",
+  "line": "Council's offices will be closed from midday 24 December and will reopen on Tuesday 5 January 2027.",
+  "url": "https://www.rangitikei.govt.nz/council/careers/current-vacancies"
+ },
+ "Realisticus Art Academy": {
+  "by": "openai/gpt-oss-120b",
+  "line": "New Art Tutor independent contractor positions opening now in these Auckland Areas: Silverdale, North Shore.",
+  "url": "https://artacademy.co.nz/art-tutor-job-opportunity.html"
+ },
+ "Rocket Lab": {
+  "by": "openai/gpt-oss-120b",
+  "line": "We move fast, build real hardware for meaningful missions, and make the impossible routine.",
+  "url": "https://rocketlabcorp.com/careers/positions/spacecraft-operations-automation-intern-auckland-nz-8241098003/"
+ },
+ "Tairāwhiti Museum": {
+  "none": "7d6ea0251a44"
+ },
+ "Taranaki Regional Council": {
+  "by": "openai/gpt-oss-120b",
+  "line": "Taranaki - a place to stay for good!",
+  "url": "https://www.taranaki.co.nz/live-work-and-learn/work-here/jobs/job/environment-officer-biodiversity-1"
+ },
+ "Tasman District Council": {
+  "by": "openai/gpt-oss-120b",
+  "line": "Will you be one of them?",
+  "url": "https://careers.tasman.govt.nz/Vacancies/6954317/title/Library-Assistant-Customer-Services-Part-time-20-hours-p-w-"
+ },
+ "Te Papa": {
+  "none": "015648b4a2d4"
+ },
+ "The Plant People Ltd": {
+  "none": "86711a7478d5"
+ },
+ "Tātaki Auckland Unlimited": {
+  "by": "openai/gpt-oss-120b",
+  "line": "We enrich the cultural life and vibrancy of Auckland through unforgettable events, experiences, and taonga.",
+  "url": "https://careers.aucklandcouncil.govt.nz/job/Digital-Content-Specialist-1010/1371778166/"
+ },
+ "Whale Watch Kaikōura": {
+  "by": "openai/gpt-oss-120b",
+  "line": "Nau mai, haere mai ki te whānau o Whale Watch Kaikōura.",
+  "url": "https://www.whalewatch.co.nz/our-people/work-for-us"
+ },
+ "World of WearableArt": {
+  "by": "openai/gpt-oss-120b",
+  "line": "We’re looking for a creative and curious Marketing Coordinator to join our glorious rebellion against the mundane.",
+  "url": "https://www.worldofwearableart.com/careers/marketing-coordinator"
+ },
+ "adidas": {
+  "by": "openai/gpt-oss-120b",
+  "line": "Opens in a new tab.",
+  "url": "https://jobs.adidas-group.com/job/Auckland-Visual-Merchandiser-%28In-Store%29-Manawa-Bay-Factory-Outlet%2C-Auckland-AUK/1467526333/"
+ },
+ "auror": {
+  "by": "openai/gpt-oss-120b",
+  "line": "I studied Art History and Anthropology in Wellington before moving into product management.",
+  "url": "https://jobs.ashbyhq.com/auror/8d646106-16da-43f3-bde0-93f5c6cd0e22"
+ },
+ "cin7": {
+  "none": "cf21beb36b05"
+ },
+ "halter": {
+  "by": "qwen2.5:7b-instruct",
+  "line": "Imagine watching 500 cattle stand up and walk calmly towards their next break?",
+  "url": "https://jobs.ashbyhq.com/halter/d11fad0e-ec21-4896-8dde-36a2e14e5cd0"
+ },
+ "pushpay": {
+  "by": "openai/gpt-oss-120b",
+  "line": "Pushpay is a high-growth Kiwi founded SaaS business that is spread between offices in the United States and Auckland, NZ.",
+  "url": "https://job-boards.greenhouse.io/pushpay/jobs/8120750"
+ },
+ "rocketlab": {
+  "by": "openai/gpt-oss-120b",
+  "line": "Electron's avionics are designed and integrated onto the flight vehicle here in Auckland.",
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8223058003"
+ },
+ "tracksuit": {
+  "by": "openai/gpt-oss-120b",
+  "line": "It may just take us a little longer than usual over the holidays.",
+  "url": "https://jobs.ashbyhq.com/Tracksuit/fcc8eaca-052f-48f9-b5ca-778539ee7727"
+ },
+ "xero": {
+  "by": "openai/gpt-oss-120b",
+  "line": "Agentic chasing: Payment and document chasing are live.",
+  "url": "https://jobs.ashbyhq.com/xero/1772421e-60ff-4cee-a47c-009b9540fb12"
+ },
+ "zuru": {
+  "by": "openai/gpt-oss-120b",
+  "line": "Our global FMCG brands include MONDAY Haircare, Rascals, BONKERS, and Gumi Yum Surprise.",
+  "url": "https://jobs.ashbyhq.com/zuru/d768326e-29ef-4d78-86aa-0b1bbbc484f3"
+ }
+}
