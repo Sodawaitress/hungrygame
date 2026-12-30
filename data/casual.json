@@ -4077,7 +4077,7 @@
  },
  "picknz": {
   "checked": "2026-12-30",
-  "error": "ValueError",
+  "error": null,
   "pages": {
    "03c6b43b37": {
     "mod": "2026-11-24T00:41:10+00:00",
@@ -4567,6 +4567,38 @@
      "url": "https://jobs.picknz.co.nz/job/berry-pickers-3/",
      "us": "",
      "who": "Must hold a valid work visa or NZ citizen."
+    }
+   },
+   "7d23b93aba": {
+    "mod": "2026-12-30T02:11:53+00:00",
+    "row": {
+     "asks": {
+      "licence": [],
+      "needs": [
+       {
+        "group": "hands",
+        "must": true,
+        "quote": "We are looking for enthusiastic people to join the picking crew on our family orchard for two to three weeks during January.",
+        "what": "Looking for enthusiastic people to join the picking crew on our family orchard for two to three weeks during January"
+       },
+       {
+        "group": "hands",
+        "must": true,
+        "what": "Applicants must be physically fit, comfortable working from a ladder, and legally able to work in New Zealand"
+       }
+      ]
+     },
+     "city": "Kurow",
+     "employer": "Waitaki Orchards Ltd",
+     "flags": [],
+     "pay": "",
+     "posted": "2026-12-30",
+     "rules": 3,
+     "title": "Fruit Picking - Waitaki Orchards",
+     "until": "2027-03-30",
+     "url": "https://jobs.picknz.co.nz/job/fruit-picking-waitaki-orchards/",
+     "us": "",
+     "who": "Applicants must be physically fit, comfortable working from a ladder, and legally able to work in New Zealand."
     }
    },
    "82230cf89f": {
