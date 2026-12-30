@@ -63,13 +63,13 @@ def main():
         L = shortlist(L, common); s = hashlib.sha1((RULES + "\n".join(l for l, _ in L)).encode()).hexdigest()[:12]
         if L and not new.get(k, {}).get("line") and new.get(k, {}).get("none") != s: todo.append((k, L, s))
     t0 = time.time(); got = err = 0
-    for k, L, s in sorted(todo, key=lambda x: (x[0] not in S, -len(x[1]))):
+    for k, L, s in sorted(todo, key=lambda x: (x[0] not in S, -len(x[1])))[:12]:      # a few a day: the free allowance belongs to the job lines first
         if time.time() - t0 > BUDGET or err >= 3: break
         t = time.time()
         try: i = choose(S.get(k, {}).get("name") or k, L); err = 0
         except (requests.RequestException, KeyError) as e:
             print("voice:", writer.MODEL, writer.why(e)); err += 1
-            if writer.KEY and writer.MODEL in writer.ONLINE[:-1]: writer.MODEL = writer.ONLINE[writer.ONLINE.index(writer.MODEL) + 1]
+            if isinstance(e, writer.Spent): break                          # the smaller models choose badly: the rest wait for tomorrow
             continue
         new[k] = dict(none=s, rules=RULES) if i is None else dict(line=L[i][0], url=L[i][1], by=writer.MODEL, rules=RULES); got += i is not None
         if writer.KEY: time.sleep(max(0, 8 - (time.time() - t)))

@@ -1,118 +1,20 @@
 {
- "Amnesty International Aotearoa NZ": {
-  "none": "550e57560a05",
-  "rules": "3"
- },
- "Auckland Council": {
-  "by": "openai/gpt-oss-20b",
-  "line": "Emotionally resilient and able to support euthanasia and other sensitive situations with empathy.",
-  "rules": "3",
-  "url": "https://careers.aucklandcouncil.govt.nz/job/West-Auckland-Animal-Shelter-Officer-%28Animal-Care%29-1010/1371722766/"
- },
- "Hawke's Bay Regional Council": {
-  "none": "076ccc69e014",
-  "rules": "3"
- },
- "Horizons Regional Council": {
-  "none": "d3a5964ccc90",
-  "rules": "3"
- },
- "Invercargill City Council": {
-  "none": "ef71e6652981",
-  "rules": "3"
- },
- "Napier Port": {
-  "none": "b857ade052af",
-  "rules": "3"
- },
- "New Zealand Institute for Earth Science": {
-  "none": "b7829ee2206d",
-  "rules": "3"
- },
  "OceanaGold": {
-  "by": "openai/gpt-oss-20b",
+  "by": "openai/gpt-oss-120b",
   "line": "Undertake nocturnal field trips in inclement weather as it is suitable for frog emergence.",
   "rules": "3",
   "url": "https://oceanagold.com/career/environmental-field-monitoring-technician-waihi-north-project-casual"
  },
- "Rangitikei District Council": {
-  "none": "06b96552143c",
-  "rules": "3"
- },
- "Realisticus Art Academy": {
-  "none": "91baf4f51005",
-  "rules": "3"
- },
- "Tairāwhiti Museum": {
-  "none": "b171972674bc",
-  "rules": "3"
- },
- "Taranaki Regional Council": {
-  "none": "5ffc6b6ca21d",
-  "rules": "3"
- },
- "Tasman District Council": {
-  "none": "d41d76fb93d5",
-  "rules": "3"
- },
- "Te Papa": {
-  "none": "58c02ef27cd2",
-  "rules": "3"
- },
- "The Plant People Ltd": {
-  "none": "1403fde2caea",
-  "rules": "3"
- },
- "Tātaki Auckland Unlimited": {
-  "by": "openai/gpt-oss-20b",
-  "line": "We enrich the cultural life and vibrancy of Auckland through unforgettable events, experiences, and taonga.",
-  "rules": "3",
-  "url": "https://careers.aucklandcouncil.govt.nz/job/Digital-Content-Specialist-1010/1371778166/"
- },
- "Whale Watch Kaikōura": {
-  "by": "openai/gpt-oss-20b",
-  "line": "Whale Watch currently operates 2 x 24m foil assisted catamarans, quad engines driving Hamilton Jet units.",
-  "rules": "3",
-  "url": "https://www.whalewatch.co.nz/our-people/work-for-us"
- },
  "World of WearableArt": {
-  "none": "e513457f6d4f",
-  "rules": "3"
- },
- "adidas": {
-  "none": "836e29d9f58a",
-  "rules": "3"
- },
- "auror": {
-  "none": "d3b1e77b5541",
-  "rules": "3"
- },
- "cin7": {
-  "none": "792b80f82fba",
-  "rules": "3"
- },
- "pushpay": {
-  "by": "openai/gpt-oss-20b",
-  "line": "Develop understanding of vault and tokenisation processes and settlements to support payments-focused initiatives.",
+  "by": "openai/gpt-oss-120b",
+  "line": "We’re looking for a creative and curious Marketing Coordinator to join our glorious rebellion against the mundane.",
   "rules": "3",
-  "url": "https://job-boards.greenhouse.io/pushpay/jobs/8120750"
+  "url": "https://www.worldofwearableart.com/careers/marketing-coordinator"
  },
- "rocketlab": {
-  "none": "67c3594b279d",
-  "rules": "3"
- },
- "tracksuit": {
-  "none": "c233de70a084",
-  "rules": "3"
- },
- "xero": {
-  "none": "0207c083f987",
-  "rules": "3"
- },
- "zuru": {
-  "by": "openai/gpt-oss-20b",
-  "line": "Assess pallet build efficiency, seeking to optimize pallet TiHi and influence both container packing and storage footprint.",
+ "halter": {
+  "by": "qwen2.5:7b-instruct",
+  "line": "Imagine watching 500 cattle stand up and walk calmly towards their next break?",
   "rules": "3",
-  "url": "https://jobs.ashbyhq.com/zuru/6b8a829f-5959-4e20-bbf7-e87f5961e748"
+  "url": "https://jobs.ashbyhq.com/halter/d11fad0e-ec21-4896-8dde-36a2e14e5cd0"
  }
 }
