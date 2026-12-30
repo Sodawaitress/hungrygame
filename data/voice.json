@@ -1,126 +1,118 @@
 {
  "Amnesty International Aotearoa NZ": {
-  "none": "482c8cf56817",
-  "rules": "2"
- },
- "Ara Poutama Aotearoa": {
-  "none": "5d86d0031a63",
-  "rules": "2"
+  "none": "550e57560a05",
+  "rules": "3"
  },
  "Auckland Council": {
-  "none": "b53d2587aa29",
-  "rules": "2"
- },
- "Halter": {
   "by": "openai/gpt-oss-20b",
-  "line": "Imagine watching 500 cattle stand up and walk calmly towards their next break?",
-  "rules": "2",
-  "url": "https://jobs.ashbyhq.com/halter/77224a72-822d-4728-8b2c-5c0050d0c1a4"
+  "line": "Emotionally resilient and able to support euthanasia and other sensitive situations with empathy.",
+  "rules": "3",
+  "url": "https://careers.aucklandcouncil.govt.nz/job/West-Auckland-Animal-Shelter-Officer-%28Animal-Care%29-1010/1371722766/"
  },
  "Hawke's Bay Regional Council": {
-  "none": "2cfdd02a2623",
-  "rules": "2"
+  "none": "076ccc69e014",
+  "rules": "3"
  },
  "Horizons Regional Council": {
-  "none": "2206a6b45499",
-  "rules": "2"
+  "none": "d3a5964ccc90",
+  "rules": "3"
  },
  "Invercargill City Council": {
-  "none": "55e5994cfd48",
-  "rules": "2"
+  "none": "ef71e6652981",
+  "rules": "3"
  },
  "Napier Port": {
-  "none": "236ea3c16e6d",
-  "rules": "2"
+  "none": "b857ade052af",
+  "rules": "3"
  },
  "New Zealand Institute for Earth Science": {
-  "none": "7293b9c1b671",
-  "rules": "2"
+  "none": "b7829ee2206d",
+  "rules": "3"
  },
  "OceanaGold": {
   "by": "openai/gpt-oss-20b",
   "line": "Undertake nocturnal field trips in inclement weather as it is suitable for frog emergence.",
-  "rules": "2",
+  "rules": "3",
   "url": "https://oceanagold.com/career/environmental-field-monitoring-technician-waihi-north-project-casual"
  },
  "Rangitikei District Council": {
-  "none": "4e366f9f14b0",
-  "rules": "2"
+  "none": "06b96552143c",
+  "rules": "3"
  },
  "Realisticus Art Academy": {
-  "none": "c9eb84a5de07",
-  "rules": "2"
- },
- "Rocket Lab": {
-  "none": "3fa379ff3315",
-  "rules": "2"
+  "none": "91baf4f51005",
+  "rules": "3"
  },
  "Tairāwhiti Museum": {
-  "none": "0c3488680ec5",
-  "rules": "2"
+  "none": "b171972674bc",
+  "rules": "3"
  },
  "Taranaki Regional Council": {
-  "none": "71e580fd1e80",
-  "rules": "2"
+  "none": "5ffc6b6ca21d",
+  "rules": "3"
  },
  "Tasman District Council": {
-  "none": "225ead4a5791",
-  "rules": "2"
+  "none": "d41d76fb93d5",
+  "rules": "3"
  },
  "Te Papa": {
-  "none": "2a2c258d83de",
-  "rules": "2"
+  "none": "58c02ef27cd2",
+  "rules": "3"
  },
  "The Plant People Ltd": {
-  "none": "616039bc3ae8",
-  "rules": "2"
+  "none": "1403fde2caea",
+  "rules": "3"
  },
  "Tātaki Auckland Unlimited": {
-  "none": "66e68d1974a1",
-  "rules": "2"
+  "by": "openai/gpt-oss-20b",
+  "line": "We enrich the cultural life and vibrancy of Auckland through unforgettable events, experiences, and taonga.",
+  "rules": "3",
+  "url": "https://careers.aucklandcouncil.govt.nz/job/Digital-Content-Specialist-1010/1371778166/"
  },
  "Whale Watch Kaikōura": {
   "by": "openai/gpt-oss-20b",
   "line": "Whale Watch currently operates 2 x 24m foil assisted catamarans, quad engines driving Hamilton Jet units.",
-  "rules": "2",
+  "rules": "3",
   "url": "https://www.whalewatch.co.nz/our-people/work-for-us"
  },
  "World of WearableArt": {
-  "none": "a8404abbc70e",
-  "rules": "2"
+  "none": "e513457f6d4f",
+  "rules": "3"
  },
  "adidas": {
-  "none": "9d2e34b53c62",
-  "rules": "2"
+  "none": "836e29d9f58a",
+  "rules": "3"
+ },
+ "auror": {
+  "none": "d3b1e77b5541",
+  "rules": "3"
  },
  "cin7": {
-  "none": "2fd11fc12e1a",
-  "rules": "2"
- },
- "halter": {
-  "by": "openai/gpt-oss-120b",
-  "line": "Halter's solar-powered smart collars let farmers move, monitor and manage their cattle from a phone.",
-  "rules": "2",
-  "url": "https://jobs.ashbyhq.com/halter/e6c21fb9-7257-466b-8c03-fba7938a6dd1"
+  "none": "792b80f82fba",
+  "rules": "3"
  },
  "pushpay": {
-  "none": "17ac09167037",
-  "rules": "2"
+  "by": "openai/gpt-oss-20b",
+  "line": "Develop understanding of vault and tokenisation processes and settlements to support payments-focused initiatives.",
+  "rules": "3",
+  "url": "https://job-boards.greenhouse.io/pushpay/jobs/8120750"
  },
  "rocketlab": {
-  "none": "602601bbe09d",
-  "rules": "2"
+  "none": "67c3594b279d",
+  "rules": "3"
  },
  "tracksuit": {
-  "none": "7066fba99520",
-  "rules": "2"
+  "none": "c233de70a084",
+  "rules": "3"
  },
  "xero": {
-  "none": "bc2a71232d52",
-  "rules": "2"
+  "none": "0207c083f987",
+  "rules": "3"
  },
  "zuru": {
-  "none": "0a3d962c3b88",
-  "rules": "2"
+  "by": "openai/gpt-oss-20b",
+  "line": "Assess pallet build efficiency, seeking to optimize pallet TiHi and influence both container packing and storage footprint.",
+  "rules": "3",
+  "url": "https://jobs.ashbyhq.com/zuru/6b8a829f-5959-4e20-bbf7-e87f5961e748"
  }
 }
