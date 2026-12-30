@@ -1,13 +1,150 @@
 {
- "001d8e080e": {},
+ "001d8e080e": {
+  "asks": {
+   "licence": [],
+   "needs": [
+    {
+     "group": "other",
+     "must": true,
+     "what": "Join our diverse whanau, where you will be able to unlock your potential"
+    },
+    {
+     "group": "people",
+     "must": true,
+     "what": "Excellent written and verbal communication skills"
+    },
+    {
+     "group": "people",
+     "must": true,
+     "what": "A proactive attitude, curiosity and willingness to learn"
+    },
+    {
+     "group": "care",
+     "must": true,
+     "what": "Strong time management and organisational skills, with the ability to manage competing priorities"
+    },
+    {
+     "group": "people",
+     "must": true,
+     "what": "A collaborative approach and the ability to work well in a team"
+    },
+    {
+     "group": "people",
+     "must": true,
+     "what": "An interest in variety and the ability to adapt across different clients, teams and types of work"
+    },
+    {
+     "group": "data",
+     "must": true,
+     "what": "Tech-savviness and a willingness to work with audit tools, data and emerging technology"
+    }
+   ]
+  },
+  "rules": 1
+ },
  "02a247db92": {
-  "ok": "2026-12-30"
+  "asks": {
+   "licence": [],
+   "needs": [
+    {
+     "group": "hands",
+     "must": true,
+     "what": "You're passionate about agriculture and want your work to make a real difference to farming"
+    },
+    {
+     "group": "hands",
+     "must": true,
+     "quote": "You get farming. Not just the big picture, but the day-to-day stuff that actually matters. If not then you're eager to get your hands dirty and learn.",
+     "what": "You get farming. Not just the big picture, but the day-to-day stuff that actually matters"
+    },
+    {
+     "group": "other",
+     "must": true,
+     "what": "You're good with tech, love figuring things out and don't mind getting your hands dirty"
+    },
+    {
+     "group": "hands",
+     "must": true,
+     "quote": "You know how to talk to farmers: straight up, no BS. When things aren't going to plan, you keep the conversation productive and find a way forward.",
+     "what": "You know how to talk to farmers: straight up, no BS"
+    },
+    {
+     "group": "own",
+     "must": true,
+     "what": "You think critically and can work through complex problems, even under pressure"
+    },
+    {
+     "group": "care",
+     "must": true,
+     "what": "You're organised, you care about the details and you don't let things slip"
+    },
+    {
+     "group": "people",
+     "must": true,
+     "what": "You\u2019re a quick learner and have a can-do attitude!"
+    }
+   ]
+  },
+  "ok": "2026-12-30",
+  "rules": 1
  },
  "06b675145e": {
   "ok": "2026-12-30"
  },
  "0763c389cb": {
-  "ok": "2026-12-30"
+  "asks": {
+   "licence": [
+    {
+     "must": false,
+     "what": "Full and current Drivers Licence, ability to drive manual vehicles is preferred"
+    }
+   ],
+   "needs": [
+    {
+     "group": "paper",
+     "must": true,
+     "quote": "Obtained or working towards a diploma, certificate or degree ability to in environmental science, ecology, zoology or other relevant environmental study.",
+     "what": "Obtained or working towards a diploma"
+    },
+    {
+     "group": "other",
+     "must": true,
+     "what": "Hiking and camping experience in native forest"
+    },
+    {
+     "group": "hands",
+     "must": true,
+     "what": "High level of fitness to be on your feet all day and carrying a heavy pack"
+    },
+    {
+     "group": "other",
+     "must": true,
+     "what": "Working knowledge of navigation methods (GPS,map and compass, online maps)"
+    },
+    {
+     "group": "other",
+     "must": false,
+     "what": "Experience with mapping software such as ArcGIS or QGIS use of FieldMaps"
+    },
+    {
+     "group": "other",
+     "must": false,
+     "what": "Mammalian pest control and monitoring experience (trapping and bait use)"
+    },
+    {
+     "group": "hands",
+     "must": false,
+     "what": "Experience in flora identification and pest plant operations"
+    },
+    {
+     "group": "other",
+     "must": true,
+     "what": "Environmental monitoring techniques including soil sampling, ecological surveys, and water sampling"
+    }
+   ]
+  },
+  "ok": "2026-12-30",
+  "rules": 1
  },
  "07e6c43132": {},
  "0b3bd0229f": {},
@@ -24,7 +161,53 @@
   "miss": "2026-12-29"
  },
  "11f5a1a444": {
-  "ok": "2026-12-30"
+  "asks": {
+   "licence": [],
+   "needs": [
+    {
+     "group": "care",
+     "must": true,
+     "what": "You\u2019re organised, creative and proactive, with a curious and can-do mindset"
+    },
+    {
+     "group": "people",
+     "must": true,
+     "what": "You care about quality, performance, and enjoy being part of a team that both backs and challenges each other"
+    },
+    {
+     "group": "make",
+     "must": true,
+     "what": "Experience in marketing, digital content, and/or design"
+    },
+    {
+     "group": "make",
+     "must": true,
+     "what": "Strong attention to detail and a good eye for design and words"
+    },
+    {
+     "group": "people",
+     "must": true,
+     "what": "Confidence using CMS platforms, email tools, social schedulers, Canva and social video editing software"
+    },
+    {
+     "group": "care",
+     "must": true,
+     "what": "Exceptional organisational skills"
+    },
+    {
+     "group": "people",
+     "must": true,
+     "what": "Clear communication skills and a collaborative approach"
+    },
+    {
+     "group": "own",
+     "must": true,
+     "what": "A hunger to create, test, learn and optimise"
+    }
+   ]
+  },
+  "ok": "2026-12-30",
+  "rules": 1
  },
  "14f633404a": {
   "gone": "2026-12-30",
@@ -54,9 +237,81 @@
  "1d7af1f3ec": {
   "miss": "2026-12-29"
  },
- "1d8e0cbe78": {},
+ "1d8e0cbe78": {
+  "asks": {
+   "licence": [],
+   "needs": [
+    {
+     "group": "other",
+     "must": true,
+     "quote": "You\u2019re a strong and creative storyteller, researcher, and collaborator who brings both cultural understanding and practical experience in delivering kaupapa M\u0101ori centred exhibitions or similar public interpretations.",
+     "what": "You\u2019re a strong and creative storyteller, researcher"
+    },
+    {
+     "group": "other",
+     "must": true,
+     "what": "Five years or more experience working with taoka M\u0101ori, M\u0101ori archaeology, M\u0101ori history and/or traditional toi M\u0101ori"
+    },
+    {
+     "group": "paper",
+     "must": true,
+     "quote": "A postgraduate qualification in a relevant field such as M\u0101ori Studies, Anthropology, Archaeology, History, or Indigenous Studies",
+     "what": "A postgraduate qualification in a relevant field such as M\u0101ori Studies"
+    },
+    {
+     "group": "other",
+     "must": true,
+     "what": "A strong understanding of tikanga M\u0101ori in a museum context, including working with taoka M\u0101ori and w\u0101hi t\u016bpuna"
+    },
+    {
+     "group": "other",
+     "must": false,
+     "what": "Competency in te reo M\u0101ori is strongly preferred"
+    },
+    {
+     "group": "people",
+     "must": true,
+     "what": "Proven ability to work constructively and collaboratively with hap\u016b, r\u016bnaka, and partner organisations"
+    },
+    {
+     "group": "other",
+     "must": true,
+     "quote": "Demonstrated experience researching aspects of M\u0101ori culture and translating this into iwi and public interpretation through exhibitions, media production, and/or publication",
+     "what": "Demonstrated experience researching aspects of M\u0101ori culture and translating this into iwi and public \u2026"
+    },
+    {
+     "group": "lead",
+     "must": true,
+     "what": "Strong project management and organisational skills, with the ability to bring complex projects to life"
+    },
+    {
+     "group": "people",
+     "must": true,
+     "what": "A collaborative, positive approach and the ability to work across teams and disciplines"
+    }
+   ]
+  },
+  "rules": 1
+ },
  "200d8189f3": {
-  "ok": "2026-12-30"
+  "asks": {
+   "licence": [
+    {
+     "must": true,
+     "what": "Full current NZ driver's licence"
+    }
+   ],
+   "needs": [
+    {
+     "group": "people",
+     "must": true,
+     "quote": "NCEA Level 3 with competencies in English, Maths, Office Systems and Computer Skills; and/or equivalent level of knowledge",
+     "what": "NCEA Level 3 with competencies in English, Maths, Office Systems and Computer Skills"
+    }
+   ]
+  },
+  "ok": "2026-12-30",
+  "rules": 1
  },
  "212291a644": {
   "gone": "2026-12-30",
@@ -73,13 +328,128 @@
  "2280e25a44": {
   "ok": "2026-12-30"
  },
- "235f280cc4": {},
+ "235f280cc4": {
+  "asks": {
+   "licence": [
+    {
+     "must": true,
+     "what": "Valid Driver\u2019s License and willingness to obtain a Passport upon hiring"
+    }
+   ],
+   "needs": [
+    {
+     "group": "paper",
+     "must": true,
+     "what": "Bachelor\u2019s degree in Data Science, Computer Science, Natural Science, or similar technical field"
+    },
+    {
+     "group": "people",
+     "must": false,
+     "what": "Experience consulting on scientific projects or working within a scientific team"
+    },
+    {
+     "group": "code",
+     "must": false,
+     "what": "Knowledge of Python and SQL programming for automating data analysis and database management"
+    },
+    {
+     "group": "code",
+     "must": false,
+     "what": "Knowledge of using online versioned repositories for code (e.g., Github)"
+    },
+    {
+     "group": "data",
+     "must": false,
+     "what": "Experience with remote sensing analyses related to population estimates and ecosystem change detection"
+    },
+    {
+     "group": "own",
+     "must": false,
+     "what": "Applied experience in building and using machine learning and modeling pipelines (e,g, MegaDetector)"
+    },
+    {
+     "group": "people",
+     "must": false,
+     "quote": "Experience collaborating meaningfully with indigenous or other under-represented communities and non-traditional conservation partners with diverse interests and perspectives.",
+     "what": "Experience collaborating meaningfully with indigenous or other under-represented communities and \u2026"
+    },
+    {
+     "group": "other",
+     "must": false,
+     "quote": "Familiarity with applied field work in conservation, invasive species management and biosecurity, wildlife management, ecology, forestry, marine biology or similar",
+     "what": "Familiarity with applied field work in conservation"
+    },
+    {
+     "group": "other",
+     "must": false,
+     "what": "Experience operating drones for survey or conservation work"
+    },
+    {
+     "group": "other",
+     "must": false,
+     "what": "Additional foreign language skills (e.g., French, Spanish)"
+    }
+   ]
+  },
+  "rules": 1
+ },
  "288d6aef05": {
   "gone": "2026-12-30",
   "miss": "2026-12-29"
  },
  "29c418cda7": {
-  "ok": "2026-12-30"
+  "asks": {
+   "licence": [],
+   "needs": [
+    {
+     "group": "other",
+     "must": false,
+     "what": "Interest in fashion & sports desirable"
+    },
+    {
+     "group": "care",
+     "must": true,
+     "what": "Organized and detail-oriented"
+    },
+    {
+     "group": "people",
+     "must": true,
+     "what": "Strong communication skills"
+    },
+    {
+     "group": "people",
+     "must": true,
+     "what": "Self-motivated and team player"
+    },
+    {
+     "group": "fix",
+     "must": true,
+     "what": "Good problem-solving ability"
+    },
+    {
+     "group": "care",
+     "must": true,
+     "what": "Strong sense of style and attention to detail"
+    },
+    {
+     "group": "other",
+     "must": true,
+     "what": "High school education"
+    },
+    {
+     "group": "people",
+     "must": true,
+     "what": "Fluent in local language (verbal and written)"
+    },
+    {
+     "group": "other",
+     "must": false,
+     "what": "1 year of visual merchandising experience preferred"
+    }
+   ]
+  },
+  "ok": "2026-12-30",
+  "rules": 1
  },
  "2a68ba3c04": {},
  "2bd005618c": {
@@ -100,19 +470,140 @@
   "miss": "2026-12-29"
  },
  "3f4c9a0513": {
-  "ok": "2026-12-30"
+  "asks": {
+   "licence": [
+    {
+     "must": false,
+     "what": "Full current driver's licence preferred"
+    }
+   ],
+   "needs": [
+    {
+     "group": "paper",
+     "must": true,
+     "quote": "Relevant qualification in engineering, asset management, planning, environmental science, or a related field; or equivalent practical experience",
+     "what": "Relevant qualification in engineering, asset management, planning, environmental science, or a related field"
+    },
+    {
+     "group": "run",
+     "must": false,
+     "what": "Some experience (2-3 years) in asset management, infrastructure, planning, or a related environment is desirable"
+    },
+    {
+     "group": "other",
+     "must": false,
+     "what": "Exposure to project coordination or supporting delivery of work programmes is advantageous"
+    },
+    {
+     "group": "care",
+     "must": true,
+     "what": "Developing ability to manage tasks, prioritise work, and meet deadlines"
+    },
+    {
+     "group": "fix",
+     "must": true,
+     "what": "Ability to apply critical thinking and contribute to solving asset-related problems"
+    },
+    {
+     "group": "data",
+     "must": true,
+     "what": "Familiarity with data management and use of asset management systems (or willingness to learn)"
+    },
+    {
+     "group": "data",
+     "must": true,
+     "what": "Good level of accuracy and attention to detail in handling information and data"
+    },
+    {
+     "group": "data",
+     "must": true,
+     "what": "Competent in Microsoft Excel or similar tools for data handling and reporting"
+    },
+    {
+     "group": "other",
+     "must": true,
+     "what": "An initial offer of remuneration will be made within the range of $78,570. - $82,935"
+    }
+   ]
+  },
+  "ok": "2026-12-30",
+  "rules": 1
  },
  "410daddf6d": {
   "gone": "2026-12-30",
   "miss": "2026-12-29"
  },
- "4667bde20a": {},
+ "4667bde20a": {
+  "asks": {
+   "licence": [
+    {
+     "must": true,
+     "what": "Have a Drivers License"
+    }
+   ],
+   "needs": [
+    {
+     "group": "other",
+     "must": false,
+     "what": "1+ years in an Audio Visual / Live Events field is preferred, but full training is available for the right candidate"
+    }
+   ]
+  },
+  "rules": 1
+ },
  "4a7458bd2e": {
   "gone": "2026-12-30",
   "miss": "2026-12-29"
  },
  "4ce9f1a937": {
-  "ok": "2026-12-30"
+  "asks": {
+   "licence": [
+    {
+     "must": true,
+     "what": "Valid driver\u2019s licence required"
+    }
+   ],
+   "needs": [
+    {
+     "group": "people",
+     "must": true,
+     "quote": "The successful applicant will be a customer-focused GIS professional with strong technical capability and a passion for delivering innovative spatial solutions.",
+     "what": "The successful applicant will be a customer-focused GIS professional with strong technical capability and a \u2026"
+    },
+    {
+     "group": "data",
+     "must": true,
+     "quote": "You will bring experience working with ESRI technologies, applying spatial analysis to solve business challenges, and building effective relationships across the organisation.",
+     "what": "You will bring experience working with ESRI technologies, applying spatial analysis to solve business challenges"
+    },
+    {
+     "group": "paper",
+     "must": true,
+     "quote": "A relevant qualification in GIS, geography, science, information technology, or a related discipline and experience in a GIS or similar role",
+     "what": "A relevant qualification in GIS"
+    },
+    {
+     "group": "other",
+     "must": true,
+     "quote": "Practical experience with the ESRI suite of products, including ArcGIS Pro, ArcGIS Online and ArcGIS Enterprise, along with experience using geoprocessing and spatial analysis tools",
+     "what": "Practical experience with the ESRI suite of products"
+    },
+    {
+     "group": "code",
+     "must": true,
+     "quote": "Experience with FME, Python, SQL and JSON, and a sound understanding of geospatial data management, GIS principles, and database administration",
+     "what": "Experience with FME, Python, SQL and JSON"
+    },
+    {
+     "group": "fix",
+     "must": true,
+     "quote": "Excellent communication, relationship-building and problem-solving skills, with a commitment to customer service, continuous improvement, and supporting others through training and mentoring",
+     "what": "Excellent communication, relationship-building and problem-solving skills"
+    }
+   ]
+  },
+  "ok": "2026-12-30",
+  "rules": 1
  },
  "4d604cc504": {
   "ok": "2026-12-30"
@@ -124,7 +615,60 @@
  "506c3a035a": {},
  "51b30bafd1": {},
  "544d6dfa2e": {
-  "ok": "2026-12-30"
+  "asks": {
+   "licence": [],
+   "needs": [
+    {
+     "group": "paper",
+     "must": true,
+     "what": "A bachelor\u2019s degree (or near completion) in Computer Science, Software Engineering, or a related field"
+    },
+    {
+     "group": "code",
+     "must": true,
+     "what": "Foundational knowledge of React, JavaScript, HTML, and CSS"
+    },
+    {
+     "group": "code",
+     "must": true,
+     "what": "Demonstrated ability to use AI coding tools (e.g"
+    },
+    {
+     "group": "other",
+     "must": true,
+     "quote": "GitHub Copilot, Cursor, Claude, ChatGPT) as an everyday superpower \u2014 show us what you\u2019ve shipped and how fast you shipped it!",
+     "what": "GitHub Copilot, Cursor, Claude, ChatGPT) as an everyday superpower"
+    },
+    {
+     "group": "other",
+     "must": true,
+     "what": "A strong interest in fintech, digital payments, or loyalty/rewards platforms"
+    },
+    {
+     "group": "make",
+     "must": true,
+     "what": "Ability to collaborate effectively with cross-functional teams including product, design, and engineering"
+    },
+    {
+     "group": "own",
+     "must": true,
+     "quote": "A bias for action \u2014 you're comfortable shipping iteratively in a fast-paced environment, adapting quickly when priorities shift, and using AI tools to close skill gaps on the fly.",
+     "what": "A bias for action \u2014 you're comfortable shipping iteratively in a fast-paced environment"
+    },
+    {
+     "group": "other",
+     "must": false,
+     "what": "Familiarity with Agile development methodologies is a plus"
+    },
+    {
+     "group": "other",
+     "must": true,
+     "what": "Must be able to work on-site in Auckland CBD"
+    }
+   ]
+  },
+  "ok": "2026-12-30",
+  "rules": 1
  },
  "55890d2176": {
   "ok": "2026-12-30"
@@ -156,15 +700,169 @@
  "63511a9484": {},
  "65761b314a": {},
  "6583ce0db9": {},
- "68868cc41f": {},
+ "68868cc41f": {
+  "asks": {
+   "licence": [
+    {
+     "must": false,
+     "what": "Current EWP and First Aid certificates preferred; working at heights experience desirable"
+    }
+   ],
+   "needs": [
+    {
+     "group": "other",
+     "must": true,
+     "what": "Experience in technical roles within theatre, event venues, or production settings"
+    },
+    {
+     "group": "other",
+     "must": true,
+     "what": "Proficiency in technical equipment, lighting, sound, rigging, staging, and video technology"
+    },
+    {
+     "group": "fix",
+     "must": true,
+     "what": "Strong problem-solving abilities, especially under pressure"
+    },
+    {
+     "group": "people",
+     "must": true,
+     "what": "Effective communication and collaboration skills"
+    },
+    {
+     "group": "care",
+     "must": true,
+     "what": "Awareness of industry standards and Health & Safety regulations"
+    },
+    {
+     "group": "own",
+     "must": true,
+     "what": "Flexibility to work outside regular hours, including evenings, weekends, and holidays"
+    },
+    {
+     "group": "people",
+     "must": true,
+     "what": "Ability to adapt and work independently or within a team"
+    },
+    {
+     "group": "care",
+     "must": true,
+     "what": "Prioritisation skills and ability to multitask"
+    }
+   ]
+  },
+  "rules": 1
+ },
  "6898719729": {
   "gone": "2026-12-30",
   "miss": "2026-12-29"
  },
  "69646c206a": {
-  "ok": "2026-12-30"
+  "asks": {
+   "licence": [],
+   "needs": [
+    {
+     "group": "paper",
+     "must": true,
+     "quote": "Have a university degree or post-graduate degree or diploma in Education, M\u0101ori Studies, Art, History or other relevant area of study",
+     "what": "Have a university degree or post-graduate degree or diploma in Education"
+    },
+    {
+     "group": "other",
+     "must": true,
+     "what": "A minimum of two years teaching experience in a school, museum or similar environment"
+    },
+    {
+     "group": "data",
+     "must": true,
+     "what": "Be a skilled communicator with strong written, verbal, analytical and reasoning skills"
+    },
+    {
+     "group": "people",
+     "must": true,
+     "what": "Have a strong, positive attitude with a focus on solutions and innovation"
+    },
+    {
+     "group": "own",
+     "must": true,
+     "what": "Have the ability to multi-task and work effectively under pressure"
+    },
+    {
+     "group": "people",
+     "must": true,
+     "what": "Have a demonstrated commitment to providing excellent customer service"
+    },
+    {
+     "group": "own",
+     "must": true,
+     "quote": "Be a self-directed learner with a strong understanding of the NZ Curriculum, Key Competencies and modern learning practices",
+     "what": "Be a self-directed learner with a strong understanding of the NZ Curriculum"
+    },
+    {
+     "group": "people",
+     "must": true,
+     "what": "Have the ability to develop and maintain strong relationships with programme partners and stakeholders"
+    },
+    {
+     "group": "other",
+     "must": false,
+     "what": "Fluency in te reo and tikanga M\u0101ori, and experience working with high school students will be an advantage"
+    }
+   ]
+  },
+  "ok": "2026-12-30",
+  "rules": 1
  },
- "69ea0a55af": {},
+ "69ea0a55af": {
+  "asks": {
+   "licence": [],
+   "needs": [
+    {
+     "group": "other",
+     "must": true,
+     "quote": "an innovative concept developer and creative storyteller, with a theatrical and educational bent",
+     "what": "An innovative concept developer and creative storyteller, with a theatrical and educational bent"
+    },
+    {
+     "group": "other",
+     "must": true,
+     "quote": "experienced in a museum setting or similar three-dimensional environment, with a keen understanding of effective audience-engagement strategies in this context",
+     "what": "Experienced in a museum setting or similar three-dimensional environment"
+    },
+    {
+     "group": "other",
+     "must": true,
+     "quote": "well versed in telling stories across media \u2013 physical/tactile, digital, filmic, and audio (not only object-and-text approaches) \u2013 to create a multisensory experience that commands attention and sparks learning",
+     "what": "Well versed in telling stories across media"
+    },
+    {
+     "group": "other",
+     "must": true,
+     "quote": "expert in converting complex ideas into concise, compelling forms that engage and empower diverse, non-expert audiences",
+     "what": "Expert in converting complex ideas into concise"
+    },
+    {
+     "group": "care",
+     "must": true,
+     "quote": "committed to biculturalism and accessibility",
+     "what": "Committed to biculturalism and accessibility"
+    },
+    {
+     "group": "care",
+     "must": true,
+     "quote": "a big-picture thinker and doer, with care for detail without being by confined by it",
+     "what": "A big-picture thinker and doer, with care for detail without being by confined by it"
+    },
+    {
+     "group": "people",
+     "must": true,
+     "quote": "collaborative, confident, and positive, with an ability to communicate succinctly and convincingly.",
+     "what": "Collaborative, confident, and positive, with an ability to communicate succinctly and convincingly"
+    }
+   ]
+  },
+  "rules": 1
+ },
  "69fc2b2e6c": {
   "gone": "2026-12-30",
   "miss": "2026-12-29"
@@ -174,7 +872,30 @@
   "miss": "2026-12-29"
  },
  "6d016d4a46": {
-  "ok": "2026-12-30"
+  "asks": {
+   "licence": [],
+   "needs": [
+    {
+     "group": "lead",
+     "must": true,
+     "quote": "We are seeking an experienced river geomorphologist to contribute to and lead a variety of research and applied science projects in the area of river geomorphology.",
+     "what": "We are seeking an experienced river geomorphologist to contribute to and lead a variety of research and applied \u2026"
+    },
+    {
+     "group": "other",
+     "must": true,
+     "quote": "The geomorphologist will have a particular focus on using quantitative methods, including analysis of large remote sensing datasets and application of new and existing reach-to-catchment scale models of river dynamics (hydrodynamics, suspended sediment, and/or bedload).",
+     "what": "The geomorphologist will have a particular focus on using quantitative methods"
+    },
+    {
+     "group": "paper",
+     "must": true,
+     "what": "A PhD in river geomorphology or environmental/civil/natural resources engineering"
+    }
+   ]
+  },
+  "ok": "2026-12-30",
+  "rules": 1
  },
  "6e80d2a3a5": {
   "gone": "2026-12-30",
@@ -186,11 +907,148 @@
  },
  "71db32b593": {},
  "77100ce95c": {
-  "ok": "2026-12-30"
+  "asks": {
+   "licence": [],
+   "needs": [
+    {
+     "group": "lead",
+     "must": true,
+     "quote": "You are detail-oriented, proactive and comfortable managing multiple priorities while maintaining a high standard of accuracy.",
+     "what": "You are detail-oriented, proactive and comfortable managing multiple priorities while maintaining a high \u2026"
+    },
+    {
+     "group": "other",
+     "must": true,
+     "quote": "support campaign delivery across exhibitions and commercial units, managing calendars, timelines, approvals and asset tracking",
+     "what": "Support campaign delivery across exhibitions and commercial units"
+    },
+    {
+     "group": "other",
+     "must": true,
+     "quote": "support the development of briefs for agencies and external suppliers, so that work is delivered in scope and on schedule",
+     "what": "Support the development of briefs for agencies and external suppliers"
+    },
+    {
+     "group": "other",
+     "must": true,
+     "quote": "coordinate marketing requests from across Te Papa, ensuring clear allocation and follow-up",
+     "what": "Coordinate marketing requests from across Te Papa, ensuring clear allocation and follow-up"
+    },
+    {
+     "group": "other",
+     "must": true,
+     "quote": "monitor campaign performance and report on results",
+     "what": "Monitor campaign performance and report on results"
+    },
+    {
+     "group": "data",
+     "must": true,
+     "quote": "track budgets, create purchase orders and enter invoices in our finance system",
+     "what": "Track budgets, create purchase orders and enter invoices in our finance system"
+    },
+    {
+     "group": "people",
+     "must": true,
+     "quote": "write and edit engaging copy for social media, eDMs, the website and other channels",
+     "what": "Write and edit engaging copy for social media, eDMs, the website and other channels"
+    },
+    {
+     "group": "run",
+     "must": true,
+     "quote": "create and schedule content, including basic design work using tools such as Canva and Adobe Creative Cloud",
+     "what": "Create and schedule content, including basic design work using tools such as Canva and Adobe Creative Cloud"
+    },
+    {
+     "group": "care",
+     "must": true,
+     "quote": "build and send eDMs, and keep website content accurate and up to date",
+     "what": "Build and send eDMs, and keep website content accurate and up to date"
+    },
+    {
+     "group": "people",
+     "must": true,
+     "quote": "contribute to continuous improvement of team processes, tools and ways of working",
+     "what": "Contribute to continuous improvement of team processes, tools and ways of working"
+    },
+    {
+     "group": "care",
+     "must": true,
+     "quote": "a mix of creative and organisational skills",
+     "what": "A mix of creative and organisational skills"
+    },
+    {
+     "group": "paper",
+     "must": true,
+     "quote": "a qualification in marketing, communications, design, digital media or a related discipline",
+     "what": "A qualification in marketing, communications, design, digital media or a related discipline"
+    },
+    {
+     "group": "people",
+     "must": true,
+     "quote": "strong written communication skills, with the ability to write clear, engaging copy for different audiences and channels",
+     "what": "Strong written communication skills"
+    },
+    {
+     "group": "other",
+     "must": true,
+     "quote": "foundational knowledge of digital marketing channels",
+     "what": "Foundational knowledge of digital marketing channels"
+    },
+    {
+     "group": "run",
+     "must": true,
+     "quote": "foundational design skills using tools such as Canva and Adobe Creative Cloud",
+     "what": "Foundational design skills using tools such as Canva and Adobe Creative Cloud"
+    },
+    {
+     "group": "own",
+     "must": true,
+     "quote": "confidence using digital tools and platforms, with the ability to quickly learn new systems",
+     "what": "Confidence using digital tools and platforms, with the ability to quickly learn new systems"
+    },
+    {
+     "group": "care",
+     "must": true,
+     "quote": "accuracy, attention to detail, solid numeracy and basic Excel experience for budget tracking, purchase orders and invoice entry.",
+     "what": "Accuracy, attention to detail"
+    },
+    {
+     "group": "data",
+     "must": true,
+     "quote": "an analytical mindset and confidence working with data, reports and performance metrics",
+     "what": "An analytical mindset and confidence working with data, reports and performance metrics"
+    },
+    {
+     "group": "people",
+     "must": true,
+     "quote": "a demonstrated respect for tikanga M\u0101ori, te reo M\u0101ori, and Te Tiriti o Waitangi",
+     "what": "A demonstrated respect for tikanga M\u0101ori, te reo M\u0101ori, and Te Tiriti o Waitangi"
+    },
+    {
+     "group": "other",
+     "must": false,
+     "quote": "experience using an eDM platform such as Mailchimp, ActiveCampaign or HubSpot and social media management tools such as Meta Business Suite, Hootsuite, Sprout Social or Later",
+     "what": "Experience using an eDM platform such as Mailchimp"
+    }
+   ]
+  },
+  "ok": "2026-12-30",
+  "rules": 1
  },
  "7ad47ddf13": {},
  "7f59b5a735": {
-  "ok": "2026-12-30"
+  "asks": {
+   "licence": [],
+   "needs": [
+    {
+     "group": "other",
+     "must": true,
+     "what": "M\u014du | About youWe are looking for someone with practical, hands-on abilities in grounds maintenance"
+    }
+   ]
+  },
+  "ok": "2026-12-30",
+  "rules": 1
  },
  "80968b328c": {},
  "8455e51bc5": {
@@ -200,7 +1058,44 @@
  "88ff5b1566": {
   "ok": "2026-12-30"
  },
- "89bbafbc47": {},
+ "89bbafbc47": {
+  "asks": {
+   "licence": [],
+   "needs": [
+    {
+     "group": "care",
+     "must": false,
+     "what": "Trained teachers preferred (aligns with our child safety and educational goals)"
+    },
+    {
+     "group": "make",
+     "must": true,
+     "what": "Proficiency across drawing, painting, sculpture, and mixed media"
+    },
+    {
+     "group": "own",
+     "must": true,
+     "what": "Strong classroom management skills, especially with neurodiverse learners"
+    },
+    {
+     "group": "care",
+     "must": true,
+     "what": "Reliable transport to collect and return art materials from our storeroom"
+    },
+    {
+     "group": "other",
+     "must": false,
+     "what": "A current or active arts practice is a bonus"
+    },
+    {
+     "group": "people",
+     "must": true,
+     "what": "A warm, energetic, organised, and resilient personality"
+    }
+   ]
+  },
+  "rules": 1
+ },
  "8a62910fc2": {
   "gone": "2026-12-30",
   "miss": "2026-12-29"
@@ -240,7 +1135,52 @@
  "994349bd11": {
   "ok": "2026-12-30"
  },
- "99868acaef": {},
+ "99868acaef": {
+  "asks": {
+   "licence": [
+    {
+     "must": false,
+     "what": "A full drivers' licence, ideally with the ability to manoeuvre a trailer"
+    },
+    {
+     "must": false,
+     "what": "Growsafe certified"
+    },
+    {
+     "must": false,
+     "what": "Current First Aid certificate"
+    }
+   ],
+   "needs": [
+    {
+     "group": "hands",
+     "must": true,
+     "what": "Physically Fit"
+    },
+    {
+     "group": "people",
+     "must": true,
+     "what": "Good people skills with an ability to work as part of a team and independently"
+    },
+    {
+     "group": "data",
+     "must": true,
+     "what": "Tech savvy skills with the ability to use computer databases and mobile applications"
+    },
+    {
+     "group": "other",
+     "must": false,
+     "what": "Carpentry, construction, DIY, building skills and experience"
+    },
+    {
+     "group": "other",
+     "must": false,
+     "what": "Experience working around helicopters and operating 4WD vehicles"
+    }
+   ]
+  },
+  "rules": 1
+ },
  "9a1daec47b": {
   "gone": "2026-12-30",
   "miss": "2026-12-29"
@@ -256,7 +1196,39 @@
   "gone": "2026-12-30",
   "miss": "2026-12-29"
  },
- "9f8a7f229a": {},
+ "9f8a7f229a": {
+  "asks": {
+   "licence": [],
+   "needs": [
+    {
+     "group": "other",
+     "must": true,
+     "what": "At least 3 years of hands-on experience building business automations or system integrations in production"
+    },
+    {
+     "group": "lead",
+     "must": false,
+     "what": "CRM, lead enrichment or marketing-automation experience (such as HubSpot, Clay, Apollo or LinkedIn Sales Navigator)"
+    },
+    {
+     "group": "code",
+     "must": false,
+     "what": "Experience integrating accounting, HR, CRM and productivity platforms via APIs"
+    },
+    {
+     "group": "other",
+     "must": false,
+     "what": "Experience building multi-tenant or multi-site systems (franchise, multi-brand group or SaaS)"
+    },
+    {
+     "group": "people",
+     "must": false,
+     "what": "Experience in property, construction, hospitality or franchising"
+    }
+   ]
+  },
+  "rules": 1
+ },
  "a07e4b2cef": {},
  "a19929acfc": {
   "gone": "2026-12-30",
@@ -288,15 +1260,230 @@
   "gone": "2026-12-30",
   "miss": "2026-12-29"
  },
- "ad4ec34fa7": {},
+ "ad4ec34fa7": {
+  "asks": {
+   "licence": [
+    {
+     "must": true,
+     "what": "A current driver licence and willingness to travel to work sites across the Wellington region"
+    }
+   ],
+   "needs": [
+    {
+     "group": "run",
+     "must": false,
+     "quote": "Experience in water distribution networks, water utility operations or network maintenance. Acoustic leak detection experience is highly regarded",
+     "what": "Experience in water distribution networks, water utility operations or network maintenance"
+    },
+    {
+     "group": "data",
+     "must": true,
+     "what": "Confidence using test and measurement equipment such as pressure gauges, flow meters, data loggers and IoT devices"
+    },
+    {
+     "group": "fix",
+     "must": true,
+     "what": "Strong problem-solving skills and attention to detail"
+    },
+    {
+     "group": "care",
+     "must": true,
+     "what": "A commitment to high safety and quality standards"
+    },
+    {
+     "group": "hands",
+     "must": true,
+     "what": "Physical fitness for outdoor field work, with flexibility for occasional night works"
+    },
+    {
+     "group": "people",
+     "must": true,
+     "what": "Clear communication, IT literacy and a team-first attitude"
+    }
+   ]
+  },
+  "rules": 1
+ },
  "ae9b88a91f": {},
- "af4d74221f": {},
+ "af4d74221f": {
+  "asks": {
+   "licence": [
+    {
+     "must": true,
+     "what": "NZ Drivers Licence"
+    }
+   ],
+   "needs": [
+    {
+     "group": "paper",
+     "must": true,
+     "what": "Bachelor's degree in computer science, Information Technology, or a related field, or equivalent experience"
+    },
+    {
+     "group": "other",
+     "must": true,
+     "what": "Proven experience in application support or a similar role"
+    },
+    {
+     "group": "other",
+     "must": true,
+     "what": "Experience using and/or supporting Tourism and Ski applications"
+    },
+    {
+     "group": "other",
+     "must": true,
+     "what": "Experience managing and working with software vendors"
+    },
+    {
+     "group": "fix",
+     "must": true,
+     "what": "Strong problem-solving skills and attention to detail"
+    },
+    {
+     "group": "people",
+     "must": true,
+     "what": "Excellent communication skills, both verbal and written"
+    },
+    {
+     "group": "own",
+     "must": true,
+     "what": "Familiarity with ITIL based ticketing and change management processes"
+    },
+    {
+     "group": "run",
+     "must": false,
+     "quote": "A working knowledge of Azure based integration platforms is preferred as is experience with any of the following applications:",
+     "what": "A working knowledge of Azure based integration platforms is preferred as is experience with any of the \u2026"
+    },
+    {
+     "group": "people",
+     "must": true,
+     "what": "Maximo, EcoPortal, RTP, Aspenware, Lightspeed, Fareharbor, Salesforce, Coupa and Navision"
+    },
+    {
+     "group": "people",
+     "must": true,
+     "what": "Strong self management skills and ability to work collaboratively virtually"
+    },
+    {
+     "group": "other",
+     "must": true,
+     "what": "Buy-in to RealNZ's vision, mission and purpose"
+    },
+    {
+     "group": "people",
+     "must": false,
+     "what": "Collaboration"
+    },
+    {
+     "group": "people",
+     "must": false,
+     "what": "Communication"
+    },
+    {
+     "group": "fix",
+     "must": false,
+     "what": "Problem-Solving"
+    },
+    {
+     "group": "own",
+     "must": false,
+     "what": "Self-Management"
+    },
+    {
+     "group": "other",
+     "must": false,
+     "what": "Culture"
+    },
+    {
+     "group": "people",
+     "must": false,
+     "what": "\ud83d\udc3eDog Friendly"
+    },
+    {
+     "group": "lead",
+     "must": false,
+     "what": "\ud83c\udfc3Women Leadership"
+    },
+    {
+     "group": "other",
+     "must": false,
+     "what": "\u26d3\ufe0fEthical Sourcing"
+    },
+    {
+     "group": "other",
+     "must": false,
+     "what": "\u267b\ufe0fRecycle"
+    }
+   ]
+  },
+  "rules": 1
+ },
  "afa47bf484": {},
  "afc6cc32c3": {
   "miss": "2026-12-30"
  },
  "b1c847d682": {},
- "bf22be2b15": {},
+ "bf22be2b15": {
+  "asks": {
+   "licence": [],
+   "needs": [
+    {
+     "group": "people",
+     "must": true,
+     "quote": "We're looking for someone who is passionate about developing and delivering high-quality exhibition experiences that connect with audiences and generate cultural and commercial value.",
+     "what": "We're looking for someone who is passionate about developing and delivering high-quality exhibition experiences \u2026"
+    },
+    {
+     "group": "care",
+     "must": true,
+     "quote": "You'll be equally comfortable thinking strategically about programme direction and getting into the detail of business cases, negotiations, and delivery.",
+     "what": "You'll be equally comfortable thinking strategically about programme direction and getting into the detail of \u2026"
+    },
+    {
+     "group": "lead",
+     "must": true,
+     "what": "An experienced and inspiring people leader, able to motivate and develop high-performing teams"
+    },
+    {
+     "group": "other",
+     "must": true,
+     "what": "Highly strategic, with strong commercial acumen and experience identifying and securing new opportunities"
+    },
+    {
+     "group": "people",
+     "must": true,
+     "what": "Confident working across complex organisations, building productive and trusted relationships"
+    },
+    {
+     "group": "people",
+     "must": true,
+     "what": "A strong communicator, able to prepare business cases, proposals, and clear recommendations"
+    },
+    {
+     "group": "other",
+     "must": true,
+     "what": "Experienced in exhibition or experience development within a museum, cultural, or creative context"
+    },
+    {
+     "group": "data",
+     "must": true,
+     "what": "Skilled in project and operational planning, including budgeting, resourcing, and logistics"
+    },
+    {
+     "group": "people",
+     "must": true,
+     "what": "Experienced in working with external partners, including negotiation and collaboration across cultures and contexts"
+    },
+    {
+     "group": "care",
+     "must": true,
+     "what": "Committed to Te Tiriti o Waitangi and confident embedding te ao M\u0101ori perspectives and practices in your work"
+    }
+   ]
+  },
+  "rules": 1
+ },
  "c4170d2fb6": {
   "gone": "2026-12-30",
   "miss": "2026-12-29"
@@ -314,13 +1501,132 @@
   "gone": "2026-12-30",
   "miss": "2026-12-29"
  },
- "d928b6c2ee": {},
+ "d928b6c2ee": {
+  "asks": {
+   "licence": [],
+   "needs": [
+    {
+     "group": "paper",
+     "must": true,
+     "what": "MSc or PhD in Agricultural Science, Agronomy, Animal Science, Plant Science or a related discipline"
+    },
+    {
+     "group": "fix",
+     "must": true,
+     "what": "Significant experience applying agricultural science to solve real-world problems"
+    },
+    {
+     "group": "other",
+     "must": true,
+     "what": "Strong understanding of grazing systems and agricultural production"
+    },
+    {
+     "group": "fix",
+     "must": true,
+     "what": "Experience designing, conducting and interpreting scientific investigations"
+    },
+    {
+     "group": "people",
+     "must": true,
+     "what": "Excellent communication skills with the ability to explain complex scientific concepts to multidisciplinary teams"
+    },
+    {
+     "group": "other",
+     "must": true,
+     "what": "Ability to influence technical decisions through expertise rather than authority"
+    },
+    {
+     "group": "data",
+     "must": false,
+     "what": "Experience working with data science, predictive modelling or machine learning applications"
+    },
+    {
+     "group": "other",
+     "must": false,
+     "what": "Experience within agricultural technology or precision agriculture"
+    },
+    {
+     "group": "data",
+     "must": false,
+     "what": "Strong quantitative and analytical skills"
+    },
+    {
+     "group": "data",
+     "must": false,
+     "what": "Experience working with large datasets to support scientific investigations"
+    },
+    {
+     "group": "other",
+     "must": false,
+     "what": "Experience in a commercial technology company or startup"
+    },
+    {
+     "group": "other",
+     "must": false,
+     "what": "Scientific publications or recognised technical contributions"
+    },
+    {
+     "group": "people",
+     "must": false,
+     "what": "Existing relationships within the agricultural research community"
+    },
+    {
+     "group": "people",
+     "must": false,
+     "what": "Experience collaborating with software engineering or product development teams"
+    },
+    {
+     "group": "other",
+     "must": false,
+     "what": "Familiarity with remote sensing, sensor technologies or digital agriculture"
+    }
+   ]
+  },
+  "rules": 1
+ },
  "da124c32d9": {
   "gone": "2026-12-30",
   "miss": "2026-12-29"
  },
  "dadd5a35fc": {},
- "dd56a76753": {},
+ "dd56a76753": {
+  "asks": {
+   "licence": [
+    {
+     "must": true,
+     "what": "A full NZ driver's licence and ability to meet Children's Worker requirements under the Vulnerable Children Act 2014"
+    }
+   ],
+   "needs": [
+    {
+     "group": "paper",
+     "must": true,
+     "what": "A Bachelor's degree in Education or related field (essential)"
+    },
+    {
+     "group": "other",
+     "must": true,
+     "what": "A minimum of five years' experience in curriculum-based teaching, with a strong grasp of the New Zealand Curriculum"
+    },
+    {
+     "group": "people",
+     "must": true,
+     "what": "A genuine passion for learning, heritage, and bicultural engagement"
+    },
+    {
+     "group": "make",
+     "must": true,
+     "what": "A track record of designing and delivering high-quality, inclusive education programmes"
+    },
+    {
+     "group": "people",
+     "must": true,
+     "what": "Strong communication, relationship-building, and planning skills"
+    }
+   ]
+  },
+  "rules": 1
+ },
  "dd73acee6d": {
   "gone": "2026-12-30",
   "miss": "2026-12-29"
@@ -352,17 +1658,337 @@
  "ed5a5a5047": {},
  "ee9b1a7258": {},
  "f542ef32f7": {
-  "ok": "2026-12-30"
+  "asks": {
+   "licence": [],
+   "needs": [
+    {
+     "group": "paper",
+     "must": true,
+     "quote": "Currently pursuing a Bachelor's, Master's, or advanced degree in Software Engineering, Computer Science, Computer Systems, Mechatronics, Aerospace Engineering, or a related technical field",
+     "what": "Currently pursuing a Bachelor's"
+    },
+    {
+     "group": "code",
+     "must": true,
+     "quote": "Hands-on software development or scripting experience through engineering project teams, lab research, personal projects, or a prior relevant internship, e.g.",
+     "what": "Hands-on software development or scripting experience through engineering project teams"
+    },
+    {
+     "group": "code",
+     "must": true,
+     "what": "Python or equivalent"
+    },
+    {
+     "group": "make",
+     "must": true,
+     "what": "Interest in or familiarity with spacecraft operations, flight software (FSW), or ground software (GSW) automation"
+    },
+    {
+     "group": "care",
+     "must": true,
+     "what": "Self-managed with a proactive \"how can I help?\" mindset, and committed to working in a fast-paced environment"
+    },
+    {
+     "group": "data",
+     "must": true,
+     "what": "Strong analytical and problem-solving skills, with the ability to break complex challenges down into actionable tasks"
+    },
+    {
+     "group": "people",
+     "must": true,
+     "quote": "Professional and positive communication skills, with strong interpersonal skills to collaborate across multidisciplinary teams",
+     "what": "Professional and positive communication skills"
+    },
+    {
+     "group": "make",
+     "must": true,
+     "what": "Passion for aerospace, space technology, and innovation"
+    },
+    {
+     "group": "own",
+     "must": false,
+     "what": "Experience with machine learning/AI, including agent orchestration"
+    },
+    {
+     "group": "run",
+     "must": false,
+     "what": "Familiarity with CI/CD platforms such as TeamCity (or similar tools like GitHub Actions, GitLab CI, or Jenkins)"
+    },
+    {
+     "group": "run",
+     "must": false,
+     "what": "Foundational understanding of software build pipelines, version control, and CI/CD automation concepts"
+    },
+    {
+     "group": "other",
+     "must": false,
+     "what": "Experience with monitoring and visualization tools such as Grafana"
+    },
+    {
+     "group": "code",
+     "must": false,
+     "what": "Exposure to automated testing, code generation, or hardware-in-the-loop (HIL) testing environments"
+    }
+   ]
+  },
+  "ok": "2026-12-30",
+  "rules": 1
  },
- "f698a96902": {},
+ "f698a96902": {
+  "asks": {
+   "licence": [],
+   "needs": [
+    {
+     "group": "paper",
+     "must": true,
+     "quote": "A postgraduate qualification in art history, fine arts, curatorial studies, M\u0101ori and Indigenous studies, or museum studies",
+     "what": "A postgraduate qualification in art history"
+    },
+    {
+     "group": "people",
+     "must": true,
+     "what": "Excellent oral and written communication skills"
+    },
+    {
+     "group": "care",
+     "must": true,
+     "what": "Strong research capabilities and attention to detail"
+    },
+    {
+     "group": "people",
+     "must": true,
+     "what": "Experience contributing to exhibitions or writing about art in a gallery or art-related context"
+    },
+    {
+     "group": "other",
+     "must": true,
+     "quote": "A deep interest in modern and contemporary M\u0101ori and Indigenous art, and a commitment to working with collections, artists, and communities",
+     "what": "A deep interest in modern and contemporary M\u0101ori and Indigenous art"
+    },
+    {
+     "group": "people",
+     "must": true,
+     "what": "Strong interpersonal skills and the ability to build relationships with a diverse range of people"
+    },
+    {
+     "group": "people",
+     "must": true,
+     "what": "A collaborative mindset and the ability to work effectively within a team"
+    },
+    {
+     "group": "other",
+     "must": true,
+     "quote": "Understanding of tikanga M\u0101ori, particularly in relation to contemporary M\u0101ori and Indigenous art practices and processes",
+     "what": "Understanding of tikanga M\u0101ori"
+    },
+    {
+     "group": "care",
+     "must": true,
+     "what": "A commitment to fostering cross-cultural dialogue"
+    },
+    {
+     "group": "other",
+     "must": true,
+     "what": "Proficiency in Windows and Microsoft Office applications"
+    },
+    {
+     "group": "care",
+     "must": true,
+     "what": "Strong organisational skills, including the ability to plan, meet deadlines, and report accurately on activities"
+    }
+   ]
+  },
+  "rules": 1
+ },
  "f727ebee18": {
   "ok": "2026-12-30"
  },
  "f7a2fc8899": {
-  "ok": "2026-12-30"
+  "asks": {
+   "licence": [
+    {
+     "must": true,
+     "quote": "Hold a current Class 5 Driver Licence, or a Class 4 Driver Licence and be willing to work towards a Class 5 Licence with our support",
+     "what": "Current Class 5 Driver Licence"
+    },
+    {
+     "must": true,
+     "quote": "These fixed-term roles suit experienced Class 5 drivers, as well as experienced Class 4 drivers who are ready to work towards a Class 5 licence with our support.",
+     "what": "Class 5 licence with our support"
+    },
+    {
+     "must": true,
+     "what": "You must have a current Class 4 or 5 licence"
+    }
+   ],
+   "needs": [
+    {
+     "group": "care",
+     "must": true,
+     "quote": "You\u2019ll be a reliable, safety-focused driver who works effectively in a fast-paced, 24/7 operational environment. You will also:",
+     "what": "You\u2019ll be a reliable, safety-focused driver who works effectively in a fast-paced, 24/7 operational environment"
+    },
+    {
+     "group": "own",
+     "must": true,
+     "what": "Have an excellent work ethic"
+    },
+    {
+     "group": "hands",
+     "must": true,
+     "what": "Have a reasonable level of physical fitness to meet the demands of the role"
+    },
+    {
+     "group": "care",
+     "must": true,
+     "what": "Be reliable"
+    },
+    {
+     "group": "care",
+     "must": true,
+     "what": "Be able to follow instructions and work safely within defined processes"
+    },
+    {
+     "group": "own",
+     "must": true,
+     "what": "Be adaptable and flexible to work within a 24/7 operation across a range of shifts"
+    },
+    {
+     "group": "other",
+     "must": true,
+     "what": "Be able to pass pre-employment Health, Drug, Ministry of Justice and ACC checks"
+    }
+   ]
+  },
+  "ok": "2026-12-30",
+  "rules": 1
  },
- "f869432d10": {},
+ "f869432d10": {
+  "asks": {
+   "licence": [],
+   "needs": [
+    {
+     "group": "other",
+     "must": true,
+     "what": "You have a strong track record in exhibition ideation, development, and publication"
+    },
+    {
+     "group": "other",
+     "must": true,
+     "what": "You know the value in engaging audiences through the agency of collections"
+    },
+    {
+     "group": "people",
+     "must": true,
+     "what": "You enjoy working as part of a team, but also can work independently"
+    },
+    {
+     "group": "people",
+     "must": true,
+     "what": "You have a passion for sharing, translating, and unlocking knowledge"
+    },
+    {
+     "group": "other",
+     "must": true,
+     "what": "You love having variety in your work"
+    },
+    {
+     "group": "other",
+     "must": true,
+     "what": "Oo puumanawa me oo wheako | Your skills and experience"
+    },
+    {
+     "group": "paper",
+     "must": false,
+     "quote": "Tertiary qualification in a relevant field, a Master\u2019s degree or other post graduate professional qualification is preferred.",
+     "what": "Tertiary qualification in a relevant field"
+    },
+    {
+     "group": "care",
+     "must": true,
+     "what": "Knowledge and commitment to professional museum ethics"
+    },
+    {
+     "group": "other",
+     "must": true,
+     "quote": "Minimum of 5 years\u2019 experience in a similar role in a Museum, Art Gallery, or similar environment, including a strong track record in exhibition ideation, development, and publications.",
+     "what": "Minimum of 5 years\u2019 experience in a similar role in a Museum, Art Gallery, or similar environment"
+    },
+    {
+     "group": "other",
+     "must": true,
+     "what": "Demonstrated expertise in research"
+    },
+    {
+     "group": "run",
+     "must": true,
+     "what": "Evidence of strong networks and working collaborative partnerships at local, national, and international levels"
+    },
+    {
+     "group": "other",
+     "must": false,
+     "what": "Proficient working knowledge and experience of Vernon (or similar) is preferred"
+    },
+    {
+     "group": "people",
+     "must": true,
+     "what": "Superior verbal and written communication skills"
+    }
+   ]
+  },
+  "rules": 1
+ },
  "ffe8db1b3a": {
-  "ok": "2026-12-30"
+  "asks": {
+   "licence": [
+    {
+     "must": false,
+     "what": "GrowSafe Certification"
+    },
+    {
+     "must": false,
+     "what": "Site Safe Passport"
+    }
+   ],
+   "needs": [
+    {
+     "group": "hands",
+     "must": true,
+     "what": "Previous experience in environmental restoration, landscaping, horticulture, conservation or a similar outdoor role"
+    },
+    {
+     "group": "hands",
+     "must": true,
+     "what": "A strong work ethic and willingness to work outdoors in varying weather conditions"
+    },
+    {
+     "group": "hands",
+     "must": true,
+     "what": "Physical fitness and the ability to undertake manual work"
+    },
+    {
+     "group": "people",
+     "must": true,
+     "what": "A positive attitude with a commitment to teamwork and safety"
+    },
+    {
+     "group": "fix",
+     "must": true,
+     "what": "Good communication and problem-solving skills"
+    },
+    {
+     "group": "hands",
+     "must": false,
+     "what": "Experience with native planting, weed control, or ecological restoration projects"
+    },
+    {
+     "group": "other",
+     "must": false,
+     "what": "Experience operating vegetation management equipment such as brush cutters and sprayers"
+    }
+   ]
+  },
+  "ok": "2026-12-30",
+  "rules": 1
  }
 }
