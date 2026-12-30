@@ -40,7 +40,7 @@
     }
    ]
   },
-  "rules": 1
+  "rules": 2
  },
  "02a247db92": {
   "asks": {
@@ -86,7 +86,7 @@
    ]
   },
   "ok": "2026-12-30",
-  "rules": 1
+  "rules": 2
  },
  "06b675145e": {
   "ok": "2026-12-30"
@@ -138,13 +138,18 @@
     },
     {
      "group": "other",
-     "must": true,
+     "must": false,
+     "what": "Experience using TrapNZ"
+    },
+    {
+     "group": "other",
+     "must": false,
      "what": "Environmental monitoring techniques including soil sampling, ecological surveys, and water sampling"
     }
    ]
   },
   "ok": "2026-12-30",
-  "rules": 1
+  "rules": 2
  },
  "07e6c43132": {},
  "0b3bd0229f": {},
@@ -207,7 +212,7 @@
    ]
   },
   "ok": "2026-12-30",
-  "rules": 1
+  "rules": 2
  },
  "14f633404a": {
   "gone": "2026-12-30",
@@ -291,7 +296,7 @@
     }
    ]
   },
-  "rules": 1
+  "rules": 2
  },
  "200d8189f3": {
   "asks": {
@@ -311,7 +316,7 @@
    ]
   },
   "ok": "2026-12-30",
-  "rules": 1
+  "rules": 2
  },
  "212291a644": {
   "gone": "2026-12-30",
@@ -391,7 +396,7 @@
     }
    ]
   },
-  "rules": 1
+  "rules": 2
  },
  "288d6aef05": {
   "gone": "2026-12-30",
@@ -449,7 +454,7 @@
    ]
   },
   "ok": "2026-12-30",
-  "rules": 1
+  "rules": 2
  },
  "2a68ba3c04": {},
  "2bd005618c": {
@@ -527,7 +532,7 @@
    ]
   },
   "ok": "2026-12-30",
-  "rules": 1
+  "rules": 2
  },
  "410daddf6d": {
   "gone": "2026-12-30",
@@ -549,7 +554,7 @@
     }
    ]
   },
-  "rules": 1
+  "rules": 2
  },
  "4a7458bd2e": {
   "gone": "2026-12-30",
@@ -603,7 +608,7 @@
    ]
   },
   "ok": "2026-12-30",
-  "rules": 1
+  "rules": 2
  },
  "4d604cc504": {
   "ok": "2026-12-30"
@@ -668,7 +673,7 @@
    ]
   },
   "ok": "2026-12-30",
-  "rules": 1
+  "rules": 2
  },
  "55890d2176": {
   "ok": "2026-12-30"
@@ -751,7 +756,7 @@
     }
    ]
   },
-  "rules": 1
+  "rules": 2
  },
  "6898719729": {
   "gone": "2026-12-30",
@@ -811,7 +816,7 @@
    ]
   },
   "ok": "2026-12-30",
-  "rules": 1
+  "rules": 2
  },
  "69ea0a55af": {
   "asks": {
@@ -861,7 +866,7 @@
     }
    ]
   },
-  "rules": 1
+  "rules": 2
  },
  "69fc2b2e6c": {
   "gone": "2026-12-30",
@@ -895,7 +900,7 @@
    ]
   },
   "ok": "2026-12-30",
-  "rules": 1
+  "rules": 2
  },
  "6e80d2a3a5": {
   "gone": "2026-12-30",
@@ -1029,11 +1034,41 @@
      "must": false,
      "quote": "experience using an eDM platform such as Mailchimp, ActiveCampaign or HubSpot and social media management tools such as Meta Business Suite, Hootsuite, Sprout Social or Later",
      "what": "Experience using an eDM platform such as Mailchimp"
+    },
+    {
+     "group": "care",
+     "must": false,
+     "what": "Position details"
+    },
+    {
+     "group": "other",
+     "must": true,
+     "what": "Note: You may be redirected to the employer's careers website"
+    },
+    {
+     "group": "other",
+     "must": true,
+     "what": "&in_orderby=dateinput+desc\">More jobs in Wellington - Wairarapa and Administration"
+    },
+    {
+     "group": "other",
+     "must": true,
+     "what": "&in_orderby=dateinput+desc\">Other public sector jobs in Wellington - Wairarapa"
+    },
+    {
+     "group": "other",
+     "must": true,
+     "what": "&in_orderby=dateinput+desc\">All public sector jobs in Aotearoa New Zealand"
+    },
+    {
+     "group": "code",
+     "must": true,
+     "what": "Sorry your browser does not support JavaScript!"
     }
    ]
   },
   "ok": "2026-12-30",
-  "rules": 1
+  "rules": 2
  },
  "7ad47ddf13": {},
  "7f59b5a735": {
@@ -1048,7 +1083,7 @@
    ]
   },
   "ok": "2026-12-30",
-  "rules": 1
+  "rules": 2
  },
  "80968b328c": {},
  "8455e51bc5": {
@@ -1094,7 +1129,7 @@
     }
    ]
   },
-  "rules": 1
+  "rules": 2
  },
  "8a62910fc2": {
   "gone": "2026-12-30",
@@ -1176,10 +1211,15 @@
      "group": "other",
      "must": false,
      "what": "Experience working around helicopters and operating 4WD vehicles"
+    },
+    {
+     "group": "other",
+     "must": false,
+     "what": "Experience with species monitoring"
     }
    ]
   },
-  "rules": 1
+  "rules": 2
  },
  "9a1daec47b": {
   "gone": "2026-12-30",
@@ -1227,7 +1267,7 @@
     }
    ]
   },
-  "rules": 1
+  "rules": 2
  },
  "a07e4b2cef": {},
  "a19929acfc": {
@@ -1302,7 +1342,7 @@
     }
    ]
   },
-  "rules": 1
+  "rules": 2
  },
  "ae9b88a91f": {},
  "af4d74221f": {
@@ -1414,10 +1454,25 @@
      "group": "other",
      "must": false,
      "what": "\u267b\ufe0fRecycle"
+    },
+    {
+     "group": "other",
+     "must": false,
+     "what": "Job Schedule"
+    },
+    {
+     "group": "other",
+     "must": false,
+     "what": "40 Hrs/Week"
+    },
+    {
+     "group": "other",
+     "must": false,
+     "what": "Let us create the perfect CV for this job!"
     }
    ]
   },
-  "rules": 1
+  "rules": 2
  },
  "afa47bf484": {},
  "afc6cc32c3": {
@@ -1482,7 +1537,7 @@
     }
    ]
   },
-  "rules": 1
+  "rules": 2
  },
  "c4170d2fb6": {
   "gone": "2026-12-30",
@@ -1582,7 +1637,7 @@
     }
    ]
   },
-  "rules": 1
+  "rules": 2
  },
  "da124c32d9": {
   "gone": "2026-12-30",
@@ -1625,7 +1680,7 @@
     }
    ]
   },
-  "rules": 1
+  "rules": 2
  },
  "dd73acee6d": {
   "gone": "2026-12-30",
@@ -1732,7 +1787,7 @@
    ]
   },
   "ok": "2026-12-30",
-  "rules": 1
+  "rules": 2
  },
  "f698a96902": {
   "asks": {
@@ -1798,7 +1853,7 @@
     }
    ]
   },
-  "rules": 1
+  "rules": 2
  },
  "f727ebee18": {
   "ok": "2026-12-30"
@@ -1861,7 +1916,7 @@
    ]
   },
   "ok": "2026-12-30",
-  "rules": 1
+  "rules": 2
  },
  "f869432d10": {
   "asks": {
@@ -1936,7 +1991,7 @@
     }
    ]
   },
-  "rules": 1
+  "rules": 2
  },
  "ffe8db1b3a": {
   "asks": {
@@ -1989,6 +2044,6 @@
    ]
   },
   "ok": "2026-12-30",
-  "rules": 1
+  "rules": 2
  }
 }

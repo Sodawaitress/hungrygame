@@ -61,6 +61,11 @@
    {
     "group": "other",
     "must": true,
+    "what": "Experience shaping an emerging technology category"
+   },
+   {
+    "group": "other",
+    "must": true,
     "what": "Experience marketing technology where privacy, trust and responsible innovation are important"
    }
   ]
@@ -1029,6 +1034,58 @@
     "group": "other",
     "must": true,
     "what": "You do not need everything defined up front"
+   },
+   {
+    "group": "other",
+    "must": true,
+    "quote": "You can navigate fast-changing technology, incomplete information and uncertain customer behaviour while giving the team enough clarity to move quickly.",
+    "what": "You can navigate fast-changing technology"
+   },
+   {
+    "group": "care",
+    "must": true,
+    "what": "Strong at prioritisation and focus"
+   },
+   {
+    "group": "other",
+    "must": true,
+    "what": "You can cut through the excitement surrounding AI, identify the signal and make hard calls about what not to do"
+   },
+   {
+    "group": "people",
+    "must": true,
+    "quote": "You balance foundational work with visible customer value and know when quality needs to take precedence over feature volume.",
+    "what": "You balance foundational work with visible customer value and know when quality needs to take precedence over …"
+   },
+   {
+    "group": "people",
+    "must": true,
+    "what": "A clear and compelling communicator"
+   },
+   {
+    "group": "other",
+    "must": true,
+    "what": "You can make complex technology and trade-offs understandable to a wide range of audiences"
+   },
+   {
+    "group": "people",
+    "must": true,
+    "what": "You communicate honestly about capability and limitations without losing sight of the ambition"
+   },
+   {
+    "group": "people",
+    "must": true,
+    "what": "A collaborative partner"
+   },
+   {
+    "group": "make",
+    "must": true,
+    "what": "You work exceptionally well with engineers, designers, agricultural experts and cross-functional teams"
+   },
+   {
+    "group": "other",
+    "must": true,
+    "what": "You value different perspectives and create space for specialists to shape the product"
    }
   ]
  },
@@ -1238,6 +1295,52 @@
     "group": "people",
     "must": true,
     "what": "Last but definitely not least; Are customer obsessed"
+   },
+   {
+    "group": "hands",
+    "must": true,
+    "quote": "You care deeply about farmers, ranchers and their animals, and you won’t settle for “good enough” when it comes to their experience.",
+    "what": "You care deeply about farmers, ranchers and their animals"
+   },
+   {
+    "group": "lead",
+    "must": false,
+    "what": "Experience leading a regional or global Customer, Support, Success or Operations function"
+   },
+   {
+    "group": "lead",
+    "must": false,
+    "what": "Experience leading an overnight or 24/7 function"
+   },
+   {
+    "group": "other",
+    "must": false,
+    "what": "Experience with hardware products or field-deployed technology"
+   },
+   {
+    "group": "hands",
+    "must": false,
+    "what": "An understanding of the farming or livestock industry"
+   },
+   {
+    "group": "other",
+    "must": false,
+    "what": "Startup or high-growth experience"
+   },
+   {
+    "group": "people",
+    "must": false,
+    "what": "Familiarity with tools like Intercom, Salesforce, or similar"
+   },
+   {
+    "group": "other",
+    "must": false,
+    "what": "Experience with AI support tooling and human-in-the-loop workflows"
+   },
+   {
+    "group": "other",
+    "must": false,
+    "what": "Experience in agtech"
    }
   ]
  },
@@ -4073,6 +4176,11 @@
     "group": "hands",
     "must": true,
     "what": "Above all, we’re looking for someone with rare ownership, drive and presence"
+   },
+   {
+    "group": "make",
+    "must": true,
+    "what": "Someone who wants the responsibility of building a global Launch organisation that helps shape the future of farming"
    }
   ]
  },
@@ -4278,6 +4386,11 @@
     "group": "data",
     "must": true,
     "what": "Strong, hands-on financial modelling, including cash flow"
+   },
+   {
+    "group": "data",
+    "must": true,
+    "what": "Experience owning metrics and data quality"
    },
    {
     "group": "lead",
@@ -5696,13 +5809,18 @@
     "what": "Experience working with launch vehicles or spacecraft including integration, testing, launch"
    },
    {
+    "group": "make",
+    "must": false,
+    "what": "Experience with CAD systems preferably SolidWorks"
+   },
+   {
     "group": "code",
-    "must": true,
+    "must": false,
     "what": "Experience with Java, Python, or other object-oriented programming language"
    },
    {
     "group": "data",
-    "must": true,
+    "must": false,
     "what": "Experience with LabVIEW and PLC development for data acquisition & Realtime control"
    }
   ]
@@ -5803,13 +5921,18 @@
     "what": "An engineering degree in Computer Science"
    },
    {
+    "group": "people",
+    "must": false,
+    "what": "Experience writing safety-critical software"
+   },
+   {
     "group": "other",
-    "must": true,
+    "must": false,
     "what": "Experience with RTOS such as uC/OS or FreeRTOS"
    },
    {
     "group": "code",
-    "must": true,
+    "must": false,
     "what": "Proficiency developing embedded software to interface with serial (UART, SPI, I2C) and networked devices"
    },
    {
@@ -6078,19 +6201,44 @@
     "what": "Embedded communication interfaces (CAN 2.0/FD, SPI, RS-422)"
    },
    {
+    "group": "code",
+    "must": false,
+    "what": "Experience with Rust"
+   },
+   {
+    "group": "other",
+    "must": false,
+    "what": "Experience with Robot Framework"
+   },
+   {
+    "group": "run",
+    "must": false,
+    "what": "Experience with UDP/TCP networking"
+   },
+   {
+    "group": "people",
+    "must": false,
+    "what": "Experience writing and maintaining bootloaders"
+   },
+   {
     "group": "make",
-    "must": true,
+    "must": false,
     "what": "Experience with propulsion systems, especially electric propulsion systems"
    },
    {
     "group": "other",
-    "must": true,
+    "must": false,
     "what": "FPGA experience or familiarity"
    },
    {
     "group": "run",
-    "must": true,
+    "must": false,
     "what": "CI/CD experience using GitLab and TeamCity"
+   },
+   {
+    "group": "run",
+    "must": false,
+    "what": "Experience with Docker/Kubernetes"
    }
   ]
  },
@@ -6497,30 +6645,60 @@
     "what": "Experience with ERP/PLM Systems (Siemens Team Center, Infor LN)"
    },
    {
+    "group": "data",
+    "must": false,
+    "what": "Knowledge of production quality metrics"
+   },
+   {
     "group": "other",
-    "must": true,
+    "must": false,
     "what": "Experience with environmental and production acceptance testing (vibration, shock, thermal, vacuum)"
    },
    {
     "group": "other",
-    "must": true,
+    "must": false,
     "quote": "Understanding of instrumentation, interfaces, and sensors (power supplies, oscilloscopes, serial devices, accelerometers, thermocouples, RTDs, 4-20mA sensors)",
     "what": "Understanding of instrumentation, interfaces, and sensors"
    },
    {
     "group": "other",
-    "must": true,
+    "must": false,
     "what": "EXPECTATIONS"
    },
    {
     "group": "other",
-    "must": true,
+    "must": false,
     "what": "Provide solutions and ideas when faced with engineering challenges"
    },
    {
     "group": "other",
-    "must": true,
+    "must": false,
     "what": "Share knowledge on effectiveness of theories and concepts"
+   },
+   {
+    "group": "other",
+    "must": false,
+    "what": "Navigate and complete daily tasks within technical systems"
+   },
+   {
+    "group": "other",
+    "must": false,
+    "what": "Create and improve technical documentation"
+   },
+   {
+    "group": "people",
+    "must": false,
+    "what": "Communicate effectively with peers and contribute to team objectives"
+   },
+   {
+    "group": "care",
+    "must": false,
+    "what": "Demonstrate professionalism, punctuality, and adherence to company policies"
+   },
+   {
+    "group": "care",
+    "must": false,
+    "what": "Ensure health and safety policies and procedures are followed at all times"
    }
   ]
  },
@@ -6695,30 +6873,60 @@
     "what": "Experience with ERP/PLM Systems (Siemens Team Center, Infor LN)"
    },
    {
+    "group": "data",
+    "must": false,
+    "what": "Knowledge of production quality metrics"
+   },
+   {
     "group": "other",
-    "must": true,
+    "must": false,
     "what": "Experience with environmental and production acceptance testing (vibration, shock, thermal, vacuum)"
    },
    {
     "group": "other",
-    "must": true,
+    "must": false,
     "quote": "Understanding of instrumentation, interfaces, and sensors (power supplies, oscilloscopes, serial devices, accelerometers, thermocouples, RTDs, 4-20mA sensors)",
     "what": "Understanding of instrumentation, interfaces, and sensors"
    },
    {
     "group": "other",
-    "must": true,
+    "must": false,
     "what": "EXPECTATIONS"
    },
    {
     "group": "other",
-    "must": true,
+    "must": false,
     "what": "Provide solutions and ideas when faced with engineering challenges"
    },
    {
     "group": "other",
-    "must": true,
+    "must": false,
     "what": "Share knowledge on effectiveness of theories and concepts"
+   },
+   {
+    "group": "other",
+    "must": false,
+    "what": "Navigate and complete daily tasks within technical systems"
+   },
+   {
+    "group": "other",
+    "must": false,
+    "what": "Create and improve technical documentation"
+   },
+   {
+    "group": "people",
+    "must": false,
+    "what": "Communicate effectively with peers and contribute to team objectives"
+   },
+   {
+    "group": "care",
+    "must": false,
+    "what": "Demonstrate professionalism, punctuality, and adherence to company policies"
+   },
+   {
+    "group": "care",
+    "must": false,
+    "what": "Ensure health and safety policies and procedures are followed at all times"
    }
   ]
  },
@@ -6800,6 +7008,11 @@
     "must": false,
     "quote": "Experience in the aerospace industry and satellite operations, including interface specifications, CONOPS definition, and other design documents",
     "what": "Experience in the aerospace industry and satellite operations"
+   },
+   {
+    "group": "code",
+    "must": false,
+    "what": "Experience creating clean REST APIs"
    }
   ]
  },
@@ -6984,6 +7197,11 @@
     "what": "Previous experience in the assembly of large structures and mechanisms"
    },
    {
+    "group": "make",
+    "must": true,
+    "what": "Experience in machining and fabrication"
+   },
+   {
     "group": "other",
     "must": true,
     "what": "Experience with fluid systems – pneumatic, cryogenic and/or hydraulics"
@@ -7078,21 +7296,6 @@
     "group": "fix",
     "must": true,
     "what": "Excellent problem-solving skills and capable of using your own initiative"
-   },
-   {
-    "group": "other",
-    "must": true,
-    "what": "Experience with basic maintenance and repair of generators and UPS Systems"
-   },
-   {
-    "group": "other",
-    "must": true,
-    "what": "Understanding of fluid systems – e.g. pneumatic, cryogenic, hydraulics"
-   },
-   {
-    "group": "other",
-    "must": true,
-    "what": "Ability to relocate to Mahia, Hawkes Bay is mandatory"
    }
   ]
  },
@@ -7268,8 +7471,13 @@
     "what": "Experience with Python, Shell, Bash, and/or other languages"
    },
    {
+    "group": "other",
+    "must": false,
+    "what": "Experience with Promethius, Grafana, InfluxDB"
+   },
+   {
     "group": "data",
-    "must": true,
+    "must": false,
     "quote": "Advanced problem solving and analytical skills – able to see the big picture, make connections and appropriate decisions.",
     "what": "Advanced problem solving and analytical skills"
    }
@@ -7531,6 +7739,11 @@
     "group": "care",
     "must": true,
     "what": "Demonstrated ability executing to changing deadlines in a high-pressure and fast-paced work environment"
+   },
+   {
+    "group": "lead",
+    "must": true,
+    "what": "Experience in mentoring junior engineers"
    },
    {
     "group": "make",
@@ -8008,6 +8221,11 @@
     "what": "3+ years of experience in purchasing, procurement, or supply chain"
    },
    {
+    "group": "lead",
+    "must": true,
+    "what": "Experience with project management and reporting"
+   },
+   {
     "group": "other",
     "must": true,
     "what": "Working knowledge of end-to-end purchasing processes (requisition to PO to receipt to payment)"
@@ -8048,18 +8266,23 @@
     "what": "Bachelor's degree in supply chain, business, engineering, or a related field, or equivalent experience"
    },
    {
+    "group": "other",
+    "must": false,
+    "what": "Experience with ERP/MRP systems"
+   },
+   {
     "group": "make",
-    "must": true,
+    "must": false,
     "what": "Experience in aerospace, automotive/EV, or other high-technology manufacturing"
    },
    {
     "group": "other",
-    "must": true,
+    "must": false,
     "what": "Experience in a high-growth or start-up environment"
    },
    {
     "group": "make",
-    "must": true,
+    "must": false,
     "what": "Ability to read and interpret engineering drawings"
    }
   ]
@@ -8342,8 +8565,18 @@
     "what": "Experience with optimization for launch-vehicle or spacecraft missions"
    },
    {
+    "group": "code",
+    "must": false,
+    "what": "Experience with Python or MATLAB"
+   },
+   {
     "group": "other",
-    "must": true,
+    "must": false,
+    "what": "Experience with GMAT or STK"
+   },
+   {
+    "group": "other",
+    "must": false,
     "quote": "Experience in development/implementation of a basic 3DOF propagator for LEO, lunar, or interplanetary trajectory from fundamental equations of motion",
     "what": "Experience in development/implementation of a basic 3DOF propagator for LEO"
    }
@@ -8525,30 +8758,60 @@
     "what": "Experience with ERP/PLM Systems (Siemens Team Center, Infor LN)"
    },
    {
+    "group": "data",
+    "must": false,
+    "what": "Knowledge of production quality metrics"
+   },
+   {
     "group": "other",
-    "must": true,
+    "must": false,
     "what": "Experience with environmental and production acceptance testing (vibration, shock, thermal, vacuum)"
    },
    {
     "group": "other",
-    "must": true,
+    "must": false,
     "quote": "Understanding of instrumentation, interfaces, and sensors (power supplies, oscilloscopes, serial devices, accelerometers, thermocouples, RTDs, 4-20mA sensors)",
     "what": "Understanding of instrumentation, interfaces, and sensors"
    },
    {
     "group": "other",
-    "must": true,
+    "must": false,
     "what": "EXPECTATIONS"
    },
    {
     "group": "other",
-    "must": true,
+    "must": false,
     "what": "Provide solutions and ideas when faced with engineering challenges"
    },
    {
     "group": "other",
-    "must": true,
+    "must": false,
     "what": "Share knowledge on effectiveness of theories and concepts"
+   },
+   {
+    "group": "other",
+    "must": false,
+    "what": "Navigate and complete daily tasks within technical systems"
+   },
+   {
+    "group": "other",
+    "must": false,
+    "what": "Create and improve technical documentation"
+   },
+   {
+    "group": "people",
+    "must": false,
+    "what": "Communicate effectively with peers and contribute to team objectives"
+   },
+   {
+    "group": "care",
+    "must": false,
+    "what": "Demonstrate professionalism, punctuality, and adherence to company policies"
+   },
+   {
+    "group": "care",
+    "must": false,
+    "what": "Ensure health and safety policies and procedures are followed at all times"
    }
   ]
  },
@@ -8599,8 +8862,18 @@
     "what": "Experience with defect and damage tolerance assessment of composite structures including the disposition of …"
    },
    {
+    "group": "other",
+    "must": false,
+    "what": "Experience in linear and non-linear buckling"
+   },
+   {
+    "group": "make",
+    "must": false,
+    "what": "Experience in composite joint design"
+   },
+   {
     "group": "data",
-    "must": true,
+    "must": false,
     "quote": "Experience with sensor selection and data post-processing/ interpretation of static & dynamic structural test (load cells, accelerometers, strain gauges, LVDT’s etc.)",
     "what": "Experience with sensor selection and data post-processing/ interpretation of static & dynamic structural test"
    },
@@ -8617,7 +8890,7 @@
    },
    {
     "group": "make",
-    "must": true,
+    "must": false,
     "what": "Hands-on composites manufacturing experience"
    }
   ]
@@ -8726,6 +8999,11 @@
     "group": "other",
     "must": false,
     "what": "No task is beneath you. Roll up your sleeves and do what's needed for mission success"
+   },
+   {
+    "group": "other",
+    "must": false,
+    "what": "A \"How can I help?\" mindset. Approachable, positive, and focused on making others better"
    }
   ]
  },
@@ -8758,13 +9036,18 @@
     "what": "Basic competency in computer and data systems"
    },
    {
+    "group": "lead",
+    "must": false,
+    "what": "Experience leading small teams"
+   },
+   {
     "group": "own",
-    "must": true,
+    "must": false,
     "what": "Knowledge of high-pressure gas systems and fluid dynamics"
    },
    {
     "group": "hands",
-    "must": true,
+    "must": false,
     "what": "Experience working within oxygen service cleanliness standards"
    }
   ]
@@ -9351,6 +9634,11 @@
     "must": false,
     "quote": "Experience using NX CAD and Teamcenter packages (or comparable industry standard packages) with emphasis on model interrogation and defeaturing for subsequent analysis",
     "what": "Experience using NX CAD and Teamcenter packages"
+   },
+   {
+    "group": "lead",
+    "must": false,
+    "what": "Experience in mentoring junior engineers"
    }
   ]
  },
@@ -9376,37 +9664,32 @@
    },
    {
     "group": "run",
-    "must": true,
-    "what": "Familiarity with CI/CD and containerization"
-   },
-   {
-    "group": "other",
-    "must": true,
-    "what": "Familiarity with issue tracking tools like Jira or Redmine"
-   },
-   {
-    "group": "people",
-    "must": true,
-    "what": "A team-player mindset with a positive attitude"
+    "must": false,
+    "what": "Experience with Kubernetes"
    },
    {
     "group": "data",
-    "must": true,
+    "must": false,
+    "what": "Experience in data visualization"
+   },
+   {
+    "group": "data",
+    "must": false,
     "what": "Knowledge of data science and numerical analysis techniques"
    },
    {
     "group": "other",
-    "must": true,
+    "must": false,
     "what": "Familiarity with agile development practices"
    },
    {
     "group": "data",
-    "must": true,
+    "must": false,
     "what": "Database knowledge"
    },
    {
     "group": "other",
-    "must": true,
+    "must": false,
     "what": "Experience with web application and user interface development"
    },
    {
@@ -9436,14 +9719,39 @@
     "what": "A Bachelor's degree in Electronics or Mechatronics Engineering"
    },
    {
+    "group": "code",
+    "must": false,
+    "what": "Knowledge of Python and C++"
+   },
+   {
+    "group": "code",
+    "must": false,
+    "what": "Knowledge of embedded systems"
+   },
+   {
+    "group": "run",
+    "must": false,
+    "what": "Knowledge of Linux"
+   },
+   {
+    "group": "run",
+    "must": false,
+    "what": "Knowledge of networking"
+   },
+   {
     "group": "other",
-    "must": true,
+    "must": false,
     "what": "Previous HIL/PIL experience"
    },
    {
     "group": "other",
-    "must": true,
+    "must": false,
     "what": "Experience working in a continuous integration environment"
+   },
+   {
+    "group": "code",
+    "must": false,
+    "what": "Experience with Git version control"
    },
    {
     "group": "other",
@@ -9639,6 +9947,11 @@
     "what": "Experience designing and building electronics test systems and test racks"
    },
    {
+    "group": "people",
+    "must": true,
+    "what": "Experience writing rigorous test procedures"
+   },
+   {
     "group": "other",
     "must": true,
     "what": "Meticulous approach to configuration management and documentation"
@@ -9740,13 +10053,18 @@
     "what": "Familiarity with tools such as JIRA, Teamcenter and ERP/MRP systems"
    },
    {
+    "group": "data",
+    "must": false,
+    "what": "Knowledge of production quality metrics"
+   },
+   {
     "group": "make",
-    "must": true,
+    "must": false,
     "what": "Hands-on experience with composite assemblies"
    },
    {
     "group": "hands",
-    "must": true,
+    "must": false,
     "what": "A track record of automating or streamlining manual processes"
    }
   ]
@@ -9984,8 +10302,13 @@
     "what": "A good level of eyesight and the ability to inspect assemblies to a high-quality standard"
    },
    {
+    "group": "other",
+    "must": false,
+    "what": "Experience in new product introduction (NPI)"
+   },
+   {
     "group": "make",
-    "must": true,
+    "must": false,
     "what": "Experience with soldering of PCB’s/PCBA’s"
    }
   ]
@@ -10113,24 +10436,29 @@
     "what": "A genuine passion for engineering, a curious mindset and a willingness to learn"
    },
    {
+    "group": "make",
+    "must": false,
+    "what": "Experience with electric propulsion systems"
+   },
+   {
     "group": "data",
-    "must": true,
+    "must": false,
     "quote": "Propulsion system modelling, static and transient analysis, and model validation against test data, using tools such as Amesim, EcosimPro, Simulink or Simscape",
     "what": "Propulsion system modelling, static and transient analysis"
    },
    {
     "group": "other",
-    "must": true,
+    "must": false,
     "what": "Experience breaking high-level technical goals into steps, scheduling them and managing delivery against the plan"
    },
    {
     "group": "other",
-    "must": true,
+    "must": false,
     "what": "Experience with Jama for requirements and verification"
    },
    {
     "group": "code",
-    "must": true,
+    "must": false,
     "what": "Python skills for data manipulation and post-processing"
    },
    {
@@ -10145,12 +10473,17 @@
    },
    {
     "group": "data",
-    "must": true,
+    "must": false,
     "what": "Experience with National Instruments data acquisition systems"
    },
    {
+    "group": "fix",
+    "must": false,
+    "what": "Experience testing and troubleshooting flight hardware"
+   },
+   {
     "group": "paper",
-    "must": true,
+    "must": false,
     "what": "A Masters or PhD"
    }
   ]
@@ -10489,6 +10822,11 @@
     "what": "Proficiency in Python for test and simulation support"
    },
    {
+    "group": "other",
+    "must": true,
+    "what": "Experience with deployment and CI tooling"
+   },
+   {
     "group": "code",
     "must": true,
     "what": "Proficiency in Git and working with issue trackers"
@@ -10532,28 +10870,33 @@
     "what": "Experience with requirements-driven software design and requirements traceability"
    },
    {
+    "group": "run",
+    "must": false,
+    "what": "Experience with Linux development environments"
+   },
+   {
     "group": "other",
-    "must": true,
+    "must": false,
     "what": "Experience with build tools such as CMake or Bazel"
    },
    {
     "group": "other",
-    "must": true,
+    "must": false,
     "what": "Familiarity with hardware-in-the-loop testing and working hands-on with flight hardware"
    },
    {
     "group": "paper",
-    "must": true,
+    "must": false,
     "what": "Exposure to liaising with regulators, certification bodies, or independent verification and validation organisations"
    },
    {
     "group": "make",
-    "must": true,
+    "must": false,
     "what": "Knowledge of spacecraft, launch vehicles, or similarly complex autonomous systems"
    },
    {
     "group": "data",
-    "must": true,
+    "must": false,
     "what": "Experience with test procedure or data review, quality reporting, and working in Jira"
    },
    {
@@ -10696,33 +11039,18 @@
    },
    {
     "group": "run",
-    "must": true,
-    "what": "Experience using Linux as a development environment"
-   },
-   {
-    "group": "code",
-    "must": true,
-    "what": "TypeScript/JavaScript development experience"
-   },
-   {
-    "group": "code",
-    "must": true,
-    "what": "Experience with Angular or another front-end framework (e.g., React, Vue)"
-   },
-   {
-    "group": "code",
-    "must": true,
-    "what": "Experience with Git for version control and collaboration"
-   },
-   {
-    "group": "people",
-    "must": true,
-    "what": "A team-player mindset with a positive attitude"
+    "must": false,
+    "what": "Experience with Docker or Kubernetes"
    },
    {
     "group": "run",
-    "must": true,
+    "must": false,
     "what": "Experience with network programming (e.g., sockets, WebSockets)"
+   },
+   {
+    "group": "other",
+    "must": false,
+    "what": "Experience with Elasticsearch"
    },
    {
     "group": "other",
@@ -10867,38 +11195,43 @@
     "what": "Previous experience in a supplier quality role"
    },
    {
+    "group": "lead",
+    "must": false,
+    "what": "Experience leading and managing projects"
+   },
+   {
     "group": "make",
-    "must": true,
+    "must": false,
     "what": "Experience working within a regulated industry Aerospace, Medical, Automotive etc"
    },
    {
     "group": "care",
-    "must": true,
+    "must": false,
     "what": "Exposure to regulatory standards such as AS9100, ISO13485, IATF 16949 or similar"
    },
    {
     "group": "make",
-    "must": true,
+    "must": false,
     "what": "Experience with a wide range of specialised technical manufacturing processes"
    },
    {
     "group": "other",
-    "must": true,
+    "must": false,
     "what": "Lean/six sigma experience"
    },
    {
     "group": "other",
-    "must": true,
+    "must": false,
     "what": "NPI/APQP/PPAP experience"
    },
    {
     "group": "data",
-    "must": true,
+    "must": false,
     "what": "Understanding of Measurement Systems Analysis (MSA), Gauge R&R"
    },
    {
     "group": "data",
-    "must": true,
+    "must": false,
     "what": "Developing KPI’s for performance reporting"
    }
   ]
@@ -11301,6 +11634,31 @@
     "group": "make",
     "must": true,
     "what": "Composite structures"
+   },
+   {
+    "group": "make",
+    "must": true,
+    "what": "Metallic structures"
+   },
+   {
+    "group": "other",
+    "must": true,
+    "what": "Materials characterization and testing"
+   },
+   {
+    "group": "data",
+    "must": true,
+    "what": "Transient thermal response modelling"
+   },
+   {
+    "group": "make",
+    "must": true,
+    "what": "Hands-on experience with TPS material, technologies, and manufacturing"
+   },
+   {
+    "group": "make",
+    "must": true,
+    "what": "Spacecraft or launch vehicles"
    }
   ]
  },
@@ -11352,17 +11710,22 @@
    },
    {
     "group": "make",
-    "must": true,
+    "must": false,
+    "what": "Experience designing mechanical moving assemblies"
+   },
+   {
+    "group": "make",
+    "must": false,
     "what": "Familiarity with composite structures"
    },
    {
     "group": "make",
-    "must": true,
+    "must": false,
     "what": "Exposure to pressurised mechanical systems and fluidics"
    },
    {
     "group": "people",
-    "must": true,
+    "must": false,
     "what": "Exposure to cryogenic systems, including oxygen service"
    }
   ]
@@ -11553,17 +11916,22 @@
    },
    {
     "group": "other",
-    "must": true,
+    "must": false,
+    "what": "Experience in SaaS/Mar-Tech"
+   },
+   {
+    "group": "other",
+    "must": false,
     "what": "Exposure to renewal or expansion conversations"
    },
    {
     "group": "other",
-    "must": true,
+    "must": false,
     "what": "Experience across multiple markets or regions"
    },
    {
     "group": "other",
-    "must": true,
+    "must": false,
     "what": "Not sure you tick every box? Tell us anyway"
    }
   ]
@@ -13122,6 +13490,11 @@
    {
     "group": "lead",
     "must": true,
+    "what": "Experience managing, mentoring and developing writers"
+   },
+   {
+    "group": "lead",
+    "must": true,
     "quote": "Strong organisational and project management skills, with the ability to work under pressure and run multiple brands, markets and projects simultaneously",
     "what": "Strong organisational and project management skills"
    },
@@ -13535,6 +13908,11 @@
     "group": "code",
     "must": true,
     "what": "Comfortable using AI coding tools such as Cursor, GitHub Copilot, or Claude Code"
+   },
+   {
+    "group": "other",
+    "must": true,
+    "what": "Experience building AI workflows"
    },
    {
     "group": "other",
