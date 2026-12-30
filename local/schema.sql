@@ -73,6 +73,7 @@ CREATE TABLE IF NOT EXISTS tracked_job (
   saved    date NOT NULL,
   since    date NOT NULL
 );
+ALTER TABLE tracked_job ADD COLUMN IF NOT EXISTS super boolean NOT NULL DEFAULT false;         -- a super like
 ALTER TABLE tracked_job ADD COLUMN IF NOT EXISTS then_job text NOT NULL DEFAULT '';   -- where to go next if nobody answers
 CREATE TABLE IF NOT EXISTS week_plan (
   week   date PRIMARY KEY CHECK (extract(isodow FROM week) = 1),       -- always a Monday

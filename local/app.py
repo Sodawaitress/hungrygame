@@ -59,7 +59,7 @@ def read():
         for j, p in g("SELECT job_id, plate FROM my_plate ORDER BY job_id, plate"): eat.setdefault(j, []).append(p)
         for p, n in g("SELECT project, step FROM project_step ORDER BY project, step"): built.setdefault(p, []).append(n)
         s = dict(have=[x for x, in g("SELECT skill FROM have_skill ORDER BY at, skill")], heart=[c for c, v in ch if v == "like"], **{"pass": [c for c, v in ch if v == "pass"]}, why=why, eat=eat, built=built,
-                 track={j: dict(t=t, co=co, url=u, stage=st, at=a.isoformat(), since=si.isoformat(), then=th) for j, t, co, u, st, a, si, th in g("SELECT job_id, title, company, url, stage, saved, since, then_job FROM tracked_job ORDER BY saved, job_id")})
+                 track={j: dict(t=t, co=co, url=u, stage=st, at=a.isoformat(), since=si.isoformat(), then=th, **({"super": True} if su else {})) for j, t, co, u, st, a, si, th, su in g("SELECT job_id, title, company, url, stage, saved, since, then_job, super FROM tracked_job ORDER BY saved, job_id")})
         s["plan"] = {w.isoformat(): dict(days=ds, place=pl, jobs=js) for w, ds, pl, js in g("SELECT week, days, place, array(SELECT job_id FROM week_job j WHERE j.week = p.week ORDER BY job_id) FROM week_plan p ORDER BY week")}
         J = lambda t: g(f"SELECT {t}"); raw, ans = {}, {}
         for i, q_, a in J("experience_id, question, answer FROM experience_answer ORDER BY experience_id, step"): raw.setdefault(i, []).append(dict(q=q_, a=a))
@@ -86,8 +86,8 @@ def write(s):
         q.executemany("INSERT INTO choice_reason (company_id, reason) VALUES (%s, %s) ON CONFLICT DO NOTHING", why)
         q.execute("DELETE FROM have_skill WHERE skill <> ALL(%s)", (s["have"],)); q.executemany("INSERT INTO have_skill (skill) VALUES (%s) ON CONFLICT DO NOTHING", [(x,) for x in s["have"]])
         q.execute("DELETE FROM tracked_job WHERE job_id <> ALL(%s)", (list(s["track"]),))
-        q.executemany("""INSERT INTO tracked_job (job_id, title, company, url, stage, saved, since, then_job) VALUES (%s, %s, %s, %s, %s, %s, %s, %s)
-            ON CONFLICT (job_id) DO UPDATE SET stage = excluded.stage, since = excluded.since, then_job = excluded.then_job""", [(j, t["t"], t["co"], t["url"], t["stage"], day(t["at"]), day(t["since"]), t.get("then") or "") for j, t in s["track"].items()])
+        q.executemany("""INSERT INTO tracked_job (job_id, title, company, url, stage, saved, since, then_job, super) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s)
+            ON CONFLICT (job_id) DO UPDATE SET stage = excluded.stage, since = excluded.since, then_job = excluded.then_job, super = excluded.super""", [(j, t["t"], t["co"], t["url"], t["stage"], day(t["at"]), day(t["since"]), t.get("then") or "", bool(t.get("super"))) for j, t in s["track"].items()])
         if "plan" in s:                                                   # a page from before the weekly plan sends none; keep what is here
             q.execute("DELETE FROM week_plan"); q.executemany("INSERT INTO week_plan VALUES (%s, %s, %s)", [(day(w), p["days"], p["place"]) for w, p in s["plan"].items()])
             q.executemany("INSERT INTO week_job VALUES (%s, %s) ON CONFLICT DO NOTHING", [(day(w), j) for w, p in s["plan"].items() for j in p["jobs"]])
