@@ -1,4 +1,4 @@
-# Hungry Game · Epics 和 User Stories
+# Hunger Game · Epics 和 User Stories
 
 记录于 2026-12-30。✅ 已上线 · 🔨 做了一部分 · ⬜ 还没做 · 💤 先放着
 

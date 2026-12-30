@@ -1,6 +1,6 @@
 openapi: 3.1.0
 info:
-  title: Hungry Game AI tasks
+  title: Hunger Game AI tasks
   version: 1.0.0
   description: >
     One door for every AI job. The page asks for a task by name and never knows which model did it.

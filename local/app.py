@@ -1,4 +1,4 @@
-"""Hungry Game on your own computer. The same page, but your likes, reasons and saved jobs go into PostgreSQL.
+"""Hunger Game on your own computer. The same page, but your likes, reasons and saved jobs go into PostgreSQL.
   python local/app.py            open http://localhost:8090   (today's page from the internet, or the last one kept)
   python local/app.py --site     use site/index.html built here instead
 Only this computer can reach it."""
