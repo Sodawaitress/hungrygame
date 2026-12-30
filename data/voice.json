@@ -16,5 +16,17 @@
   "line": "Imagine watching 500 cattle stand up and walk calmly towards their next break?",
   "rules": "3",
   "url": "https://jobs.ashbyhq.com/halter/d11fad0e-ec21-4896-8dde-36a2e14e5cd0"
+ },
+ "rocketlab": {
+  "none": "67c3594b279d",
+  "rules": "3"
+ },
+ "xero": {
+  "none": "0207c083f987",
+  "rules": "3"
+ },
+ "zuru": {
+  "none": "229e9e9135ce",
+  "rules": "3"
  }
 }
