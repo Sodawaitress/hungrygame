@@ -17,3 +17,4 @@ jobs:
       - run: npx --yes prettier@3.10.3 --check web
       - run: python tests/tidy.py
       - run: python tests/drill.py
+      - run: python tests/test_shelf.py

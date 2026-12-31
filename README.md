@@ -25,10 +25,10 @@
 
 - `company_feeds.py` 抓公司公开的岗位。抓不到就留着上一份好的并标明；数量突然塌掉，先等第二天确认；关掉的当天撤下。
 - `industry_numbers.py` 抓 Stats NZ 的行业岗位数。
-- `scouted_links.py` 每天复查侦察来的链接还在不在，连续两天说关了才算关。不碰 SEEK 和 LinkedIn，页面上写明哪天看到的，21 天后撤下。
+- `scouted_links.py` 每天复查侦察来的链接还在不在，连续两天说关了才算关。顺便读页面上写的截止日（`reading/closing_day.py`），过了就下架，延期了就放回来。不碰 SEEK 和 LinkedIn，页面上写明哪天看到的，21 天后撤下。
 - `casual_work.py` Chips：摘果、包装、餐饮、酒店、建筑。读 PickNZ、seasonaljobs 的网站地图和 Accor 的公开接口，只读新的页面。
 - `unusual_work.py` Champignon：艺术驻地、委托创作、护林小屋志愿者。每天读 patronage.nz 的公开接口，手写的几条每天去官网看是否还开着。
-- `job_moves.py` 岗位的进出账本。`data/moves.jsonl` 只加不改，重放一遍必须正好等于现在开着的岗位，对不上当天就报错。
+- `job_moves.py` 岗位的进出账本。`data/moves.jsonl` 只加不改，重放一遍必须正好等于现在开着的岗位，对不上当天就报错。每次离开都写明原因。
 - 根目录的 `scout_export.py` 在私人仓库那边跑，从每日求职侦察里只取岗位、公司、城市、链接、截止日，写成 `data/scout.json`。
 
 ### 读懂 `hunger/reading/`

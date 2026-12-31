@@ -10,6 +10,7 @@ import requests
 
 from hunger.paths import DATA, read_json, today
 from hunger.reading.ad_facts import plain_text
+from hunger.reading.closing_day import closing_days
 from hunger.reading.demands import RULES_VERSION, read_demands
 from hunger.reading.employer import employer_sentence
 from hunger.sources.casual_work import job_posting
@@ -52,12 +53,21 @@ def demands_on_page(page_html):
     return None if "cookie" in json.dumps(found).lower() else found
 
 
-demands_read, employer_says, page_texts = {}, {}, {}
+demands_read, employer_says, page_texts, closing = {}, {}, {}, {}
 
 
 def main_text(page_html):
     body = plain_text((job_posting(page_html) or {}).get("description"))
     return body if len(body) > 200 else text_around_job(page_html)
+
+
+def days_it_closes(page_html, is_employers_site):
+    """the days in the page's own words; the employer's data for search engines when the words give none"""
+    days = closing_days(plain_text(re.sub(r"<(script|style).*?</\1>", " ", page_html, flags=re.S)))
+    until = str((job_posting(page_html) or {}).get("validThrough") or "")[:10]
+    if not days and is_employers_site and re.fullmatch(r"20\d\d-\d\d-\d\d", until):
+        return [until]
+    return days
 
 
 def visit(ad):
@@ -80,11 +90,13 @@ def visit(ad):
         word in page_words.lower()
         for word in re.findall(r"[a-zāēīōū]{4,}", ad["title"].lower())[:3]
     )
-    if SAYS_CLOSED.search(page_words):
+    first_word = re.escape(ad["title"].split()[0])
+    if SAYS_CLOSED.search(page_words) or re.search(rf"\bCLOSED\W{{1,5}}{first_word}", page_words):
         return "gone" if names_the_job or len(page_words) < 6000 else "?"
     if names_the_job:
-        demands_read[ad["url"]] = demands_on_page(reply.text)
         is_employers_site = not REPOSTING_SITES.search(ad["url"])
+        closing[ad["url"]] = days_it_closes(reply.text, is_employers_site)
+        demands_read[ad["url"]] = demands_on_page(reply.text)
         body = main_text(reply.text)
         employer_says[ad["url"]] = employer_sentence(body, ad["employer"], is_employers_site)
         if is_employers_site:
@@ -137,6 +149,8 @@ def new_entry(old, status, url, day):
         else:
             entry["miss"] = entry.get("miss", day)
     # no answer proves nothing: an earlier "looks closed" stays until the ad is really seen again
+    if closing.get(url) or old.get("closes"):
+        entry["closes"] = closing.get(url) or old["closes"]
     sentence = (employer_says.get(url) if status != "gone" else "") or old.get("us")
     if sentence:
         entry["us"] = sentence

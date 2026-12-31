@@ -3,7 +3,6 @@
 Employers come in two kinds: a few whose whole job feed is read (feed_employers), and everyone else,
 gathered from single ads (scouted, casual and unusual work)."""
 
-import datetime as dt
 import hashlib
 import json
 import re
@@ -18,7 +17,7 @@ from hunger.reading.ad_facts import SKILLS, read_facts
 from hunger.reading.demands import read_demands, with_ids
 from hunger.reading.employer import employer_sentence
 from hunger.sources.casual_work import open_now
-from hunger.sources.job_moves import read_moves, replay
+from hunger.sources.job_moves import closing_day, off_the_shelf, read_moves, replay
 from hunger.sources.scouted_links import NEVER_VISIT, REPOSTING_SITES
 from hunger.writing.job_lines import ad_signature
 
@@ -28,7 +27,6 @@ HOSTED = re.compile(
 )
 TOWNS = ("Auckland", "Wellington", "Christchurch")
 PLATES = ("chips", "chicken", "cake", "champignon")
-DAYS_UNSEEN = 21  # an ad nobody has seen for this long is taken off
 
 # the picture for an employer: the first line of work its job titles or name mention
 SCENES = [
@@ -239,16 +237,13 @@ def scouted_jobs(day, known, links, closed):
     for key, ad in read_json(DATA / "scout.json").items():
         employer = SAME_EMPLOYER.get(ad["employer"], ad["employer"])
         link, job_id = links.get(key, {}), "s:" + key
-        if link.get("gone"):
-            closed[job_id] = link["gone"]
+        closes = closing_day(ad, link, day)
+        if off_the_shelf(ad, link, day):
+            if link.get("gone") or closes:
+                closed[job_id] = link.get("gone") or closes
             continue
         last = max(ad["seen"], link.get("ok", ""))
-        if (
-            link.get("miss")
-            or (ad["closes"] and ad["closes"] < day)
-            or any(employer.lower().startswith(name) for name in known)
-            or (not ad["closes"] and days_between(last, day) > DAYS_UNSEEN)
-        ):
+        if link.get("miss") or any(employer.lower().startswith(name) for name in known):
             continue
         pay = re.search(r"\s*\(([^()]*\$[^()]*)\)", ad["title"])
         elsewhere = any(rx.search(ad["url"]) for rx in (NEVER_VISIT, REPOSTING_SITES, HOSTED))
@@ -260,8 +255,8 @@ def scouted_jobs(day, known, links, closed):
                 posted="",
                 seen=ad["first"],
                 pay=pay and pay[1],
-                deadline=ad["closes"],
-                closes=ad["closes"],
+                deadline=closes,
+                closes=closes,
                 flags=[],
                 level=read_facts(ad["title"], "")["level"],
                 eye="" if link.get("ok") else ad["seen"],
@@ -320,10 +315,6 @@ def unusual_jobs(day):
                 **by_hand,
             ),
         )
-
-
-def days_between(earlier, later):
-    return (dt.date.fromisoformat(later) - dt.date.fromisoformat(earlier)).days
 
 
 def single_employer(name, jobs, links):

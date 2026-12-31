@@ -40,6 +40,9 @@
     }
    ]
   },
+  "closes": [
+   "2027-01-15"
+  ],
   "rules": 3,
   "us": "At PwC, our purpose is clear: to build trust in society and solve important problems."
  },
@@ -151,11 +154,18 @@
     }
    ]
   },
+  "closes": [
+   "2027-01-15"
+  ],
   "ok": "2026-12-31",
   "rules": 3,
   "us": "OceanaGold is a global intermediate gold and copper producer with more than 35 years of exploration, development and operating experience."
  },
- "07e6c43132": {},
+ "07e6c43132": {
+  "closes": [
+   "2025-09-03"
+  ]
+ },
  "0b3bd0229f": {
   "us": "WORD Christchurch boldly delivers a high-quality annual festival and year-round events, bringing people together in \u014ctautahi Christchurch."
  },
@@ -233,12 +243,19 @@
   "gone": "2026-12-30",
   "miss": "2026-12-29"
  },
- "1a04fc90c8": {},
+ "1a04fc90c8": {
+  "closes": [
+   "2026-08-28"
+  ]
+ },
  "1b22a9abae": {
   "gone": "2026-12-30",
   "miss": "2026-12-29"
  },
  "1bdad70240": {
+  "closes": [
+   "2027-01-13"
+  ],
   "ok": "2026-12-31",
   "us": "Auckland Council is the largest local government council across Oceania, serving over 1.7 million people and contributing towards making T\u0101maki Makaurau a world-class city."
  },
@@ -247,6 +264,7 @@
   "miss": "2026-12-29"
  },
  "1d7af1f3ec": {
+  "gone": "2026-12-31",
   "miss": "2026-12-29"
  },
  "1d8e0cbe78": {
@@ -303,6 +321,9 @@
     }
    ]
   },
+  "closes": [
+   "2026-06-02"
+  ],
   "rules": 3
  },
  "200d8189f3": {
@@ -322,6 +343,10 @@
     }
    ]
   },
+  "closes": [
+   "2027-01-11",
+   "2027-01-15"
+  ],
   "ok": "2026-12-31",
   "rules": 3
  },
@@ -339,6 +364,9 @@
   "miss": "2026-12-29"
  },
  "2280e25a44": {
+  "closes": [
+   "2027-01-09"
+  ],
   "ok": "2026-12-31",
   "us": "We are proud to be recognised for our commitment to diversity, equity and inclusion."
  },
@@ -465,7 +493,11 @@
   "ok": "2026-12-31",
   "rules": 3
  },
- "2a68ba3c04": {},
+ "2a68ba3c04": {
+  "closes": [
+   "2026-10-11"
+  ]
+ },
  "2bd005618c": {
   "ok": "2026-12-31"
  },
@@ -540,6 +572,10 @@
     }
    ]
   },
+  "closes": [
+   "2027-01-01",
+   "2027-01-04"
+  ],
   "ok": "2026-12-31",
   "rules": 3
  },
@@ -617,11 +653,17 @@
     }
    ]
   },
+  "closes": [
+   "2026-09-15"
+  ],
   "ok": "2026-12-31",
   "rules": 3,
   "us": "Our vision is a healthy environment and a resilient and prosperous community."
  },
  "4d604cc504": {
+  "closes": [
+   "2027-01-17"
+  ],
   "ok": "2026-12-31"
  },
  "4e60c3ba2f": {
@@ -687,6 +729,9 @@
   "rules": 3
  },
  "55890d2176": {
+  "closes": [
+   "2027-01-17"
+  ],
   "ok": "2026-12-31",
   "us": "Auckland Council is the largest local government council across Oceania, serving more than 1.7 million people and contributing towards making T\u0101maki Makaurau a world-class city."
  },
@@ -717,7 +762,11 @@
  "63511a9484": {
   "us": "Auckland Theatre Company (ATC) has been creating theatre in Auckland since 1993, with a purpose of powerful storytelling that connects communities and enriches lives."
  },
- "65761b314a": {},
+ "65761b314a": {
+  "closes": [
+   "2026-03-12"
+  ]
+ },
  "6583ce0db9": {},
  "68868cc41f": {
   "asks": {
@@ -770,6 +819,7 @@
     }
    ]
   },
+  "miss": "2026-12-31",
   "rules": 3
  },
  "6898719729": {
@@ -829,6 +879,9 @@
     }
    ]
   },
+  "closes": [
+   "2026-04-15"
+  ],
   "ok": "2026-12-31",
   "rules": 3,
   "us": "Tair\u0101whiti Museum is a much-loved community organisation, committed to sharing the art, culture and history of Tair\u0101whiti through exhibitions, collections, events and educational programmes."
@@ -914,6 +967,10 @@
     }
    ]
   },
+  "closes": [
+   "2026-08-16",
+   "2027-01-04"
+  ],
   "ok": "2026-12-31",
   "rules": 3
  },
@@ -1082,6 +1139,9 @@
     }
    ]
   },
+  "closes": [
+   "2027-01-11"
+  ],
   "ok": "2026-12-31",
   "rules": 3,
   "us": "Te Papa is Aotearoa New Zealand's national museum and a proud symbol of our shared identity, history and aspirations."
@@ -1098,6 +1158,9 @@
     }
    ]
   },
+  "closes": [
+   "2027-01-05"
+  ],
   "ok": "2026-12-31",
   "rules": 3
  },
@@ -1146,6 +1209,9 @@
     }
    ]
   },
+  "closes": [
+   "2026-12-31"
+  ],
   "rules": 3,
   "us": "Creative Matters is an award-winning Auckland-based arts education business delivering children's visual art workshops across schools and holiday venues."
  },
@@ -1187,6 +1253,9 @@
   "miss": "2026-12-30"
  },
  "994349bd11": {
+  "closes": [
+   "2024-06-10"
+  ],
   "ok": "2026-12-31",
   "us": "Our mission is to work for a thriving Taranaki by promoting the sustainable use, development and protection of our natural and physical resources, and advocating for the region\u2019s best interests."
  },
@@ -1239,6 +1308,9 @@
     }
    ]
   },
+  "closes": [
+   "2026-12-03"
+  ],
   "rules": 3
  },
  "9a1daec47b": {
@@ -1497,12 +1569,20 @@
   "rules": 3,
   "us": "RealNZ is dedicated to delivering innovative technology solutions that drive both business success and ensure our guest experiences are extraordinary."
  },
- "afa47bf484": {},
+ "afa47bf484": {
+  "closes": [
+   "2026-07-19"
+  ]
+ },
  "afc6cc32c3": {
   "gone": "2026-12-31",
   "miss": "2026-12-30"
  },
- "b1c847d682": {},
+ "b1c847d682": {
+  "closes": [
+   "2026-08-16"
+  ]
+ },
  "bf22be2b15": {
   "asks": {
    "licence": [],
@@ -1561,6 +1641,9 @@
     }
    ]
   },
+  "closes": [
+   "2026-07-19"
+  ],
   "rules": 3,
   "us": "Te Papa is Aotearoa New Zealand's national museum and a world-leading, bicultural, cross-disciplinary institution."
  },
@@ -1573,7 +1656,11 @@
   "us": "Amnesty International is a global movement of 10 million people that mobilises the humanity in everyone and campaigns for change so we can all enjoy our human rights."
  },
  "c8c9d9478f": {},
- "caa395c6ba": {},
+ "caa395c6ba": {
+  "closes": [
+   "2026-04-24"
+  ]
+ },
  "cb82c96b1e": {
   "gone": "2026-12-30",
   "miss": "2026-12-29"
@@ -1707,6 +1794,9 @@
     }
    ]
   },
+  "closes": [
+   "2025-08-24"
+  ],
   "rules": 3
  },
  "dd73acee6d": {
@@ -1726,6 +1816,9 @@
   "miss": "2026-12-29"
  },
  "e265b43e45": {
+  "closes": [
+   "2027-01-15"
+  ],
   "ok": "2026-12-31"
  },
  "e7f208a8b4": {},
@@ -1738,7 +1831,11 @@
   "miss": "2026-12-29"
  },
  "ed5a5a5047": {},
- "ee9b1a7258": {},
+ "ee9b1a7258": {
+  "closes": [
+   "2026-08-28"
+  ]
+ },
  "f542ef32f7": {
   "asks": {
    "licence": [],
@@ -1881,9 +1978,16 @@
     }
    ]
   },
+  "closes": [
+   "2025-10-13",
+   "2025-10-14"
+  ],
   "rules": 3
  },
  "f727ebee18": {
+  "closes": [
+   "2027-01-15"
+  ],
   "ok": "2026-12-31",
   "us": "T\u0101taki Auckland Unlimited is the cultural, events and destination agency of T\u0101maki Makaurau Auckland."
  },
@@ -1944,6 +2048,9 @@
     }
    ]
   },
+  "closes": [
+   "2027-01-13"
+  ],
   "ok": "2026-12-31",
   "rules": 3
  },
@@ -1964,6 +2071,9 @@
     }
    ]
   },
+  "closes": [
+   "2027-01-11"
+  ],
   "ok": "2026-12-31",
   "rules": 3
  },
@@ -2040,6 +2150,9 @@
     }
    ]
   },
+  "closes": [
+   "2026-10-23"
+  ],
   "rules": 3,
   "us": "Te Whare Taonga o Waikato Museum & Gallery is dedicated to preserving the rich heritage of our region."
  },
