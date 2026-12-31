@@ -88,7 +88,7 @@
   "rules": "3"
  },
  "auror": {
-  "none": "d3b1e77b5541",
+  "none": "cce0063482ae",
   "rules": "3"
  },
  "cin7": {
@@ -102,7 +102,7 @@
   "url": "https://jobs.ashbyhq.com/halter/d11fad0e-ec21-4896-8dde-36a2e14e5cd0"
  },
  "pushpay": {
-  "none": "5734ffd7f04a",
+  "none": "4051511d1986",
   "rules": "3"
  },
  "rocketlab": {
@@ -110,12 +110,14 @@
   "rules": "3"
  },
  "tracksuit": {
-  "none": "c233de70a084",
+  "none": "09b7e0708898",
   "rules": "3"
  },
  "xero": {
-  "none": "0207c083f987",
-  "rules": "3"
+  "by": "openai/gpt-oss-120b",
+  "line": "Agentic chasing: Payment and document chasing are live.",
+  "rules": "3",
+  "url": "https://jobs.ashbyhq.com/xero/1772421e-60ff-4cee-a47c-009b9540fb12"
  },
  "zuru": {
   "none": "229e9e9135ce",

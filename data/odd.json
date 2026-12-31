@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31",
+ "checked": "2027-01-01",
  "error": null,
  "rows": {
   "13414a37-553": {
@@ -10,7 +10,7 @@
    "flags": [
     "nzbased"
    ],
-   "ok": "2026-12-31",
+   "ok": "2027-01-01",
    "pay": "$650 NZD gross per week (13 weeks) + up to $5,000 NZD materials allowance",
    "title": "Crucible Artist Residency 2027",
    "url": "https://www.hyndsfoundation.nz/crucible-artist-residency/"
@@ -23,7 +23,7 @@
    "flags": [
     "nzbased"
    ],
-   "ok": "2026-12-31",
+   "ok": "2027-01-01",
    "pay": "$2,000 NZD (stipend $1,500 + travel contribution $500)",
    "title": "Card Cottage Writers' Residency",
    "url": "https://www.booktown.org.nz/cardcottageresidency"
@@ -36,7 +36,7 @@
    "flags": [
     "residents"
    ],
-   "ok": "2026-12-31",
+   "ok": "2027-01-01",
    "pay": "$25,000 NZD",
    "title": "Grace Butler Memorial Foundation Residency",
    "url": "https://gracebutleraward.org.nz/Media%20Releases/Expressions%20of%20interest%20for%20the%202027%20Grace%20Butler%20Memorial%20Foundation%20Award%20at%20Ara%20are%20Now%20Open"
@@ -49,7 +49,7 @@
    "flags": [
     "residents"
    ],
-   "ok": "2026-12-31",
+   "ok": "2027-01-01",
    "pay": "$600 NZD per week (GST excl) + free accommodation",
    "title": "Auckland Regional Parks Artist in Residence 2027",
    "url": "https://www.aucklandcouncil.govt.nz/en/arts-culture-heritage/arts/artists-in-residence/apply-artist-residence.html"
@@ -62,7 +62,7 @@
    "flags": [
     "residents"
    ],
-   "ok": "2026-12-31",
+   "ok": "2027-01-01",
    "pay": "$25,000 NZD (stipend of $6,250/month for four months)",
    "title": "Tylee Cottage Residency 2027",
    "url": "https://sarjeant.org.nz/tylee-residency/"
@@ -75,7 +75,7 @@
    "flags": [
     "nzbased"
    ],
-   "ok": "2026-12-31",
+   "ok": "2027-01-01",
    "pay": "",
    "title": "KiwiRail Auckland Mural Commission – Onehunga, Ellerslie & Remuera",
    "url": "https://patronage.nz/opportunities/kiwirail-kiwirail-auckland-mural-commission-onehunga-ellerslie-remuer-2027"
@@ -101,7 +101,7 @@
     "New Zealand outdoor experience",
     "A police record check"
    ],
-   "ok": "2026-12-31",
+   "ok": "2027-01-01",
    "pay": "",
    "title": "Hut warden at the hot springs, two weeks to a month",
    "url": "https://www.doc.govt.nz/get-involved/volunteer/in-your-region/west-coast/welcome-flat-hut-volunteer-warden/"
@@ -122,7 +122,7 @@
     "Your own transport",
     "The cottage is free; you share the cost of power and water"
    ],
-   "ok": "2026-12-31",
+   "ok": "2027-01-01",
    "pay": "",
    "title": "Artist residency, one month in a hill cottage",
    "url": "https://www.stoddartcottage.nz/artist-residency"
@@ -145,14 +145,14 @@
     "Fluent English",
     "A police record check"
    ],
-   "ok": "2026-12-31",
+   "ok": "2027-01-01",
    "pay": "",
    "title": "Hut warden on the mountain, holidays and summer weekends",
    "url": "https://www.doc.govt.nz/get-involved/volunteer/in-your-region/taranaki/te-papa-kura-o-taranaki-hut-wardens/"
   },
   "h-f0eccd35": {
    "city": "Coromandel",
-   "closes": "2026-12-31",
+   "closes": "2027-03-31",
    "do": [
     "Work on your own project in a potters' village, any art form and any level",
     "Help out 8 to 10 hours a week",
@@ -168,7 +168,7 @@
     "Artists are chosen four times a year",
     "Residents in 2026 included artists from Argentina and Australia"
    ],
-   "ok": "2026-12-31",
+   "ok": "2027-01-01",
    "pay": "",
    "title": "Artist residency, 2 to 6 weeks",
    "url": "https://drivingcreek.nz/pottery-and-residency/"

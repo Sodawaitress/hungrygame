@@ -1,6 +1,6 @@
 {
  "accor": {
-  "checked": "2026-12-31",
+  "checked": "2027-01-01",
   "error": null,
   "pages": {
    "a744000152284239": {
@@ -4103,7 +4103,7 @@
   }
  },
  "picknz": {
-  "checked": "2026-12-31",
+  "checked": "2027-01-01",
   "error": null,
   "pages": {
    "03c6b43b37": {
@@ -4185,40 +4185,6 @@
      "url": "https://jobs.picknz.co.nz/job/cherry-packhouse-team-members-summer-seasonal-work/",
      "us": "",
      "who": ""
-    }
-   },
-   "17e7d96799": {
-    "mod": "2026-11-16T04:51:19+00:00",
-    "row": {
-     "asks": {
-      "licence": [],
-      "needs": [
-       {
-        "group": "other",
-        "must": true,
-        "what": "NZ Bank Account"
-       },
-       {
-        "group": "other",
-        "must": true,
-        "what": "IRD Number"
-       }
-      ]
-     },
-     "city": "Gisborne",
-     "employer": "De Costa Enterprises Ltd",
-     "flags": [
-      "noexp",
-      "rights"
-     ],
-     "pay": "",
-     "posted": "2026-10-22",
-     "rules": 3,
-     "title": "Apple Tree Thinners - Gisborne 2026",
-     "until": "2027-01-20",
-     "url": "https://jobs.picknz.co.nz/job/apple-tree-thinners-gisborne-2026/",
-     "us": "",
-     "who": "Must have legal right to work in NZ (Valid Work Visa)"
     }
    },
    "18728f2057": {
@@ -5682,9 +5648,55 @@
   }
  },
  "seasonaljobs": {
-  "checked": "2026-12-31",
+  "checked": "2027-01-01",
   "error": null,
   "pages": {
+   "013dd44d62": {
+    "mod": "2026-12-30T00:00:00+01:00",
+    "row": {
+     "asks": {
+      "licence": [],
+      "needs": [
+       {
+        "group": "people",
+        "must": true,
+        "what": "Passion for customer service and a friendly attitude"
+       },
+       {
+        "group": "people",
+        "must": true,
+        "what": "Good communication skills and the ability to work well in a team"
+       },
+       {
+        "group": "people",
+        "must": false,
+        "what": "Previous hospitality experience is a plus"
+       },
+       {
+        "group": "hands",
+        "must": false,
+        "what": "Barista skills or a willingness to learn are desirable"
+       },
+       {
+        "group": "care",
+        "must": true,
+        "what": "Attention to detail and efficient task management"
+       }
+      ]
+     },
+     "city": "Fox Glacier",
+     "employer": "Matheson Cafe",
+     "flags": [],
+     "pay": "$24 an hour",
+     "posted": "2026-12-30",
+     "rules": 3,
+     "title": "Cafe Assistant/barrista",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/975/Cafe-Assistant-barrista",
+     "us": "",
+     "who": ""
+    }
+   },
    "01494a1a70": {
     "mod": "2026-12-26T00:00:00+01:00",
     "row": {
@@ -6299,45 +6311,6 @@
      "who": "Currently based in New Zealand with the legal right to work here."
     }
    },
-   "0cc29a45b2": {
-    "mod": "2026-12-17T00:00:00+01:00",
-    "row": {
-     "asks": {
-      "licence": [],
-      "needs": [
-       {
-        "group": "people",
-        "must": true,
-        "what": "Shows respect, reliability and strong work ethic"
-       },
-       {
-        "group": "own",
-        "must": true,
-        "what": "Is adaptable and happy to work across both lodge locations when needed"
-       },
-       {
-        "group": "other",
-        "must": true,
-        "what": "Has at least 2 years’ experience in the role you’re applying for"
-       }
-      ]
-     },
-     "city": "Marlborough Sounds",
-     "employer": "Marlborough Tour Company",
-     "flags": [
-      "skill",
-      "nosponsor"
-     ],
-     "pay": "$25 an hour",
-     "posted": "2026-12-17",
-     "rules": 3,
-     "title": "Chef De Partie/sous Chef",
-     "until": "",
-     "url": "https://seasonaljobs.co.nz/848/Chef-De-Partie-sous-Chef",
-     "us": "",
-     "who": "Ko ngā wheako ōu Can start immediately and already has the right to live and work in New Zealand (no sponsorship available) Works well in a team and …"
-    }
-   },
    "10550c48f3": {
     "mod": "2026-12-18T00:00:00+01:00",
     "row": {
@@ -6370,6 +6343,59 @@
      "url": "https://seasonaljobs.co.nz/863/Chef-De-Partie-Jnr-Sous-Sous-Ch",
      "us": "",
      "who": "Working holidays are OK but Sponsorship is not"
+    }
+   },
+   "1089d0d37c": {
+    "mod": "2026-12-29T00:00:00+01:00",
+    "row": {
+     "asks": {
+      "licence": [],
+      "needs": [
+       {
+        "group": "people",
+        "must": true,
+        "what": "Previous hospitality experience is essential"
+       },
+       {
+        "group": "people",
+        "must": true,
+        "what": "Experience in bartending, cocktail preparation and/or table service"
+       },
+       {
+        "group": "hands",
+        "must": false,
+        "what": "Barista skills are an advantage"
+       },
+       {
+        "group": "people",
+        "must": true,
+        "what": "Excellent communication and teamwork skills"
+       },
+       {
+        "group": "other",
+        "must": true,
+        "what": "Availability to work evenings, weekends and public holidays"
+       },
+       {
+        "group": "care",
+        "must": true,
+        "what": "Must be able to commit to a minimum of 6 months"
+       }
+      ]
+     },
+     "city": "Oamaru",
+     "employer": "Cucina",
+     "flags": [
+      "rights"
+     ],
+     "pay": "$27 an hour",
+     "posted": "2026-12-29",
+     "rules": 3,
+     "title": "Bartender/ Front Of House",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/978/Bartender-Front-Of-House",
+     "us": "",
+     "who": "Must already be in New Zealand and have valid working rights."
     }
    },
    "109cb4c33e": {
@@ -7675,6 +7701,40 @@
      "who": "Applicants must have a valid legal right to work in New Zealand."
     }
    },
+   "355c8c806f": {
+    "mod": "2026-12-29T00:00:00+01:00",
+    "row": {
+     "asks": {
+      "licence": [],
+      "needs": [
+       {
+        "group": "hands",
+        "must": true,
+        "what": "We are looking for experienced and passionate Chefs to join our talented kitchen team"
+       },
+       {
+        "group": "other",
+        "must": true,
+        "what": "We require a minimum of 2 years as a CDP or higher in a high-volume, upmarket restaurant"
+       }
+      ]
+     },
+     "city": "Waiheke Island",
+     "employer": "Mudbrick Vineyard & Restaurant",
+     "flags": [
+      "skill",
+      "rights"
+     ],
+     "pay": "$28 an hour",
+     "posted": "2026-12-29",
+     "rules": 3,
+     "title": "Experienced Chefs",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/976/Experienced-Chefs",
+     "us": "",
+     "who": "Immediate start Staff accommodation available Minimum 3-month commitment Must have valid NZ work rights."
+    }
+   },
    "358dbd6997": {
     "mod": "2026-12-18T00:00:00+01:00",
     "row": {
@@ -7830,23 +7890,6 @@
      "title": "Tradespeople Wanted Wellington",
      "until": "",
      "url": "https://seasonaljobs.co.nz/828/Tradespeople-Wanted-Wellington",
-     "us": "",
-     "who": ""
-    }
-   },
-   "3b9a10390e": {
-    "mod": "2026-12-17T00:00:00+01:00",
-    "row": {
-     "asks": null,
-     "city": "Plimmerton",
-     "employer": "Moana Lodge",
-     "flags": [],
-     "pay": "$23.95 an hour",
-     "posted": "2026-12-17",
-     "rules": 3,
-     "title": "Housekeeping",
-     "until": "",
-     "url": "https://seasonaljobs.co.nz/847/Housekeeping",
      "us": "",
      "who": ""
     }
@@ -8035,8 +8078,8 @@
      "who": ""
     }
    },
-   "3eaef07a20": {
-    "mod": "2026-12-02T00:00:00+01:00",
+   "3f3239d52a": {
+    "mod": "2026-12-28T00:00:00+01:00",
     "row": {
      "asks": {
       "licence": [],
@@ -8044,36 +8087,43 @@
        {
         "group": "other",
         "must": true,
-        "what": "Previous Trade Assistant experience"
+        "what": "Be experienced in a busy environment & have some experience"
+       },
+       {
+        "group": "own",
+        "must": true,
+        "what": "Have the ability to multi-task"
+       },
+       {
+        "group": "care",
+        "must": true,
+        "what": "Maintain a professional outlook in the workplace"
        },
        {
         "group": "people",
         "must": true,
-        "what": "Reliable and hardworking attitude"
+        "what": "Have a genuine passion for hospitality"
        },
        {
-        "group": "other",
+        "group": "care",
         "must": true,
-        "what": "Able to assist across a variety of trades and tasks"
-       },
-       {
-        "group": "hands",
-        "must": true,
-        "what": "Physically fit and comfortable with hands-on work"
+        "what": "Be self-motivated and have a strong attention to detail"
        }
       ]
      },
      "city": "Queenstown",
-     "employer": "Hays Specialist Recruitment",
-     "flags": [],
-     "pay": "$30 an hour",
-     "posted": "2026-12-02",
+     "employer": "The Waterfront Apartment",
+     "flags": [
+      "rights"
+     ],
+     "pay": "$28 an hour",
+     "posted": "2026-12-28",
      "rules": 3,
-     "title": "Trade Assistant Queenstown",
+     "title": "Receptionist",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/497/Trade-Assistant-Queenstown",
+     "url": "https://seasonaljobs.co.nz/966/Receptionist",
      "us": "",
-     "who": ""
+     "who": "Applicants must have valid NZ work visa."
     }
    },
    "40bb307a6e": {
@@ -8375,6 +8425,108 @@
      "who": ""
     }
    },
+   "4767a5b4aa": {
+    "mod": "2026-12-30T00:00:00+01:00",
+    "row": {
+     "asks": {
+      "licence": [],
+      "needs": [
+       {
+        "group": "people",
+        "must": true,
+        "what": "We’re after people who bring the right attitude, work ethic and energy to the team"
+       },
+       {
+        "group": "hands",
+        "must": true,
+        "what": "Have previous kitchen or food production experience"
+       },
+       {
+        "group": "care",
+        "must": true,
+        "what": "Are reliable, energetic and ready to get stuck in"
+       },
+       {
+        "group": "own",
+        "must": true,
+        "what": "Can keep your cool when the pressure’s on and the orders are flying"
+       },
+       {
+        "group": "people",
+        "must": true,
+        "what": "Enjoy working as part of a team in a fast-paced environment"
+       },
+       {
+        "group": "hands",
+        "must": true,
+        "what": "Take pride in doing a good job, keeping things clean and maintaining high food safety standards"
+       },
+       {
+        "group": "own",
+        "must": true,
+        "what": "Are keen to learn, take feedback on board and get better at what you do"
+       }
+      ]
+     },
+     "city": "Queenstown",
+     "employer": "Ferg Foods",
+     "flags": [
+      "rights"
+     ],
+     "pay": "",
+     "posted": "2026-12-30",
+     "rules": 3,
+     "title": "Ferg Kitchen Roles",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/962/Ferg-Kitchen-Roles",
+     "us": "",
+     "who": "Visa: Working Holiday Visa holders are encouraged to apply, provided you have the appropriate right to work in New Zealand."
+    }
+   },
+   "4ac862ef42": {
+    "mod": "2026-12-28T00:00:00+01:00",
+    "row": {
+     "asks": {
+      "licence": [],
+      "needs": [
+       {
+        "group": "people",
+        "must": true,
+        "what": "Positive attitude and strong work ethic"
+       },
+       {
+        "group": "care",
+        "must": true,
+        "what": "Reliable, punctual, and able to work a set roster"
+       },
+       {
+        "group": "people",
+        "must": true,
+        "what": "Good communication and customer service skills"
+       },
+       {
+        "group": "hands",
+        "must": true,
+        "what": "Ability to lift, move stock, and be on your feet throughout the shift"
+       }
+      ]
+     },
+     "city": "Lake Tekapo",
+     "employer": "Tekapo Four Square Supermarket",
+     "flags": [
+      "noexp",
+      "rights"
+     ],
+     "pay": "$24 an hour",
+     "posted": "2026-12-28",
+     "rules": 3,
+     "title": "Supermarket Assistant",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/969/Supermarket-Assistant",
+     "us": "",
+     "who": "… stock, and be on your feet throughout the shift Must be legally entitled to work in New Zealand"
+    }
+   },
    "4d128f78f5": {
     "mod": "2026-12-15T00:00:00+01:00",
     "row": {
@@ -8392,75 +8544,6 @@
      "url": "https://seasonaljobs.co.nz/837/Pizza-Chef-Prep-Chef",
      "us": "We are a cafe and restaurant with a stellar reputation and a long history in our unique and beautiful region.",
      "who": ""
-    }
-   },
-   "4ea0261d3c": {
-    "mod": "2026-11-16T00:00:00+01:00",
-    "row": {
-     "asks": {
-      "licence": [
-       {
-        "must": true,
-        "what": "A full driver's licence (a UK licence is fine to start with)"
-       }
-      ],
-      "needs": [
-       {
-        "group": "other",
-        "must": true,
-        "what": "Proven hands-on trade or building experience: carpentry, joinery, cabinetry, shopfitting, or boat or vehicle fitout"
-       },
-       {
-        "group": "people",
-        "must": true,
-        "what": "The ability to service a vehicle and carry out minor repairs"
-       },
-       {
-        "group": "other",
-        "must": true,
-        "what": "You plan your own week and deliver it, without anyone chasing you"
-       },
-       {
-        "group": "other",
-        "must": true,
-        "what": "Pride in work that's \"done done\": properly finished and checked, with no loose ends"
-       },
-       {
-        "group": "other",
-        "must": false,
-        "what": "Campervan, RV, marine or motorhome experience"
-       },
-       {
-        "group": "other",
-        "must": false,
-        "what": "12V or solar electrical experience"
-       },
-       {
-        "group": "other",
-        "must": false,
-        "what": "Plumbing"
-       },
-       {
-        "group": "lead",
-        "must": false,
-        "what": "Experience leading a small team or project"
-       }
-      ]
-     },
-     "city": "Māngere",
-     "employer": "Epic Campers Limited",
-     "flags": [
-      "skill",
-      "rights"
-     ],
-     "pay": "",
-     "posted": "2026-11-16",
-     "rules": 3,
-     "title": "Campervan Builder & Maintenance Tech – Auckland",
-     "until": "",
-     "url": "https://seasonaljobs.co.nz/426/Campervan-Builder-Maintenance-Tech-Auckland",
-     "us": "ABOUT US EPIC Campers designs and builds our own 2-person campervans, then rents them to travellers exploring New Zealand.",
-     "who": "A working holiday visa with at least 11 months remaining, or other valid NZ work rights Bonus points"
     }
    },
    "4ebb4fd0e7": {
@@ -9149,32 +9232,33 @@
      "who": ""
     }
    },
-   "632226008b": {
-    "mod": "2026-12-23T00:00:00+01:00",
+   "6464146e04": {
+    "mod": "2026-12-30T00:00:00+01:00",
     "row": {
      "asks": {
       "licence": [],
       "needs": [
        {
-        "group": "hands",
-        "must": true,
-        "what": "We are looking for a housekeeper to join our small, dedicated team"
+        "group": "other",
+        "must": false,
+        "quote": "travel bank (there is a lot of seasonal work in Hastings), and even better we may be able to help you find",
+        "what": "Travel bank (there is a lot of seasonal work in Hastings), and even better we may be able to help you find"
        }
       ]
      },
-     "city": "Akaroa",
-     "employer": "Mt Vernon Lodge",
+     "city": "Hastings",
+     "employer": "Ecolodge Pakowhai",
      "flags": [
-      "noexp"
+      "rights"
      ],
-     "pay": "$28 an hour",
-     "posted": "2026-12-23",
+     "pay": "$23.95 an hour",
+     "posted": "2026-12-30",
      "rules": 3,
-     "title": "Housekeeper",
+     "title": "Lodge Assistant",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/913/Housekeeper",
-     "us": "",
-     "who": ""
+     "url": "https://seasonaljobs.co.nz/967/Lodge-Assistant",
+     "us": "We are an International Worker’s Hostel with an eco-friendly twist.",
+     "who": "We have limited positions and would suit couples or singles (shared accommodation), with a working holiday visa and minimum 2 month commitment."
     }
    },
    "652c8a20a7": {
@@ -9740,46 +9824,6 @@
      "who": ""
     }
    },
-   "777133a5e7": {
-    "mod": "2026-12-08T00:00:00+01:00",
-    "row": {
-     "asks": {
-      "licence": [],
-      "needs": [
-       {
-        "group": "hands",
-        "must": true,
-        "what": "We are looking for an experienced Chef de Partie for immediate start for our small team"
-       },
-       {
-        "group": "other",
-        "must": true,
-        "quote": "The successful applicant will be a fast, clean chef with experience with seasonal local produce, French, Spanish and Italian cuisine, and have performed for 2+ years at a similar level.",
-        "what": "2+ years at a similar level"
-       },
-       {
-        "group": "other",
-        "must": true,
-        "quote": "Applicants must be legally able to work in this job in New Zealand; and to present for a practical interview in Christchurch.",
-        "what": "Must be legally able to work in this job in New Zealand; and to present for a practical interview in Christchurch"
-       }
-      ]
-     },
-     "city": "Christchurch",
-     "employer": "Cellar Door",
-     "flags": [
-      "skill"
-     ],
-     "pay": "$26 an hour",
-     "posted": "2026-12-08",
-     "rules": 3,
-     "title": "Wine Bar Chef De Partie",
-     "until": "",
-     "url": "https://seasonaljobs.co.nz/679/Wine-Bar-Chef-De-Partie",
-     "us": "",
-     "who": ""
-    }
-   },
    "77d1842fe2": {
     "mod": "2026-12-22T00:00:00+01:00",
     "row": {
@@ -9848,6 +9892,40 @@
      "who": ""
     }
    },
+   "7cc300a28f": {
+    "mod": "2026-12-28T00:00:00+01:00",
+    "row": {
+     "asks": {
+      "licence": [],
+      "needs": [
+       {
+        "group": "other",
+        "must": true,
+        "what": "We require experienced Senior wait staff / duty managers that are available weekends and evenings"
+       },
+       {
+        "group": "other",
+        "must": true,
+        "what": "Minimum of 1 year experience in a similar role"
+       }
+      ]
+     },
+     "city": "Hastings",
+     "employer": "Massa2019 LTD",
+     "flags": [
+      "skill",
+      "rights"
+     ],
+     "pay": "$24 an hour",
+     "posted": "2026-12-28",
+     "rules": 3,
+     "title": "Senior Waiting Satff/ Duty Manager",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/973/Senior-Waiting-Satff-Duty-Manager",
+     "us": "We specialize in handmade Pasta made with quality ingredients and traditional methods and pride ourselves on a small, international beverage list.",
+     "who": "… experience in a similar role Positive attitude Good communicator Great organisation skills NZ residency or a valid NZ work visa is required."
+    }
+   },
    "7d9b3a6274": {
     "mod": "2026-12-22T00:00:00+01:00",
     "row": {
@@ -9913,6 +9991,47 @@
      "title": "Restaurant Supervisor",
      "until": "",
      "url": "https://seasonaljobs.co.nz/870/Restaurant-Supervisor",
+     "us": "",
+     "who": ""
+    }
+   },
+   "7f6d8f3bfa": {
+    "mod": "2026-12-31T00:00:00+01:00",
+    "row": {
+     "asks": {
+      "licence": [],
+      "needs": [
+       {
+        "group": "hands",
+        "must": true,
+        "what": "Has fast-food cooking experience (hotplate & deep fryer)"
+       },
+       {
+        "group": "own",
+        "must": true,
+        "what": "Can work confidently in a fast-paced environment"
+       },
+       {
+        "group": "people",
+        "must": true,
+        "what": "Can multitask and work well in a team"
+       },
+       {
+        "group": "hands",
+        "must": false,
+        "what": "Driving ability and good English are a bonus"
+       }
+      ]
+     },
+     "city": "Twizel",
+     "employer": "Ohau trading limited",
+     "flags": [],
+     "pay": "$25 an hour",
+     "posted": "2026-12-31",
+     "rules": 3,
+     "title": "Food Truck Cooks",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/964/Food-Truck-Cooks",
      "us": "",
      "who": ""
     }
@@ -10269,6 +10388,45 @@
      "who": "We don't offer sponsorship, therefore will need full working rights."
     }
    },
+   "84b8b3c799": {
+    "mod": "2026-12-28T00:00:00+01:00",
+    "row": {
+     "asks": {
+      "licence": [],
+      "needs": [
+       {
+        "group": "care",
+        "must": true,
+        "quote": "All applicants must have a reasonable level of computer literacy and a willingness to get the job done to a high standard.",
+        "what": "Must have a reasonable level of computer literacy and a willingness to get the job done to a high standard"
+       },
+       {
+        "group": "other",
+        "must": false,
+        "what": "Related experience is preferred; however, full training can be provided"
+       },
+       {
+        "group": "paper",
+        "must": true,
+        "what": "A police clearance check and references are required"
+       }
+      ]
+     },
+     "city": "Paihia",
+     "employer": "Peppertree Lodge",
+     "flags": [
+      "whv"
+     ],
+     "pay": "$23.95 an hour",
+     "posted": "2026-12-28",
+     "rules": 3,
+     "title": "Housekeeper Sundays Receptionist",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/972/Housekeeper-Sundays-Receptionist",
+     "us": "",
+     "who": "You must already hold a valid Working Holiday Visa and have an IRD number."
+    }
+   },
    "86d48f85f3": {
     "mod": "2026-12-26T00:00:00+01:00",
     "row": {
@@ -10460,25 +10618,6 @@
      "who": ""
     }
    },
-   "8c0b0f6123": {
-    "mod": "2026-12-16T00:00:00+01:00",
-    "row": {
-     "asks": null,
-     "city": "Taupo",
-     "employer": "Envision Labour Hire",
-     "flags": [
-      "skill"
-     ],
-     "pay": "$26 an hour",
-     "posted": "2026-12-16",
-     "rules": 3,
-     "title": "Scaffolding Labourers Taupo",
-     "until": "",
-     "url": "https://seasonaljobs.co.nz/804/Scaffolding-Labourers-Taupo",
-     "us": "",
-     "who": ""
-    }
-   },
    "8cb36c411a": {
     "mod": "2026-12-09T00:00:00+01:00",
     "row": {
@@ -10631,6 +10770,84 @@
      "who": ""
     }
    },
+   "92c7285929": {
+    "mod": "2026-12-28T00:00:00+01:00",
+    "row": {
+     "asks": {
+      "licence": [],
+      "needs": [
+       {
+        "group": "people",
+        "must": true,
+        "what": "Has excellent customer service skills"
+       },
+       {
+        "group": "people",
+        "must": true,
+        "what": "Is energetic, friendly and well presented"
+       },
+       {
+        "group": "care",
+        "must": true,
+        "what": "Is reliable and punctual"
+       },
+       {
+        "group": "people",
+        "must": true,
+        "what": "Works well as part of a team"
+       },
+       {
+        "group": "own",
+        "must": true,
+        "what": "Can stay calm and productive when things get busy"
+       },
+       {
+        "group": "hands",
+        "must": true,
+        "what": "Is happy to jump between serving customers, making coffee, baking, cleaning and whatever else needs doing"
+       },
+       {
+        "group": "own",
+        "must": true,
+        "what": "Is willing to learn and take responsibility"
+       },
+       {
+        "group": "people",
+        "must": true,
+        "what": "No “that’s not my job” attitude required. We’re a small team, so everyone helps everyone"
+       },
+       {
+        "group": "other",
+        "must": true,
+        "what": "Availability"
+       },
+       {
+        "group": "other",
+        "must": true,
+        "quote": "The successful applicant must have good availability across a rotating roster, including weekends and public holidays when required.",
+        "what": "The successful applicant must have good availability across a rotating roster"
+       },
+       {
+        "group": "care",
+        "must": true,
+        "quote": "We’re looking for someone who can commit to at least 6 months, so please only apply if you can genuinely make that commitment.",
+        "what": "We’re looking for someone who can commit to at least 6 months"
+       }
+      ]
+     },
+     "city": "Auckland CBD",
+     "employer": "Mrs Higgins Cookies",
+     "flags": [],
+     "pay": "$23 an hour",
+     "posted": "2026-12-28",
+     "rules": 3,
+     "title": "Bakery Assistant",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/971/Bakery-Assistant",
+     "us": "",
+     "who": ""
+    }
+   },
    "937f61c1f2": {
     "mod": "2026-12-15T00:00:00+01:00",
     "row": {
@@ -10685,55 +10902,43 @@
      "who": "Perfect for backpackers, working holiday makers, and overseas-qualified electricians."
     }
    },
-   "94c42845e1": {
-    "mod": "2026-12-01T00:00:00+01:00",
+   "954cdab73a": {
+    "mod": "2026-12-30T00:00:00+01:00",
     "row": {
      "asks": {
       "licence": [],
       "needs": [
        {
-        "group": "other",
+        "group": "people",
         "must": true,
-        "quote": "Please be able to offer a reasonable level of accommodation experience combined with an efficient workflow on behalf of our facility and guests.",
-        "what": "Able to offer a reasonable level of accommodation experience combined with an efficient workflow on behalf of …"
-       }
-      ]
-     },
-     "city": "National Park",
-     "employer": "Howards Mountain Lodge",
-     "flags": [],
-     "pay": "",
-     "posted": "2026-12-01",
-     "rules": 3,
-     "title": "House Assistant",
-     "until": "",
-     "url": "https://seasonaljobs.co.nz/579/House-Assistant",
-     "us": "",
-     "who": ""
-    }
-   },
-   "94fa54112f": {
-    "mod": "2026-12-01T00:00:00+01:00",
-    "row": {
-     "asks": {
-      "licence": [],
-      "needs": [
+        "what": "Passion for customer service and a friendly attitude"
+       },
+       {
+        "group": "people",
+        "must": true,
+        "what": "Good communication skills and the ability to work well in a team"
+       },
+       {
+        "group": "people",
+        "must": false,
+        "what": "Previous Retail/Sales experience is a plus"
+       },
        {
         "group": "care",
         "must": true,
-        "what": "Reliable and willing to work extra hours when required"
+        "what": "Attention to detail and efficient task management"
        }
       ]
      },
-     "city": "Nelson",
-     "employer": "A-Temp Recruitment",
+     "city": "Fox Glacier",
+     "employer": "Matheson Cafe",
      "flags": [],
      "pay": "$24 an hour",
-     "posted": "2026-12-01",
+     "posted": "2026-12-30",
      "rules": 3,
-     "title": "General Labourer",
+     "title": "Retail Sales Staff",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/519/General-Labourer",
+     "url": "https://seasonaljobs.co.nz/970/Retail-Sales-Staff",
      "us": "",
      "who": ""
     }
@@ -11022,37 +11227,6 @@
      "title": "Event Work The Coro Classic",
      "until": "",
      "url": "https://seasonaljobs.co.nz/818/Event-Work-The-Coro-Classic",
-     "us": "",
-     "who": ""
-    }
-   },
-   "9ccc157831": {
-    "mod": "2026-12-15T00:00:00+01:00",
-    "row": {
-     "asks": {
-      "licence": [],
-      "needs": [
-       {
-        "group": "other",
-        "must": true,
-        "what": "Able to be on shift for early breakfast starts and some evenings"
-       },
-       {
-        "group": "people",
-        "must": true,
-        "what": "Great team, looking for reliable good team members to work in our team of up to 14"
-       }
-      ]
-     },
-     "city": "Queenstown",
-     "employer": "Novotel Queenstown Lakeside",
-     "flags": [],
-     "pay": "$28.08 an hour",
-     "posted": "2026-12-15",
-     "rules": 3,
-     "title": "Kitchen Hand Dishwasher",
-     "until": "",
-     "url": "https://seasonaljobs.co.nz/838/Kitchen-Hand-Dishwasher",
      "us": "",
      "who": ""
     }
@@ -11447,6 +11621,38 @@
      "who": ""
     }
    },
+   "aae674e89d": {
+    "mod": "2026-12-29T00:00:00+01:00",
+    "row": {
+     "asks": {
+      "licence": [],
+      "needs": [
+       {
+        "group": "people",
+        "must": true,
+        "what": "We’re looking for a reliable and energetic Liquor Assistant to join our supermarket team"
+       },
+       {
+        "group": "hands",
+        "must": true,
+        "quote": "As the role involves regular lifting, pallet handling, and using step ladders, applicants need to be physically fit and capable.",
+        "what": "Need to be physically fit and capable"
+       }
+      ]
+     },
+     "city": "Te Anau",
+     "employer": "FreshChoice Te Anau",
+     "flags": [],
+     "pay": "$23.95 an hour",
+     "posted": "2026-12-29",
+     "rules": 3,
+     "title": "Liquor Assistant Supermarket",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/961/Liquor-Assistant-Supermarket",
+     "us": "",
+     "who": ""
+    }
+   },
    "ac0ca87d00": {
     "mod": "2026-12-16T00:00:00+01:00",
     "row": {
@@ -11476,38 +11682,6 @@
      "title": "Cleaning Technician",
      "until": "",
      "url": "https://seasonaljobs.co.nz/831/Cleaning-Technician",
-     "us": "",
-     "who": ""
-    }
-   },
-   "ac12dfdc8b": {
-    "mod": "2026-12-10T00:00:00+01:00",
-    "row": {
-     "asks": {
-      "licence": [],
-      "needs": [
-       {
-        "group": "people",
-        "must": true,
-        "what": "We’re looking for energetic, outgoing team players to join our Front of House Teams this season"
-       },
-       {
-        "group": "people",
-        "must": true,
-        "quote": "Whether you're experienced in hospitality or simply bring a great attitude, a strong work ethic and a passion for working with people, we'd love to hear from you!",
-        "what": "Great attitude, a strong work ethic and a passion for working with people, we'd love to hear from you!"
-       }
-      ]
-     },
-     "city": "Queenstown",
-     "employer": "The World Bar",
-     "flags": [],
-     "pay": "$25 an hour",
-     "posted": "2026-12-10",
-     "rules": 3,
-     "title": "Foh/ Bartender",
-     "until": "",
-     "url": "https://seasonaljobs.co.nz/699/Foh-Bartender",
      "us": "",
      "who": ""
     }
@@ -11936,6 +12110,26 @@
      "who": "… communication skills Confidence working with clients and computer systems Valid New Zealand working rights Availability for temporary assignments You enjoy the travelling."
     }
    },
+   "b89b425a36": {
+    "mod": "2026-12-28T00:00:00+01:00",
+    "row": {
+     "asks": {
+      "licence": [],
+      "needs": []
+     },
+     "city": "Lake Tekapo",
+     "employer": "Mackenzies Cafe Bar & Grill",
+     "flags": [],
+     "pay": "$26 an hour",
+     "posted": "2026-12-28",
+     "rules": 3,
+     "title": "Kitchen Hand",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/968/Kitchen-Hand",
+     "us": "",
+     "who": ""
+    }
+   },
    "b8a8a85c38": {
     "mod": "2026-12-19T00:00:00+01:00",
     "row": {
@@ -11963,6 +12157,37 @@
      "url": "https://seasonaljobs.co.nz/871/Housekeeping-Staff",
      "us": "",
      "who": "You will require a working holiday visa & have an IRD number."
+    }
+   },
+   "ba1894dad2": {
+    "mod": "2026-12-31T00:00:00+01:00",
+    "row": {
+     "asks": {
+      "licence": [],
+      "needs": [
+       {
+        "group": "hands",
+        "must": true,
+        "what": "We are after someone who has a farming background and wanting to have a variation of jobs"
+       },
+       {
+        "group": "other",
+        "must": true,
+        "what": "2 references a MUST"
+       }
+      ]
+     },
+     "city": "Gore",
+     "employer": "Whiterig Dairy Farm",
+     "flags": [],
+     "pay": "$25 an hour",
+     "posted": "2026-12-31",
+     "rules": 3,
+     "title": "Dairy Farm Hand",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/963/Dairy-Farm-Hand",
+     "us": "",
+     "who": ""
     }
    },
    "bad8df3989": {
@@ -12383,6 +12608,73 @@
      "who": ""
     }
    },
+   "c91d641887": {
+    "mod": "2026-12-29T00:00:00+01:00",
+    "row": {
+     "asks": {
+      "licence": [
+       {
+        "must": true,
+        "what": "Able to drive in NZ (Drivers license)"
+       }
+      ],
+      "needs": [
+       {
+        "group": "other",
+        "must": true,
+        "quote": "As a small company, we pride ourselves on the ability to provide unique, authentic and intimate experiences in the area.",
+        "what": "Ability to provide unique, authentic and intimate experiences in the area"
+       },
+       {
+        "group": "people",
+        "must": true,
+        "what": "The role available requires a personable, energetic person, able to relate to customer with all sorts of backgrounds"
+       },
+       {
+        "group": "other",
+        "must": true,
+        "what": "Payment: Time sheets must be filled by every Monday and credit will be make by every Thursday"
+       },
+       {
+        "group": "people",
+        "must": true,
+        "what": "Be able to communicate with other staff members in a clear and professional way"
+       },
+       {
+        "group": "own",
+        "must": true,
+        "what": "Ability to work under pressure"
+       },
+       {
+        "group": "hands",
+        "must": false,
+        "what": "Be able to drive with a trailer (not required)"
+       },
+       {
+        "group": "other",
+        "must": true,
+        "what": "If you are not happy to work long weekends"
+       },
+       {
+        "group": "own",
+        "must": true,
+        "what": "Applicants must live or be willing to live in Whangamata"
+       }
+      ]
+     },
+     "city": "Whangamata",
+     "employer": "SurfSup Whangamata",
+     "flags": [],
+     "pay": "$28 an hour",
+     "posted": "2026-12-29",
+     "rules": 3,
+     "title": "Kayak Guide / Ocean Expert",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/977/Kayak-Guide-Ocean-Expert",
+     "us": "",
+     "who": ""
+    }
+   },
    "c95cbb400e": {
     "mod": "2026-12-10T00:00:00+01:00",
     "row": {
@@ -12761,81 +13053,6 @@
      "who": "Working holiday visa holders are welcome!"
     }
    },
-   "d2a4c89136": {
-    "mod": "2026-12-17T00:00:00+01:00",
-    "row": {
-     "asks": {
-      "licence": [],
-      "needs": [
-       {
-        "group": "hands",
-        "must": true,
-        "what": "Have a minimum of 3 years experience in restaurants as a Chef"
-       },
-       {
-        "group": "other",
-        "must": true,
-        "what": "Have experience assisting with developing menus and managing stock"
-       },
-       {
-        "group": "own",
-        "must": true,
-        "what": "Have a hard nosed work ethic"
-       },
-       {
-        "group": "care",
-        "must": true,
-        "what": "Have an eye for detail and a steady hand"
-       },
-       {
-        "group": "people",
-        "must": true,
-        "what": "Have the ability to work calmly during a busy service"
-       },
-       {
-        "group": "care",
-        "must": true,
-        "what": "Be Punctual and Polite"
-       },
-       {
-        "group": "other",
-        "must": true,
-        "what": "Have no problem asking questions or asking for help"
-       },
-       {
-        "group": "hands",
-        "must": true,
-        "what": "Enjoy making staff food"
-       },
-       {
-        "group": "other",
-        "must": true,
-        "what": "Greet each of your colleagues when you arrive"
-       },
-       {
-        "group": "other",
-        "must": true,
-        "what": "Relish being responsible"
-       }
-      ]
-     },
-     "city": "Napier",
-     "employer": "Tennyson Trading Company Ltd",
-     "flags": [
-      "skill",
-      "visa",
-      "rights"
-     ],
-     "pay": "$27 an hour",
-     "posted": "2026-12-17",
-     "rules": 3,
-     "title": "Chef De Partie",
-     "until": "",
-     "url": "https://seasonaljobs.co.nz/846/Chef-De-Partie",
-     "us": "",
-     "who": "We Offer A permanent or 3 month contract Potential sponsorship for long term visa Guaranteed 40 hours work per week Consistent roster"
-    }
-   },
    "d488236c9c": {
     "mod": "2026-12-01T00:00:00+01:00",
     "row": {
@@ -12963,37 +13180,38 @@
      "who": ""
     }
    },
-   "d929fbf6e4": {
-    "mod": "2026-12-15T00:00:00+01:00",
+   "d6456603f3": {
+    "mod": "2026-12-29T00:00:00+01:00",
     "row": {
      "asks": {
       "licence": [],
       "needs": [
        {
-        "group": "hands",
+        "group": "care",
         "must": true,
-        "what": "Alpine Pacific Holiday Park is looking for a Part-Time Host / Housekeeper to join our passionate team!"
+        "quote": "We’re after two legends who are reliable, happy to get stuck in, enjoy a bit of banter and aren’t afraid to have a friendly word with guests when needed.",
+        "what": "After two legends who are reliable"
        },
        {
-        "group": "people",
+        "group": "care",
         "must": true,
-        "what": "A good level of English and a positive attitude"
+        "what": "You’ll need to commit to the full period"
        }
       ]
      },
-     "city": "Kaikoura",
-     "employer": "Alpine Pacific Holiday Park",
+     "city": "Pūkorokoro / Miranda",
+     "employer": "Tasman Holiday Parks - Miranda",
      "flags": [
-      "rights"
+      "noexp"
      ],
-     "pay": "$25 an hour",
-     "posted": "2026-12-15",
+     "pay": "",
+     "posted": "2026-12-29",
      "rules": 3,
-     "title": "Housekeeper",
+     "title": "Campground Assistant",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/777/Housekeeper",
+     "url": "https://seasonaljobs.co.nz/960/Campground-Assistant",
      "us": "",
-     "who": "Must hold a valid New Zealand passport or work visa A good level of English and a positive attitude Interested?"
+     "who": ""
     }
    },
    "d9dcb8e4ac": {
@@ -13068,48 +13286,24 @@
      "who": ""
     }
    },
-   "dc961d1ab4": {
-    "mod": "2026-11-16T00:00:00+01:00",
+   "db0d64ec27": {
+    "mod": "2026-12-29T00:00:00+01:00",
     "row": {
      "asks": {
       "licence": [],
-      "needs": [
-       {
-        "group": "hands",
-        "must": true,
-        "what": "Physically fit and capable of heavy lifting"
-       },
-       {
-        "group": "care",
-        "must": true,
-        "what": "Good attention to detail"
-       },
-       {
-        "group": "people",
-        "must": true,
-        "what": "Good communication skills"
-       },
-       {
-        "group": "care",
-        "must": true,
-        "what": "Reliable, proactive and willing to get stuck in"
-       },
-       {
-        "group": "other",
-        "must": true,
-        "what": "Steel-capped boots or hard-toe hiking boots required for the first day"
-       }
-      ]
+      "needs": []
      },
-     "city": "New Plymouth",
-     "employer": "Micael Envision",
-     "flags": [],
-     "pay": "",
-     "posted": "2026-11-16",
+     "city": "The Blue Breeze Inn",
+     "employer": "THE BLUE BREEZE INN",
+     "flags": [
+      "skill"
+     ],
+     "pay": "$25 an hour",
+     "posted": "2026-12-29",
      "rules": 3,
-     "title": "Shop Fit Out Labourer New Plymouth",
+     "title": "Experienced Waiter/ Waitress",
      "until": "",
-     "url": "https://seasonaljobs.co.nz/422/Shop-Fit-Out-Labourer-New-Plymouth",
+     "url": "https://seasonaljobs.co.nz/974/Experienced-Waiter-Waitress",
      "us": "",
      "who": ""
     }
@@ -13890,57 +14084,6 @@
      "who": ""
     }
    },
-   "f2ad138892": {
-    "mod": "2026-12-26T00:00:00+01:00",
-    "row": {
-     "asks": {
-      "licence": [
-       {
-        "must": false,
-        "what": "A driver's licence is a bonus"
-       }
-      ],
-      "needs": [
-       {
-        "group": "people",
-        "must": true,
-        "what": "2 people to start ASAP - not next year :)"
-       },
-       {
-        "group": "people",
-        "must": true,
-        "what": "Reliable and hard working, with good communication skills"
-       },
-       {
-        "group": "people",
-        "must": true,
-        "what": "Positive, energetic team players"
-       },
-       {
-        "group": "other",
-        "must": true,
-        "what": "Available for a minimum of 8 weeks"
-       },
-       {
-        "group": "people",
-        "must": false,
-        "what": "Hospitality experience preferred"
-       }
-      ]
-     },
-     "city": "Greymouth",
-     "employer": "Paroa Hotel",
-     "flags": [],
-     "pay": "$25 an hour",
-     "posted": "2026-12-26",
-     "rules": 3,
-     "title": "2 Friends Or A Couple Start Asap",
-     "until": "",
-     "url": "https://seasonaljobs.co.nz/926/2-Friends-Or-A-Couple-Start-Asap",
-     "us": "",
-     "who": ""
-    }
-   },
    "f3002cca66": {
     "mod": "2026-12-18T00:00:00+01:00",
     "row": {
@@ -13981,6 +14124,26 @@
      "until": "",
      "url": "https://seasonaljobs.co.nz/869/Junior-Restaurant-Attendant",
      "us": "Wharekauhau Country Estate is a Relais & Chateaux member - our hospitality focus is second to none.",
+     "who": ""
+    }
+   },
+   "f48bf9a169": {
+    "mod": "2026-12-31T00:00:00+01:00",
+    "row": {
+     "asks": {
+      "licence": [],
+      "needs": []
+     },
+     "city": "Cromwell",
+     "employer": "The Gate Ltd",
+     "flags": [],
+     "pay": "$26 an hour",
+     "posted": "2026-12-31",
+     "rules": 3,
+     "title": "Housekeeping",
+     "until": "",
+     "url": "https://seasonaljobs.co.nz/965/Housekeeping",
+     "us": "",
      "who": ""
     }
    },
@@ -14110,37 +14273,6 @@
      "url": "https://seasonaljobs.co.nz/952/Housekeeper",
      "us": "",
      "who": "Friendly attitude and eyes on details Able to work independently and take initiative All applicants must be eligible to work in New Zealand."
-    }
-   },
-   "f78c4073ce": {
-    "mod": "2026-12-27T00:00:00+01:00",
-    "row": {
-     "asks": {
-      "licence": [],
-      "needs": [
-       {
-        "group": "hands",
-        "must": true,
-        "what": "We’re a large orchard in Roxburgh, Central Otago, looking for fit, energetic people to join us for cherry harvest"
-       },
-       {
-        "group": "hands",
-        "must": true,
-        "what": "A good level of fitness, a positive attitude, and attention to detail are important"
-       }
-      ]
-     },
-     "city": "Roxburgh",
-     "employer": "Gourmet Summerfruit Limited",
-     "flags": [],
-     "pay": "$23.95 an hour",
-     "posted": "2026-12-27",
-     "rules": 3,
-     "title": "Cherry Picking Starting Immediately",
-     "until": "",
-     "url": "https://seasonaljobs.co.nz/937/Cherry-Picking-Starting-Immediately",
-     "us": "",
-     "who": ""
     }
    },
    "f799db255f": {

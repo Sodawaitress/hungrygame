@@ -2034,20 +2034,6 @@
    "Influencing communication skills"
   ]
  },
- "8e617f8d5627": {
-  "by": "qwen2.5:7b-instruct",
-  "do": [
-   "Build cloud infrastructure",
-   "Give teams observability",
-   "Make incidents easier to handle"
-  ],
-  "hook": "",
-  "need": [
-   "Infrastructure as Code",
-   "Strong on observability",
-   "Security-minded"
-  ]
- },
  "902964c988fc": {
   "by": "qwen2.5:7b-instruct",
   "do": [
@@ -2115,6 +2101,20 @@
    "Process improvement",
    "Attention to detail",
    "Collaboration skills"
+  ]
+ },
+ "955e6aa203df": {
+  "by": "openai/gpt-oss-120b",
+  "do": [
+   "Own a portfolio of customers",
+   "Lead onboarding and education",
+   "Drive adoption and engagement"
+  ],
+  "hook": "Help customers unlock meaningful value",
+  "need": [
+   "Experience in marketing",
+   "Experience in SaaS",
+   "Comfortable with storytelling routed in data"
   ]
  },
  "963b397de458": {
@@ -2437,19 +2437,6 @@
    "Node.js, PostgreSQL"
   ]
  },
- "b9270fe46d10": {
-  "by": "qwen2.5:7b-instruct",
-  "do": [
-   "Own a portfolio of customers",
-   "Engage with stakeholders",
-   "Drive adoption and engagement"
-  ],
-  "hook": "Build strong customer relationships",
-  "need": [
-   "Experience in marketing",
-   "Curiosity, grit"
-  ]
- },
  "b9be15be544f": {
   "by": "qwen2.5:7b-instruct",
   "do": [
@@ -2562,6 +2549,20 @@
    "5+ years industry experience",
    "Expertise with CFD packages",
    "Engineering programming experience"
+  ]
+ },
+ "bef149628766": {
+  "by": "openai/gpt-oss-120b",
+  "do": [
+   "Build and maintain cloud infrastructure and paved paths",
+   "Give teams self-serve observability with monitoring, alerting, logging",
+   "Set identity and least-privilege model for non-human actors"
+  ],
+  "hook": "Set reliability, observability and security across platform",
+  "need": [
+   "Infrastructure as Code (Terraform, Terragrunt, CDK)",
+   "Strong on observability (Datadog or similar)",
+   "Security-minded networking and cloud architecture fundamentals"
   ]
  },
  "bf0d36d06ea2": {

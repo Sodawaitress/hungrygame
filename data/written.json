@@ -2392,27 +2392,28 @@
  },
  "tracksuit:77e7957b-fe8d-446f-b1c0-033ebf036dc9": {
   "do": [
-   "Build cloud infrastructure",
-   "Give teams observability",
-   "Make incidents easier to handle"
+   "Build and maintain cloud infrastructure and paved paths",
+   "Give teams self-serve observability with monitoring, alerting, logging",
+   "Set identity and least-privilege model for non-human actors"
   ],
-  "hook": "",
+  "hook": "Set reliability, observability and security across platform",
   "need": [
-   "Infrastructure as Code",
-   "Strong on observability",
-   "Security-minded"
+   "Infrastructure as Code (Terraform, Terragrunt, CDK)",
+   "Strong on observability (Datadog or similar)",
+   "Security-minded networking and cloud architecture fundamentals"
   ]
  },
  "tracksuit:fcc8eaca-052f-48f9-b5ca-778539ee7727": {
   "do": [
    "Own a portfolio of customers",
-   "Engage with stakeholders",
+   "Lead onboarding and education",
    "Drive adoption and engagement"
   ],
-  "hook": "Build strong customer relationships",
+  "hook": "Help customers unlock meaningful value",
   "need": [
    "Experience in marketing",
-   "Curiosity, grit"
+   "Experience in SaaS",
+   "Comfortable with storytelling routed in data"
   ]
  },
  "xero:1772421e-60ff-4cee-a47c-009b9540fb12": {
