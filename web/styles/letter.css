@@ -413,6 +413,10 @@ textarea.long {
 .mine2 .meets {
   background: #f7cbdb !important;
 }
+.mine2 .outs {
+  background: #c3d9a8 !important;
+  grid-column: 1 / -1;
+}
 .mine2 button > span + span {
   width: 64px;
   align-self: flex-end;

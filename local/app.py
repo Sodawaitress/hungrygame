@@ -33,6 +33,7 @@ from database import (
     write_state,
 )
 from forage import api as forage_api
+from outside import api as outside_api
 from papers import api
 
 KEPT_PAGE = ROOT / ".cache" / "page.html"
@@ -93,6 +94,7 @@ async def start(_):
 app = FastAPI(lifespan=start, docs_url=None, redoc_url=None)
 app.include_router(api)
 app.include_router(forage_api)
+app.include_router(outside_api)
 
 
 @app.middleware("http")

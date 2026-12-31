@@ -9,34 +9,20 @@ const papersPanel = (job, papers) => [
         el(
           'li',
           {},
-          el(
-            'button',
-            {
-              className: 'row',
-              onclick: () => goTo({ p: 'paper', r: job.id, n: file.name, from: view }),
-            },
+          pageLink(
+            { p: 'paper', r: job.id, n: file.name, from: view },
+            { className: 'row' },
             file.title,
           ),
         ),
       ),
+    el('li', {}, pageLink({ p: 'paper', r: job.id, from: view }, { className: 'row' }, 'My words')),
     el(
       'li',
       {},
-      el(
-        'button',
-        { className: 'row', onclick: () => goTo({ p: 'paper', r: job.id, from: view }) },
-        'My words',
-      ),
-    ),
-    el(
-      'li',
-      {},
-      el(
-        'button',
-        {
-          className: 'row',
-          onclick: () => goTo({ p: 'paper', r: job.id, n: 'pantry', from: view }),
-        },
+      pageLink(
+        { p: 'paper', r: job.id, n: 'pantry', from: view },
+        { className: 'row' },
         'My pantry',
       ),
     ),
@@ -44,12 +30,9 @@ const papersPanel = (job, papers) => [
       el(
         'li',
         {},
-        el(
-          'button',
-          {
-            className: 'row',
-            onclick: () => goTo({ p: 'paper', r: job.id, n: 'lessons', from: view }),
-          },
+        pageLink(
+          { p: 'paper', r: job.id, n: 'lessons', from: view },
+          { className: 'row' },
           'How writers practise',
         ),
       ),
@@ -187,6 +170,7 @@ const readPaper = (body, papers, file, content) => {
         { id: 'edit', onclick: () => editPaper(body, papers, file, content) },
         'I change it',
       ),
+      wayOut(),
       pdfButton(papers, file.name, 'pdf'),
     ),
     document,

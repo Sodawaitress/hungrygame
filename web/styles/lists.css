@@ -20,6 +20,9 @@
 }
 .rows .row {
   display: block;
+  font-weight: 600;
+  color: inherit;
+  text-decoration: none;
   width: 100%;
   text-align: left;
   background: transparent !important;

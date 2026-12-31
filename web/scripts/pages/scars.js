@@ -46,12 +46,9 @@ const mentorPanel = () => {
             el(
               'li',
               {},
-              el(
-                'button',
-                {
-                  className: 'row',
-                  onclick: () => goTo({ p: 'role', r: job.id, from: { p: 'me' }, paste: 1 }),
-                },
+              pageLink(
+                { p: 'role', r: job.id, from: { p: 'me' }, paste: 1 },
+                { className: 'row' },
                 job.en,
                 el('small', {}, job.c.name),
               ),
@@ -77,9 +74,9 @@ const scarList = () => {
           el(
             'li',
             {},
-            el(
-              'button',
-              { className: 'row', onclick: () => goTo({ p: 'card', k: key, from: { p: 'me' } }) },
+            pageLink(
+              { p: 'card', k: key, from: { p: 'me' } },
+              { className: 'row' },
               shorten(card.did),
               card.result && el('small', {}, card.result),
             ),
@@ -269,13 +266,9 @@ const cardPage = (cardKey) => {
                 'li',
                 {},
                 isStillOpen
-                  ? el(
-                      'button',
-                      {
-                        className: 'row',
-                        onclick: () =>
-                          goTo({ p: 'role', r: need.job, from: { p: 'card', k: cardKey, from } }),
-                      },
+                  ? pageLink(
+                      { p: 'role', r: need.job, from: { p: 'card', k: cardKey, from } },
+                      { className: 'row' },
                       need.title,
                       source,
                     )

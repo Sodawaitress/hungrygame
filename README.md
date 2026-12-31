@@ -49,9 +49,9 @@
 ## 怎么跑
 
 - 做一页：`python -m hunger.page.build`，再 `python -m hunger.page.check`。别的也一样，把斜杠换成点。
-- 本地版：`pip install -r local/requirements.txt`，`python local/app.py`，打开 http://localhost:8090 。`app.py` 管网址，`database.py` 管存取，`papers.py` 管信和简历，`forage.py` 管找词。
+- 本地版：`pip install -r local/requirements.txt`，`python local/app.py`，打开 http://localhost:8090 。`app.py` 管网址，`database.py` 管存取，`papers.py` 管信和简历，`forage.py` 管找词，`outside.py` 管外面的门（图书馆活动、真人的信、自己找到的链接）。
 - 让本地版一直开着（Mac）：`local/always_on.sh install`，开机自己启动，停了自己重开。`restart` 重开并更新，`off` 关掉，`log` 看记录。
-- 测试：`python tests/drill.py`（每天的流程），`python tests/test_app.py`（数据库），`python tests/test_forage.py`（找词、开场原话）。
+- 测试：`python tests/drill.py`（每天的流程），`python tests/test_app.py`（数据库），`python tests/test_forage.py`（找词、开场原话），`python tests/test_outside.py`（外面的门）。
 
 ## 怎么改才不会乱
 

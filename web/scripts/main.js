@@ -1,11 +1,12 @@
 const render = () => {
+  document.title = pageTitle();
   document.body.dataset.p = view.p;
   document.body.dataset.s = view.step || '';
   $('n').textContent = state.have.length || '';
   for (const [tab, pages] of Object.entries({
     home: ['home', 'deck', 'co', 'role'],
     week: ['week', 'chase', 'paper'],
-    me: ['me', 'build', 'ask', 'card', 'write', 'dig', 'intro'],
+    me: ['me', 'build', 'ask', 'card', 'write', 'dig', 'intro', 'out'],
     market: ['market'],
   }))
     $('t-' + tab).setAttribute('aria-current', pages.includes(view.p));
@@ -26,6 +27,7 @@ const render = () => {
       write: writePage,
       dig: digPage,
       intro: meetMePage,
+      out: outsidePage,
     }
       [view.p]()
       .filter(Boolean),
@@ -48,4 +50,8 @@ if (daysSince(DATA.day) > 2) {
 
 saveState();
 
-render();
+history.scrollRestoration = 'manual';
+
+addEventListener('popstate', (event) => openAddress(event.state));
+
+openAddress(history.state);

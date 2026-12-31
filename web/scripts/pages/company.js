@@ -37,9 +37,9 @@ const jobRow = (job) =>
   el(
     'li',
     {},
-    el(
-      'button',
-      { className: 'row', onclick: () => goTo({ p: 'role', r: job.id, from: view }) },
+    pageLink(
+      { p: 'role', r: job.id, from: view },
+      { className: 'row' },
       job.en,
       ' ',
       plateIcons(job),

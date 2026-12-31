@@ -23,6 +23,7 @@
     "pictures/icons",
     "pictures/letter",
     "navigation",
+    "addresses",
     "game",
     "likes",
     "pages/home",
@@ -43,6 +44,7 @@
     "pages/write",
     "backup",
     "pages/me",
+    "pages/outside",
     "pages/market",
     "main"
   ]

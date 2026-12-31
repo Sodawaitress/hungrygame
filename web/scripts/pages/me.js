@@ -125,8 +125,8 @@ const trainingPanel = () => {
 
 const panel = (...children) => el('article', { className: 'panel in' }, children);
 
-const row = (onclick, title, ...lines) =>
-  el('li', {}, el('button', { className: 'row', onclick }, title, ...lines));
+const row = (target, title, ...lines) =>
+  el('li', {}, pageLink(target, { className: 'row' }, title, ...lines));
 
 const doorsToMe = () =>
   el(
@@ -143,6 +143,12 @@ const doorsToMe = () =>
       { className: 'meets', onclick: () => goTo({ p: 'intro' }) },
       el('span', {}, 'Meet me'),
       placePicture(3),
+    ),
+    el(
+      'button',
+      { className: 'outs', onclick: () => goTo({ p: 'out' }) },
+      el('span', {}, 'Out there'),
+      placePicture(1),
     ),
   );
 
@@ -189,7 +195,7 @@ const projectsPanel = () => {
         { className: 'rows' },
         started.map((project) =>
           row(
-            () => goTo({ p: 'build', b: project.id, from: { p: 'me' } }),
+            { p: 'build', b: project.id, from: { p: 'me' } },
             project.title,
             el('small', {}, `${stepsDone(project)} of ${project.steps.length} steps done`),
           ),
@@ -228,7 +234,7 @@ const reachPanel = () => {
   const jobRow = (job) => {
     const missing = lacking(job).map((skill) => DATA.have[skill]);
     return row(
-      () => goTo({ p: 'role', r: job.id, from: { p: 'me' } }),
+      { p: 'role', r: job.id, from: { p: 'me' } },
       `${job.en} · ${job.c.name}`,
       el(
         'small',
@@ -288,7 +294,7 @@ const likedPanel = () => {
         'ul',
         { className: 'rows' },
         liked.map((company) =>
-          row(() => goTo({ p: 'co', c: company.id }), company.name, el('small', {}, company.hook)),
+          row({ p: 'co', c: company.id }, company.name, el('small', {}, company.hook)),
         ),
       ),
     )

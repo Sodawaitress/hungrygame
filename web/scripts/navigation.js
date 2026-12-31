@@ -5,6 +5,8 @@ let skillNote = '';
 let message = '';
 
 const goTo = (newView) => {
+  rememberPlace();
+  showAddress(newView);
   view = newView;
   skillNote = message = '';
   render();
@@ -49,6 +51,7 @@ const PAGE_NAMES = {
   me: 'Tribute',
   week: 'Arena',
   card: 'My scar',
+  out: 'Out there',
 };
 
 const updateAndFocus = (id, change) => {
