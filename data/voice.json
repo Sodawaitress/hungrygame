@@ -7,8 +7,12 @@
   "none": "e38bb1f1115d",
   "rules": "3"
  },
+ "Art Space": {
+  "none": "ec19133d29c5",
+  "rules": "3"
+ },
  "Auckland Council": {
-  "none": "03d0775a251f",
+  "none": "00dedc9a5618",
   "rules": "3"
  },
  "Hawke's Bay Regional Council": {
@@ -110,7 +114,7 @@
   "rules": "3"
  },
  "tracksuit": {
-  "none": "09b7e0708898",
+  "none": "815291664c41",
   "rules": "3"
  },
  "xero": {
@@ -120,7 +124,7 @@
   "url": "https://jobs.ashbyhq.com/xero/1772421e-60ff-4cee-a47c-009b9540fb12"
  },
  "zuru": {
-  "none": "229e9e9135ce",
+  "none": "a84ec02ec66c",
   "rules": "3"
  }
 }

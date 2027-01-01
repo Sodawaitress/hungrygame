@@ -93,6 +93,9 @@
   "rules": 3,
   "us": "At Halter, we\u2019re on a mission to enable farmers and graziers to run the most productive and sustainable operations."
  },
+ "0660594fe8": {
+  "ok": "2027-01-02"
+ },
  "06b675145e": {
   "ok": "2027-01-02",
   "us": "Realisticus Art Academy is a fast growing company specialising in teaching Drawing Programmes based on Realistic Drawing Skills for Kids in various areas of Auckland."
@@ -224,6 +227,56 @@
      "group": "own",
      "must": true,
      "what": "A hunger to create, test, learn and optimise"
+    }
+   ]
+  },
+  "ok": "2027-01-02",
+  "rules": 3
+ },
+ "1222e60c42": {
+  "asks": {
+   "licence": [],
+   "needs": [
+    {
+     "group": "paper",
+     "must": true,
+     "quote": "Have a qualification in fine arts, design, art education or a related subject; are currently studying in one of these fields; or can demonstrate strong artistic ability through a portfolio.",
+     "what": "Have a qualification in fine arts, design, art education or a related subject"
+    },
+    {
+     "group": "other",
+     "must": true,
+     "what": "Enjoy teaching children, teenagers and adults"
+    },
+    {
+     "group": "care",
+     "must": true,
+     "what": "Are patient, enthusiastic, organised and dependable"
+    },
+    {
+     "group": "people",
+     "must": true,
+     "what": "Communicate confidently and professionally"
+    },
+    {
+     "group": "other",
+     "must": true,
+     "what": "Are available during weekday after-school hours and/or on weekends"
+    },
+    {
+     "group": "lead",
+     "must": false,
+     "what": "Have teaching, tutoring, coaching or classroom experience \u2014 preferred but not essential"
+    },
+    {
+     "group": "care",
+     "must": true,
+     "what": "Are willing to complete reference checks and any required police vetting before starting"
+    },
+    {
+     "group": "make",
+     "must": true,
+     "what": "Current fine arts, design and art education students are warmly encouraged to apply"
     }
    ]
   },
