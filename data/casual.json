@@ -3888,7 +3888,7 @@
  },
  "picknz": {
   "checked": "2027-01-02",
-  "error": "ReadTimeout",
+  "error": null,
   "pages": {
    "03c6b43b37": {
     "mod": "2026-11-24T00:41:10+00:00",
@@ -5045,37 +5045,6 @@
      "title": "Quality Control Lead (Day to Evening) 2026-27",
      "until": "2027-02-10",
      "url": "https://jobs.picknz.co.nz/job/quality-control-lead-day-to-evening-2026-27/",
-     "us": "",
-     "who": ""
-    }
-   },
-   "cdff86f1ad": {
-    "mod": "2026-12-27T08:32:40+00:00",
-    "row": {
-     "asks": {
-      "licence": [],
-      "needs": [
-       {
-        "group": "hands",
-        "must": true,
-        "what": "We’re a large orchard in Roxburgh, Central Otago, looking for fit, energetic people to join us for cherry harvest"
-       },
-       {
-        "group": "hands",
-        "must": true,
-        "what": "A good level of fitness, a positive attitude, and attention to detail are important"
-       }
-      ]
-     },
-     "city": "Roxburgh East",
-     "employer": "Gourmet Summerfruit Limited",
-     "flags": [],
-     "pay": "",
-     "posted": "2026-12-27",
-     "rules": 3,
-     "title": "Cherry Picker - Starting 29th December",
-     "until": "2027-03-27",
-     "url": "https://jobs.picknz.co.nz/job/cherry-picker-starting-29th-december/",
      "us": "",
      "who": ""
     }
